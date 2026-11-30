@@ -1,0 +1,17 @@
+[basic]
+identifier = "sdbf_dlc3_tetra"
+version = "0.1.0"
+platform = "universal"
+gameVersion = "1.20.1"
+modLoader = "forge"
+
+[modpack]
+modpack = ["sdbf"]
+
+[DisplayName]
+zh_cn = "千界万锻 DLC 3 · Tetra"
+en_us = "SDBF DLC 3 · Tetra"
+
+[description]
+zh_cn = "《千界万锻》的 Tetra 内容扩展。"
+en_us = "A Tetra content expansion for Myriad Dimensional Forge."

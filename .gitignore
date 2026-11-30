@@ -1,0 +1,28 @@
+# Build output and local development instances
+/dist/
+/build/
+/.gradle/
+/run/
+/runs/
+/logs/
+/crash-reports/
+/saves/
+*.log
+*.tmp
+
+# Editor files and generated KubeJS completions
+/.idea/
+/.vscode/
+/.codex-tmp/
+/probe/
+/pack/kubejs/**/probe/
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+
+# Mod loader caches
+/pack/mods/.connector/
+/pack/mods/.index/
