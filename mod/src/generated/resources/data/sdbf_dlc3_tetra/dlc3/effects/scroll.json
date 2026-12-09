@@ -1,0 +1,402 @@
+{
+  "system": "scroll",
+  "effects": [
+    {
+      "id": "scroll_hunter_mark",
+      "name": "猎手卷轴：挂标",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/hunter_scroll"
+      },
+      "share": 0,
+      "entry": "E03",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "scroll_hunter",
+          "max": 1,
+          "duration": 10,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "scroll_hunter",
+      "name": "猎手卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/hunter_scroll"
+      },
+      "share": 5,
+      "entry": "E19",
+      "kind": "buff_window",
+      "params": {
+        "duration": 3
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "scroll_hunter"
+        }
+      ],
+      "values": {
+        "1": 0.033319,
+        "2": 0.071431,
+        "3": 0.124503,
+        "4": 0.183699
+      }
+    },
+    {
+      "id": "scroll_greed",
+      "name": "贪婪卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/greed_scroll"
+      },
+      "share": 5,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "scale_by_enchant": {
+          "id": "minecraft:looting",
+          "max": 3
+        }
+      },
+      "values": {
+        "1": 0.008178,
+        "2": 0.017533,
+        "3": 0.03056,
+        "4": 0.04509
+      }
+    },
+    {
+      "id": "scroll_step",
+      "name": "步骤卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/step_scroll"
+      },
+      "share": 5,
+      "entry": "E03",
+      "cooldown": 4.5,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "moved_recently",
+          "blocks": 3,
+          "seconds": 1
+        }
+      ],
+      "values": {
+        "1": 0.117836,
+        "2": 0.23406,
+        "3": 0.451452,
+        "4": 0.732152
+      }
+    },
+    {
+      "id": "scroll_cosmos",
+      "name": "宇宙卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/cosmos_scroll"
+      },
+      "share": 5,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "scale_by_enchant_count": 8
+      },
+      "values": {
+        "1": 0.008178,
+        "2": 0.017533,
+        "3": 0.03056,
+        "4": 0.04509
+      }
+    },
+    {
+      "id": "scroll_thunder",
+      "name": "万钧卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/thunder_scroll"
+      },
+      "share": 5,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.047321,
+        "2": 0.133572,
+        "3": 0.30594,
+        "4": 0.557096
+      }
+    },
+    {
+      "id": "scroll_survivor",
+      "name": "生存者卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/survivor_scroll"
+      },
+      "share": 4,
+      "defensive": true,
+      "entry": "E16",
+      "cooldown": 90,
+      "kind": "heal",
+      "params": {
+        "ticks": 4,
+        "interval": 20
+      },
+      "conditions": [
+        {
+          "type": "recent_hostile_hit",
+          "seconds": 1.5
+        }
+      ],
+      "values": {
+        "1": 0.009,
+        "2": 0.018,
+        "3": 0.036,
+        "4": 0.054
+      }
+    },
+    {
+      "id": "scroll_xp_repair",
+      "name": "经验修复卷轴",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/xp_repair_scroll"
+      },
+      "share": 0,
+      "cooldown": 5,
+      "kind": "xp_repair",
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "stone_golem_heart",
+      "name": "石像之心",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/golem_heart"
+      },
+      "share": 2,
+      "defensive": true,
+      "cooldown": 120,
+      "kind": "active",
+      "params": {
+        "action": "petrify",
+        "window": 4,
+        "slow_percent": 25
+      },
+      "active": true,
+      "values": {
+        "1": 0.03,
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.18
+      }
+    },
+    {
+      "id": "stone_lantern",
+      "name": "幻术迷灯",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/illusion_lantern"
+      },
+      "share": 3,
+      "entry": "E15",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "single_per_body": true
+      },
+      "conditions": [
+        {
+          "type": "recent_dodge",
+          "seconds": 3
+        }
+      ],
+      "values": {
+        "1": 0.136286,
+        "2": 0.384689,
+        "3": 0.881106,
+        "4": 1.604436
+      }
+    },
+    {
+      "id": "stone_lantern_guard",
+      "name": "幻术迷灯：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/illusion_lantern"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.001,
+        "2": 0.002,
+        "3": 0.004,
+        "4": 0.006
+      }
+    },
+    {
+      "id": "stone_void_pearl",
+      "name": "虚空珍珠",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/void_pearl"
+      },
+      "share": 3,
+      "kind": "derived_damage",
+      "params": {
+        "single_per_body": true
+      },
+      "merge_into": "hex_corrode",
+      "values": {
+        "2": 0.134641,
+        "3": 0.308387,
+        "4": 0.561553
+      }
+    },
+    {
+      "id": "stone_void_pearl_guard",
+      "name": "虚空珍珠：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/void_pearl"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "magic"
+        ],
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "stone_angel",
+      "name": "天使祝福",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/angel_blessing"
+      },
+      "share": 3,
+      "entry": "E15",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "holy",
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.053663,
+        "2": 0.106591,
+        "3": 0.205591,
+        "4": 0.333422
+      }
+    },
+    {
+      "id": "stone_angel_guard",
+      "name": "天使祝福：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/angel_blessing"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.001,
+        "2": 0.002,
+        "3": 0.004,
+        "4": 0.006
+      }
+    },
+    {
+      "id": "stone_revival_leaf",
+      "name": "复苏叶",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/revival_leaf"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "periodic_heal",
+      "params": {
+        "interval": 1,
+        "no_damage_seconds": 5
+      },
+      "values": {
+        "1": 0.0001,
+        "2": 0.0002,
+        "3": 0.0004,
+        "4": 0.0006
+      }
+    },
+    {
+      "id": "stone_ether_core",
+      "name": "以太核心",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/ether_core"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "projectile"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "recent_dodge",
+          "seconds": 3
+        }
+      ],
+      "values": {
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.06
+      }
+    }
+  ]
+}

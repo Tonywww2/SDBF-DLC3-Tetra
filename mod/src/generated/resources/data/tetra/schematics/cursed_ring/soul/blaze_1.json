@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/cursed_ring_soul_blaze_1",
+  "slots": [
+    "cursed_ring/soul"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:jack_o_lantern"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "cursed_ring/soul",
+      "moduleVariant": "cursed_soul/blaze_1"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:charcoal"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

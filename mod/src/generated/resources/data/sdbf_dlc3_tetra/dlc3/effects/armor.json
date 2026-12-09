@@ -1,0 +1,322 @@
+{
+  "system": "armor",
+  "effects": [
+    {
+      "id": "armor_recoil",
+      "name": "反震",
+      "source": {
+        "type": "trait",
+        "key": "recoil"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E17",
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "conditions": [
+        {
+          "type": "target_within",
+          "radius": 6
+        }
+      ],
+      "values": {
+        "1": 0.282217,
+        "2": 0.428676,
+        "3": 0.591912,
+        "4": 0.814801
+      }
+    },
+    {
+      "id": "armor_recoil_part",
+      "name": "反震（柄、鞘）",
+      "source": {
+        "type": "trait",
+        "key": "recoil"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "armor_recoil",
+      "values": {
+        "1": 0.045429,
+        "2": 0.090236,
+        "3": 0.174046,
+        "4": 0.282262
+      }
+    },
+    {
+      "id": "armor_recoil_tsuba",
+      "name": "反震（镡）",
+      "source": {
+        "type": "trait",
+        "key": "recoil"
+      },
+      "slots": [
+        "tsuba_material"
+      ],
+      "share": 3,
+      "kind": "derived_damage",
+      "merge_into": "armor_recoil",
+      "values": {
+        "1": 0.034071,
+        "2": 0.067677,
+        "3": 0.130534,
+        "4": 0.211696
+      }
+    },
+    {
+      "id": "armor_recoil_stud",
+      "name": "反震镶件",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/recoil_stud"
+      },
+      "share": 3,
+      "kind": "derived_damage",
+      "params": {
+        "single_per_body": true
+      },
+      "merge_into": "armor_recoil",
+      "values": {
+        "1": 0.034071,
+        "2": 0.067677,
+        "3": 0.130534,
+        "4": 0.211696
+      }
+    },
+    {
+      "id": "armor_recoil_stud_iv",
+      "name": "反震镶件 IV：波及",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/recoil_stud"
+      },
+      "share": 0,
+      "kind": "derived_damage",
+      "params": {
+        "single_per_body": true,
+        "merge_params": {
+          "aoe_radius": 4,
+          "aoe_max": 2,
+          "aoe_ratio": 0.3
+        }
+      },
+      "merge_into": "armor_recoil",
+      "values": {
+        "4": 0
+      }
+    },
+    {
+      "id": "armor_rib_4",
+      "name": "骸骨纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "rib",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "armor_recoil",
+      "values": {
+        "1": 0.045429,
+        "2": 0.090236,
+        "3": 0.174046,
+        "4": 0.282262
+      }
+    },
+    {
+      "id": "armor_hone_recoil",
+      "name": "反震打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/recoil"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "armor_recoil",
+      "values": {
+        "1": 0.022714,
+        "2": 0.045118,
+        "3": 0.087023,
+        "4": 0.141131
+      }
+    },
+    {
+      "id": "armor_bulwark",
+      "name": "坚壁",
+      "source": {
+        "type": "trait",
+        "key": "bulwark"
+      },
+      "slots": [
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.001,
+        "2": 0.002,
+        "3": 0.004,
+        "4": 0.006
+      }
+    },
+    {
+      "id": "armor_bulwark_socket",
+      "name": "坚壁（镶嵌）",
+      "source": {
+        "type": "trait",
+        "key": "bulwark"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 4,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.002,
+        "2": 0.004,
+        "3": 0.008,
+        "4": 0.012
+      }
+    },
+    {
+      "id": "armor_heavy_plate",
+      "name": "重甲片",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/heavy_plate"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.003125,
+        "2": 0.00625,
+        "3": 0.0125,
+        "4": 0.01875
+      }
+    },
+    {
+      "id": "armor_heavy_plate_speed",
+      "name": "重甲片：移速代价",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/heavy_plate"
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base"
+      },
+      "values": {
+        "1": -0.01,
+        "2": -0.01,
+        "3": -0.01,
+        "4": -0.01
+      }
+    },
+    {
+      "id": "armor_light_lining",
+      "name": "轻甲衬",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/light_lining"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "all"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "recent_dodge",
+          "seconds": 3
+        }
+      ],
+      "values": {
+        "1": 0.010417,
+        "2": 0.020833,
+        "3": 0.041667,
+        "4": 0.0625
+      }
+    },
+    {
+      "id": "armor_light_lining_speed",
+      "name": "轻甲衬：闪避后移速",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/light_lining"
+      },
+      "share": 0,
+      "entry": "E16",
+      "kind": "attribute_window",
+      "params": {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "duration": 3,
+        "cap_group": "move_speed",
+        "group_cap": 0.15
+      },
+      "values": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "armor_life_crystal",
+      "name": "生命结晶",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/life_crystal"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_base"
+      },
+      "values": {
+        "1": 0.001,
+        "2": 0.002,
+        "3": 0.004,
+        "4": 0.006
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_root_relief_stone",
+  "category": "stone",
+  "material": {
+    "items": [
+      "elder_bosses:root_relief_stone"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "98a391",
+    "texture": "98a391"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 93,
+  "secondary": 51,
+  "tertiary": 44,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

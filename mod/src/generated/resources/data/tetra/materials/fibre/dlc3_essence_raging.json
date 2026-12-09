@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_essence_raging",
+  "category": "fibre",
+  "material": {
+    "items": [
+      "the_bumblezone:essence_raging"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "c45356",
+    "texture": "c45356"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 39,
+  "secondary": 41,
+  "tertiary": 25,
+  "durability": 310,
+  "integrityCost": 5,
+  "integrityGain": 8,
+  "magicCapacity": 115,
+  "toolLevel": 2,
+  "toolEfficiency": 5.5,
+  "textures": [
+    "vent",
+    "metal"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/living_blade_1",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "twilightforest:raw_meef"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/living_blade": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:bone"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:string"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

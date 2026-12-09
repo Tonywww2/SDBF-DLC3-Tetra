@@ -1,0 +1,330 @@
+{
+  "system": "trim",
+  "effects": [
+    {
+      "id": "trim_general_2",
+      "name": "纹饰通用防御（2 件）",
+      "source": {
+        "type": "set",
+        "key": "*",
+        "pieces": 2
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "trim_general_4",
+      "name": "纹饰通用防御（4 件）",
+      "source": {
+        "type": "set",
+        "key": "*",
+        "pieces": 4
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "trim_sentry_4",
+      "name": "哨兵纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "sentry",
+        "pieces": 4
+      },
+      "share": 4,
+      "entry": "E16",
+      "kind": "next_hit",
+      "params": {
+        "window": 3,
+        "capped": true
+      },
+      "values": {
+        "3": 0.832392,
+        "4": 1.349949
+      }
+    },
+    {
+      "id": "trim_sentry_2",
+      "name": "哨兵纹样 2 件：移速",
+      "source": {
+        "type": "set",
+        "key": "sentry",
+        "pieces": 2
+      },
+      "share": 0,
+      "entry": "E16",
+      "kind": "attribute_window",
+      "params": {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base",
+        "duration": 1.5,
+        "cap_group": "move_speed",
+        "group_cap": 0.15
+      },
+      "values": {
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "trim_wild_4",
+      "name": "荒野纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "wild",
+        "pieces": 4
+      },
+      "share": 4,
+      "entry": "E15",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.240195,
+        "2": 0.345208,
+        "3": 0.43092,
+        "4": 0.553708
+      }
+    },
+    {
+      "id": "trim_wild_2",
+      "name": "荒野纹样 2 件：触及",
+      "source": {
+        "type": "set",
+        "key": "wild",
+        "pieces": 2
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "forge:entity_reach",
+        "operation": "addition",
+        "cap_group": "reach",
+        "group_cap": 0.3
+      },
+      "values": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "trim_silence_4",
+      "name": "幽静纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "silence",
+        "pieces": 4
+      },
+      "share": 4,
+      "entry": "E13",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "conditions": [
+        {
+          "type": "light_below",
+          "level": 8
+        }
+      ],
+      "values": {
+        "3": 0.731149,
+        "4": 1.04061
+      }
+    },
+    {
+      "id": "trim_silence_2",
+      "name": "幽静纹样 2 件：夜视",
+      "source": {
+        "type": "set",
+        "key": "silence",
+        "pieces": 2
+      },
+      "share": 0,
+      "kind": "night_vision",
+      "params": {
+        "light_below": 8
+      },
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "trim_ward_4",
+      "name": "监守纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "ward",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "armor_recoil",
+      "values": {
+        "3": 0.174046,
+        "4": 0.282262
+      }
+    },
+    {
+      "id": "trim_snout_4",
+      "name": "猪鼻纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "snout",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "metal_lavish",
+      "values": {
+        "1": 0.078364,
+        "2": 0.155656,
+        "3": 0.300229,
+        "4": 0.486902
+      }
+    },
+    {
+      "id": "trim_snout_2",
+      "name": "猪鼻纹样 2 件：猪灵中立",
+      "source": {
+        "type": "set",
+        "key": "snout",
+        "pieces": 2
+      },
+      "share": 0,
+      "kind": "piglin_neutral",
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "trim_spire_mark",
+      "name": "尖塔纹样 4 件：挂标",
+      "source": {
+        "type": "set",
+        "key": "spire",
+        "pieces": 4
+      },
+      "share": 0,
+      "entry": "E15",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "trim_spire",
+          "max": 1,
+          "duration": 3,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "trim_spire_4",
+      "name": "尖塔纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "spire",
+        "pieces": 4
+      },
+      "share": 4,
+      "entry": "E03",
+      "kind": "merge_hit",
+      "params": {
+        "consume_mark": "trim_spire",
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "trim_spire"
+        }
+      ],
+      "values": {
+        "2": 0.215781,
+        "3": 0.416196,
+        "4": 0.674974
+      }
+    },
+    {
+      "id": "trim_vex_4",
+      "name": "恼鬼纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "vex",
+        "pieces": 4
+      },
+      "share": 4,
+      "entry": "E15",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "visual": "vex"
+      },
+      "values": {
+        "3": 0.513978,
+        "4": 0.935921
+      }
+    },
+    {
+      "id": "trim_forged_plate",
+      "name": "锻甲",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/forged_plate"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "periodic_shield",
+      "params": {
+        "interval": 30
+      },
+      "values": {
+        "1": 0.004688,
+        "2": 0.009375,
+        "3": 0.01875,
+        "4": 0.028125
+      }
+    }
+  ]
+}

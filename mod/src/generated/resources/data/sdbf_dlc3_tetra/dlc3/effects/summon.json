@@ -1,0 +1,554 @@
+{
+  "system": "summon",
+  "effects": [
+    {
+      "id": "summon_reserve",
+      "name": "援击储备",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/pursuit_core",
+        "keys": [
+          "slashblade/dlc3_core/pursuit_core",
+          "slashblade/dlc3_core/skim_core",
+          "slashblade/dlc3_core/raid_core",
+          "slashblade/dlc3_core/hex_core"
+        ]
+      },
+      "share": 0,
+      "entry": "E02",
+      "kind": "resource",
+      "params": {
+        "gain_resource": {
+          "id": "summon_reserve",
+          "amount": 1,
+          "max": 1,
+          "duration": 8,
+          "clear": [
+            "death",
+            "dimension",
+            "blade"
+          ],
+          "display": "sdbf_dlc3_tetra:assist_reserve"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "summon_pursuit",
+      "name": "追击核心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/pursuit_core"
+      },
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "consume_resource": "summon_reserve",
+        "resource_max": 1,
+        "visual": "sword"
+      },
+      "values": {
+        "1": 0.356038,
+        "2": 0.575309,
+        "3": 0.874736,
+        "4": 1.273476
+      }
+    },
+    {
+      "id": "summon_skim",
+      "name": "掠空核心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/skim_core"
+      },
+      "share": 10,
+      "entry": "E09",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "split": {
+          "damage_type": "cold",
+          "ratio": 0.5
+        },
+        "consume_resource": "summon_reserve",
+        "resource_max": 1,
+        "visual": "sword"
+      },
+      "values": {
+        "1": 0.272572,
+        "2": 0.541414,
+        "3": 1.044274,
+        "4": 1.693572
+      }
+    },
+    {
+      "id": "summon_raid",
+      "name": "突袭核心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/raid_core"
+      },
+      "share": 10,
+      "entry": "E11",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "consume_resource": "summon_reserve",
+        "resource_max": 1,
+        "visual": "sword"
+      },
+      "values": {
+        "1": 0.34752,
+        "2": 0.55839,
+        "3": 0.842103,
+        "4": 1.220552
+      }
+    },
+    {
+      "id": "summon_hex",
+      "name": "咒术核心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/hex_core"
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "arm_seconds": 2,
+        "consume_resource": "summon_reserve",
+        "resource_max": 1,
+        "visual": "sword"
+      },
+      "values": {
+        "1": 0.208214,
+        "2": 0.587719,
+        "3": 1.346134,
+        "4": 2.451222
+      }
+    },
+    {
+      "id": "summon_amplify_pursuit",
+      "name": "增幅（追击）",
+      "source": {
+        "type": "trait",
+        "key": "amplify"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "summon_pursuit",
+      "values": {
+        "1": 0.149914,
+        "2": 0.297778,
+        "3": 0.574351,
+        "4": 0.931464
+      }
+    },
+    {
+      "id": "summon_amplify_skim",
+      "name": "增幅（掠空）",
+      "source": {
+        "type": "trait",
+        "key": "amplify"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "summon_skim",
+      "values": {
+        "1": 0.218057,
+        "2": 0.433131,
+        "3": 0.835419,
+        "4": 1.354857
+      }
+    },
+    {
+      "id": "summon_amplify_raid",
+      "name": "增幅（突袭）",
+      "source": {
+        "type": "trait",
+        "key": "amplify"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "summon_raid",
+      "values": {
+        "1": 0.1431,
+        "2": 0.284242,
+        "3": 0.548244,
+        "4": 0.889125
+      }
+    },
+    {
+      "id": "summon_amplify_hex",
+      "name": "增幅（咒术）",
+      "source": {
+        "type": "trait",
+        "key": "amplify"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "summon_hex",
+      "values": {
+        "1": 0.166572,
+        "2": 0.470175,
+        "3": 1.076907,
+        "4": 1.960978
+      }
+    },
+    {
+      "id": "summon_trim_pursuit",
+      "name": "统御纹样 4 件（追击）",
+      "source": {
+        "type": "set",
+        "key": "dominion",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "summon_pursuit",
+      "values": {
+        "2": 0.148889,
+        "3": 0.287175,
+        "4": 0.465732
+      }
+    },
+    {
+      "id": "summon_trim_skim",
+      "name": "统御纹样 4 件（掠空）",
+      "source": {
+        "type": "set",
+        "key": "dominion",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "summon_skim",
+      "values": {
+        "2": 0.216565,
+        "3": 0.417709,
+        "4": 0.677429
+      }
+    },
+    {
+      "id": "summon_trim_raid",
+      "name": "统御纹样 4 件（突袭）",
+      "source": {
+        "type": "set",
+        "key": "dominion",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "summon_raid",
+      "values": {
+        "2": 0.142121,
+        "3": 0.274122,
+        "4": 0.444563
+      }
+    },
+    {
+      "id": "summon_trim_hex",
+      "name": "统御纹样 4 件（咒术）",
+      "source": {
+        "type": "set",
+        "key": "dominion",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "summon_hex",
+      "values": {
+        "2": 0.235088,
+        "3": 0.538454,
+        "4": 0.980489
+      }
+    },
+    {
+      "id": "summon_hone_pursuit",
+      "name": "援击打磨（追击）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/assist"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "summon_pursuit",
+      "values": {
+        "1": 0.037479,
+        "2": 0.074444,
+        "3": 0.143588,
+        "4": 0.232866
+      }
+    },
+    {
+      "id": "summon_hone_skim",
+      "name": "援击打磨（掠空）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/assist"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "summon_skim",
+      "values": {
+        "1": 0.054514,
+        "2": 0.108283,
+        "3": 0.208855,
+        "4": 0.338714
+      }
+    },
+    {
+      "id": "summon_hone_raid",
+      "name": "援击打磨（突袭）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/assist"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "summon_raid",
+      "values": {
+        "1": 0.035775,
+        "2": 0.071061,
+        "3": 0.137061,
+        "4": 0.222281
+      }
+    },
+    {
+      "id": "summon_hone_hex",
+      "name": "援击打磨（咒术）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/assist"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "summon_hex",
+      "values": {
+        "1": 0.041643,
+        "2": 0.117544,
+        "3": 0.269227,
+        "4": 0.490244
+      }
+    },
+    {
+      "id": "summon_command",
+      "name": "驱役",
+      "source": {
+        "type": "trait",
+        "key": "command"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 4,
+      "kind": "buff_window",
+      "params": {
+        "after": [
+          "summon_pursuit",
+          "summon_skim",
+          "summon_raid",
+          "summon_hex",
+          "summon_soul_call",
+          "summon_wyvern"
+        ],
+        "duration": 3
+      },
+      "values": {
+        "1": 0.012116,
+        "2": 0.025975,
+        "3": 0.045274,
+        "4": 0.0668
+      }
+    },
+    {
+      "id": "summon_king_soul",
+      "name": "王魂",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/king_soul"
+      },
+      "share": 3,
+      "kind": "buff_window",
+      "params": {
+        "host_if_absent": true,
+        "single_per_body": true
+      },
+      "merge_into": "summon_command",
+      "values": {
+        "1": 0.009087,
+        "2": 0.019481,
+        "3": 0.033955,
+        "4": 0.0501
+      }
+    },
+    {
+      "id": "summon_soul_token",
+      "name": "招魂凭证",
+      "source": {
+        "type": "trait",
+        "key": "soul_call"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 0,
+      "entry": "E19",
+      "kind": "resource",
+      "params": {
+        "gain_resource": {
+          "id": "summon_token",
+          "amount": 1,
+          "max": 2,
+          "duration": 30,
+          "clear": [
+            "death",
+            "dimension"
+          ],
+          "display": "sdbf_dlc3_tetra:soul_token"
+        }
+      },
+      "conditions": [
+        {
+          "type": "source_melee"
+        }
+      ],
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "summon_soul_call",
+      "name": "招魂",
+      "source": {
+        "type": "trait",
+        "key": "soul_call"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "visual": "sword",
+        "cost": {
+          "id": "summon_token",
+          "amount": 1
+        }
+      },
+      "values": {
+        "1": 0.34752,
+        "2": 0.55839,
+        "3": 0.842103,
+        "4": 1.220552
+      }
+    },
+    {
+      "id": "summon_wyvern",
+      "name": "翼龙灵魂",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/wyvern_soul"
+      },
+      "share": 10,
+      "entry": "E09",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "visual": "sword",
+        "consume_resource": "summon_reserve",
+        "resource_max": 1
+      },
+      "values": {
+        "2": 0.744501,
+        "3": 1.201072,
+        "4": 1.802717
+      }
+    },
+    {
+      "id": "summon_hone_wyvern",
+      "name": "翼龙打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/wyvern"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "summon_wyvern",
+      "values": {
+        "1": 0.054514,
+        "2": 0.108283,
+        "3": 0.208855,
+        "4": 0.338714
+      }
+    },
+    {
+      "id": "summon_guard_core",
+      "name": "守护核心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/guard_core"
+      },
+      "share": 6,
+      "defensive": true,
+      "entry": "E16",
+      "kind": "guard",
+      "params": {
+        "window": 2.5
+      },
+      "values": {
+        "1": 0.02,
+        "2": 0.04,
+        "3": 0.08,
+        "4": 0.12
+      }
+    }
+  ]
+}

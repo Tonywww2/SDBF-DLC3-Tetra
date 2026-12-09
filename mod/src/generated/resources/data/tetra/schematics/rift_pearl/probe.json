@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/rift_probe",
+  "slots": [
+    "rift_pearl/probe"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materials": [
+        "tetra:metal/"
+      ],
+      "countFactor": 1,
+      "moduleKey": "rift_pearl/probe",
+      "moduleVariant": "rift_probe_wave/"
+    },
+    {
+      "materials": [
+        "tetra:stone/"
+      ],
+      "countFactor": 1,
+      "moduleKey": "rift_pearl/probe",
+      "moduleVariant": "rift_probe_count/"
+    },
+    {
+      "materials": [
+        "tetra:gem/"
+      ],
+      "countFactor": 1,
+      "moduleKey": "rift_pearl/probe",
+      "moduleVariant": "rift_probe_swap/"
+    }
+  ]
+}

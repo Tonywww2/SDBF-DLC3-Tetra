@@ -1,0 +1,46 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/glove_knuckle_iron_3",
+  "slots": [
+    "glove/knuckle"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:iron_ingot"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "moduleKey": "glove/knuckle",
+      "moduleVariant": "glove_knuckle/iron_3"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:basepoint_alloy"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

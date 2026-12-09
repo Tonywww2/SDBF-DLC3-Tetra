@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_ice",
+  "category": "gem",
+  "material": {
+    "items": [
+      "minecraft:ice"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "91b7fd",
+    "texture": "91b7fd"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 2.7,
+  "secondary": 2.6,
+  "tertiary": 1.4,
+  "durability": 270,
+  "integrityCost": 2,
+  "integrityGain": 5,
+  "magicCapacity": 130,
+  "toolLevel": 4,
+  "toolEfficiency": 4.0,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

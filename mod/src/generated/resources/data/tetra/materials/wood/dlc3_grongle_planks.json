@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_grongle_planks",
+  "category": "wood",
+  "material": {
+    "items": [
+      "undergarden:grongle_planks"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "44472b",
+    "texture": "44472b"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 14,
+  "secondary": 8.6,
+  "tertiary": 8.3,
+  "durability": 420,
+  "integrityCost": 6,
+  "integrityGain": 6,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 7.5,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

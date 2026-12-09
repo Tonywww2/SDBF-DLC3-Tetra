@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_aurora_block",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "twilightforest:aurora_block"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "c2c2c2",
+    "texture": "c2c2c2"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

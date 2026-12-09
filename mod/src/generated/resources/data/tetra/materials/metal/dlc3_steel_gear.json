@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_steel_gear",
+  "category": "metal",
+  "material": {
+    "items": [
+      "thermal:steel_gear"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "4d5869",
+    "texture": "4d5869"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 2.7,
+  "secondary": 2.5,
+  "tertiary": 1.5,
+  "durability": 240,
+  "integrityCost": 1,
+  "integrityGain": 2,
+  "magicCapacity": 75,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "metal",
+    "heavy"
+  ]
+}

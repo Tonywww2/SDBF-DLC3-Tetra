@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_rot_goddess_remembrance",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "elder_bosses:rot_goddess_remembrance"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "a0674c",
+    "texture": "a0674c"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

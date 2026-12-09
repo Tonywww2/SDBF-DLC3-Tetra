@@ -1,0 +1,57 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "living_core/shell"
+  ],
+  "variants": [
+    {
+      "key": "living_shell/crab_meat",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/living_core/shell"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "living_shell/essence_life",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/living_core/shell"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "living_shell/coenzyme",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/living_core/shell"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    }
+  ]
+}

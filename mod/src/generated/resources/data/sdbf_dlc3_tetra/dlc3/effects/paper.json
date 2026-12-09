@@ -1,0 +1,259 @@
+{
+  "system": "paper",
+  "effects": [
+    {
+      "id": "paper_dream",
+      "name": "入梦",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/dream_note"
+      },
+      "share": 5,
+      "entry": "E13",
+      "kind": "vulnerable",
+      "params": {
+        "arm_seconds": 2,
+        "duration": 3
+      },
+      "values": {
+        "2": 0.034092,
+        "3": 0.059422,
+        "4": 0.087675
+      }
+    },
+    {
+      "id": "paper_warp",
+      "name": "放逐",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/warp_scroll"
+      },
+      "share": 5,
+      "entry": "E15",
+      "cooldown": 5.5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "knockback_target": {
+          "strength": 1.0
+        },
+        "slow": {
+          "percent": 10,
+          "seconds": 1.25
+        }
+      },
+      "conditions": [
+        {
+          "type": "recent_dodge",
+          "seconds": 1.75
+        }
+      ],
+      "values": {
+        "2": 0.641148,
+        "3": 1.46851,
+        "4": 2.674061
+      }
+    },
+    {
+      "id": "paper_wind_mark",
+      "name": "风压：标记",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/wind_note"
+      },
+      "share": 0,
+      "entry": "E08",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "paper_wind",
+          "max": 1,
+          "duration": 2,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "paper_wind",
+      "name": "风压",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/wind_note"
+      },
+      "share": 5,
+      "entry": "E09",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "consume_mark": "paper_wind",
+        "mark_max": 1
+      },
+      "values": {
+        "3": 0.543893,
+        "4": 0.882069
+      }
+    },
+    {
+      "id": "paper_dusk_mark",
+      "name": "暮影刻痕：标记",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/dusk_note"
+      },
+      "share": 0,
+      "entry": "E09",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "paper_dusk",
+          "max": 1,
+          "duration": 2,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "paper_dusk",
+      "name": "暮影刻痕",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/dusk_note"
+      },
+      "share": 5,
+      "entry": "E10",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "consume_mark": "paper_dusk",
+        "mark_max": 1
+      },
+      "values": {
+        "3": 1.529698,
+        "4": 2.78548
+      }
+    },
+    {
+      "id": "paper_lavish",
+      "name": "奢侈打击（书页）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/piglin_map"
+      },
+      "share": 5,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "metal_lavish",
+      "values": {
+        "4": 0.635089
+      }
+    },
+    {
+      "id": "paper_hunt",
+      "name": "狩猎指引",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/hunter_map"
+      },
+      "share": 5,
+      "entry": "E19",
+      "kind": "buff_window",
+      "params": {
+        "duration": 5
+      },
+      "values": {
+        "4": 0.100199
+      }
+    },
+    {
+      "id": "paper_hone",
+      "name": "砺护",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/sandpaper"
+      },
+      "share": 4,
+      "defensive": true,
+      "entry": "E02",
+      "cooldown": 5,
+      "kind": "guard",
+      "params": {
+        "window": 1.5
+      },
+      "values": {
+        "1": 0.006667,
+        "2": 0.013333,
+        "3": 0.026667,
+        "4": 0.04
+      }
+    },
+    {
+      "id": "paper_return",
+      "name": "归途",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/return_scroll"
+      },
+      "share": 4,
+      "defensive": true,
+      "entry": "E17",
+      "cooldown": 120,
+      "kind": "shield",
+      "params": {
+        "duration": 6
+      },
+      "conditions": [
+        {
+          "type": "hp_after_hit_below",
+          "below": 0.3
+        }
+      ],
+      "values": {
+        "2": 0.0288,
+        "3": 0.0576,
+        "4": 0.0864
+      }
+    },
+    {
+      "id": "paper_parchment",
+      "name": "羊皮纸",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/parchment"
+      },
+      "share": 0,
+      "entry": "E02",
+      "cooldown": 4,
+      "kind": "mark",
+      "params": {
+        "slow": {
+          "percent": 8,
+          "seconds": 1
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    }
+  ]
+}

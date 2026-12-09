@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_corrupted_crystalotus",
+  "category": "gem",
+  "material": {
+    "items": [
+      "kubejs:corrupted_crystalotus"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "9a9a9a",
+    "texture": "9a9a9a"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 13,
+  "secondary": 12,
+  "tertiary": 6.7,
+  "durability": 400,
+  "integrityCost": 6,
+  "integrityGain": 8,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 7.5,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

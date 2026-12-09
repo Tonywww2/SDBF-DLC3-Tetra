@@ -1,0 +1,28 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/toxin_vial_bottle",
+  "slots": [
+    "toxin_vial/bottle"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "kubejs:corrupted_crystalotus"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "toxin_vial/bottle",
+      "moduleVariant": "toxin_bottle/corrupted_crystalotus"
+    }
+  ]
+}

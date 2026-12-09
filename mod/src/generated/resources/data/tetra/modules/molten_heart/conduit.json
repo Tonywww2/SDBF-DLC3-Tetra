@@ -1,0 +1,22 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "molten_heart/conduit"
+  ],
+  "variants": [
+    {
+      "key": "molten_conduit/fire_charge",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/molten_heart/conduit"
+        }
+      ]
+    }
+  ]
+}

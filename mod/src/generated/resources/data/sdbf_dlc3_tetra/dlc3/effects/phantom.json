@@ -1,0 +1,237 @@
+{
+  "system": "phantom",
+  "effects": [
+    {
+      "id": "phantom_sword_qi",
+      "name": "剑气",
+      "source": {
+        "type": "trait",
+        "key": "sword_qi"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 2.75,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "line": {
+          "length": 8,
+          "max": 2,
+          "falloff": 0.5
+        }
+      },
+      "values": {
+        "1": 0.262342,
+        "2": 0.389198,
+        "3": 0.515767,
+        "4": 0.691311
+      }
+    },
+    {
+      "id": "phantom_sword_force",
+      "name": "剑势",
+      "source": {
+        "type": "trait",
+        "key": "sword_force"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "1": 0.037479,
+        "2": 0.074444,
+        "3": 0.143588,
+        "4": 0.232866
+      }
+    },
+    {
+      "id": "phantom_multi",
+      "name": "多重",
+      "source": {
+        "type": "trait",
+        "key": "multi"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true,
+        "merge_params": {
+          "side_blades": 2,
+          "side_ratio": 0.3
+        }
+      },
+      "merge_into": "phantom_sword_qi",
+      "conditions": [
+        {
+          "type": "rank",
+          "min": "SS"
+        }
+      ],
+      "values": {
+        "1": 0.082453,
+        "2": 0.163778,
+        "3": 0.315893,
+        "4": 0.512305
+      }
+    },
+    {
+      "id": "phantom_earth_blade",
+      "name": "大地之刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/earth_blade"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "1": 0.093697,
+        "2": 0.186111,
+        "3": 0.358969,
+        "4": 0.582165
+      }
+    },
+    {
+      "id": "phantom_rift_blade",
+      "name": "裂隙刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/rift_blade"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "parallel_blades": 2,
+          "side_ratio": 0.3
+        }
+      },
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "1": 0.056218,
+        "2": 0.111667,
+        "3": 0.215381,
+        "4": 0.349299
+      }
+    },
+    {
+      "id": "phantom_aerial_qi",
+      "name": "空中剑气",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/aerial_qi"
+      },
+      "share": 10,
+      "entry": "E09",
+      "cooldown": 2.75,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.42986,
+        "2": 0.721942,
+        "3": 1.15756,
+        "4": 1.732152
+      }
+    },
+    {
+      "id": "phantom_sword_case",
+      "name": "剑匣",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/sword_case"
+      },
+      "share": 10,
+      "entry": "E15",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.34752,
+        "2": 0.55839,
+        "3": 0.842103,
+        "4": 1.220552
+      }
+    },
+    {
+      "id": "phantom_counter",
+      "name": "反刃",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/counter_blade"
+      },
+      "share": 3,
+      "entry": "E17",
+      "cooldown": 2,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.202717,
+        "2": 0.270764,
+        "3": 0.287332,
+        "4": 0.320842
+      }
+    },
+    {
+      "id": "phantom_hone_qi",
+      "name": "剑气打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/sword_qi"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "1": 0.018739,
+        "2": 0.037222,
+        "3": 0.071794,
+        "4": 0.116433
+      }
+    },
+    {
+      "id": "phantom_hone_aerial",
+      "name": "空中打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/aerial_qi"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "phantom_aerial_qi",
+      "values": {
+        "1": 0.052243,
+        "2": 0.103771,
+        "3": 0.200152,
+        "4": 0.324601
+      }
+    }
+  ]
+}

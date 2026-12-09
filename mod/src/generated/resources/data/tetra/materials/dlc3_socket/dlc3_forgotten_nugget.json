@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_forgotten_nugget",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "undergarden:forgotten_nugget"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "398f74",
+    "texture": "398f74"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

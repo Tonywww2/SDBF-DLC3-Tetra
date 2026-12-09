@@ -1,0 +1,192 @@
+{
+  "system": "phys",
+  "effects": [
+    {
+      "id": "phys_lunge",
+      "name": "猛刺",
+      "source": {
+        "type": "trait",
+        "key": "lunge"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E11",
+      "kind": "merge_hit",
+      "values": {
+        "1": 0.197516,
+        "2": 0.392329,
+        "3": 0.75672,
+        "4": 1.227226
+      }
+    },
+    {
+      "id": "phys_thrust",
+      "name": "直刺",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/thrust"
+      },
+      "share": 10,
+      "kind": "merge_hit",
+      "merge_into": "phys_lunge",
+      "values": {
+        "1": 0.197516,
+        "2": 0.392329,
+        "3": 0.75672,
+        "4": 1.227226
+      }
+    },
+    {
+      "id": "phys_trim_4",
+      "name": "重甲纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "heavy",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "merge_hit",
+      "merge_into": "phys_lunge",
+      "values": {
+        "2": 0.156931,
+        "3": 0.302688,
+        "4": 0.49089
+      }
+    },
+    {
+      "id": "phys_keen",
+      "name": "锐势",
+      "source": {
+        "type": "trait",
+        "key": "keen"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:armor_pierce",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.083926,
+        "2": 1.166865,
+        "3": 8.071854,
+        "4": 33.591953
+      }
+    },
+    {
+      "id": "phys_heavy_blow",
+      "name": "重击",
+      "source": {
+        "type": "trait",
+        "key": "heavy_blow"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:armor_pierce",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.167853,
+        "2": 2.33373,
+        "3": 16.143708,
+        "4": 67.183906
+      }
+    },
+    {
+      "id": "phys_armor_crack",
+      "name": "裂甲",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/armor_crack"
+      },
+      "share": 10,
+      "entry": "E06",
+      "kind": "armor_shred",
+      "params": {
+        "duration": 6,
+        "interval": 3,
+        "cap": 0.5,
+        "overflow_ratio": 0.2
+      },
+      "values": {
+        "1": 0.059935,
+        "2": 0.098855,
+        "3": 0.246977,
+        "4": 0.5
+      }
+    },
+    {
+      "id": "phys_armor_killer",
+      "name": "重甲杀手",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/armor_killer"
+      },
+      "share": 10,
+      "entry": "E12",
+      "cooldown": 2,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "true"
+      },
+      "values": {
+        "1": 0.212379,
+        "2": 0.421851,
+        "3": 0.813663,
+        "4": 1.319575
+      }
+    },
+    {
+      "id": "phys_hone_lunge",
+      "name": "猛刺打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/lunge"
+      },
+      "share": 2,
+      "kind": "merge_hit",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "phys_lunge",
+      "values": {
+        "1": 0.039503,
+        "2": 0.078466,
+        "3": 0.151344,
+        "4": 0.245445
+      }
+    },
+    {
+      "id": "phys_hone_crack",
+      "name": "裂甲打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/armor_crack"
+      },
+      "share": 2,
+      "kind": "armor_shred",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "phys_armor_crack",
+      "values": {
+        "1": 0.011987,
+        "2": 0.019771,
+        "3": 0.049395,
+        "4": 0.11509
+      }
+    }
+  ]
+}

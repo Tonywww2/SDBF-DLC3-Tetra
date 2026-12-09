@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([switch] $TestInInstance)
+param([switch] $TestInInstance, [switch] $SkipModBuild)
 
 $ErrorActionPreference = 'Stop'
 $packRoot = Join-Path $PSScriptRoot 'pack'
@@ -29,6 +29,29 @@ if ('metadata/pack.dc' -notin $packFiles) {
     throw 'The DLC package must contain metadata/pack.dc.'
 }
 
+# The DLC mod is built from mod/ and added to the archive as mods/<mod_id>-<mod_version>.jar.
+$modRoot = Join-Path $PSScriptRoot 'mod'
+$modProperties = Get-Content -LiteralPath (Join-Path $modRoot 'gradle.properties') -Encoding UTF8
+$modId = (($modProperties | Where-Object { $_ -match '^mod_id=' }) -replace '^mod_id=', '').Trim()
+$modVersion = (($modProperties | Where-Object { $_ -match '^mod_version=' }) -replace '^mod_version=', '').Trim()
+if (!$modId -or !$modVersion) {
+    throw 'mod/gradle.properties must define mod_id and mod_version.'
+}
+$modJarName = "$modId-$modVersion.jar"
+if ("mods/$modJarName" -in $packFiles) {
+    throw "Remove pack/mods/$modJarName; the script adds the built mod JAR itself."
+}
+if (!$SkipModBuild) {
+    & (Join-Path $modRoot 'gradlew.bat') -p $modRoot build
+    if ($LASTEXITCODE -ne 0) {
+        throw 'The DLC mod build failed.'
+    }
+}
+$modJar = Join-Path $modRoot "build/libs/$modJarName"
+if (!(Test-Path -LiteralPath $modJar -PathType Leaf)) {
+    throw "The DLC mod JAR is missing: $modJar"
+}
+
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 New-Item -ItemType Directory -Path $outputDirectory -Force | Out-Null
 $archivePath = Join-Path $outputDirectory $archiveName
@@ -41,6 +64,7 @@ try {
             $source = Join-Path $packRoot $relativePath
             [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $source, $relativePath) | Out-Null
         }
+        [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($archive, $modJar, "mods/$modJarName") | Out-Null
     } finally {
         $archive.Dispose()
     }

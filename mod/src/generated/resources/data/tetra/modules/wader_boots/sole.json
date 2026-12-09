@@ -1,0 +1,42 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "wader_boots/sole"
+  ],
+  "variants": [
+    {
+      "key": "wader_sole/water",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/wader_boots/sole"
+        }
+      ],
+      "effects": {
+        "dlc3_water_walk": 1
+      }
+    },
+    {
+      "key": "wader_sole/lava",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/wader_boots/sole"
+        }
+      ],
+      "effects": {
+        "dlc3_water_walk": 1,
+        "dlc3_lava_walk": 1
+      }
+    }
+  ]
+}

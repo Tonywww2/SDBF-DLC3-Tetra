@@ -1,0 +1,619 @@
+{
+  "system": "bio",
+  "effects": [
+    {
+      "id": "bio_nutrient_kill_0",
+      "name": "营养（击杀）",
+      "source": {
+        "type": "trait",
+        "key": "flesh",
+        "keys": [
+          "flesh",
+          "primal_core"
+        ]
+      },
+      "share": 0,
+      "entry": "E19",
+      "kind": "resource",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 8,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_nutrient_kill_1",
+      "name": "营养（击杀）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/living_blade",
+        "keys": [
+          "slashblade/dlc3_edge/living_blade",
+          "slashblade/dlc3_edge/malignant_blade",
+          "slashblade/dlc3_fuller/orifice",
+          "slashblade/dlc3_core/primal_cradle",
+          "armor/dlc3_plate/living_frame",
+          "armor/dlc3_armor_socket/ether_guard"
+        ]
+      },
+      "share": 0,
+      "entry": "E19",
+      "kind": "resource",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 8,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_nutrient_kill_2",
+      "name": "营养（击杀）",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core"
+      },
+      "share": 0,
+      "entry": "E19",
+      "kind": "resource",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 8,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_nutrient_eat_0",
+      "name": "营养（进食）",
+      "source": {
+        "type": "trait",
+        "key": "flesh",
+        "keys": [
+          "flesh",
+          "primal_core"
+        ]
+      },
+      "share": 0,
+      "kind": "gain_on_eat",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 1,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_nutrient_eat_1",
+      "name": "营养（进食）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/living_blade",
+        "keys": [
+          "slashblade/dlc3_edge/living_blade",
+          "slashblade/dlc3_edge/malignant_blade",
+          "slashblade/dlc3_fuller/orifice",
+          "slashblade/dlc3_core/primal_cradle",
+          "armor/dlc3_plate/living_frame",
+          "armor/dlc3_armor_socket/ether_guard"
+        ]
+      },
+      "share": 0,
+      "kind": "gain_on_eat",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 1,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_nutrient_eat_2",
+      "name": "营养（进食）",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core"
+      },
+      "share": 0,
+      "kind": "gain_on_eat",
+      "params": {
+        "gain_resource": {
+          "id": "bio_nutrient",
+          "amount": 1,
+          "max": 100,
+          "interval": 1,
+          "persistent": true,
+          "clear": [
+            "death"
+          ],
+          "display": "sdbf_dlc3_tetra:nutrient"
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_bite",
+      "name": "活体刃：撕咬",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/living_blade"
+      },
+      "share": 10,
+      "entry": "E04",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 8
+        }
+      },
+      "values": {
+        "1": 0.325374,
+        "2": 0.5144,
+        "3": 0.757255,
+        "4": 1.082949
+      }
+    },
+    {
+      "id": "bio_malignant",
+      "name": "恶性刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/malignant_blade"
+      },
+      "share": 10,
+      "entry": "E04",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 8
+        },
+        "food_cost": 1
+      },
+      "conditions": [
+        {
+          "type": "food_level",
+          "min": 6
+        }
+      ],
+      "values": {
+        "2": 0.541471,
+        "3": 0.809469,
+        "4": 1.167628
+      }
+    },
+    {
+      "id": "bio_flesh",
+      "name": "血肉",
+      "source": {
+        "type": "trait",
+        "key": "flesh"
+      },
+      "slots": [
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "bio_bite,bio_malignant",
+      "values": {
+        "1": 0.062691,
+        "2": 0.124525,
+        "3": 0.240183,
+        "4": 0.389522
+      }
+    },
+    {
+      "id": "bio_orifice",
+      "name": "孔腔",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/orifice"
+      },
+      "share": 10,
+      "kind": "vulnerable",
+      "params": {
+        "after": [
+          "bio_bite",
+          "bio_malignant"
+        ],
+        "duration": 4,
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 4
+        }
+      },
+      "values": {
+        "1": 0.024989,
+        "2": 0.053573,
+        "3": 0.093377,
+        "4": 0.137774
+      }
+    },
+    {
+      "id": "bio_activation",
+      "name": "原初温床：活化",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/primal_cradle"
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 60,
+      "kind": "buff_window",
+      "params": {
+        "duration": 12,
+        "display": "sdbf_dlc3_tetra:vitalize",
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 24
+        }
+      },
+      "conditions": [
+        {
+          "type": "crouching"
+        }
+      ],
+      "values": {
+        "2": 0.243514,
+        "3": 0.424443,
+        "4": 0.626247
+      }
+    },
+    {
+      "id": "bio_activation_health",
+      "name": "活化：最大生命",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/primal_cradle"
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "attribute_window",
+      "params": {
+        "after": [
+          "bio_activation"
+        ],
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_base",
+        "duration": 12
+      },
+      "values": {
+        "2": 0.03,
+        "3": 0.06,
+        "4": 0.09
+      }
+    },
+    {
+      "id": "bio_primal_core",
+      "name": "原初核心",
+      "source": {
+        "type": "trait",
+        "key": "primal_core"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "buff_window",
+      "merge_into": "bio_activation",
+      "values": {
+        "1": 0.090869,
+        "2": 0.194811,
+        "3": 0.339554,
+        "4": 0.500997
+      }
+    },
+    {
+      "id": "bio_primal_core_capacity",
+      "name": "原初核心：营养上限",
+      "source": {
+        "type": "trait",
+        "key": "primal_core"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "bio_nutrient",
+        "param": "resource_max",
+        "add": 20
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_frame",
+      "name": "活体支架",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/living_frame"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "periodic_heal",
+      "params": {
+        "interval": 5,
+        "min_resource": {
+          "id": "bio_nutrient",
+          "min": 20
+        },
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 1
+        }
+      },
+      "values": {
+        "1": 0.000781,
+        "2": 0.001563,
+        "3": 0.003125,
+        "4": 0.004687
+      }
+    },
+    {
+      "id": "bio_ether_guard",
+      "name": "以太防护",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/ether_guard"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "melee"
+        ],
+        "cost": {
+          "id": "bio_nutrient",
+          "amount": 2
+        },
+        "single_per_body": true
+      },
+      "conditions": [
+        {
+          "type": "low_health",
+          "below": 0.3
+        }
+      ],
+      "values": {
+        "2": 0.013333,
+        "3": 0.026667,
+        "4": 0.04
+      }
+    },
+    {
+      "id": "bio_serum_frenzy",
+      "name": "狂乱血清",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core#living_serum/frenzy"
+      },
+      "share": 7,
+      "kind": "buff_window",
+      "params": {
+        "after": [
+          "bio_bite",
+          "bio_malignant"
+        ],
+        "duration": 4
+      },
+      "values": {
+        "2": 0.039206,
+        "3": 0.068335,
+        "4": 0.100826
+      }
+    },
+    {
+      "id": "bio_serum_absorption",
+      "name": "吸收血清",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core#living_serum/absorption"
+      },
+      "share": 10,
+      "defensive": true,
+      "cooldown": 30,
+      "kind": "shield",
+      "params": {
+        "after": [
+          "bio_bite",
+          "bio_malignant"
+        ],
+        "duration": 10
+      },
+      "values": {
+        "2": 0.015,
+        "3": 0.03,
+        "4": 0.045
+      }
+    },
+    {
+      "id": "bio_serum_healing",
+      "name": "治愈血清",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core#living_serum/healing"
+      },
+      "share": 10,
+      "defensive": true,
+      "cooldown": 30,
+      "kind": "heal",
+      "params": {
+        "after": [
+          "bio_bite",
+          "bio_malignant"
+        ]
+      },
+      "values": {
+        "2": 0.015,
+        "3": 0.03,
+        "4": 0.045
+      }
+    },
+    {
+      "id": "bio_serum_cleansing",
+      "name": "净化血清",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core#living_serum/cleansing"
+      },
+      "share": 0,
+      "kind": "cleanse",
+      "params": {
+        "after": [
+          "bio_bite",
+          "bio_malignant"
+        ]
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_digester",
+      "name": "消化器",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:living_core"
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "bio_nutrient",
+        "param": "eat_bonus",
+        "add": 0.5
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "bio_hone_living",
+      "name": "活体打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/living"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "bio_bite,bio_malignant",
+      "values": {
+        "1": 0.031346,
+        "2": 0.062263,
+        "3": 0.120091,
+        "4": 0.194761
+      }
+    },
+    {
+      "id": "bio_hone_sacrifice",
+      "name": "祭炼",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/sacrifice"
+      },
+      "share": 2,
+      "kind": "buff_window",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "bio_activation",
+      "values": {
+        "1": 0.022717,
+        "2": 0.048703,
+        "3": 0.084889,
+        "4": 0.125249
+      }
+    }
+  ]
+}

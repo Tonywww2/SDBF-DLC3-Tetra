@@ -1,0 +1,57 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "molten_heart/core"
+  ],
+  "variants": [
+    {
+      "key": "molten_core/scoria",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/molten_heart/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "molten_core/draconium",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/molten_heart/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "molten_core/rainbowshift",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/molten_heart/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    }
+  ]
+}

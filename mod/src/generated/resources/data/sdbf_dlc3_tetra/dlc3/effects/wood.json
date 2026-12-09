@@ -1,0 +1,116 @@
+{
+  "system": "wood",
+  "effects": [
+    {
+      "id": "wood_light_edge",
+      "name": "轻锋",
+      "source": {
+        "type": "trait",
+        "key": "light_edge"
+      },
+      "share": 10,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:ap_gain_percentage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.051493,
+        "2": 0.110393,
+        "3": 0.192414,
+        "4": 0.283898
+      }
+    },
+    {
+      "id": "wood_padding",
+      "name": "护绒",
+      "source": {
+        "type": "trait",
+        "key": "padding"
+      },
+      "slots": [
+        "scabbard_material"
+      ],
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.001,
+        "2": 0.002,
+        "3": 0.004,
+        "4": 0.006
+      }
+    },
+    {
+      "id": "wood_tether_step",
+      "name": "牵步",
+      "source": {
+        "type": "trait",
+        "key": "tether_step"
+      },
+      "share": 0,
+      "entry": "E15",
+      "kind": "mark",
+      "params": {
+        "slow": {
+          "percent": 10,
+          "seconds": 2
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "wood_close_in",
+      "name": "进身",
+      "source": {
+        "type": "trait",
+        "key": "close_in"
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "forge:entity_reach",
+        "operation": "addition",
+        "cap_group": "reach",
+        "group_cap": 0.3
+      },
+      "values": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "wood_hone_light",
+      "name": "轻锋打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/light_edge"
+      },
+      "share": 2,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:ap_gain_percentage",
+        "operation": "addition",
+        "per_level": true
+      },
+      "values": {
+        "1": 0.010299,
+        "2": 0.022079,
+        "3": 0.038483,
+        "4": 0.05678
+      }
+    }
+  ]
+}

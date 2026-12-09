@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "sdbf_dlc3_tetra:fire",
+    "sdbf_dlc3_tetra:cold",
+    "sdbf_dlc3_tetra:lightning",
+    "sdbf_dlc3_tetra:wind",
+    "sdbf_dlc3_tetra:water",
+    "sdbf_dlc3_tetra:poison",
+    "sdbf_dlc3_tetra:frenzy",
+    "sdbf_dlc3_tetra:crystal",
+    "sdbf_dlc3_tetra:magic",
+    "sdbf_dlc3_tetra:physical"
+  ]
+}

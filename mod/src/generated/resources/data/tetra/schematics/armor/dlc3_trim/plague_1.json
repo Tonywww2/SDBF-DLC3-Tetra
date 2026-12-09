@@ -1,0 +1,147 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_trim/plague_1",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:dune_armor_trim_smithing_template"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "armor/dlc3_trim/plague": 1
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:wayfinder_armor_trim_smithing_template"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "armor/dlc3_trim/plague": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:spider_eye"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:iron_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:copper_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:gold_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:redstone"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:lapis_lazuli"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:emerald"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:quartz"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:amethyst_shard"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:diamond"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:netherite_ingot"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

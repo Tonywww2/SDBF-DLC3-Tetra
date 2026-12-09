@@ -1,0 +1,46 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/cursed_ring_soul_source_2",
+  "slots": [
+    "cursed_ring/soul"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "aether_treasure_reforging:neptune_mesh"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "cursed_ring/soul",
+      "moduleVariant": "cursed_soul/source_2"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:bone"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:alter_fiery"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

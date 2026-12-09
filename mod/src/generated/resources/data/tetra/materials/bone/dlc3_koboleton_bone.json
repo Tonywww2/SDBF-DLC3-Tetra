@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_koboleton_bone",
+  "category": "bone",
+  "material": {
+    "items": [
+      "cataclysm:koboleton_bone"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "685646",
+    "texture": "685646"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 10,
+  "secondary": 5.1,
+  "tertiary": 6.9,
+  "durability": 320,
+  "integrityCost": 4,
+  "integrityGain": 4,
+  "magicCapacity": 100,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "metal",
+    "crude"
+  ]
+}

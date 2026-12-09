@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_hydra_chop",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "twilightforest:hydra_chop"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "967452",
+    "texture": "967452"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/rift_stabilizer_health",
+  "slots": [
+    "rift_pearl/stabilizer"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:copper_ingot"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "rift_pearl/stabilizer",
+      "moduleVariant": "rift_stabilizer/health_copper_iron"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:iron_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "twilightforest:ironwood_ingot"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "rift_pearl/stabilizer",
+      "moduleVariant": "rift_stabilizer/health_ironwood"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "aether_redux:refined_sentrite"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "rift_pearl/stabilizer",
+      "moduleVariant": "rift_stabilizer/health_sentrite"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "botania:manasteel_ingot"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "rift_pearl/stabilizer",
+      "moduleVariant": "rift_stabilizer/health_manasteel"
+    }
+  ]
+}

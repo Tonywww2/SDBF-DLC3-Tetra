@@ -1,0 +1,47 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_fuller/aerial_qi_1",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:bone_block"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_fuller/aerial_qi": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "twilightforest:raven_feather"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:iron_ingot"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

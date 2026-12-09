@@ -1,0 +1,42 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_armor_socket/lucky_charm_2",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:gold_nugget"
+        ],
+        "count": 4
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "improvements": {
+        "armor/dlc3_armor_socket/lucky_charm": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "undergarden:regalium_crystal"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

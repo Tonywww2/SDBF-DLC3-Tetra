@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_core/south_core_4",
+  "slots": [
+    "slashblade/scabbard"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "cataclysm:black_steel_ingot"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_core/south_core": 4
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "sdbf_dlc3_tetra:azure_neodymium_ingot"
+        ],
+        "count": 2
+      }
+    }
+  ]
+}

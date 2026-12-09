@@ -26,3 +26,6 @@ Thumbs.db
 # Mod loader caches
 /pack/mods/.connector/
 /pack/mods/.index/
+
+# Python 缓存
+__pycache__/

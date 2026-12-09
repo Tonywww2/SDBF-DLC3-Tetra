@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_cosmic_worm",
+  "category": "skin",
+  "material": {
+    "items": [
+      "dog:cosmic_worm"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "68608b",
+    "texture": "68608b"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 68,
+  "secondary": 67,
+  "tertiary": 38,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

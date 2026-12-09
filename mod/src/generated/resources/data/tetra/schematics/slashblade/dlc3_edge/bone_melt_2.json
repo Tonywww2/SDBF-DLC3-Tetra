@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/bone_melt_2",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "cataclysm:ignitium_ingot"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/bone_melt": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "cataclysm:koboleton_bone"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

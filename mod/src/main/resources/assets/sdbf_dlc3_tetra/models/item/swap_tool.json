@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "sdbf_dlc3_tetra:item/swap_tool"
+  }
+}

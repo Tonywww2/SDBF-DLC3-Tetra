@@ -1,0 +1,76 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_trim/frost_3",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "tag": "forge:ingots/froststeel",
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "armor/dlc3_trim/frost": 3
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "the_bumblezone:essence_calming"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "pneumaticcraft:ingot_iron_compressed"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:basepoint_alloy"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:celestial_filling_alloy_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:ancient_soul"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

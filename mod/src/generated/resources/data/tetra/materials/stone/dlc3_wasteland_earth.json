@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_wasteland_earth",
+  "category": "stone",
+  "material": {
+    "items": [
+      "nuclearcraft:wasteland_earth"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "867b64",
+    "texture": "867b64"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 3.0,
+  "secondary": 1.6,
+  "tertiary": 1.4,
+  "durability": 300,
+  "integrityCost": 3,
+  "integrityGain": 2,
+  "magicCapacity": 100,
+  "toolLevel": 4,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

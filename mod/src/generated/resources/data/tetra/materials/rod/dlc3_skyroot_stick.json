@@ -1,0 +1,30 @@
+{
+  "key": "dlc3_skyroot_stick",
+  "category": "rod",
+  "material": {
+    "items": [
+      "aether:skyroot_stick"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "383829",
+    "texture": "383829"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 2.9,
+  "secondary": 1.9,
+  "tertiary": 1.5,
+  "durability": 290,
+  "integrityCost": 3,
+  "integrityGain": 4,
+  "magicCapacity": 130,
+  "toolLevel": 5,
+  "toolEfficiency": 5.0,
+  "textures": [
+    "default"
+  ]
+}

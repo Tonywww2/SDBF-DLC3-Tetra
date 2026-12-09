@@ -1,0 +1,509 @@
+{
+  "system": "seal",
+  "effects": [
+    {
+      "id": "seal_fire",
+      "name": "火焰证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/fire"
+      },
+      "share": 6,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:fire_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "2": 1.751642,
+        "3": 12.116186,
+        "4": 50.419749
+      }
+    },
+    {
+      "id": "seal_fire_guard",
+      "name": "火焰证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/fire"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fire"
+        ]
+      },
+      "values": {
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.18
+      }
+    },
+    {
+      "id": "seal_dragon",
+      "name": "龙首证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/dragon"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "merge_into": "fire_flame_edge,fire_bone_melt",
+      "values": {
+        "2": 0.233485,
+        "3": 0.450343,
+        "4": 0.730353
+      }
+    },
+    {
+      "id": "seal_dragon_guard",
+      "name": "龙首证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/dragon"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fire"
+        ]
+      },
+      "values": {
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.18
+      }
+    },
+    {
+      "id": "seal_wind_forge",
+      "name": "风锻证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/wind_forge"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "merge_into": "wind_blade",
+      "values": {
+        "2": 0.324848,
+        "3": 0.626564,
+        "4": 1.016143
+      }
+    },
+    {
+      "id": "seal_wind_forge_guard",
+      "name": "风锻证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/wind_forge"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_nature",
+      "name": "自然证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/nature"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "merge_into": "plague_burst",
+      "values": {
+        "2": 0.186788,
+        "3": 0.360274,
+        "4": 0.584282
+      }
+    },
+    {
+      "id": "seal_nature_guard",
+      "name": "自然证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/nature"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_contagion",
+      "name": "传染证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/contagion"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "spread_mark": {
+            "id": "plague_blight",
+            "max": 1,
+            "duration": 6,
+            "clear": [
+              "death",
+              "dimension"
+            ],
+            "apply_effects": [
+              {
+                "effect": "minecraft:poison",
+                "amplifier": 0,
+                "seconds": 2,
+                "interval": 2
+              }
+            ],
+            "radius": 4,
+            "count": 2
+          }
+        }
+      },
+      "merge_into": "plague_burst",
+      "values": {
+        "4": 0.584282
+      }
+    },
+    {
+      "id": "seal_contagion_guard",
+      "name": "传染证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/contagion"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_wind_runner",
+      "name": "风行证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/wind_runner"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "3": 0.367127,
+        "4": 0.668515
+      }
+    },
+    {
+      "id": "seal_wind_runner_guard",
+      "name": "风行证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/wind_runner"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_knight",
+      "name": "骑士证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/knight"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "ignore_iframes": true
+        }
+      },
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "3": 0.215381,
+        "4": 0.349299
+      }
+    },
+    {
+      "id": "seal_knight_guard",
+      "name": "骑士证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/knight"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_rift",
+      "name": "裂隙证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/rift"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "side_blades": 2,
+          "side_ratio": 0.3
+        }
+      },
+      "merge_into": "phantom_sword_qi",
+      "conditions": [
+        {
+          "type": "rank",
+          "min": "SS"
+        }
+      ],
+      "values": {
+        "4": 0.384229
+      }
+    },
+    {
+      "id": "seal_rift_guard",
+      "name": "裂隙证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/rift"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_horn_guard",
+      "name": "断角证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/horn"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_hag_guard",
+      "name": "鬼婆证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/hag"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "2": 0.02,
+        "3": 0.04,
+        "4": 0.06
+      }
+    },
+    {
+      "id": "seal_hag_vision",
+      "name": "鬼婆证印：夜视",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/hag"
+      },
+      "share": 0,
+      "kind": "night_vision",
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "seal_scale_guard",
+      "name": "恶鳞证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/scale"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "projectile"
+        ]
+      },
+      "values": {
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.18
+      }
+    },
+    {
+      "id": "seal_banner_guard",
+      "name": "旗影证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/banner"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "magic"
+        ]
+      },
+      "values": {
+        "3": 0.12,
+        "4": 0.18
+      }
+    },
+    {
+      "id": "seal_bright",
+      "name": "明路证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/bright"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "periodic_heal",
+      "params": {
+        "interval": 1
+      },
+      "values": {
+        "2": 0.001,
+        "3": 0.002,
+        "4": 0.003
+      }
+    },
+    {
+      "id": "seal_robe",
+      "name": "袍服证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/robe"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "all"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "low_health",
+          "below": 0.5
+        }
+      ],
+      "values": {
+        "2": 0.066667,
+        "3": 0.133333,
+        "4": 0.2
+      }
+    },
+    {
+      "id": "seal_bloom",
+      "name": "繁花证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/bloom"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "periodic_shield",
+      "params": {
+        "interval": 30
+      },
+      "values": {
+        "4": 0.09
+      }
+    },
+    {
+      "id": "seal_medal",
+      "name": "勋章证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/medal"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "periodic_block",
+      "values": {
+        "2": 50.0,
+        "3": 25.0,
+        "4": 16.666667
+      }
+    }
+  ]
+}

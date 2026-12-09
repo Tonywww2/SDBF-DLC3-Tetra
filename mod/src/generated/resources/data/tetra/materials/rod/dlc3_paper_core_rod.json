@@ -1,0 +1,33 @@
+{
+  "key": "dlc3_paper_core_rod",
+  "category": "rod",
+  "material": {
+    "items": [
+      "sdbf_dlc3_tetra:paper_core_rod"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "e8e0c8",
+    "texture": "e8e0c8"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 1.2,
+  "secondary": 0.8,
+  "tertiary": 0.6,
+  "durability": 245,
+  "integrityCost": 1,
+  "integrityGain": 1,
+  "magicCapacity": 90,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "default"
+  ],
+  "attributes": {
+    "**generic.movement_speed": 0.02
+  }
+}

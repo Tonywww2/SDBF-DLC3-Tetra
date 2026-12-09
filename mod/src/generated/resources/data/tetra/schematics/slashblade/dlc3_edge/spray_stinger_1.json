@@ -1,0 +1,47 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/spray_stinger_1",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:spider_eye"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/spray_stinger": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:rotten_flesh"
+        ],
+        "count": 2
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "sakura:glass_stinger"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

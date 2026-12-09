@@ -1,0 +1,47 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_charm/wing_lining_1",
+  "slots": [
+    "slashblade/scabbard"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:phantom_membrane"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_charm/wing_lining": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:feather"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

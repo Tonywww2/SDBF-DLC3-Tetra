@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_amethyst_crab_shell",
+  "category": "scale",
+  "material": {
+    "items": [
+      "cataclysm:amethyst_crab_shell"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "706a71",
+    "texture": "706a71"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 9.6,
+  "secondary": 7.5,
+  "tertiary": 5.0,
+  "durability": 320,
+  "integrityCost": 4,
+  "integrityGain": 4,
+  "magicCapacity": 100,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_essence_life",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "the_bumblezone:essence_life"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "68b954",
+    "texture": "68b954"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

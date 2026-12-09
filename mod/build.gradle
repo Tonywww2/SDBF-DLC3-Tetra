@@ -1,0 +1,131 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.parchmentmc.librarian.forgegradle' version '1.+'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+        client {}
+        server {
+            args '--nogui'
+        }
+    }
+}
+
+// 依赖取整合包实例 mods/ 与 DLC 包 pack/mods/ 里的 jar，与玩家实际运行的版本一致。
+// ForgeGradle 只为仓库依赖做反混淆，所以先按「名称-版本.jar」复制到 build/sdbf-deps，再当作 flatDir 仓库引用。
+// 只参与编译；实测在实例里用 Build-Dlc.ps1 -TestInInstance。
+def instanceDir = file(findProperty('sdbf_instance_dir') ?: '../..')
+def sdbfDeps = [
+        [name: 'tetra', version: '6.9.0', jar: new File(instanceDir, 'mods/tetra-1.20.1-6.9.0.jar')],
+        [name: 'mutil', version: '6.2.0', jar: new File(instanceDir, 'mods/mutil-1.20.1-6.2.0.jar')],
+        [name: 'slashblade', version: '1.9.67', jar: new File(instanceDir, 'mods/SlashBladeResharped-1.20.1-1.9.67.jar')],
+        [name: 'slashbladetetra', version: '1.0.17.8', jar: new File(instanceDir, 'mods/SlashBladeTetra-1.0.17.8-6.9.0-1.9.67.jar')],
+        [name: 'geotetraarmor', version: '1.0.5', jar: new File(instanceDir, 'mods/GeoTetraArmor-6.9.0-1.0.5.jar')],
+        [name: 'geckolib', version: '4.8.6', jar: new File(instanceDir, 'mods/geckolib-forge-1.20.1-4.8.6.jar')],
+        [name: 'slashblade_sendims', version: '1.1.10', jar: new File(instanceDir, 'mods/slashblade_sendims-1.1.10.jar')],
+        [name: 'curios', version: '5.14.1', jar: new File(instanceDir, 'mods/curios-forge-5.14.1+1.20.1.jar')],
+        [name: 'apothic_attributes', version: '1.3.7', jar: new File(instanceDir, 'mods/ApothicAttributes-1.20.1-1.3.7.jar')],
+        [name: 'placebo', version: '8.6.3', jar: new File(instanceDir, 'mods/Placebo-1.20.1-8.6.3.jar')],
+        [name: 'tetrajs', version: '1.0.2', jar: file('../pack/mods/Tetra JS-2001-6.9.0-1.0.2.jar')],
+        [name: 'geotetraitem', version: '1.0.0', jar: file('../pack/mods/GeoTetraItem-6.9.0-1.0.0.jar')],
+        [name: 'umapyoi', version: '1.13.1', jar: new File(instanceDir, 'mods/umapyoi-1.13.1-1.20.1.jar')],
+        [name: 'apotheosis', version: '7.4.8', jar: new File(instanceDir, 'mods/Apotheosis-1.20.1-7.4.8.jar')],
+]
+def sdbfDepsDir = layout.buildDirectory.dir('sdbf-deps').get().asFile
+sdbfDepsDir.mkdirs()
+sdbfDeps.each { dep ->
+    if (!dep.jar.isFile()) {
+        throw new GradleException("找不到 ${dep.jar}。请检查 gradle.properties 里的 sdbf_instance_dir。")
+    }
+    def target = new File(sdbfDepsDir, "${dep.name}-${dep.version}.jar")
+    if (!target.isFile() || target.length() != dep.jar.length() || target.lastModified() != dep.jar.lastModified()) {
+        java.nio.file.Files.copy(dep.jar.toPath(), target.toPath(),
+                java.nio.file.StandardCopyOption.REPLACE_EXISTING, java.nio.file.StandardCopyOption.COPY_ATTRIBUTES)
+    }
+}
+
+repositories {
+    flatDir {
+        dirs sdbfDepsDir
+    }
+    maven { url = 'https://repo.spongepowered.org/repository/maven-public/' }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+
+    sdbfDeps.each { dep ->
+        compileOnly fg.deobf("sdbf.local:${dep.name}:${dep.version}")
+    }
+}
+
+// Mixin：阻力靴的水上、熔岩行走（LivingEntity#canStandOnFluid）与猪鼻纹样的猪灵中立（PiglinAi#isWearingGold）
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    config "${mod_id}.mixins.json"
+}
+
+// tools/design_model/export.py 生成的数据与语言文件
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+tasks.named('processResources', ProcessResources).configure {
+    def replaceProperties = [
+            minecraft_version_range: minecraft_version_range,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+    ]
+    inputs.properties replaceProperties
+    filteringCharset = 'UTF-8'
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

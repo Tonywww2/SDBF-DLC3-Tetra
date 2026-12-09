@@ -1,0 +1,307 @@
+{
+  "system": "thunder",
+  "effects": [
+    {
+      "id": "thunder_call",
+      "name": "唤雷",
+      "source": {
+        "type": "trait",
+        "key": "call_lightning"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 2.5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "lightning",
+        "settle": "magic",
+        "visual": "lightning"
+      },
+      "values": {
+        "1": 0.094643,
+        "2": 0.267145,
+        "3": 0.611879,
+        "4": 1.114192
+      }
+    },
+    {
+      "id": "thunder_roll",
+      "name": "雷鸣",
+      "source": {
+        "type": "trait",
+        "key": "thunder"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap",
+        "socket"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.037857,
+        "2": 0.106858,
+        "3": 0.244752,
+        "4": 0.445677
+      }
+    },
+    {
+      "id": "thunder_tribulation",
+      "name": "雷劫刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/tribulation"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.094643,
+        "2": 0.267145,
+        "3": 0.611879,
+        "4": 1.114192
+      }
+    },
+    {
+      "id": "thunder_focus",
+      "name": "聚雷",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/focus"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "3": 0.611879,
+        "4": 1.114192
+      }
+    },
+    {
+      "id": "thunder_spread",
+      "name": "扩散",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/spread"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "aoe_radius": 3,
+          "aoe_max": 2,
+          "aoe_ratio": 0.3,
+          "aoe_front": true
+        }
+      },
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.056786,
+        "2": 0.160287,
+        "3": 0.367127,
+        "4": 0.668515
+      }
+    },
+    {
+      "id": "thunder_trim_4",
+      "name": "雷纹 4 件",
+      "source": {
+        "type": "set",
+        "key": "thunder",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "2": 0.106858,
+        "3": 0.244752,
+        "4": 0.445677
+      }
+    },
+    {
+      "id": "thunder_trim_2",
+      "name": "雷纹 2 件：雷抗",
+      "source": {
+        "type": "set",
+        "key": "thunder",
+        "pieces": 2
+      },
+      "share": 0,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "lightning"
+        ]
+      },
+      "values": {
+        "2": 0.15,
+        "3": 0.15,
+        "4": 0.15
+      }
+    },
+    {
+      "id": "thunder_wrath",
+      "name": "神怒长槊",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/wrath_spear"
+      },
+      "share": 10,
+      "entry": "E11",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "lightning",
+        "settle": "magic",
+        "visual": "lightning"
+      },
+      "values": {
+        "1": 0.151429,
+        "2": 0.427432,
+        "3": 0.979007,
+        "4": 1.782707
+      }
+    },
+    {
+      "id": "thunder_conduct",
+      "name": "导雷",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/conduction"
+      },
+      "share": 10,
+      "entry": "E15",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "lightning",
+        "settle": "magic",
+        "visual": "lightning"
+      },
+      "values": {
+        "1": 0.19875,
+        "2": 0.561004,
+        "3": 1.284946,
+        "4": 2.339803
+      }
+    },
+    {
+      "id": "thunder_spirit",
+      "name": "雷灵",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/thunder_spirit"
+      },
+      "share": 10,
+      "entry": "E17",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "lightning",
+        "settle": "magic",
+        "visual": "lightning"
+      },
+      "values": {
+        "1": 0.227143,
+        "2": 0.641148,
+        "3": 1.46851,
+        "4": 2.674061
+      }
+    },
+    {
+      "id": "thunder_charge_core",
+      "name": "充能核心",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/charge_core"
+      },
+      "share": 3,
+      "entry": "E13",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "lightning",
+        "settle": "magic",
+        "visual": "lightning",
+        "arm_seconds": 2,
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.168301,
+        "3": 0.385484,
+        "4": 0.701941
+      }
+    },
+    {
+      "id": "thunder_hone_call",
+      "name": "唤雷打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/call_lightning"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.018929,
+        "2": 0.053429,
+        "3": 0.122376,
+        "4": 0.222838
+      }
+    },
+    {
+      "id": "thunder_hone_conduct",
+      "name": "导雷打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/conduction"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "thunder_conduct",
+      "values": {
+        "1": 0.03975,
+        "2": 0.112201,
+        "3": 0.256989,
+        "4": 0.467961
+      }
+    },
+    {
+      "id": "thunder_hone_wrath",
+      "name": "神怒打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/wrath"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "thunder_wrath",
+      "values": {
+        "1": 0.030286,
+        "2": 0.085486,
+        "3": 0.195801,
+        "4": 0.356541
+      }
+    }
+  ]
+}

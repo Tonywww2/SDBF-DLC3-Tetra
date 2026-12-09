@@ -1,0 +1,42 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_plate/light_lining_1",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "armor/dlc3_plate/light_lining": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:phantom_membrane"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

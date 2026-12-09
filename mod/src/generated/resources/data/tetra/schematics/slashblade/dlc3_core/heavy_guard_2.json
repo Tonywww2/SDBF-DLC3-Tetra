@@ -1,0 +1,36 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_core/heavy_guard_2",
+  "slots": [
+    "slashblade/scabbard"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "tag": "forge:ingots/utherium",
+        "count": 3
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "improvements": {
+        "slashblade/dlc3_core/heavy_guard": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:iron_block"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

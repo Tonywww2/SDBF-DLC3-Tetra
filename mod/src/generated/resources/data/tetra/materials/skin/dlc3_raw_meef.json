@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_raw_meef",
+  "category": "skin",
+  "material": {
+    "items": [
+      "twilightforest:raw_meef"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "8c5955",
+    "texture": "8c5955"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 2.7,
+  "secondary": 2.6,
+  "tertiary": 1.5,
+  "durability": 200,
+  "integrityCost": 1,
+  "integrityGain": 5,
+  "magicCapacity": 90,
+  "toolLevel": 1,
+  "toolEfficiency": 4,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

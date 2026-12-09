@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_astral_gem_cleanser",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "kubejs:astral_gem_cleanser"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "6c6a89",
+    "texture": "6c6a89"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

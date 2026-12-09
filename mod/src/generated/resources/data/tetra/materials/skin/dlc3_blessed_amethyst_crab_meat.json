@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_blessed_amethyst_crab_meat",
+  "category": "skin",
+  "material": {
+    "items": [
+      "cataclysm:blessed_amethyst_crab_meat"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "7c7685",
+    "texture": "7c7685"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 9.1,
+  "secondary": 8.9,
+  "tertiary": 5.1,
+  "durability": 320,
+  "integrityCost": 4,
+  "integrityGain": 4,
+  "magicCapacity": 100,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

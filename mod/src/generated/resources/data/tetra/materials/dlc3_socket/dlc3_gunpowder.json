@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_gunpowder",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "minecraft:gunpowder"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "535353",
+    "texture": "535353"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "system": "headhunt",
+  "effects": [
+    {
+      "id": "head_form_strike",
+      "name": "凶器刀式：强斩",
+      "source": {
+        "type": "trait",
+        "key": "weapon_form"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "form": "strike",
+        "default_form": true,
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.27086,
+        "2": 0.406117,
+        "3": 0.548401,
+        "4": 0.744235
+      }
+    },
+    {
+      "id": "head_ferocity_strike",
+      "name": "凶势（强斩）",
+      "source": {
+        "type": "trait",
+        "key": "ferocity"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "strike",
+        "default_form": true
+      },
+      "merge_into": "head_form_strike",
+      "values": {
+        "1": 0.040886,
+        "2": 0.081212,
+        "3": 0.156641,
+        "4": 0.254036
+      }
+    },
+    {
+      "id": "head_trim_strike",
+      "name": "战斗姿态纹样 4 件（强斩）",
+      "source": {
+        "type": "set",
+        "key": "stance",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "strike",
+        "default_form": true
+      },
+      "merge_into": "head_form_strike",
+      "values": {
+        "1": 0.040886,
+        "2": 0.081212,
+        "3": 0.156641,
+        "4": 0.254036
+      }
+    },
+    {
+      "id": "head_hone_strike",
+      "name": "凶器打磨（强斩）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/weapon"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "form": "strike",
+        "default_form": true,
+        "per_level": true
+      },
+      "merge_into": "head_form_strike",
+      "values": {
+        "1": 0.020443,
+        "2": 0.040606,
+        "3": 0.078321,
+        "4": 0.127018
+      }
+    },
+    {
+      "id": "head_form_chain",
+      "name": "凶器刀式：连斩",
+      "source": {
+        "type": "trait",
+        "key": "weapon_form"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 0,
+      "kind": "derived_damage",
+      "params": {
+        "form": "chain",
+        "default_form": false,
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.34752,
+        "2": 0.55839,
+        "3": 0.842103,
+        "4": 1.220552
+      }
+    },
+    {
+      "id": "head_ferocity_chain",
+      "name": "凶势（连斩）",
+      "source": {
+        "type": "trait",
+        "key": "ferocity"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "chain",
+        "default_form": false
+      },
+      "merge_into": "head_form_chain",
+      "values": {
+        "1": 0.07155,
+        "2": 0.142121,
+        "3": 0.274122,
+        "4": 0.444563
+      }
+    },
+    {
+      "id": "head_trim_chain",
+      "name": "战斗姿态纹样 4 件（连斩）",
+      "source": {
+        "type": "set",
+        "key": "stance",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "chain",
+        "default_form": false
+      },
+      "merge_into": "head_form_chain",
+      "values": {
+        "1": 0.07155,
+        "2": 0.142121,
+        "3": 0.274122,
+        "4": 0.444563
+      }
+    },
+    {
+      "id": "head_hone_chain",
+      "name": "凶器打磨（连斩）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/weapon"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "form": "chain",
+        "default_form": false,
+        "per_level": true
+      },
+      "merge_into": "head_form_chain",
+      "values": {
+        "1": 0.035775,
+        "2": 0.071061,
+        "3": 0.137061,
+        "4": 0.222281
+      }
+    },
+    {
+      "id": "head_form_break",
+      "name": "凶器刀式：破势",
+      "source": {
+        "type": "trait",
+        "key": "weapon_form"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E05",
+      "cooldown": 0,
+      "kind": "derived_damage",
+      "params": {
+        "form": "break",
+        "default_form": false,
+        "damage_type": "physical"
+      },
+      "values": {
+        "1": 0.311745,
+        "2": 0.487329,
+        "3": 0.705042,
+        "4": 0.998271
+      }
+    },
+    {
+      "id": "head_ferocity_break",
+      "name": "凶势（破势）",
+      "source": {
+        "type": "trait",
+        "key": "ferocity"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "break",
+        "default_form": false
+      },
+      "merge_into": "head_form_break",
+      "values": {
+        "1": 0.05724,
+        "2": 0.113697,
+        "3": 0.219297,
+        "4": 0.35565
+      }
+    },
+    {
+      "id": "head_trim_break",
+      "name": "战斗姿态纹样 4 件（破势）",
+      "source": {
+        "type": "set",
+        "key": "stance",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "break",
+        "default_form": false
+      },
+      "merge_into": "head_form_break",
+      "values": {
+        "1": 0.05724,
+        "2": 0.113697,
+        "3": 0.219297,
+        "4": 0.35565
+      }
+    },
+    {
+      "id": "head_hone_break",
+      "name": "凶器打磨（破势）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/weapon"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "form": "break",
+        "default_form": false,
+        "per_level": true
+      },
+      "merge_into": "head_form_break",
+      "values": {
+        "1": 0.02862,
+        "2": 0.056848,
+        "3": 0.109649,
+        "4": 0.177825
+      }
+    },
+    {
+      "id": "head_form_spread",
+      "name": "凶器刀式：扩散",
+      "source": {
+        "type": "trait",
+        "key": "weapon_form"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E04",
+      "cooldown": 0,
+      "kind": "derived_damage",
+      "params": {
+        "form": "spread",
+        "default_form": false,
+        "damage_type": "physical",
+        "aoe_radius": 3,
+        "aoe_max": 2,
+        "aoe_ratio": 0.3
+      },
+      "values": {
+        "1": 0.31856,
+        "2": 0.500865,
+        "3": 0.731149,
+        "4": 1.04061
+      }
+    },
+    {
+      "id": "head_ferocity_spread",
+      "name": "凶势（扩散）",
+      "source": {
+        "type": "trait",
+        "key": "ferocity"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "spread",
+        "default_form": false
+      },
+      "merge_into": "head_form_spread",
+      "values": {
+        "1": 0.059966,
+        "2": 0.119111,
+        "3": 0.22974,
+        "4": 0.372586
+      }
+    },
+    {
+      "id": "head_trim_spread",
+      "name": "战斗姿态纹样 4 件（扩散）",
+      "source": {
+        "type": "set",
+        "key": "stance",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "form": "spread",
+        "default_form": false
+      },
+      "merge_into": "head_form_spread",
+      "values": {
+        "1": 0.059966,
+        "2": 0.119111,
+        "3": 0.22974,
+        "4": 0.372586
+      }
+    },
+    {
+      "id": "head_hone_spread",
+      "name": "凶器打磨（扩散）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/weapon"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "form": "spread",
+        "default_form": false,
+        "per_level": true
+      },
+      "merge_into": "head_form_spread",
+      "values": {
+        "1": 0.029983,
+        "2": 0.059556,
+        "3": 0.11487,
+        "4": 0.186293
+      }
+    },
+    {
+      "id": "head_hunt",
+      "name": "猎首",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/headhunt"
+      },
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 2,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "recent_kill",
+          "seconds": 3
+        }
+      ],
+      "values": {
+        "1": 0.259239,
+        "2": 0.514931,
+        "3": 0.993195,
+        "4": 1.610734
+      }
+    },
+    {
+      "id": "head_hone_hunt",
+      "name": "猎首打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/headhunt"
+      },
+      "share": 2,
+      "kind": "merge_hit",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "head_hunt",
+      "values": {
+        "1": 0.051848,
+        "2": 0.102986,
+        "3": 0.198639,
+        "4": 0.322147
+      }
+    },
+    {
+      "id": "head_thrust",
+      "name": "刺击",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/dodge_thrust"
+      },
+      "share": 10,
+      "entry": "E02",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "conditions": [
+        {
+          "type": "recent_dodge",
+          "seconds": 1.5
+        }
+      ],
+      "values": {
+        "1": 0.560467,
+        "2": 0.981369,
+        "3": 1.657942,
+        "4": 2.543655
+      }
+    },
+    {
+      "id": "head_dragon_spin",
+      "name": "龙血旋斩",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/dragon_spin"
+      },
+      "share": 10,
+      "entry": "E09",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "aoe_radius": 3,
+        "aoe_max": 2,
+        "aoe_ratio": 0.3
+      },
+      "values": {
+        "2": 0.721942,
+        "3": 1.15756,
+        "4": 1.732152
+      }
+    },
+    {
+      "id": "head_battle_will",
+      "name": "战意",
+      "source": {
+        "type": "trait",
+        "key": "battle_will"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E19",
+      "kind": "buff_window",
+      "params": {
+        "duration": 5
+      },
+      "values": {
+        "1": 0.024232,
+        "2": 0.05195,
+        "3": 0.090548,
+        "4": 0.133599
+      }
+    },
+    {
+      "id": "head_berserk",
+      "name": "狂战符",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/berserk"
+      },
+      "share": 3,
+      "kind": "conditional_bonus",
+      "params": {
+        "single_per_body": true
+      },
+      "conditions": [
+        {
+          "type": "low_health",
+          "below": 0.5
+        }
+      ],
+      "values": {
+        "1": 0.018537,
+        "2": 0.039741,
+        "3": 0.069269,
+        "4": 0.102203
+      }
+    },
+    {
+      "id": "head_stance_2",
+      "name": "战斗姿态纹样 2 件：架势",
+      "source": {
+        "type": "set",
+        "key": "stance",
+        "pieces": 2
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "melee"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "recent_entry",
+          "entry": "E06",
+          "seconds": 2
+        }
+      ],
+      "values": {
+        "1": 0.0075,
+        "2": 0.015,
+        "3": 0.03,
+        "4": 0.045
+      }
+    }
+  ]
+}

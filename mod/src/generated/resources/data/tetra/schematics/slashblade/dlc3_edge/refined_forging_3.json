@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/refined_forging_3",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "pneumaticcraft:ingot_iron_compressed"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/refined_forging": 3
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "kubejs:galatic_cycle_component"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

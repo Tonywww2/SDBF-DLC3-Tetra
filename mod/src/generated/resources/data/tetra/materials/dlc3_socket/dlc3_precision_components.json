@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_precision_components",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "titan_moon:precision_components"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "506068",
+    "texture": "506068"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

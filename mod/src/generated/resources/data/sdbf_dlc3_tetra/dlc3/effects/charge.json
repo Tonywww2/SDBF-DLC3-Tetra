@@ -1,0 +1,251 @@
+{
+  "system": "charge",
+  "effects": [
+    {
+      "id": "charge_pierce",
+      "name": "贯虹",
+      "source": {
+        "type": "trait",
+        "key": "rainbow_pierce"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "cooldown": 2,
+      "kind": "sa_followup",
+      "values": {
+        "1": 0.111996,
+        "2": 0.240103,
+        "3": 0.418498,
+        "4": 0.617476
+      }
+    },
+    {
+      "id": "charge_sheath",
+      "name": "贯虹鞘",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/rainbow_sheath"
+      },
+      "share": 10,
+      "kind": "sa_followup",
+      "merge_into": "charge_pierce",
+      "values": {
+        "1": 0.111996,
+        "2": 0.240103,
+        "3": 0.418498,
+        "4": 0.617476
+      }
+    },
+    {
+      "id": "charge_recharge",
+      "name": "回蓄",
+      "source": {
+        "type": "trait",
+        "key": "recharge"
+      },
+      "slots": [
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "sa_followup",
+      "params": {
+        "charge_storage": {
+          "ratio": 0.16,
+          "max": 0.28,
+          "duration": 8
+        }
+      },
+      "merge_into": "charge_pierce",
+      "values": {
+        "1": 0.044798,
+        "2": 0.096041,
+        "3": 0.167399,
+        "4": 0.24699
+      }
+    },
+    {
+      "id": "charge_trim_4",
+      "name": "天顶纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "zenith",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "sa_followup",
+      "merge_into": "charge_pierce",
+      "values": {
+        "2": 0.096041,
+        "3": 0.167399,
+        "4": 0.24699
+      }
+    },
+    {
+      "id": "charge_trim_2",
+      "name": "天顶纹样 2 件",
+      "source": {
+        "type": "set",
+        "key": "zenith",
+        "pieces": 2
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:sprint_cd",
+        "operation": "addition",
+        "cap_group": "sprint_cd",
+        "group_cap": 0.15
+      },
+      "values": {
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "charge_momentum",
+      "name": "蓄势",
+      "source": {
+        "type": "trait",
+        "key": "momentum"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade:slashblade_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.006179,
+        "2": 0.013247,
+        "3": 0.02309,
+        "4": 0.034068
+      }
+    },
+    {
+      "id": "charge_steady",
+      "name": "稳蓄",
+      "source": {
+        "type": "trait",
+        "key": "steady_charge"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E14",
+      "kind": "buff_window",
+      "params": {
+        "duration": 8,
+        "charge_floor": {
+          "value": 0.8,
+          "duration": 8
+        }
+      },
+      "values": {
+        "1": 0.043617,
+        "2": 0.093509,
+        "3": 0.162986,
+        "4": 0.240479
+      }
+    },
+    {
+      "id": "charge_edge",
+      "name": "虹刃：贯虹斩",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/rainbow_edge"
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "arm_seconds": 2,
+        "scale_by_charge": true
+      },
+      "values": {
+        "1": 0.424181,
+        "2": 0.710662,
+        "3": 1.135805,
+        "4": 1.696869
+      }
+    },
+    {
+      "id": "charge_memory",
+      "name": "忆念",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/memory"
+      },
+      "share": 10,
+      "entry": "E15",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "scale_by_charge": true,
+        "once_per_sa": true
+      },
+      "conditions": [
+        {
+          "type": "sa_recent",
+          "seconds": 5
+        }
+      ],
+      "values": {
+        "1": 0.297449,
+        "2": 0.839598,
+        "3": 1.923049,
+        "4": 3.501746
+      }
+    },
+    {
+      "id": "charge_hone_pierce",
+      "name": "贯虹打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/rainbow_pierce"
+      },
+      "share": 2,
+      "kind": "sa_followup",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "charge_pierce",
+      "values": {
+        "1": 0.022399,
+        "2": 0.048021,
+        "3": 0.0837,
+        "4": 0.123495
+      }
+    },
+    {
+      "id": "charge_hone_recharge",
+      "name": "回蓄打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/recharge"
+      },
+      "share": 2,
+      "kind": "buff_window",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "charge_steady",
+      "values": {
+        "1": 0.010904,
+        "2": 0.023377,
+        "3": 0.040747,
+        "4": 0.06012
+      }
+    }
+  ]
+}

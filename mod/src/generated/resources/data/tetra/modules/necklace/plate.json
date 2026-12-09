@@ -1,0 +1,113 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "necklace/plate"
+  ],
+  "variants": [
+    {
+      "key": "necklace_plate/poison",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/wither",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/slowness",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/weakness",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/mining_fatigue",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/blindness",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/hunger",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    },
+    {
+      "key": "necklace_plate/darkness",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/necklace/plate"
+        }
+      ]
+    }
+  ]
+}

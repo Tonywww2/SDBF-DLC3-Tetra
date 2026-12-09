@@ -1,0 +1,69 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_trim/snout_2",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:snout_armor_trim_smithing_template"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 5
+      },
+      "improvements": {
+        "armor/dlc3_trim/snout": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "cataclysm:ancient_metal_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "undergarden:forgotten_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "kubejs:alter_fiery"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "enderio:end_steel_ingot"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

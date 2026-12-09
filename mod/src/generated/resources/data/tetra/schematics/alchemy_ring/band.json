@@ -1,0 +1,46 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/alchemy_ring_band",
+  "slots": [
+    "alchemy_ring/band"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:gold_nugget"
+        ],
+        "count": 4
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "alchemy_ring/band",
+      "moduleVariant": "alchemy_band/gold"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:copper_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

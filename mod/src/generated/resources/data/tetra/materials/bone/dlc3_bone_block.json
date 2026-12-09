@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_bone_block",
+  "category": "bone",
+  "material": {
+    "items": [
+      "minecraft:bone_block"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "e5e1cf",
+    "texture": "e5e1cf"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 1.5,
+  "secondary": 0.7,
+  "tertiary": 1.0,
+  "durability": 245,
+  "integrityCost": 1,
+  "integrityGain": 3,
+  "magicCapacity": 90,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "metal",
+    "crude"
+  ]
+}

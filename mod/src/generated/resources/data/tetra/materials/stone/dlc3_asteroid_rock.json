@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_asteroid_rock",
+  "category": "stone",
+  "material": {
+    "items": [
+      "kubejs:asteroid_rock"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "403f3f",
+    "texture": "403f3f"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 31,
+  "secondary": 17,
+  "tertiary": 14,
+  "durability": 370,
+  "integrityCost": 6,
+  "integrityGain": 8,
+  "magicCapacity": 100,
+  "toolLevel": 3,
+  "toolEfficiency": 5.5,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

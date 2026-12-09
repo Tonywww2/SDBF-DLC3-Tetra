@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_cold_aercloud",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "aether:cold_aercloud"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "f2f2f2",
+    "texture": "f2f2f2"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

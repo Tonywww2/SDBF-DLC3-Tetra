@@ -1,0 +1,336 @@
+{
+  "system": "crit",
+  "effects": [
+    {
+      "id": "crit_damage",
+      "name": "暴伤",
+      "source": {
+        "type": "trait",
+        "key": "crit_damage"
+      },
+      "slots": [
+        "blade_material",
+        "wrap"
+      ],
+      "share": 10,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.110709,
+        "2": 0.237345,
+        "3": 0.41369,
+        "4": 0.610382
+      }
+    },
+    {
+      "id": "crit_precision",
+      "name": "精准",
+      "source": {
+        "type": "trait",
+        "key": "precision"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_chance",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.013285,
+        "2": 0.028481,
+        "3": 0.049643,
+        "4": 0.073246
+      }
+    },
+    {
+      "id": "crit_lucky",
+      "name": "幸运暴击",
+      "source": {
+        "type": "trait",
+        "key": "lucky_crit"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_chance",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.02657,
+        "2": 0.056963,
+        "3": 0.099286,
+        "4": 0.146492
+      }
+    },
+    {
+      "id": "crit_lucky_luck",
+      "name": "幸运暴击：幸运",
+      "source": {
+        "type": "trait",
+        "key": "lucky_crit"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.luck",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "crit_paper",
+      "name": "暴击纸符",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/crit_paper"
+      },
+      "share": 5,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_chance",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.016606,
+        "2": 0.035602,
+        "3": 0.062054,
+        "4": 0.091557
+      }
+    },
+    {
+      "id": "crit_lucky_charm",
+      "name": "幸运护符",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/lucky_charm"
+      },
+      "share": 3,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_damage",
+        "operation": "addition",
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.033213,
+        "2": 0.071203,
+        "3": 0.124107,
+        "4": 0.183115
+      }
+    },
+    {
+      "id": "crit_sweep",
+      "name": "横扫",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/sweep"
+      },
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 2.75,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "aoe_radius": 3,
+        "aoe_max": 2,
+        "aoe_ratio": 0.3
+      },
+      "values": {
+        "1": 0.262342,
+        "2": 0.389198,
+        "3": 0.515767,
+        "4": 0.691311
+      }
+    },
+    {
+      "id": "crit_trim_mint",
+      "name": "薄荷纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "mint",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "crit_sweep",
+      "values": {
+        "3": 0.143588,
+        "4": 0.232866
+      }
+    },
+    {
+      "id": "crit_insight",
+      "name": "会心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/insight"
+      },
+      "share": 10,
+      "entry": "E01",
+      "cooldown": 1,
+      "first_hit_only": false,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical"
+      },
+      "conditions": [
+        {
+          "type": "chance_attribute",
+          "attribute": "attributeslib:crit_chance"
+        }
+      ],
+      "values": {
+        "1": 0.222592,
+        "2": 0.310242,
+        "3": 0.363477,
+        "4": 0.444332
+      }
+    },
+    {
+      "id": "crit_gambler",
+      "name": "赌徒",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/gambler"
+      },
+      "share": 10,
+      "entry": "E03",
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "rank",
+          "min": "S"
+        },
+        {
+          "type": "chance_attribute",
+          "attribute": "attributeslib:crit_chance",
+          "scale": 0.8
+        }
+      ],
+      "values": {
+        "1": 0.518479,
+        "2": 1.029863,
+        "3": 1.98639,
+        "4": 3.221468
+      }
+    },
+    {
+      "id": "crit_trim_pearl",
+      "name": "珠光纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "pearl",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "merge_hit",
+      "merge_into": "crit_gambler",
+      "values": {
+        "2": 0.411945,
+        "3": 0.794556,
+        "4": 1.288587
+      }
+    },
+    {
+      "id": "crit_intuition",
+      "name": "直觉",
+      "source": {
+        "type": "trait",
+        "key": "intuition"
+      },
+      "share": 0,
+      "entry": "E19",
+      "cooldown": 3,
+      "kind": "hone_progress",
+      "values": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "crit_hone_damage",
+      "name": "暴击打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/crit"
+      },
+      "share": 2,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:crit_damage",
+        "operation": "addition",
+        "per_level": true
+      },
+      "values": {
+        "1": 0.022142,
+        "2": 0.047469,
+        "3": 0.082738,
+        "4": 0.122076
+      }
+    },
+    {
+      "id": "crit_hone_gambler",
+      "name": "赌徒打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/gambler"
+      },
+      "share": 2,
+      "kind": "merge_hit",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "crit_gambler",
+      "values": {
+        "1": 0.103696,
+        "2": 0.205973,
+        "3": 0.397278,
+        "4": 0.644294
+      }
+    },
+    {
+      "id": "crit_hone_sweep",
+      "name": "横扫打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/sweep"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "crit_sweep",
+      "values": {
+        "1": 0.018739,
+        "2": 0.037222,
+        "3": 0.071794,
+        "4": 0.116433
+      }
+    }
+  ]
+}

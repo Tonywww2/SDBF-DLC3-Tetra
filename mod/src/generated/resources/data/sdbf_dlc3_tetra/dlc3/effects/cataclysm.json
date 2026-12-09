@@ -1,0 +1,518 @@
+{
+  "system": "cataclysm",
+  "effects": [
+    {
+      "id": "cata_sandstorm",
+      "name": "沙暴瓶",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/sandstorm_bottle_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/sandstorm_bottle_2",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/sandstorm_bottle_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/sandstorm_bottle_4"
+        ]
+      },
+      "share": 7,
+      "entry": "E09",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "line": {
+          "length": 8,
+          "max": 2,
+          "falloff": 0.0
+        }
+      },
+      "values": {
+        "2": 0.363198,
+        "3": 0.700534,
+        "4": 1.136104
+      }
+    },
+    {
+      "id": "cata_witherite",
+      "name": "凋灵合金块",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_1",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_2",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_4"
+        ]
+      },
+      "share": 7,
+      "entry": "E12",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "ticks": 2,
+        "interval": 20,
+        "apply_effects": [
+          {
+            "effect": "minecraft:wither",
+            "amplifier": 0,
+            "seconds": 3
+          }
+        ]
+      },
+      "values": {
+        "1": 0.194334,
+        "2": 0.548538,
+        "3": 1.256392,
+        "4": 2.287807
+      }
+    },
+    {
+      "id": "cata_abyssal_egg",
+      "name": "深渊之卵",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/abyssal_egg_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/abyssal_egg_2",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/abyssal_egg_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/abyssal_egg_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "merge_into": "ocean_tide",
+      "values": {
+        "2": 0.568484,
+        "3": 1.096487,
+        "4": 1.77825
+      }
+    },
+    {
+      "id": "cata_storm",
+      "name": "风暴插件",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/storm_3",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/storm_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/storm_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "merge_into": "thunder_call",
+      "values": {
+        "3": 0.428315,
+        "4": 0.779934
+      }
+    },
+    {
+      "id": "cata_horn",
+      "name": "恶兽犄角",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_1",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_2",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_4"
+        ]
+      },
+      "share": 10,
+      "defensive": true,
+      "kind": "periodic_shield",
+      "params": {
+        "interval": 20
+      },
+      "values": {
+        "1": 0.005,
+        "2": 0.01,
+        "3": 0.02,
+        "4": 0.03
+      }
+    },
+    {
+      "id": "cata_guardian",
+      "name": "守护插件",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/guardian_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/guardian_2",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/guardian_3",
+          "sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/guardian_4"
+        ]
+      },
+      "share": 10,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "2": 0.01,
+        "3": 0.02,
+        "4": 0.03
+      }
+    },
+    {
+      "id": "acc_fire_pendant",
+      "name": "烈火吊坠",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/fire_1",
+        "keys": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/fire_1",
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/fire_2",
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/fire_3",
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/fire_4"
+        ]
+      },
+      "share": 0,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fire"
+        ]
+      },
+      "values": {
+        "1": 0.1,
+        "2": 0.15,
+        "3": 0.2,
+        "4": 0.25
+      }
+    },
+    {
+      "id": "acc_cross_poison",
+      "name": "十字吊坠：中毒",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_poison"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:poison"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_poison",
+      "name": "十字吊坠第二枚章片：中毒",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/poison"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:poison",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_wither",
+      "name": "十字吊坠：凋零",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_wither"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:wither"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_wither",
+      "name": "十字吊坠第二枚章片：凋零",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/wither"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:wither",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_slowness",
+      "name": "十字吊坠：缓慢",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_slowness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:slowness"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_slowness",
+      "name": "十字吊坠第二枚章片：缓慢",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/slowness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:slowness",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_weakness",
+      "name": "十字吊坠：虚弱",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_weakness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:weakness"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_weakness",
+      "name": "十字吊坠第二枚章片：虚弱",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/weakness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:weakness",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_mining_fatigue",
+      "name": "十字吊坠：挖掘疲劳",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_mining_fatigue"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:mining_fatigue"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_mining_fatigue",
+      "name": "十字吊坠第二枚章片：挖掘疲劳",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/mining_fatigue"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:mining_fatigue",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_blindness",
+      "name": "十字吊坠：失明",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_blindness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:blindness"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_blindness",
+      "name": "十字吊坠第二枚章片：失明",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/blindness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:blindness",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_hunger",
+      "name": "十字吊坠：饥饿",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_hunger"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:hunger"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_hunger",
+      "name": "十字吊坠第二枚章片：饥饿",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/hunger"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:hunger",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_darkness",
+      "name": "十字吊坠：黑暗",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_darkness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:darkness"
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    },
+    {
+      "id": "acc_cross_plate_darkness",
+      "name": "十字吊坠第二枚章片：黑暗",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:necklace#necklace_plate/darkness"
+      },
+      "share": 0,
+      "kind": "effect_shorten",
+      "params": {
+        "effect": "minecraft:darkness",
+        "requires_items": [
+          "sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*"
+        ]
+      },
+      "values": {
+        "1": 0.4,
+        "2": 0.4,
+        "3": 0.4,
+        "4": 0.4
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/glove_palm",
+  "slots": [
+    "glove/palm"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "glove/palm",
+      "moduleVariant": "glove_palm/leather"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:string"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

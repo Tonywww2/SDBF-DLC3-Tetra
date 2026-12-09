@@ -1,0 +1,89 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "glove/knuckle"
+  ],
+  "variants": [
+    {
+      "key": "glove_knuckle/iron_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/glove/knuckle"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      },
+      "attributes": {
+        "minecraft:generic.armor_toughness": 0.5,
+        "minecraft:generic.attack_speed": 0.1
+      }
+    },
+    {
+      "key": "glove_knuckle/iron_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/glove/knuckle"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      },
+      "attributes": {
+        "minecraft:generic.armor_toughness": 1.5,
+        "minecraft:generic.attack_speed": 0.1
+      }
+    },
+    {
+      "key": "glove_knuckle/iron_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/glove/knuckle"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      },
+      "attributes": {
+        "minecraft:generic.armor_toughness": 3,
+        "minecraft:generic.attack_speed": 0.1
+      }
+    },
+    {
+      "key": "glove_knuckle/iron_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/glove/knuckle"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      },
+      "attributes": {
+        "minecraft:generic.armor_toughness": 5,
+        "minecraft:generic.attack_speed": 0.1
+      }
+    }
+  ]
+}

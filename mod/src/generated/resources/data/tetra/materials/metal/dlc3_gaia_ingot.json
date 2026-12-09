@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_gaia_ingot",
+  "category": "metal",
+  "material": {
+    "items": [
+      "botania:gaia_ingot"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "868686",
+    "texture": "868686"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 57,
+  "secondary": 53,
+  "tertiary": 31,
+  "durability": 620,
+  "integrityCost": 8,
+  "integrityGain": 14,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "metal",
+    "heavy"
+  ]
+}

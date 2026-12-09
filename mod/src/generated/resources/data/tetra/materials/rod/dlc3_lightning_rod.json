@@ -1,0 +1,30 @@
+{
+  "key": "dlc3_lightning_rod",
+  "category": "rod",
+  "material": {
+    "items": [
+      "minecraft:lightning_rod"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "c46f53",
+    "texture": "c46f53"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 1.5,
+  "secondary": 1.0,
+  "tertiary": 0.7,
+  "durability": 245,
+  "integrityCost": 1,
+  "integrityGain": 3,
+  "magicCapacity": 90,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "default"
+  ]
+}

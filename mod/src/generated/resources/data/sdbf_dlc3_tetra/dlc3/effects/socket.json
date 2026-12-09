@@ -1,0 +1,176 @@
+{
+  "system": "socket",
+  "effects": [
+    {
+      "id": "socket_edge_rim",
+      "name": "刃缘",
+      "source": {
+        "type": "trait",
+        "key": "edge_rim"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E03",
+      "cooldown": 4,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "target_far",
+          "fraction": 0.6666666666666666
+        }
+      ],
+      "values": {
+        "1": 0.414783,
+        "2": 0.82389,
+        "3": 1.589112,
+        "4": 2.577174
+      }
+    },
+    {
+      "id": "socket_crystal_state",
+      "name": "晶态",
+      "source": {
+        "type": "trait",
+        "key": "crystal_state"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E12",
+      "cooldown": 6,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "durability_above",
+          "min": 0.7
+        }
+      ],
+      "values": {
+        "1": 0.320673,
+        "2": 0.636957,
+        "3": 1.228557,
+        "4": 1.992437
+      }
+    },
+    {
+      "id": "socket_chaos",
+      "name": "混沌",
+      "source": {
+        "type": "trait",
+        "key": "chaos"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E03",
+      "cooldown": 4,
+      "kind": "merge_hit",
+      "params": {
+        "random_range": [
+          0.5,
+          1.5
+        ],
+        "capped": true
+      },
+      "values": {
+        "1": 0.142211,
+        "2": 0.282477,
+        "3": 0.544838,
+        "4": 0.883603
+      }
+    },
+    {
+      "id": "socket_nourish",
+      "name": "汲养",
+      "source": {
+        "type": "trait",
+        "key": "nourish_draw"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 4,
+      "defensive": true,
+      "entry": "E03",
+      "cooldown": 20,
+      "kind": "heal",
+      "values": {
+        "1": 0.002,
+        "2": 0.004,
+        "3": 0.008,
+        "4": 0.012
+      }
+    },
+    {
+      "id": "socket_sands",
+      "name": "时之沙",
+      "source": {
+        "type": "trait",
+        "key": "sands_of_time"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 4,
+      "defensive": true,
+      "cooldown": 60,
+      "kind": "active",
+      "params": {
+        "action": "sands_of_time",
+        "window": 4
+      },
+      "active": true,
+      "values": {
+        "2": 0.012,
+        "3": 0.024,
+        "4": 0.036
+      }
+    },
+    {
+      "id": "socket_scavenge",
+      "name": "拾遗",
+      "source": {
+        "type": "trait",
+        "key": "scavenge"
+      },
+      "share": 0,
+      "kind": "scavenge",
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "socket_hone_crystal",
+      "name": "晶态打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/crystal_state"
+      },
+      "share": 2,
+      "kind": "merge_hit",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "socket_crystal_state",
+      "values": {
+        "1": 0.080168,
+        "2": 0.159239,
+        "3": 0.307139,
+        "4": 0.498109
+      }
+    }
+  ]
+}

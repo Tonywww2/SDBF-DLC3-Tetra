@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_hardened_tholin",
+  "category": "stone",
+  "material": {
+    "items": [
+      "titan_moon:hardened_tholin"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "462929",
+    "texture": "462929"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 77,
+  "secondary": 42,
+  "tertiary": 36,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

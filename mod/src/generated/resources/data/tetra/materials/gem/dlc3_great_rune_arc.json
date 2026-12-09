@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_great_rune_arc",
+  "category": "gem",
+  "material": {
+    "items": [
+      "elder_bosses:great_rune_arc"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "9e814f",
+    "texture": "9e814f"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 82,
+  "secondary": 79,
+  "tertiary": 44,
+  "durability": 650,
+  "integrityCost": 10,
+  "integrityGain": 14,
+  "magicCapacity": 218,
+  "toolLevel": 4,
+  "toolEfficiency": 8.8,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

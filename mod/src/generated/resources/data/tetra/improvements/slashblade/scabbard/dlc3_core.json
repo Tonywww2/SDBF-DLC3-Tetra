@@ -1,0 +1,770 @@
+[
+  {
+    "key": "slashblade/dlc3_core/armor_crack",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/armor_crack",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/armor_crack",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/armor_crack",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/azure_backflow",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/azure_backflow",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/azure_backflow",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/contagion",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/contagion",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/contagion",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/crystal_pillar",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/crystal_pillar",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/crystal_pillar",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/crystal_pillar",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/curse_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/curse_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/curse_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/curse_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/deep_rite",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/deep_rite",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/deep_rite",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/dodge_thrust",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/dodge_thrust",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/dodge_thrust",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/dodge_thrust",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/focus",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/focus",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/frenzy_flame",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/frenzy_flame",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/frenzy_flame",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/gambler",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/gambler",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/gambler",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/guard_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/guard_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/guard_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/guard_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/heavy_guard",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/heavy_guard",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/heavy_guard",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/heavy_guard",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/hex_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/hex_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/hex_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/hex_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/ice_spike",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/ice_spike",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/ice_spike",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/ice_spike",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/jade_seal",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/jade_seal",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/jade_seal",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/jade_seal",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/memory",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/memory",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/memory",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/memory",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/molten_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/molten_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/molten_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/north_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/north_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/overload",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/overload",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/overload",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/overload",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/plague_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/plague_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/plague_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/plague_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/primal_cradle",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/primal_cradle",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/primal_cradle",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/pursuit_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/pursuit_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/pursuit_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/pursuit_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/raid_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/raid_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/raid_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/rainbow_sheath",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/rainbow_sheath",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/rainbow_sheath",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/rainbow_sheath",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/redstone_heart",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/redstone_heart",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/redstone_heart",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/skim_core",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/skim_core",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/skim_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/skim_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/soul_flame",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/soul_flame",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/soul_flame",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/south_core",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/south_core",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/spread",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/spread",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/spread",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/spread",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/stasis",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/stasis",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/stasis",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sun_burst",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sun_burst",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sun_burst",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sunk_edge",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sunk_edge",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sunk_edge",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sunk_edge",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sword_case",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sword_case",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sword_case",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/sword_case",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thruster",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thruster",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thruster",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thruster",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thunder_spirit",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thunder_spirit",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thunder_spirit",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/thunder_spirit",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_control",
+    "level": 1,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_control",
+    "level": 2,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_control",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_control",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_eye",
+    "level": 3,
+    "group": "dlc3_core",
+    "integrity": -1
+  },
+  {
+    "key": "slashblade/dlc3_core/wind_eye",
+    "level": 4,
+    "group": "dlc3_core",
+    "integrity": -1
+  }
+]

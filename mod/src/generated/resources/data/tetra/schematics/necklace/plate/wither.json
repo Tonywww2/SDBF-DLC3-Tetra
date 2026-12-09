@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/necklace_plate_wither",
+  "slots": [
+    "necklace/plate"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:wither_rose"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "necklace/plate",
+      "moduleVariant": "necklace_plate/wither"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "cataclysm:void_core"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

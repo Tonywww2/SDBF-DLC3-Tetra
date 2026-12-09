@@ -1,0 +1,161 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "crown/jewel"
+  ],
+  "variants": [
+    {
+      "key": "crown_jewel/life_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      },
+      "attributes": {
+        "*minecraft:generic.max_health": 0.03
+      }
+    },
+    {
+      "key": "crown_jewel/life_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      },
+      "attributes": {
+        "*minecraft:generic.max_health": 0.05
+      }
+    },
+    {
+      "key": "crown_jewel/life_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      },
+      "attributes": {
+        "*minecraft:generic.max_health": 0.07
+      }
+    },
+    {
+      "key": "crown_jewel/life_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      },
+      "attributes": {
+        "*minecraft:generic.max_health": 0.09
+      }
+    },
+    {
+      "key": "crown_jewel/armor_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      },
+      "attributes": {
+        "minecraft:generic.armor": 1
+      }
+    },
+    {
+      "key": "crown_jewel/armor_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      },
+      "attributes": {
+        "minecraft:generic.armor": 5
+      }
+    },
+    {
+      "key": "crown_jewel/armor_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      },
+      "attributes": {
+        "minecraft:generic.armor": 11
+      }
+    },
+    {
+      "key": "crown_jewel/armor_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/crown/jewel"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      },
+      "attributes": {
+        "minecraft:generic.armor": 17
+      }
+    }
+  ]
+}

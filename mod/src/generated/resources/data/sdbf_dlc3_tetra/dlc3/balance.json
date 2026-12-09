@@ -1,0 +1,235 @@
+{
+  "groups": {
+    "1": {
+      "unit": 0.003407,
+      "defense_unit": 0.0005,
+      "cap": 0.6,
+      "available_shares": 81,
+      "defense_budget": 0.05,
+      "baseline_output": 1.8748,
+      "armor_ratio": 0.1686,
+      "magic_resistance": 10.0,
+      "reference_attack": 29
+    },
+    "2": {
+      "unit": 0.006768,
+      "defense_unit": 0.001,
+      "cap": 1.0,
+      "available_shares": 90,
+      "defense_budget": 0.1,
+      "baseline_output": 1.737,
+      "armor_ratio": 0.2031,
+      "magic_resistance": 36.67,
+      "reference_attack": 203
+    },
+    "3": {
+      "unit": 0.013053,
+      "defense_unit": 0.002,
+      "cap": 1.6,
+      "available_shares": 96,
+      "defense_budget": 0.2,
+      "baseline_output": 1.9221,
+      "armor_ratio": 0.1568,
+      "magic_resistance": 46.67,
+      "reference_attack": 728
+    },
+    "4": {
+      "unit": 0.02117,
+      "defense_unit": 0.003,
+      "cap": 2.4,
+      "available_shares": 100,
+      "defense_budget": 0.3,
+      "baseline_output": 2.1128,
+      "armor_ratio": 0.1091,
+      "magic_resistance": 52.5,
+      "reference_attack": 1868
+    }
+  },
+  "stages": {
+    "0_1": {
+      "group": "0",
+      "target": 0.0,
+      "monster_health": 1.0,
+      "armor_ratio": 0.4,
+      "magic_resistance": 0,
+      "baseline_output": 0.9493
+    },
+    "1_1": {
+      "group": "1",
+      "target": 0.1,
+      "monster_health": 1.0,
+      "armor_ratio": 0.2,
+      "magic_resistance": 0,
+      "baseline_output": 1.7493
+    },
+    "1_2": {
+      "group": "1",
+      "target": 0.13,
+      "monster_health": 1.02,
+      "armor_ratio": 0.1053,
+      "magic_resistance": 10,
+      "baseline_output": 2.1283
+    },
+    "1_3": {
+      "group": "1",
+      "target": 0.16,
+      "monster_health": 1.04,
+      "armor_ratio": 0.1875,
+      "magic_resistance": 10,
+      "baseline_output": 1.7993
+    },
+    "1_4": {
+      "group": "1",
+      "target": 0.2,
+      "monster_health": 1.08,
+      "armor_ratio": 0.1818,
+      "magic_resistance": 20,
+      "baseline_output": 1.8221
+    },
+    "2_1": {
+      "group": "2",
+      "target": 0.3,
+      "monster_health": 1.17,
+      "armor_ratio": 0.1942,
+      "magic_resistance": 35,
+      "baseline_output": 1.7726
+    },
+    "2_2": {
+      "group": "2",
+      "target": 0.35,
+      "monster_health": 1.22,
+      "armor_ratio": 0.2381,
+      "magic_resistance": 35,
+      "baseline_output": 1.597
+    },
+    "2_3": {
+      "group": "2",
+      "target": 0.4,
+      "monster_health": 1.26,
+      "armor_ratio": 0.177,
+      "magic_resistance": 40,
+      "baseline_output": 1.8414
+    },
+    "3_1": {
+      "group": "3",
+      "target": 0.55,
+      "monster_health": 1.4,
+      "armor_ratio": 0.1713,
+      "magic_resistance": 45,
+      "baseline_output": 1.8641
+    },
+    "3_2": {
+      "group": "3",
+      "target": 0.65,
+      "monster_health": 1.49,
+      "armor_ratio": 0.1558,
+      "magic_resistance": 45,
+      "baseline_output": 1.9261
+    },
+    "3_3": {
+      "group": "3",
+      "target": 0.75,
+      "monster_health": 1.58,
+      "armor_ratio": 0.1433,
+      "magic_resistance": 50,
+      "baseline_output": 1.9762
+    },
+    "4_1": {
+      "group": "4",
+      "target": 0.9,
+      "monster_health": 1.71,
+      "armor_ratio": 0.1197,
+      "magic_resistance": 50,
+      "baseline_output": 2.0706
+    },
+    "4_2": {
+      "group": "4",
+      "target": 1.1,
+      "monster_health": 1.89,
+      "armor_ratio": 0.0986,
+      "magic_resistance": 55,
+      "baseline_output": 2.1549
+    }
+  },
+  "slots": {
+    "blade_material": {
+      "offense": 10,
+      "defense": 0
+    },
+    "handle_material": {
+      "offense": 4,
+      "defense": 0
+    },
+    "scabbard_material": {
+      "offense": 4,
+      "defense": 2
+    },
+    "tsuba_material": {
+      "offense": 3,
+      "defense": 2
+    },
+    "wrap": {
+      "offense": 4,
+      "defense": 2
+    },
+    "socket": {
+      "offense": 8,
+      "defense": 4
+    },
+    "fuller": {
+      "offense": 10,
+      "defense": 0
+    },
+    "edge": {
+      "offense": 10,
+      "defense": 0
+    },
+    "core": {
+      "offense": 10,
+      "defense": 6
+    },
+    "charm": {
+      "offense": 5,
+      "defense": 4
+    },
+    "hone": {
+      "offense": 10,
+      "defense": 0
+    },
+    "seal": {
+      "offense": 6,
+      "defense": 20
+    },
+    "trim": {
+      "offense": 4,
+      "defense": 12
+    },
+    "plate": {
+      "offense": 0,
+      "defense": 25
+    },
+    "armor_socket": {
+      "offense": 3,
+      "defense": 8
+    },
+    "forge_heart": {
+      "offense": 7,
+      "defense": 10
+    },
+    "hex_ring": {
+      "offense": 2,
+      "defense": 5
+    }
+  },
+  "overflow_window_seconds": 3,
+  "secondary_target_cap": 0.6,
+  "k_range": [
+    0.85,
+    1.35
+  ],
+  "rank_bonus": {
+    "S": 0.050000000000000044,
+    "SS": 0.10000000000000009,
+    "SSS": 0.19999999999999996
+  }
+}

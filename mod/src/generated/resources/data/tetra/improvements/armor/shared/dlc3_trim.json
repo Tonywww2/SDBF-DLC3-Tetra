@@ -1,0 +1,302 @@
+[
+  {
+    "key": "armor/dlc3_trim/abyss",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/abyss",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/cursium",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/dominion",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/dominion",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/dominion",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/frost",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/frost",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/heavy",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/heavy",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/heavy",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/hex",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/hex",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/hex",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/inferno",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/inferno",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/mint",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/mint",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/pearl",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/pearl",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/pearl",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/plague",
+    "level": 1,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/plague",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/plague",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/plague",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/polarity",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/polarity",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/rib",
+    "level": 1,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/rib",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/rib",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/rib",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/sentry",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/sentry",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/silence",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/silence",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/snout",
+    "level": 1,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/snout",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/snout",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/snout",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/spire",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/spire",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/spire",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/stance",
+    "level": 1,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/stance",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/stance",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/stance",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/thunder",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/thunder",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/thunder",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/vex",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/vex",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/ward",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/ward",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/wild",
+    "level": 1,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/wild",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/wild",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/wild",
+    "level": 4,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/zenith",
+    "level": 2,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/zenith",
+    "level": 3,
+    "group": "dlc3_trim"
+  },
+  {
+    "key": "armor/dlc3_trim/zenith",
+    "level": 4,
+    "group": "dlc3_trim"
+  }
+]

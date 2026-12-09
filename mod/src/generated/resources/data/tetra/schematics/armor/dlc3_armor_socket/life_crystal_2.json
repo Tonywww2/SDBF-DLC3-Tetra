@@ -1,0 +1,42 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_armor_socket/life_crystal_2",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "kubejs:alter_amethyst"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "improvements": {
+        "armor/dlc3_armor_socket/life_crystal": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:golden_apple"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

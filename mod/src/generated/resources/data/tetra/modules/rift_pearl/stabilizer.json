@@ -1,0 +1,201 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "rift_pearl/stabilizer"
+  ],
+  "variants": [
+    {
+      "key": "rift_stabilizer/health_copper_iron",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_health": 50
+      }
+    },
+    {
+      "key": "rift_stabilizer/health_ironwood",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_health": 49
+      }
+    },
+    {
+      "key": "rift_stabilizer/health_sentrite",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_health": 53
+      }
+    },
+    {
+      "key": "rift_stabilizer/health_manasteel",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_health": 80
+      }
+    },
+    {
+      "key": "rift_stabilizer/attack_copper_iron",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_attack": 50
+      }
+    },
+    {
+      "key": "rift_stabilizer/attack_ironwood",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_attack": 49
+      }
+    },
+    {
+      "key": "rift_stabilizer/attack_sentrite",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_attack": 53
+      }
+    },
+    {
+      "key": "rift_stabilizer/attack_manasteel",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_attack": 80
+      }
+    },
+    {
+      "key": "rift_stabilizer/time_copper_iron",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_time": 10
+      }
+    },
+    {
+      "key": "rift_stabilizer/time_ironwood",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_time": 10
+      }
+    },
+    {
+      "key": "rift_stabilizer/time_sentrite",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_time": 11
+      }
+    },
+    {
+      "key": "rift_stabilizer/time_manasteel",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/stabilizer"
+        }
+      ],
+      "effects": {
+        "dlc3_rift_stab_time": 16
+      }
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "system": "frenzy",
+  "effects": [
+    {
+      "id": "frenzy_mark_hit",
+      "name": "狂痕",
+      "source": {
+        "type": "trait",
+        "key": "frenzy",
+        "keys": [
+          "frenzy",
+          "fervor",
+          "spread"
+        ]
+      },
+      "share": 0,
+      "entry": "E01",
+      "first_hit_only": false,
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "frenzy_mark",
+          "max": 6,
+          "duration": 4,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "frenzy_burst",
+      "name": "癫狂：癫火爆发",
+      "source": {
+        "type": "trait",
+        "key": "frenzy"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "frenzy",
+        "after": [
+          "frenzy_mark_hit"
+        ],
+        "consume_mark": "frenzy_mark",
+        "mark_max": 6,
+        "madness": true
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "frenzy_mark",
+          "min": 6
+        }
+      ],
+      "values": {
+        "2": 0.192879,
+        "3": 0.372023,
+        "4": 0.603335
+      }
+    },
+    {
+      "id": "frenzy_fervor",
+      "name": "狂热",
+      "source": {
+        "type": "trait",
+        "key": "fervor"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "frenzy_burst",
+      "values": {
+        "2": 0.077151,
+        "3": 0.148809,
+        "4": 0.241334
+      }
+    },
+    {
+      "id": "frenzy_spread",
+      "name": "蔓延",
+      "source": {
+        "type": "trait",
+        "key": "spread"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true,
+        "merge_params": {
+          "spread_mark": {
+            "id": "frenzy_mark",
+            "max": 6,
+            "duration": 4,
+            "clear": [
+              "death",
+              "dimension"
+            ],
+            "stacks": 3,
+            "radius": 4,
+            "count": 2
+          }
+        }
+      },
+      "merge_into": "frenzy_burst",
+      "values": {
+        "2": 0.154303,
+        "3": 0.297618,
+        "4": 0.482668
+      }
+    },
+    {
+      "id": "frenzy_burning_heart",
+      "name": "燃心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/burning_heart"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "true",
+        "after": [
+          "frenzy_burst"
+        ],
+        "self_damage": {
+          "percent": 0.03,
+          "of": "current",
+          "floor": 0.3
+        }
+      },
+      "conditions": [
+        {
+          "type": "health_above",
+          "min": 0.3
+        }
+      ],
+      "values": {
+        "2": 0.181204,
+        "3": 0.349505,
+        "4": 0.566817
+      }
+    },
+    {
+      "id": "frenzy_strike",
+      "name": "狂击",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/frenzy_strike"
+      },
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "frenzy",
+        "scale_by_mark": {
+          "id": "frenzy_mark",
+          "max": 6
+        }
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "frenzy_mark",
+          "min": 1
+        }
+      ],
+      "values": {
+        "2": 0.372222,
+        "3": 0.717938,
+        "4": 1.164331
+      }
+    },
+    {
+      "id": "frenzy_flame",
+      "name": "狂焰",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/frenzy_flame"
+      },
+      "share": 10,
+      "entry": "E13",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "frenzy",
+        "arm_seconds": 2,
+        "apply_mark": {
+          "id": "frenzy_mark",
+          "max": 6,
+          "duration": 4,
+          "clear": [
+            "death",
+            "dimension"
+          ],
+          "stacks": 6
+        }
+      },
+      "values": {
+        "2": 0.355303,
+        "3": 0.685305,
+        "4": 1.111406
+      }
+    },
+    {
+      "id": "frenzy_hone_fervor",
+      "name": "狂热打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/fervor"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "frenzy_burst",
+      "values": {
+        "2": 0.038576,
+        "3": 0.074405,
+        "4": 0.120667
+      }
+    },
+    {
+      "id": "frenzy_hone_heart",
+      "name": "燃心打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/burning_heart"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "frenzy_burning_heart",
+      "values": {
+        "2": 0.036241,
+        "3": 0.069901,
+        "4": 0.113363
+      }
+    }
+  ]
+}

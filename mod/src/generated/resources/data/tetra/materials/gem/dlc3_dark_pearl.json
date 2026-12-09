@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_dark_pearl",
+  "category": "gem",
+  "material": {
+    "items": [
+      "midnight:dark_pearl"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "3e2850",
+    "texture": "3e2850"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 13,
+  "secondary": 12,
+  "tertiary": 6.7,
+  "durability": 400,
+  "integrityCost": 6,
+  "integrityGain": 8,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 7.5,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

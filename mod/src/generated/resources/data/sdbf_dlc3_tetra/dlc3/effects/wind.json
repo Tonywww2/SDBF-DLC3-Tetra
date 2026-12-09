@@ -1,0 +1,385 @@
+{
+  "system": "wind",
+  "effects": [
+    {
+      "id": "wind_mark",
+      "name": "风标",
+      "source": {
+        "type": "trait",
+        "key": "wind_force"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 0,
+      "entry": "E08",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "wind_mark",
+          "stacks": 1,
+          "max": 1,
+          "duration": 4,
+          "exclusive": 1,
+          "clear": [
+            "blade",
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "wind_blade",
+      "name": "凝风刃",
+      "source": {
+        "type": "trait",
+        "key": "wind_force"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E09",
+      "cooldown": 6,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "consume_mark": "wind_mark",
+        "mark_max": 1
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "wind_mark"
+        }
+      ],
+      "values": {
+        "1": 0.272572,
+        "2": 0.541414,
+        "3": 1.044274,
+        "4": 1.693572
+      }
+    },
+    {
+      "id": "wind_control",
+      "name": "风控",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/wind_control"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "levitate": {
+            "ticks": 12,
+            "interval": 6
+          }
+        }
+      },
+      "merge_into": "wind_blade",
+      "values": {
+        "1": 0.272572,
+        "2": 0.541414,
+        "3": 1.044274,
+        "4": 1.693572
+      }
+    },
+    {
+      "id": "wind_eye_mark",
+      "name": "风眼：额外风标",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/wind_eye"
+      },
+      "share": 0,
+      "entry": "E08",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "wind_mark_eye",
+          "stacks": 1,
+          "max": 1,
+          "duration": 4,
+          "exclusive": 1,
+          "clear": [
+            "blade",
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "conditions": [
+        {
+          "type": "rank",
+          "min": "SSS"
+        }
+      ],
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "wind_eye_blade",
+      "name": "风眼：凝风刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/wind_eye"
+      },
+      "share": 10,
+      "entry": "E09",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "consume_mark": "wind_mark_eye",
+        "mark_max": 1
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "wind_mark_eye"
+        }
+      ],
+      "values": {
+        "3": 1.762212,
+        "4": 2.857902
+      }
+    },
+    {
+      "id": "wind_return",
+      "name": "回风",
+      "source": {
+        "type": "trait",
+        "key": "return_wind"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "buff_window",
+      "params": {
+        "duration": 4,
+        "after": [
+          "wind_blade",
+          "wind_eye_blade"
+        ]
+      },
+      "values": {
+        "1": 0.029078,
+        "2": 0.062339,
+        "3": 0.108657,
+        "4": 0.160319
+      }
+    },
+    {
+      "id": "wind_breeze",
+      "name": "小凝风刃",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/breeze"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind"
+      },
+      "conditions": [
+        {
+          "type": "on_cooldown",
+          "id": "wind_blade"
+        }
+      ],
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "wind_float",
+      "name": "浮空",
+      "source": {
+        "type": "trait",
+        "key": "airborne"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "conditional_bonus",
+      "conditions": [
+        {
+          "type": "any",
+          "conditions": [
+            {
+              "type": "target_airborne"
+            },
+            {
+              "type": "target_mark",
+              "id": "wind_mark"
+            }
+          ]
+        }
+      ],
+      "values": {
+        "1": 0.019732,
+        "2": 0.042302,
+        "3": 0.073732,
+        "4": 0.108788
+      }
+    },
+    {
+      "id": "wind_gale",
+      "name": "疾风",
+      "source": {
+        "type": "trait",
+        "key": "gale"
+      },
+      "slots": [
+        "wrap"
+      ],
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.movement_speed",
+        "operation": "multiply_base"
+      },
+      "values": {
+        "1": 0.03,
+        "2": 0.03,
+        "3": 0.03,
+        "4": 0.03
+      }
+    },
+    {
+      "id": "wind_push",
+      "name": "凝风反推",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/wind_push"
+      },
+      "share": 3,
+      "entry": "E17",
+      "cooldown": 2,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "wind",
+        "single_per_body": true,
+        "knockback": {
+          "radius": 3,
+          "max": 3,
+          "strength": 1.0
+        }
+      },
+      "conditions": [
+        {
+          "type": "source_melee"
+        }
+      ],
+      "values": {
+        "1": 0.034071,
+        "2": 0.067677,
+        "3": 0.130534,
+        "4": 0.211696
+      }
+    },
+    {
+      "id": "wind_push_guard",
+      "name": "凝风反推：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/wind_push"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "after_hit_seconds": 2,
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.0025,
+        "2": 0.005,
+        "3": 0.01,
+        "4": 0.015
+      }
+    },
+    {
+      "id": "wind_hone_force",
+      "name": "风之力打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/wind_force"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "wind_blade",
+      "values": {
+        "1": 0.054514,
+        "2": 0.108283,
+        "3": 0.208855,
+        "4": 0.338714
+      }
+    },
+    {
+      "id": "wind_hone_breeze",
+      "name": "凝风打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/breeze"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "wind_breeze",
+      "values": {
+        "1": 0.025894,
+        "2": 0.051434,
+        "3": 0.099206,
+        "4": 0.160889
+      }
+    },
+    {
+      "id": "wind_hone_return",
+      "name": "回风打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/return_wind"
+      },
+      "share": 2,
+      "kind": "buff_window",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "wind_return",
+      "values": {
+        "1": 0.00727,
+        "2": 0.015585,
+        "3": 0.027164,
+        "4": 0.04008
+      }
+    }
+  ]
+}

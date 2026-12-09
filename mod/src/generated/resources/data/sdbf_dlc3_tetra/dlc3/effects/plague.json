@@ -1,0 +1,523 @@
+{
+  "system": "plague",
+  "effects": [
+    {
+      "id": "plague_blight_hit",
+      "name": "疫痕",
+      "source": {
+        "type": "trait",
+        "key": "plague_wound",
+        "keys": [
+          "plague_wound",
+          "plague_power",
+          "lost"
+        ]
+      },
+      "share": 0,
+      "entry": "E02",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "plague_blight",
+          "max": 1,
+          "duration": 6,
+          "clear": [
+            "death",
+            "dimension"
+          ],
+          "apply_effects": [
+            {
+              "effect": "minecraft:poison",
+              "amplifier": 0,
+              "seconds": 2,
+              "interval": 2
+            }
+          ]
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "plague_burst",
+      "name": "疫伤：疫爆",
+      "source": {
+        "type": "trait",
+        "key": "plague_wound"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E10",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "consume_mark": "plague_blight",
+        "mark_max": 1,
+        "ticks": 2,
+        "interval": 20,
+        "also_entries": [
+          "E15"
+        ]
+      },
+      "values": {
+        "1": 0.156729,
+        "2": 0.311313,
+        "3": 0.600457,
+        "4": 0.973804
+      }
+    },
+    {
+      "id": "plague_power",
+      "name": "疫强",
+      "source": {
+        "type": "trait",
+        "key": "plague_power"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "plague_burst",
+      "values": {
+        "1": 0.062691,
+        "2": 0.124525,
+        "3": 0.240183,
+        "4": 0.389522
+      }
+    },
+    {
+      "id": "plague_core",
+      "name": "疫核",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/plague_core"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "merge_into": "plague_burst",
+      "values": {
+        "1": 0.156729,
+        "2": 0.311313,
+        "3": 0.600457,
+        "4": 0.973804
+      }
+    },
+    {
+      "id": "plague_contagion",
+      "name": "传染",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/contagion"
+      },
+      "share": 6,
+      "kind": "derived_damage",
+      "params": {
+        "merge_params": {
+          "aoe_radius": 4,
+          "aoe_max": 2,
+          "aoe_ratio": 0.3,
+          "spread_mark": {
+            "id": "plague_blight",
+            "max": 1,
+            "duration": 6,
+            "clear": [
+              "death",
+              "dimension"
+            ],
+            "apply_effects": [
+              {
+                "effect": "minecraft:poison",
+                "amplifier": 0,
+                "seconds": 2,
+                "interval": 2
+              }
+            ],
+            "radius": 4,
+            "count": 2
+          }
+        }
+      },
+      "merge_into": "plague_burst",
+      "values": {
+        "1": 0.094037,
+        "2": 0.186788,
+        "3": 0.360274,
+        "4": 0.584282
+      }
+    },
+    {
+      "id": "plague_trim_4",
+      "name": "瘟疫纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "plague",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "plague_burst",
+      "values": {
+        "1": 0.062691,
+        "2": 0.124525,
+        "3": 0.240183,
+        "4": 0.389522
+      }
+    },
+    {
+      "id": "plague_trim_2",
+      "name": "瘟疫纹样 2 件",
+      "source": {
+        "type": "set",
+        "key": "plague",
+        "pieces": 2
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "per_attacker_effect": {
+          "effects": [
+            "minecraft:poison",
+            "minecraft:weakness",
+            "minecraft:wither",
+            "attributeslib:grievous"
+          ],
+          "max": 3
+        }
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "plague_venom",
+      "name": "毒液",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/venom"
+      },
+      "share": 10,
+      "kind": "mark_dot",
+      "params": {
+        "mark": "plague_blight",
+        "interval": 1,
+        "damage_type": "poison",
+        "first_effects": [
+          {
+            "effect": "minecraft:weakness",
+            "amplifier": 0,
+            "seconds": 4
+          },
+          {
+            "effect": "attributeslib:grievous",
+            "amplifier": 0,
+            "seconds": 4
+          }
+        ]
+      },
+      "values": {
+        "1": 0.04624,
+        "2": 0.091847,
+        "3": 0.177154,
+        "4": 0.287302
+      }
+    },
+    {
+      "id": "plague_lost",
+      "name": "迷失",
+      "source": {
+        "type": "trait",
+        "key": "lost"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "per_effect": {
+          "effects": [
+            "minecraft:poison",
+            "minecraft:weakness",
+            "minecraft:wither",
+            "attributeslib:grievous"
+          ],
+          "max": 3
+        }
+      },
+      "values": {
+        "1": 0.014539,
+        "2": 0.03117,
+        "3": 0.054329,
+        "4": 0.08016
+      }
+    },
+    {
+      "id": "plague_madness",
+      "name": "永恒疯狂",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/eternal_madness"
+      },
+      "share": 10,
+      "entry": "E13",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "arm_seconds": 2,
+        "ticks": 3,
+        "interval": 20
+      },
+      "conditions": [
+        {
+          "type": "target_effects",
+          "effects": [
+            "minecraft:poison",
+            "minecraft:weakness",
+            "minecraft:wither",
+            "attributeslib:grievous"
+          ],
+          "min": 2
+        }
+      ],
+      "values": {
+        "2": 0.372222,
+        "3": 0.717938,
+        "4": 1.164331
+      }
+    },
+    {
+      "id": "plague_spray_aechor",
+      "name": "撒毒（箭毒花瓣）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/spray_aechor"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "spray_effects": {
+          "radius": 3,
+          "count": 3,
+          "effects": [
+            {
+              "effect": "minecraft:poison",
+              "amplifier": 1,
+              "seconds": 3
+            }
+          ]
+        }
+      },
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "plague_spray_blight",
+      "name": "撒毒（疫纤孢子）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/spray_blight"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "spray_effects": {
+          "radius": 3,
+          "count": 3,
+          "effects": [
+            {
+              "effect": "minecraft:weakness",
+              "amplifier": 1,
+              "seconds": 3
+            }
+          ]
+        }
+      },
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "plague_spray_wither",
+      "name": "撒毒（凋零玫瑰）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/spray_wither"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "spray_effects": {
+          "radius": 3,
+          "count": 3,
+          "effects": [
+            {
+              "effect": "minecraft:wither",
+              "amplifier": 1,
+              "seconds": 3
+            }
+          ]
+        }
+      },
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "plague_spray_stinger",
+      "name": "撒毒（毒刺）",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/spray_stinger"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "spray_effects": {
+          "radius": 3,
+          "count": 3,
+          "effects": [
+            {
+              "effect": "attributeslib:grievous",
+              "amplifier": 0,
+              "seconds": 3
+            }
+          ]
+        }
+      },
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "plague_mist",
+      "name": "毒雾",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:toxin_vial"
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "poison",
+        "after": [
+          "plague_burst"
+        ],
+        "ticks": 3,
+        "interval": 20
+      },
+      "values": {
+        "2": 0.217919,
+        "3": 0.42032,
+        "4": 0.681663
+      }
+    },
+    {
+      "id": "plague_vial_guard",
+      "name": "毒素瓶：防御",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:toxin_vial"
+      },
+      "share": 10,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "poison"
+        ]
+      },
+      "values": {
+        "2": 0.03,
+        "3": 0.06,
+        "4": 0.09
+      }
+    },
+    {
+      "id": "plague_hone_toxin",
+      "name": "混合毒素",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/mixed_toxin"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "plague_burst",
+      "values": {
+        "1": 0.031346,
+        "2": 0.062263,
+        "3": 0.120091,
+        "4": 0.194761
+      }
+    },
+    {
+      "id": "plague_hone_lost",
+      "name": "迷失打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/lost"
+      },
+      "share": 2,
+      "kind": "conditional_bonus",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "plague_lost",
+      "values": {
+        "1": 0.003635,
+        "2": 0.007792,
+        "3": 0.013582,
+        "4": 0.02004
+      }
+    }
+  ]
+}

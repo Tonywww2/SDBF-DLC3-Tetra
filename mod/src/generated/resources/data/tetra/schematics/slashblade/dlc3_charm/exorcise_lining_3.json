@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_charm/exorcise_lining_3",
+  "slots": [
+    "slashblade/scabbard"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "sgjourney:unity_shard"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_charm/exorcise_lining": 3
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:book"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

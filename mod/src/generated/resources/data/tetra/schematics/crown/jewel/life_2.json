@@ -1,0 +1,46 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/crown_jewel_life_2",
+  "slots": [
+    "crown/jewel"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:golden_apple"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "crown/jewel",
+      "moduleVariant": "crown_jewel/life_2"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "aether:zanite_gemstone"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:alter_fiery"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

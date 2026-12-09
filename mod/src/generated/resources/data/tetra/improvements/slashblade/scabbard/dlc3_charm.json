@@ -1,0 +1,345 @@
+[
+  {
+    "key": "slashblade/dlc3_charm/blank_page",
+    "level": 1,
+    "group": "dlc3_charm",
+    "durabilityMultiplier": 1.05
+  },
+  {
+    "key": "slashblade/dlc3_charm/cosmos_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/cosmos_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/cosmos_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/cosmos_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/crit_paper",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/crit_paper",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/crit_paper",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/crit_paper",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/curse_charm",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/curse_charm",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/curse_charm",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/curse_charm",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/dream_note",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/dream_note",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/dream_note",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/dusk_note",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/dusk_note",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/echo_lining",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/echo_lining",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/echo_lining",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/echo_lining",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/ender_lining",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/ender_lining",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/ender_lining",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/ender_lining",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/exorcise_lining",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/exorcise_lining",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/exorcise_lining",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/exorcise_lining",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/greed_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/greed_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/greed_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/greed_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/hunter_map",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/hunter_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/hunter_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/hunter_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/hunter_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/parchment",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/piglin_map",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/return_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/return_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/return_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/sandpaper",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/sandpaper",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/sandpaper",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/sandpaper",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/step_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/step_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/step_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/step_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/survivor_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/survivor_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/survivor_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/survivor_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/thick_scroll",
+    "level": 1,
+    "group": "dlc3_charm",
+    "durabilityMultiplier": 1.1,
+    "integrity": 1
+  },
+  {
+    "key": "slashblade/dlc3_charm/thunder_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/thunder_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/thunder_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/thunder_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/warp_scroll",
+    "level": 2,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/warp_scroll",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/warp_scroll",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/wind_note",
+    "level": 3,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/wind_note",
+    "level": 4,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/wing_lining",
+    "level": 1,
+    "group": "dlc3_charm"
+  },
+  {
+    "key": "slashblade/dlc3_charm/xp_repair_scroll",
+    "level": 1,
+    "group": "dlc3_charm"
+  }
+]

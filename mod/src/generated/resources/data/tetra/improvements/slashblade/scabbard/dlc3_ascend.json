@@ -1,0 +1,2508 @@
+[
+  {
+    "key": "slashblade/dlc3_ascend/3_1_1/end_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 1.09
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_1/logic_director",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 7.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/calorite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 10.34
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/cloggrum",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 10.64
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/coil_of_sorrow",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 4.24
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/extreme_alloy",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 8.93
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/forgotten",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 5.22
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_2/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 4.49
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/alter_yeti_fur",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 13.15
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/chorus_logic_composite_coil",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 7.21
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/dlc3_dragon_scale",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 6.89
+    },
+    "effects": {
+      "RefineStrengthening": 3.85
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/ebonite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.04
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/frost_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 12.63
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/menril-silicon_sic_sic_cmc",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 4.39
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/shulker_shell",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 18.36
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_1_3/vibrant_alloy_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 16.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/alter_yeti_fur",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 21.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/chorus_logic_composite_coil",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.27
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/ebonite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/frost_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.91
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/manasteel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 21.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/popped_chorus_fruit",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.29
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_2/vibrant_alloy_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.49
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/alter_fiery",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/alter_yeti_fur",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.47
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/ancient_metal_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.64
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/calorite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.85
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/chorus_logic_composite_coil",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 18.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/cloggrum",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/coil_of_sorrow",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 17.67
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_amethyst_crab_shell",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 18.27
+    },
+    "effects": {
+      "RefineStrengthening": 10.26
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_blessed_amethyst_crab_meat",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.14
+    },
+    "effects": {
+      "RefineStrengthening": 9.68
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_dragon_scale",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 14.09
+    },
+    "effects": {
+      "RefineStrengthening": 7.87
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_grongle_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.85
+    },
+    "effects": {
+      "RefineStrengthening": 9.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_smogstem_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.85
+    },
+    "effects": {
+      "RefineStrengthening": 9.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dlc3_wigglewood_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.85
+    },
+    "effects": {
+      "RefineStrengthening": 9.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/dragon_sinew",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.67
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/ebonite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/end_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 17.48
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/extreme_alloy",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.83
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/flammable_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.47
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/forgotten",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 18.71
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/frost_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.67
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/ignitium_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 17.99
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/logic_director",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.3
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/manasteel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/menril-silicon_sic_sic_cmc",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15.35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/mercury_refractory",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 17.11
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/nagrilite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.83
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/neutronium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.61
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/popped_chorus_fruit",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.22
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/scoria",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.44
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/shulker_shell",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.34
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/utherium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/vibrant_alloy_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.32
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_2_3/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 18.69
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_1/end_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.34
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_1/logic_director",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.13
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/alter_fiery",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/cloggrum",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.81
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/dlc3_wigglewood_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.43
+    },
+    "effects": {
+      "RefineStrengthening": 12.04
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/extreme_alloy",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.45
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/flammable_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30.2
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/forgotten",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/ignitium_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/manasteel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.81
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/popped_chorus_fruit",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 33.08
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/scoria",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.51
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_2/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.51
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/alter_fiery",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.15
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/alter_yeti_fur",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/chorus_logic_composite_coil",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.16
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/dlc3_dragon_scale",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.37
+    },
+    "effects": {
+      "RefineStrengthening": 11.38
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/dlc3_wigglewood_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 21.82
+    },
+    "effects": {
+      "RefineStrengthening": 13.52
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/flammable_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/frost_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.89
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/ignitium_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.56
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/scoria",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.55
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/shulker_shell",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_3/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.4
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_4/cloggrum",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.28
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_4/extreme_alloy",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.07
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_4/forgotten",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.64
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_4/menril-silicon_sic_sic_cmc",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.68
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/alter_fiery",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.06
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/dlc3_wigglewood_planks",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.02
+    },
+    "effects": {
+      "RefineStrengthening": 14.26
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/ebonite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/flammable_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.93
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/ignitium_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.47
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/manasteel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.28
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/popped_chorus_fruit",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.95
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/scoria",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.57
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/vibrant_alloy_ingot",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_5/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30.34
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_6/end_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.61
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_6/logic_director",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_6/menril-silicon_sic_sic_cmc",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.68
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_7/dlc3_dragon_scale",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 21.62
+    },
+    "effects": {
+      "RefineStrengthening": 12.08
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_7/end_steel",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.61
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_7/logic_director",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_7/shulker_shell",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 39.95
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_8/cloggrum",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.19
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_8/extreme_alloy",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.0
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_8/forgotten",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30.55
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_9/calorite",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 37.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_9/coil_of_sorrow",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.3
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/3_3_9/xenorium_298",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 33.25
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/alpha_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 3.84
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/blightbunny_fang",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/carminite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40.72
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/cloggrum",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 33.46
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/compressed_proudsoul_cake",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/crimson",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.43
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/dlc3_dragon_scale",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.37
+    },
+    "effects": {
+      "RefineStrengthening": 11.38
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/end_steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 26.76
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/extreme_alloy",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.19
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/forgotten",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/hanging_earlight_fruit",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.13
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/ironwood",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.42
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/logic_director",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 33.48
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/ml_computing_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/naquadah_iron_alloy",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/netherite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/plastic",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/shulker_shell",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.12
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/trinium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/turtle_scute",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_1/vine",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.67
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/alpha_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/alter_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.93
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/anchor_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/arctic_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/chorus_logic_composite_coil",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.99
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/desh",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.25
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/essence_of_the_storm",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.81
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/fantasy_bubble",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.72
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/frost_steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 34.74
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/manasteel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.28
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/neptune",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.05
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/ostrum",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40.38
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/popped_chorus_fruit",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.95
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_2/redstone_honey_web",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.93
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/alpha_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.46
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/alter_fiery",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 39.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/alter_phoenix",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 11.14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/alter_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.89
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/anchor_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/arctic_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.46
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/bizarre_matter_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.56
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/chaotic_truth",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/chorus_logic_composite_coil",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.9
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/compressed_proudsoul_cake",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/delta_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20.57
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/desh",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.32
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/dlc3_draconium_core",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 4.33
+    },
+    "effects": {
+      "RefineStrengthening": 2.24
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/dlc3_dragon_scale",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.25
+    },
+    "effects": {
+      "RefineStrengthening": 12.43
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/dlc3_essence_raging",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 12.7
+    },
+    "effects": {
+      "RefineStrengthening": 6.19
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/dlc3_scorched_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 28.54
+    },
+    "effects": {
+      "RefineStrengthening": 17.83
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/dlc3_wigglewood_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.61
+    },
+    "effects": {
+      "RefineStrengthening": 14.63
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/draconium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 1.98
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/essence_of_the_storm",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 21.75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/fantasy_bubble",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.68
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/fiery_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.49
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/flammable_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.89
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/frost_steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.66
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/gold",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.21
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/hanging_earlight_fruit",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.16
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/ignitium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30.43
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/menril-silicon_sic_sic_cmc",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.62
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/naga_scale",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.2
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/naquadah",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/naquadah_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/neptune",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.0
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/ostrum",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.34
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/phoenix",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.0
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/saturn_ring_alloy_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 2.11
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/scoria",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.58
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/shulker_shell",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40.84
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/silver",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.77
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/turtle_scute",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40.84
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/weeping_vine",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 50.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_3/xenorium_298",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/acacia",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alpha_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 8.57
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alpha_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.38
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alter_chorus",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alter_fiery",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40.92
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alter_neptune",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30.2
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alter_phoenix",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 13.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/alter_yeti_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.8
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/anchor_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ancient_metal_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.81
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/arctic_fur",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.38
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/basepoint_alloy",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/birch",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/bizarre_matter_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 25.45
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/blightbunny_fang",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.63
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/bronze",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/calorite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 37.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/carminite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.55
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/celestial_filling_alloy_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/chaos_anchor",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.05
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/chaotic_truth",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/cherry",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/chorus_logic_composite_coil",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/cloggrum",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/coil_of_sorrow",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.3
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/compressed_proudsoul_cake",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/copper",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.91
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/crimson",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dark_oak",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/delta_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.47
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/desh",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 50.45
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_amethyst_crab_shell",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.66
+    },
+    "effects": {
+      "RefineStrengthening": 15.53
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_ancient_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 5.34
+    },
+    "effects": {
+      "RefineStrengthening": 3.28
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_azure_neodymium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.62
+    },
+    "effects": {
+      "RefineStrengthening": 10.17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_blessed_amethyst_crab_meat",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.0
+    },
+    "effects": {
+      "RefineStrengthening": 14.66
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_dark_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.34
+    },
+    "effects": {
+      "RefineStrengthening": 18.1
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_draconium_core",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 5.63
+    },
+    "effects": {
+      "RefineStrengthening": 2.92
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_dragon_scale",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.5
+    },
+    "effects": {
+      "RefineStrengthening": 13.13
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_essence_raging",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 14.03
+    },
+    "effects": {
+      "RefineStrengthening": 6.84
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_forsaken_bronze_scrap",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 5.63
+    },
+    "effects": {
+      "RefineStrengthening": 2.92
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_grongle_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.81
+    },
+    "effects": {
+      "RefineStrengthening": 15.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_raw_meef",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.06
+    },
+    "effects": {
+      "RefineStrengthening": 16.33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_scarlet_neodymium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.62
+    },
+    "effects": {
+      "RefineStrengthening": 10.17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_scorched_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.72
+    },
+    "effects": {
+      "RefineStrengthening": 18.58
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_skyroot_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.34
+    },
+    "effects": {
+      "RefineStrengthening": 18.1
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_smogstem_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.81
+    },
+    "effects": {
+      "RefineStrengthening": 15.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_steel_gear",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.8
+    },
+    "effects": {
+      "RefineStrengthening": 16.51
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_thorium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 19.62
+    },
+    "effects": {
+      "RefineStrengthening": 10.17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_twilight_oak_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.34
+    },
+    "effects": {
+      "RefineStrengthening": 18.1
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dlc3_wigglewood_planks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 24.81
+    },
+    "effects": {
+      "RefineStrengthening": 15.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/draconium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 3.84
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/dragon_sinew",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 49.48
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ebonite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/end_steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.4
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/essence_of_the_storm",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 23.64
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/extreme_alloy",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 36.87
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/fantasy_bubble",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/fiery_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.41
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/flammable_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.8
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/forgotten",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/forsaken_bronze_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/frost_steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 37.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/full_blocks",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.31
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/galatic_cycle_component",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 13.56
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/gold",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/gravitite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.55
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/hanging_earlight_fruit",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ignitium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 32.35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ingot_iron_compressed",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22.92
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/iron",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ironwood",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.21
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/jungle",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/knightmetal",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.46
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/lead",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/lightroot_clump",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.41
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/logic_director",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.07
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/manasteel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/menril-silicon_sic_sic_cmc",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 29.51
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/mercury_refractory",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 31.51
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/metal_mixture",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.98
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ml_computing_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 3.95
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/mykapod_shell",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.7
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/naga_scale",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.12
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/nagrilite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.74
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/naquadah",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/naquadah_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/naquadah_iron_alloy",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/neptune",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.88
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/netherite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.72
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/neutronium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35.05
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/nickel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.58
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/oak",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/ostrum",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.24
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/phantom_membrane",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.53
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/phoenix",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.88
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/plastic",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 0.79
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/popped_chorus_fruit",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.88
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/radiation_components",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/raven_feather",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.92
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/redstone_honey_web",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 27.87
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/saturn_ring_alloy_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 4.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/scoria",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 37.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/sentry_chip",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.0
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/shulker_shell",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.61
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/silver",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.68
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/skyjade",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.37
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/spruce",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.23
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/squall_plate",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 44.97
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/steel",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.9
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/steeleaf",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.27
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/stratus_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 43.6
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/string",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 47.62
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/tin",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 48.01
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/trinium_ingot",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/turtle_scute",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.61
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/twisting_vine",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 49.25
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/utherium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 38.02
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/valkyrie",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 42.97
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/veridium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.05
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/vibrant_alloy_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 41.48
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/vine",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 51.82
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/warped",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 46.71
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/weeping_vine",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 52.47
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/witherite_ingot",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45.73
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend/4_1_4/xenorium_298",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 33.25
+    }
+  }
+]

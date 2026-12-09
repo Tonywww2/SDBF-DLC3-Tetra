@@ -1,0 +1,22 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "cataclysm_heart/base"
+  ],
+  "variants": [
+    {
+      "key": "cataclysm_base/ironwood",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/base"
+        }
+      ]
+    }
+  ]
+}

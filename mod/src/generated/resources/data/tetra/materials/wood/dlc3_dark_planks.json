@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_dark_planks",
+  "category": "wood",
+  "material": {
+    "items": [
+      "twilightforest:dark_planks"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "815230",
+    "texture": "815230"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 2.9,
+  "secondary": 1.8,
+  "tertiary": 1.8,
+  "durability": 290,
+  "integrityCost": 3,
+  "integrityGain": 4,
+  "magicCapacity": 130,
+  "toolLevel": 5,
+  "toolEfficiency": 5.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

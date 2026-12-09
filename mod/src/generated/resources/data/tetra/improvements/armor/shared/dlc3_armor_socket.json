@@ -1,0 +1,482 @@
+[
+  {
+    "key": "armor/dlc3_armor_socket/angel_blessing",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/angel_blessing",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/angel_blessing",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/angel_blessing",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/berserk",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/berserk",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/berserk",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/berserk",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/bloodthirst_brooch",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/bloodthirst_brooch",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/bloodthirst_brooch",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/chalk_brooch",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/chalk_brooch",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/chalk_brooch",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/charge_core",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/charge_core",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/charge_core",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/counter_blade",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/counter_blade",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/counter_blade",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/damper",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/damper",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/dialyzer",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/dialyzer",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/dialyzer",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/dialyzer",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_core",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_core",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_core",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_guard",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_guard",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/ether_guard",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fallen_brooch",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fallen_brooch",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fallen_brooch",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fire_spellstone",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fire_spellstone",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/fire_spellstone",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/frost_spellstone",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/frost_spellstone",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/frost_spellstone",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/frost_spellstone",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/golem_heart",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/golem_heart",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/golem_heart",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/golem_heart",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/illusion_lantern",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/illusion_lantern",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/illusion_lantern",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/illusion_lantern",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/king_soul",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/king_soul",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/king_soul",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/king_soul",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/life_crystal",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/life_crystal",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/life_crystal",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/life_crystal",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/lucky_charm",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/lucky_charm",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/lucky_charm",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/lucky_charm",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/recoil_stud",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/recoil_stud",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/recoil_stud",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/recoil_stud",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/revival_leaf",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/revival_leaf",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/revival_leaf",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/revival_leaf",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/void_pearl",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/void_pearl",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/void_pearl",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/water_breath",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/water_breath",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/water_breath",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/wind_push",
+    "level": 1,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/wind_push",
+    "level": 2,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/wind_push",
+    "level": 3,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  },
+  {
+    "key": "armor/dlc3_armor_socket/wind_push",
+    "level": 4,
+    "group": "dlc3_armor_socket",
+    "integrity": -1
+  }
+]

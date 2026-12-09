@@ -1,0 +1,35 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "cursed_ring/curse_a"
+  ],
+  "variants": [
+    {
+      "key": "cursed_curse_a/endure",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cursed_ring/curse_a"
+        }
+      ]
+    },
+    {
+      "key": "cursed_curse_a/erode",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cursed_ring/curse_a"
+        }
+      ]
+    }
+  ]
+}

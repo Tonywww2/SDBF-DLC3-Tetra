@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_hone/sweep_1",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 112,
+    "textureY": 240
+  },
+  "hone": true,
+  "rarity": "hone",
+  "requirement": {
+    "type": "tetra:not",
+    "requirement": {
+      "type": "tetra:improvement",
+      "improvement": "slashblade/dlc3_hone/sweep"
+    }
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:emerald"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_hone/sweep": 1
+      }
+    }
+  ]
+}

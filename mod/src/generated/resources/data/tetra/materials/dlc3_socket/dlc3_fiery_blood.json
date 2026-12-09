@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_fiery_blood",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "twilightforest:fiery_blood"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "98716d",
+    "texture": "98716d"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

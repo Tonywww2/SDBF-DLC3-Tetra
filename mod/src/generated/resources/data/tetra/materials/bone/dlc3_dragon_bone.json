@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_dragon_bone",
+  "category": "bone",
+  "material": {
+    "items": [
+      "block_factorys_bosses:dragon_bone"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "5c3e33",
+    "texture": "5c3e33"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 14,
+  "secondary": 7.0,
+  "tertiary": 9.5,
+  "durability": 420,
+  "integrityCost": 6,
+  "integrityGain": 6,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 7.5,
+  "textures": [
+    "metal",
+    "crude"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_form/strike",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 1,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "requirement": {
+    "type": "tetra:module",
+    "material": "(blade/dlc3_forsaken_bronze_scrap|blade/dlc3_koboleton_bone|blade/steeleaf|brittle_blade/dlc3_koboleton_bone)"
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:bone"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_form/strike": 0
+      }
+    }
+  ]
+}

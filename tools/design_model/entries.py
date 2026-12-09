@@ -1,0 +1,24 @@
+# entry id, name, state ids / event, reference rate per second, base k, note
+ENTRIES=[
+('E01','任意有效普攻','A／B／C 及空中连段的每一击',4.0,0.85,'只用于小额常驻效果'),
+('E02','A 系起手','combo_a1、combo_a2',0.6,0.90,'每轮 A 系必经'),
+('E03','A 系收尾','combo_a4',0.5,1.00,'完整打完 A 系'),
+('E04','A 系 EX 收尾','combo_a4_ex、combo_a5ex',0.25,1.10,'需要 EX 时机'),
+('E05','C 系','combo_c',0.25,1.05,''),
+('E06','B 系中段','combo_b3、combo_b4',0.25,0.95,''),
+('E07','B 系收尾','combo_b7',0.2,1.05,'B 系约 4 秒一轮'),
+('E08','上挑','upperslash、upperslash_jump',0.2,1.05,'起空中连段'),
+('E09','空中连段收尾','aerial_rave_a3、aerial_rave_b4',0.15,1.15,'需要先上挑或跳跃'),
+('E10','下劈落地','aerial_cleave_landing',0.1,1.15,''),
+('E11','迅冲斩','rapid_slash、rapid_slash_quick',0.25,1.00,'也是主包招架的提交动作之一'),
+('E12','升龙斩','rising_star',0.15,1.10,''),
+('E13','SA','PerformSlashArtEvent（通过行动力校验后）',0.2,1.05,'消耗行动力'),
+('E14','超 SA','SuperSlashArtsReleaseEvent',0.05,1.20,''),
+('E15','一轮幻影剑','SummonedSwordOnHitEntityEvent，按一轮计',0.2,1.05,'刀上需要力量附魔，每把耗 2 耀魂'),
+('E16','闪避成功','SprintDodgeSuccessEvent（SenDims 1.1.6 起）',0.1,1.10,''),
+('E17','受到敌对伤害','玩家实际扣血后',0.3,1.00,''),
+('E18','招架破防','LeaderParriedEvent',0.03,1.30,'只给首领向词条'),
+('E19','击杀','有效击杀敌对生物',0.2,1.00,''),
+('E20','常驻与环境条件','装备即生效，或水中、低血、夜晚等',None,0.85,'按生效时间折算'),
+]
+RANK=[('S',1.05),('SS',1.10),('SSS',1.20)]

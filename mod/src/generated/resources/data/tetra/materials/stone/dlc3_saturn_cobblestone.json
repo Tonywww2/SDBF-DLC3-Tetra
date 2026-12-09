@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_saturn_cobblestone",
+  "category": "stone",
+  "material": {
+    "items": [
+      "slashblade_sendims:saturn_cobblestone"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "c78a5d",
+    "texture": "c78a5d"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 64,
+  "secondary": 35,
+  "tertiary": 30,
+  "durability": 580,
+  "integrityCost": 8,
+  "integrityGain": 14,
+  "magicCapacity": 155,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

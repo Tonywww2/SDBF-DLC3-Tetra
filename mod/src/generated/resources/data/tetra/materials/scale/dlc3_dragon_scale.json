@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_dragon_scale",
+  "category": "scale",
+  "material": {
+    "items": [
+      "quark:dragon_scale"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "130a16",
+    "texture": "130a16"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 19,
+  "secondary": 15,
+  "tertiary": 10,
+  "durability": 380,
+  "integrityCost": 9,
+  "integrityGain": 10,
+  "magicCapacity": 160,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

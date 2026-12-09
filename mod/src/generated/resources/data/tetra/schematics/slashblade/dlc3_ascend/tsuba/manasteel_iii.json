@@ -1,0 +1,85 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/ascend_iii",
+  "slots": [
+    "slashblade/tsuba"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 112,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:module",
+    "material": "tsuba/manasteel"
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "tag": "forge:ingots/terrasteel",
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend/3_2_2/manasteel": 3
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "kubejs:multifaceted_ambrosia"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend/3_2_3/manasteel": 3
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "kubejs:ancient_soul"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend/3_3_2/manasteel": 3
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "sgjourney:unity_shard"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend/3_3_5/manasteel": 3
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "slashblade:proudsoul_crystal"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

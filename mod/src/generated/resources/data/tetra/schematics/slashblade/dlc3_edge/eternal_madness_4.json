@@ -1,0 +1,38 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/eternal_madness_4",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "titan_moon:toxic_gland"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/eternal_madness": 4
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "cataclysm:void_core"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

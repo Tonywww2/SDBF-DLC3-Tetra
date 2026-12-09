@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/cursed_ring_curse_a_erode",
+  "slots": [
+    "cursed_ring/curse_a"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:fermented_spider_eye"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "cursed_ring/curse_a",
+      "moduleVariant": "cursed_curse_a/erode"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:rotten_flesh"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

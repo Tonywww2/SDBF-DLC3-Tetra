@@ -1,0 +1,66 @@
+{
+  "system": "forge",
+  "effects": [
+    {
+      "id": "forge_refined",
+      "name": "精锻",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/refined_forging"
+      },
+      "share": 10,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade:slashblade_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.016356,
+        "2": 0.035066,
+        "3": 0.06112,
+        "4": 0.09018
+      }
+    },
+    {
+      "id": "forge_tempered",
+      "name": "调质",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/tempering"
+      },
+      "share": 10,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:armor_shred",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.045424,
+        "2": 0.074921,
+        "3": 0.187182,
+        "4": 0.43613
+      }
+    },
+    {
+      "id": "forge_outer_plate",
+      "name": "外层板",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/outer_plate"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:magic_resistance",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.9375,
+        "2": 1.875,
+        "3": 3.75,
+        "4": 5.625
+      }
+    }
+  ]
+}

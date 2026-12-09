@@ -1,0 +1,46 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/necklace_pendant_fire_2",
+  "slots": [
+    "necklace/pendant"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:magma_cream"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "necklace/pendant",
+      "moduleVariant": "necklace_pendant/fire_2"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "ad_astra:desh_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "kubejs:alter_fiery"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

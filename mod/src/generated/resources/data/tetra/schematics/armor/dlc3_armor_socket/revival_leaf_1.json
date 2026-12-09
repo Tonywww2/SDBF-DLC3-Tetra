@@ -1,0 +1,42 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_armor_socket/revival_leaf_1",
+  "slots": [
+    "head/base",
+    "chest/base",
+    "legs/belt",
+    "feet/left",
+    "feet/right"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "twilightforest:steeleaf_ingot"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "armor/dlc3_armor_socket/revival_leaf": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:sweet_berries"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "cataclysm_heart/defense"
+  ],
+  "variants": [
+    {
+      "key": "cataclysm_defense/monstrous_horn_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "cataclysm_defense/monstrous_horn_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "cataclysm_defense/monstrous_horn_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_defense/monstrous_horn_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "cataclysm_defense/guardian_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "cataclysm_defense/guardian_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_defense/guardian_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    }
+  ]
+}

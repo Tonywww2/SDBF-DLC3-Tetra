@@ -1,0 +1,319 @@
+package com.tonywww.sdbf_dlc3_tetra.data;
+
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
+import com.tonywww.sdbf_dlc3_tetra.engine.ProfileCache;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.server.packs.resources.ResourceManager;
+import net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener;
+import net.minecraft.util.profiling.ProfilerFiller;
+import net.minecraftforge.event.AddReloadListenerEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * 读取 data/&lt;命名空间&gt;/dlc3/ 下的 balance、entries、material_traits 与 effects/*。
+ * 字段或引用有错时写日志并跳过那一条，其余照常生效。
+ */
+@Mod.EventBusSubscriber(modid = SdbfDlc3Tetra.MOD_ID)
+public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
+    private static final Gson GSON = new GsonBuilder().create();
+
+    public Dlc3DataLoader() {
+        super(GSON, "dlc3");
+    }
+
+    @SubscribeEvent
+    public static void onAddReloadListener(AddReloadListenerEvent event) {
+        event.addListener(new Dlc3DataLoader());
+    }
+
+    @Override
+    protected void apply(Map<ResourceLocation, JsonElement> files, ResourceManager manager, ProfilerFiller profiler) {
+        List<String> errors = new ArrayList<>();
+        Dlc3Data.Balance balance = Dlc3Data.Balance.EMPTY;
+        Map<String, Dlc3Data.EntryDef> entries = new LinkedHashMap<>();
+        Map<String, String> comboToEntry = new HashMap<>();
+        Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits = new HashMap<>();
+        Map<String, String> traitNames = new HashMap<>();
+        Map<String, Dlc3Data.MaterialInfo> materials = new HashMap<>();
+        List<Dlc3Data.EffectDef> effects = new ArrayList<>();
+        Map<String, Double> tribulation = new HashMap<>();
+
+        for (Map.Entry<ResourceLocation, JsonElement> file : files.entrySet()) {
+            String path = file.getKey().getPath();
+            try {
+                JsonObject json = file.getValue().getAsJsonObject();
+                if (path.equals("balance")) {
+                    balance = parseBalance(json);
+                } else if (path.equals("entries")) {
+                    parseEntries(json, entries, comboToEntry);
+                } else if (path.equals("material_traits")) {
+                    parseTraits(json, traits, traitNames, materials);
+                } else if (path.equals("tribulation")) {
+                    json.entrySet().forEach(e -> tribulation.put(e.getKey(), e.getValue().getAsDouble()));
+                } else if (path.startsWith("effects/")) {
+                    parseEffects(file.getKey(), json, effects, errors);
+                } else if (path.equals("rift")) {
+                    com.tonywww.sdbf_dlc3_tetra.rift.RiftConfig.set(com.tonywww.sdbf_dlc3_tetra.rift.RiftConfig.parse(json));
+                }
+            } catch (RuntimeException e) {
+                errors.add(file.getKey() + ": " + e.getMessage());
+            }
+        }
+
+        Map<String, Dlc3Data.EffectDef> byId = new LinkedHashMap<>();
+        Map<String, List<Dlc3Data.EffectDef>> byTrait = new HashMap<>();
+        Map<String, List<Dlc3Data.EffectDef>> byImprovement = new HashMap<>();
+        Map<String, List<Dlc3Data.EffectDef>> byItem = new HashMap<>();
+        Map<String, List<Dlc3Data.EffectDef>> bySet = new HashMap<>();
+        for (Dlc3Data.EffectDef def : effects) {
+            if (byId.put(def.id(), def) != null) {
+                errors.add("效果 id 重复：" + def.id());
+            }
+            if (def.entry() != null && !entries.containsKey(def.entry())) {
+                errors.add(def.id() + "：未知入口 " + def.entry());
+            }
+            Map<String, List<Dlc3Data.EffectDef>> index = switch (def.sourceType()) {
+                case "trait" -> byTrait;
+                case "improvement" -> byImprovement;
+                case "item" -> byItem;
+                case "set" -> bySet;
+                default -> null;
+            };
+            if (index == null) {
+                errors.add(def.id() + "：未知来源类型 " + def.sourceType());
+                continue;
+            }
+            if (def.sourceType().equals("trait") && !traitNames.containsKey(def.sourceKey())) {
+                errors.add(def.id() + "：材料词条表里没有词条 " + def.sourceKey());
+            }
+            for (String key : def.sourceKeys()) {
+                index.computeIfAbsent(key, k -> new ArrayList<>()).add(def);
+            }
+        }
+        for (Dlc3Data.EffectDef def : effects) {
+            for (String target : def.mergeTargets()) {
+                if (!byId.containsKey(target)) errors.add(def.id() + "：并入目标不存在 " + target);
+            }
+            if (def.params().has("after")) {
+                def.params().getAsJsonArray("after").forEach(x -> {
+                    if (!byId.containsKey(x.getAsString())) errors.add(def.id() + "：after 指向的效果不存在 " + x.getAsString());
+                });
+            }
+            if (def.params().has("also_entries")) {
+                def.params().getAsJsonArray("also_entries").forEach(x -> {
+                    if (!entries.containsKey(x.getAsString())) errors.add(def.id() + "：also_entries 有未知入口 " + x.getAsString());
+                });
+            }
+            if (def.kind().equals("modifier") && !(def.params().has("target") && def.params().has("param") && def.params().has("add"))) {
+                errors.add(def.id() + "：modifier 缺 target、param 或 add");
+            }
+        }
+
+        Dlc3Data.set(new Dlc3Data(balance, entries, comboToEntry, traits, traitNames, materials, byId,
+                byTrait, byImprovement, byItem, bySet, clientPayload(traits, traitNames, byId, byTrait, byImprovement, entries),
+                Map.copyOf(tribulation)));
+        ProfileCache.invalidateAll();
+        SdbfDlc3Tetra.LOGGER.info("DLC3 数据：入口 {}，材料 {}，效果 {}", entries.size(), materials.size(), byId.size());
+        errors.forEach(e -> SdbfDlc3Tetra.LOGGER.error("DLC3 数据错误：{}", e));
+    }
+
+    private static final String[] TOOLTIP_SLOTS = {"blade_material", "handle_material", "scabbard_material", "tsuba_material",
+            "wrap", "socket"};
+
+    /** 物品提示里代表一个词条（在某配装位上）或一项改造的效果：份额最大的那条，没有份额时取第一条。 */
+    private static Dlc3Data.EffectDef primary(List<Dlc3Data.EffectDef> defs, String slot) {
+        Dlc3Data.EffectDef best = null;
+        for (Dlc3Data.EffectDef def : defs) {
+            if (slot != null && !def.slots().isEmpty() && !def.slots().contains(slot)) continue;
+            if (best == null || def.share() > best.share()) best = def;
+        }
+        return best;
+    }
+
+    private static com.google.gson.JsonArray describe(Dlc3Data.EffectDef def, Map<String, Dlc3Data.EffectDef> byId,
+                                                      Map<String, Dlc3Data.EntryDef> entries) {
+        com.google.gson.JsonArray arr = new com.google.gson.JsonArray();
+        String trigger = "passive";
+        if (!def.mergeTargets().isEmpty()) {
+            Dlc3Data.EffectDef target = byId.get(def.mergeTargets().get(0));
+            trigger = "merge:" + (target == null ? def.mergeTargets().get(0) : target.name());
+        } else if (def.entry() != null) {
+            Dlc3Data.EntryDef entry = entries.get(def.entry());
+            trigger = entry == null ? def.entry() : entry.id();
+        } else if (def.active()) {
+            trigger = "active";
+        }
+        arr.add(trigger);
+        arr.add(def.cooldownSeconds());
+        return arr;
+    }
+
+    /**
+     * 物品提示用：部件位 → 材料 key → [[词条, 档]]、词条名，以及各词条（按配装位）与改造的触发与冷却
+     * （info：「t|词条|配装位」「i|改造 key」→ [触发, 冷却秒]；触发为入口名、「merge:并入的效果名」或「passive」）。
+     * gzip 压缩后随登录与重载发给客户端。
+     */
+    private static byte[] clientPayload(Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits, Map<String, String> names,
+                                        Map<String, Dlc3Data.EffectDef> byId, Map<String, List<Dlc3Data.EffectDef>> byTrait,
+                                        Map<String, List<Dlc3Data.EffectDef>> byImprovement, Map<String, Dlc3Data.EntryDef> entries) {
+        JsonObject root = new JsonObject();
+        JsonObject info = new JsonObject();
+        for (Map.Entry<String, List<Dlc3Data.EffectDef>> e : byTrait.entrySet()) {
+            for (String slot : TOOLTIP_SLOTS) {
+                Dlc3Data.EffectDef def = primary(e.getValue(), slot);
+                if (def != null) info.add("t|" + e.getKey() + "|" + slot, describe(def, byId, entries));
+            }
+        }
+        for (Map.Entry<String, List<Dlc3Data.EffectDef>> e : byImprovement.entrySet()) {
+            Dlc3Data.EffectDef def = primary(e.getValue(), null);
+            if (def != null) info.add("i|" + e.getKey(), describe(def, byId, entries));
+        }
+        root.add("info", info);
+        JsonObject n = new JsonObject();
+        names.forEach(n::addProperty);
+        root.add("names", n);
+        JsonObject slots = new JsonObject();
+        traits.forEach((slot, byMaterial) -> {
+            JsonObject m = new JsonObject();
+            byMaterial.forEach((material, refs) -> {
+                com.google.gson.JsonArray arr = new com.google.gson.JsonArray();
+                for (Dlc3Data.TraitRef ref : refs) {
+                    com.google.gson.JsonArray t = new com.google.gson.JsonArray();
+                    t.add(ref.trait());
+                    t.add(ref.tier());
+                    arr.add(t);
+                }
+                m.add(material, arr);
+            });
+            slots.add(slot, m);
+        });
+        root.add("slots", slots);
+        try (java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+             java.util.zip.GZIPOutputStream gzip = new java.util.zip.GZIPOutputStream(bytes)) {
+            gzip.write(GSON.toJson(root).getBytes(java.nio.charset.StandardCharsets.UTF_8));
+            gzip.finish();
+            return bytes.toByteArray();
+        } catch (java.io.IOException e) {
+            return new byte[0];
+        }
+    }
+
+    private static Dlc3Data.Balance parseBalance(JsonObject json) {
+        Map<Integer, Dlc3Data.Group> groups = new HashMap<>();
+        for (Map.Entry<String, JsonElement> e : json.getAsJsonObject("groups").entrySet()) {
+            JsonObject g = e.getValue().getAsJsonObject();
+            groups.put(Integer.parseInt(e.getKey()), new Dlc3Data.Group(
+                    g.get("unit").getAsDouble(), g.get("defense_unit").getAsDouble(), g.get("cap").getAsDouble(),
+                    g.get("baseline_output").getAsDouble(), g.get("armor_ratio").getAsDouble(),
+                    g.get("magic_resistance").getAsDouble(), g.get("reference_attack").getAsDouble()));
+        }
+        Map<String, Dlc3Data.SlotShare> slots = new HashMap<>();
+        for (Map.Entry<String, JsonElement> e : json.getAsJsonObject("slots").entrySet()) {
+            JsonObject s = e.getValue().getAsJsonObject();
+            slots.put(e.getKey(), new Dlc3Data.SlotShare(s.get("offense").getAsInt(), s.get("defense").getAsInt()));
+        }
+        Map<String, Double> rank = new HashMap<>();
+        if (json.has("rank_bonus")) {
+            json.getAsJsonObject("rank_bonus").entrySet().forEach(e -> rank.put(e.getKey(), e.getValue().getAsDouble()));
+        }
+        return new Dlc3Data.Balance(groups, slots, json.get("overflow_window_seconds").getAsDouble(),
+                json.get("secondary_target_cap").getAsDouble(), rank);
+    }
+
+    private static void parseEntries(JsonObject json, Map<String, Dlc3Data.EntryDef> entries, Map<String, String> comboToEntry) {
+        for (JsonElement el : json.getAsJsonArray("entries")) {
+            JsonObject e = el.getAsJsonObject();
+            String id = e.get("id").getAsString();
+            double freq = e.get("frequency").isJsonNull() ? 0 : e.get("frequency").getAsDouble();
+            entries.put(id, new Dlc3Data.EntryDef(id, e.get("name").getAsString(), freq, e.get("k").getAsDouble()));
+            for (JsonElement c : e.getAsJsonArray("combos")) {
+                comboToEntry.put(c.getAsString(), id);
+            }
+        }
+    }
+
+    private static void parseTraits(JsonObject json, Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits,
+                                    Map<String, String> names, Map<String, Dlc3Data.MaterialInfo> materials) {
+        json.getAsJsonObject("traits").entrySet()
+                .forEach(e -> names.put(e.getKey(), e.getValue().getAsJsonObject().get("name").getAsString()));
+        for (JsonElement el : json.getAsJsonArray("materials")) {
+            JsonObject m = el.getAsJsonObject();
+            String key = m.get("key").getAsString();
+            materials.putIfAbsent(key, new Dlc3Data.MaterialInfo(key, m.get("category").getAsString(),
+                    m.get("name").getAsString(), m.get("origin").getAsString(), m.get("group").getAsInt()));
+            for (JsonElement t : m.getAsJsonArray("traits")) {
+                JsonObject tr = t.getAsJsonObject();
+                List<String> tags = new ArrayList<>();
+                tr.getAsJsonArray("tags").forEach(x -> tags.add(x.getAsString()));
+                Dlc3Data.TraitRef ref = new Dlc3Data.TraitRef(tr.get("slot").getAsString(), tr.get("trait").getAsString(),
+                        tr.get("tier").getAsInt(), tr.get("share").getAsString(), List.copyOf(tags),
+                        tr.get("system").getAsString());
+                traits.computeIfAbsent(ref.slot(), k -> new HashMap<>()).computeIfAbsent(key, k -> new ArrayList<>()).add(ref);
+            }
+        }
+    }
+
+    private static void parseEffects(ResourceLocation file, JsonObject json, List<Dlc3Data.EffectDef> out, List<String> errors) {
+        String system = json.get("system").getAsString();
+        for (JsonElement el : json.getAsJsonArray("effects")) {
+            JsonObject e = el.getAsJsonObject();
+            try {
+                JsonObject source = e.getAsJsonObject("source");
+                String sourceType = source.get("type").getAsString();
+                String sourceKey = source.get("key").getAsString();
+                List<String> sourceKeys = new ArrayList<>();
+                if (source.has("keys")) source.getAsJsonArray("keys").forEach(x -> sourceKeys.add(x.getAsString()));
+                else sourceKeys.add(sourceKey);
+                int pieces = source.has("pieces") ? source.get("pieces").getAsInt() : 0;
+                List<String> slots = new ArrayList<>();
+                if (e.has("slots")) e.getAsJsonArray("slots").forEach(x -> slots.add(x.getAsString()));
+                double[] values = new double[5];
+                Arrays.fill(values, Double.NaN);
+                if (e.has("values")) {
+                    for (Map.Entry<String, JsonElement> v : e.getAsJsonObject("values").entrySet()) {
+                        values[Integer.parseInt(v.getKey())] = v.getValue().getAsDouble();
+                    }
+                }
+                List<Dlc3Data.Condition> conditions = new ArrayList<>();
+                if (e.has("conditions")) {
+                    for (JsonElement c : e.getAsJsonArray("conditions")) {
+                        JsonObject co = c.getAsJsonObject();
+                        conditions.add(new Dlc3Data.Condition(co.get("type").getAsString(), co));
+                    }
+                }
+                out.add(new Dlc3Data.EffectDef(
+                        e.get("id").getAsString(), str(e, "name", e.get("id").getAsString()), system, sourceType,
+                        sourceKey, List.copyOf(sourceKeys), pieces, List.copyOf(slots), num(e, "share", 0), bool(e, "defensive", false),
+                        str(e, "entry", null), num(e, "cooldown", 0), bool(e, "first_hit_only", true),
+                        e.get("kind").getAsString(), e.has("params") ? e.getAsJsonObject("params") : new JsonObject(),
+                        values, str(e, "merge_into", null), List.copyOf(conditions), bool(e, "active", false)));
+            } catch (RuntimeException ex) {
+                errors.add(file + " / " + e.get("id") + ": " + ex.getMessage());
+            }
+        }
+    }
+
+    static String str(JsonObject o, String key, String fallback) {
+        return o.has(key) && !o.get(key).isJsonNull() ? o.get(key).getAsString() : fallback;
+    }
+
+    static double num(JsonObject o, String key, double fallback) {
+        return o.has(key) && !o.get(key).isJsonNull() ? o.get(key).getAsDouble() : fallback;
+    }
+
+    static boolean bool(JsonObject o, String key, boolean fallback) {
+        return o.has(key) && !o.get(key).isJsonNull() ? o.get(key).getAsBoolean() : fallback;
+    }
+}

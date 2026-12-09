@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_yellow_corundum_cluster",
+  "category": "gem",
+  "material": {
+    "items": [
+      "quark:yellow_corundum_cluster"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "e9d93e",
+    "texture": "e9d93e"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 56,
+  "secondary": 54,
+  "tertiary": 30,
+  "durability": 480,
+  "integrityCost": 8,
+  "integrityGain": 13,
+  "magicCapacity": 210,
+  "toolLevel": 4,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

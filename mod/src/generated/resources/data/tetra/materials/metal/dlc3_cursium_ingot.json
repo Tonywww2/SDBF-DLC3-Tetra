@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_cursium_ingot",
+  "category": "metal",
+  "material": {
+    "items": [
+      "cataclysm:cursium_ingot"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "278e78",
+    "texture": "278e78"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 69,
+  "secondary": 64,
+  "tertiary": 37,
+  "durability": 780,
+  "integrityCost": 9,
+  "integrityGain": 17,
+  "magicCapacity": 125,
+  "toolLevel": 4,
+  "toolEfficiency": 8.5,
+  "textures": [
+    "metal",
+    "heavy"
+  ]
+}

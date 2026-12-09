@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_astral_frame",
+  "category": "metal",
+  "material": {
+    "items": [
+      "kubejs:astral_frame"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "53496b",
+    "texture": "53496b"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 83,
+  "secondary": 77,
+  "tertiary": 45,
+  "durability": 780,
+  "integrityCost": 9,
+  "integrityGain": 17,
+  "magicCapacity": 125,
+  "toolLevel": 4,
+  "toolEfficiency": 8.5,
+  "textures": [
+    "metal",
+    "heavy"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "rift_pearl/core"
+  ],
+  "improvements": [
+    "tetra:rift_pearl/core/"
+  ],
+  "variants": [
+    {
+      "key": "rift_core/core_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1,
+        "dlc3_rift_cap": 2
+      }
+    },
+    {
+      "key": "rift_core/core_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2,
+        "dlc3_rift_cap": 3
+      }
+    },
+    {
+      "key": "rift_core/core_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3,
+        "dlc3_rift_cap": 4
+      }
+    },
+    {
+      "key": "rift_core/core_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/rift_pearl/core"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4,
+        "dlc3_rift_cap": 5
+      }
+    }
+  ]
+}

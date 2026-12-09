@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_star_source",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "deeprealm_4th:star_source"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "56618c",
+    "texture": "56618c"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

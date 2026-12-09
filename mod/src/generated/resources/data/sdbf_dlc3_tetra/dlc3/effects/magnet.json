@@ -1,0 +1,298 @@
+{
+  "system": "magnet",
+  "effects": [
+    {
+      "id": "magnet_north_mark",
+      "name": "北极标记",
+      "source": {
+        "type": "trait",
+        "key": "magnetism"
+      },
+      "share": 0,
+      "entry": "E05",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "magnet_north",
+          "stacks": 1,
+          "max": 1,
+          "duration": 6,
+          "exclusive": 1,
+          "clear": [
+            "blade",
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "magnet_attract",
+      "name": "磁吸",
+      "source": {
+        "type": "trait",
+        "key": "magnetism"
+      },
+      "slots": [
+        "blade_material",
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 10,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "magnet_north"
+        }
+      ],
+      "values": {
+        "3": 0.118844,
+        "4": 0.175349
+      }
+    },
+    {
+      "id": "magnet_north_core",
+      "name": "北极重芯",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/north_core"
+      },
+      "share": 10,
+      "kind": "conditional_bonus",
+      "merge_into": "magnet_attract",
+      "values": {
+        "3": 0.118844,
+        "4": 0.175349
+      }
+    },
+    {
+      "id": "magnet_discharge",
+      "name": "放电",
+      "source": {
+        "type": "trait",
+        "key": "discharge"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "arm_seconds": 2,
+        "also_entries": [
+          "E15"
+        ],
+        "consume_mark": "magnet_north",
+        "mark_max": 1,
+        "aoe_radius": 3,
+        "aoe_max": 1,
+        "aoe_ratio": 0.3
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "magnet_north"
+        }
+      ],
+      "values": {
+        "3": 0.874736,
+        "4": 1.273476
+      }
+    },
+    {
+      "id": "magnet_discharge_part",
+      "name": "放电（部件）",
+      "source": {
+        "type": "trait",
+        "key": "discharge"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 4,
+      "kind": "derived_damage",
+      "params": {
+        "host_if_absent": true
+      },
+      "merge_into": "magnet_discharge",
+      "values": {
+        "3": 0.287175,
+        "4": 0.465732
+      }
+    },
+    {
+      "id": "magnet_flux",
+      "name": "磁流核",
+      "source": {
+        "type": "trait",
+        "key": "flux_core"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "params": {
+        "requires_traits": [
+          "magnetism",
+          "discharge"
+        ]
+      },
+      "merge_into": "magnet_discharge",
+      "values": {
+        "3": 0.574351,
+        "4": 0.931464
+      }
+    },
+    {
+      "id": "magnet_south_core",
+      "name": "南极重芯",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/south_core"
+      },
+      "share": 10,
+      "kind": "derived_damage",
+      "merge_into": "magnet_discharge",
+      "values": {
+        "3": 0.717938,
+        "4": 1.164331
+      }
+    },
+    {
+      "id": "magnet_trim_4",
+      "name": "极性纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "polarity",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "magnet_discharge",
+      "values": {
+        "3": 0.287175,
+        "4": 0.465732
+      }
+    },
+    {
+      "id": "magnet_trim_2",
+      "name": "极性纹样 2 件",
+      "source": {
+        "type": "set",
+        "key": "polarity",
+        "pieces": 2
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "requires_traits": [
+          "magnetism",
+          "discharge"
+        ]
+      },
+      "values": {
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "magnet_activator",
+      "name": "磁力激活器",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/activator"
+      },
+      "share": 10,
+      "kind": "buff_window",
+      "params": {
+        "duration": 3,
+        "after": [
+          "magnet_discharge"
+        ]
+      },
+      "values": {
+        "3": 0.124503,
+        "4": 0.183699
+      }
+    },
+    {
+      "id": "magnet_damper",
+      "name": "阻尼",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/damper"
+      },
+      "share": 3,
+      "entry": "E17",
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "single_per_body": true
+      },
+      "values": {
+        "3": 0.287332,
+        "4": 0.320842
+      }
+    },
+    {
+      "id": "magnet_damper_guard",
+      "name": "阻尼：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/damper"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "after_hit_seconds": 2,
+        "single_per_body": true
+      },
+      "values": {
+        "3": 0.01,
+        "4": 0.015
+      }
+    },
+    {
+      "id": "magnet_hone",
+      "name": "磁化",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/magnetize"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "magnet_discharge",
+      "values": {
+        "3": 0.143588,
+        "4": 0.232866
+      }
+    }
+  ]
+}

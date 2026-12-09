@@ -1,0 +1,47 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_seal/horn_4",
+  "slots": [
+    "head/base"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "undergarden:utherium_crystal"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "armor/dlc3_seal/horn": 4
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "cataclysm:ancient_metal_ingot"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "items": [
+          "titan_moon:meteoric_iron_ingot"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

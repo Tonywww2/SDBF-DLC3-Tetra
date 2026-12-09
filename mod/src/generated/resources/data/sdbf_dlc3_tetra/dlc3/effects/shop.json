@@ -1,0 +1,271 @@
+{
+  "system": "shop",
+  "effects": [
+    {
+      "id": "shop_echo",
+      "name": "回响衬",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/echo_lining"
+      },
+      "share": 5,
+      "entry": "E04",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "xp_cost": 2
+      },
+      "values": {
+        "1": 0.266601,
+        "2": 0.397658,
+        "3": 0.532084,
+        "4": 0.717773
+      }
+    },
+    {
+      "id": "shop_ender",
+      "name": "末影衬",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/ender_lining"
+      },
+      "share": 5,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:ap_gain_percentage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.025746,
+        "2": 0.055196,
+        "3": 0.096207,
+        "4": 0.141949
+      }
+    },
+    {
+      "id": "shop_exorcise",
+      "name": "祛魔衬",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/exorcise_lining"
+      },
+      "share": 4,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "dot"
+        ]
+      },
+      "values": {
+        "1": 0.006,
+        "2": 0.012,
+        "3": 0.024,
+        "4": 0.036
+      }
+    },
+    {
+      "id": "shop_exorcise_active",
+      "name": "祛魔衬：清除",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/exorcise_lining"
+      },
+      "share": 0,
+      "cooldown": 20,
+      "kind": "active",
+      "params": {
+        "action": "cleanse"
+      },
+      "active": true,
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "shop_wing",
+      "name": "翼衬",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/wing_lining"
+      },
+      "share": 0,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fall"
+        ]
+      },
+      "values": {
+        "1": 0.3,
+        "2": 0.3,
+        "3": 0.3,
+        "4": 0.3
+      }
+    },
+    {
+      "id": "shop_heart_mirror",
+      "name": "护心镜",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/heart_mirror"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "melee"
+        ]
+      },
+      "values": {
+        "1": 0.004688,
+        "2": 0.009375,
+        "3": 0.01875,
+        "4": 0.028125
+      }
+    },
+    {
+      "id": "shop_bloodthirst",
+      "name": "嗜血胸针",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/bloodthirst_brooch"
+      },
+      "share": 3,
+      "entry": "E04",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "single_per_body": true,
+        "self_damage": {
+          "percent": 0.03,
+          "of": "current",
+          "floor": 0
+        }
+      },
+      "values": {
+        "2": 0.324905,
+        "3": 0.39176,
+        "4": 0.490199
+      }
+    },
+    {
+      "id": "shop_fallen",
+      "name": "堕落胸针",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/fallen_brooch"
+      },
+      "share": 3,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.011104,
+        "3": 0.019355,
+        "4": 0.028557
+      }
+    },
+    {
+      "id": "shop_fallen_cost",
+      "name": "堕落胸针：最大生命",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/fallen_brooch"
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_base",
+        "single_per_body": true
+      },
+      "values": {
+        "2": -0.05,
+        "3": -0.05,
+        "4": -0.05
+      }
+    },
+    {
+      "id": "shop_chalk_mark",
+      "name": "白垩胸针：挂标",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/chalk_brooch"
+      },
+      "share": 0,
+      "entry": "E02",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "shop_chalk",
+          "max": 1,
+          "duration": 2,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        },
+        "single_per_body": true
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "shop_chalk",
+      "name": "白垩胸针",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/chalk_brooch"
+      },
+      "share": 3,
+      "entry": "E03",
+      "kind": "merge_hit",
+      "params": {
+        "consume_mark": "shop_chalk",
+        "capped": true,
+        "single_per_body": true
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "shop_chalk"
+        }
+      ],
+      "values": {
+        "2": 0.067677,
+        "3": 0.130534,
+        "4": 0.211696
+      }
+    },
+    {
+      "id": "shop_chalk_cost",
+      "name": "白垩胸针：治疗降低",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/chalk_brooch"
+      },
+      "share": 0,
+      "kind": "heal_penalty",
+      "params": {
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.1,
+        "3": 0.1,
+        "4": 0.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_niobium_titanium_electromagnet",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "nuclearcraft:niobium_titanium_electromagnet"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "50364a",
+    "texture": "50364a"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

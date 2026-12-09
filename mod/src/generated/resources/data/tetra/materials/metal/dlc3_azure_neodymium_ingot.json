@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_azure_neodymium_ingot",
+  "category": "metal",
+  "material": {
+    "items": [
+      "sdbf_dlc3_tetra:azure_neodymium_ingot"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "2f7fd8",
+    "texture": "2f7fd8"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 28,
+  "secondary": 26,
+  "tertiary": 15,
+  "durability": 600,
+  "integrityCost": 8,
+  "integrityGain": 14,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "metal",
+    "heavy"
+  ]
+}

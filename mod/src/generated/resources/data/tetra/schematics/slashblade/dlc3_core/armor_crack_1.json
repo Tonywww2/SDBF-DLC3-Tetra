@@ -1,0 +1,36 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_core/armor_crack_1",
+  "slots": [
+    "slashblade/scabbard"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "tag": "forge:ingots/steel",
+        "count": 4
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_core/armor_crack": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "aether_redux:blightbunny_fang"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

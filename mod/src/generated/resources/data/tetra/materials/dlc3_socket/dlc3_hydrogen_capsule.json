@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_hydrogen_capsule",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "titan_moon:hydrogen_capsule"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "57616b",
+    "texture": "57616b"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

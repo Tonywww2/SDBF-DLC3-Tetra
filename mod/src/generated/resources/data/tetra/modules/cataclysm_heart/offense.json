@@ -1,0 +1,201 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "cataclysm_heart/offense"
+  ],
+  "variants": [
+    {
+      "key": "cataclysm_offense/sandstorm_bottle_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "cataclysm_offense/sandstorm_bottle_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_offense/sandstorm_bottle_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "cataclysm_offense/witherite_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "cataclysm_offense/witherite_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "cataclysm_offense/witherite_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_offense/witherite_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "cataclysm_offense/abyssal_egg_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "cataclysm_offense/abyssal_egg_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_offense/abyssal_egg_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "cataclysm_offense/storm_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "cataclysm_offense/storm_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/cataclysm_heart/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    }
+  ]
+}

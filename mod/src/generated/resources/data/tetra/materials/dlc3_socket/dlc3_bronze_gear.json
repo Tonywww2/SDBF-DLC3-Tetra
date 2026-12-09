@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_bronze_gear",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "thermal:bronze_gear"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "b56422",
+    "texture": "b56422"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

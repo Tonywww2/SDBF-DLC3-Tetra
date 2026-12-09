@@ -1,0 +1,499 @@
+{
+  "system": "fire",
+  "effects": [
+    {
+      "id": "fire_scorch",
+      "name": "炙烤",
+      "source": {
+        "type": "trait",
+        "key": "scorch"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 3,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "ignite_seconds": 4,
+        "gain_resource": {
+          "id": "molten",
+          "max": 4,
+          "duration": 10,
+          "clear": [
+            "death",
+            "dimension",
+            "blade"
+          ],
+          "display": "sdbf_dlc3_tetra:molten",
+          "amount": 1
+        }
+      },
+      "values": {
+        "1": 0.129472,
+        "2": 0.257171,
+        "3": 0.49603,
+        "4": 0.804447
+      }
+    },
+    {
+      "id": "fire_blaze",
+      "name": "焰势",
+      "source": {
+        "type": "trait",
+        "key": "blaze"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:fire_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.083986,
+        "2": 1.167762,
+        "3": 8.077457,
+        "4": 33.613166
+      }
+    },
+    {
+      "id": "fire_flame_edge",
+      "name": "焰形刃：熔火兑现",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/flame_edge"
+      },
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "consume_resource": "molten",
+        "resource_max": 4
+      },
+      "values": {
+        "1": 0.195911,
+        "2": 0.389141,
+        "3": 0.750572,
+        "4": 1.217255
+      }
+    },
+    {
+      "id": "fire_bone_melt",
+      "name": "融骸刃：熔火兑现",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/bone_melt"
+      },
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "consume_resource": "molten",
+        "resource_max": 4,
+        "aoe_radius": 4,
+        "aoe_max": 2,
+        "aoe_ratio": 0.3
+      },
+      "values": {
+        "2": 0.33077,
+        "3": 0.637986,
+        "4": 1.034667
+      }
+    },
+    {
+      "id": "fire_blaze_core",
+      "name": "灼核",
+      "source": {
+        "type": "trait",
+        "key": "blaze_core"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "fire_flame_edge,fire_bone_melt",
+      "values": {
+        "1": 0.156729,
+        "2": 0.311313,
+        "3": 0.600457,
+        "4": 0.973804
+      }
+    },
+    {
+      "id": "fire_inferno_4",
+      "name": "炼狱 4 件",
+      "source": {
+        "type": "set",
+        "key": "inferno",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "fire_flame_edge,fire_bone_melt",
+      "values": {
+        "3": 0.300229,
+        "4": 0.486902
+      }
+    },
+    {
+      "id": "fire_inferno_2",
+      "name": "炼狱 2 件",
+      "source": {
+        "type": "set",
+        "key": "inferno",
+        "pieces": 2
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "fire_scorch",
+        "param": "ignite_seconds",
+        "add": 2
+      },
+      "values": {
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "fire_overload",
+      "name": "超载",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/overload"
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 1,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "arm_seconds": 2,
+        "also_entries": [
+          "E14"
+        ],
+        "aoe_radius": 3,
+        "aoe_max": 3,
+        "self_damage": {
+          "percent": 0.05,
+          "floor": 0.3
+        }
+      },
+      "conditions": [
+        {
+          "type": "target_burning"
+        }
+      ],
+      "values": {
+        "1": 0.212947,
+        "2": 0.422979,
+        "3": 0.815839,
+        "4": 1.323103
+      }
+    },
+    {
+      "id": "fire_hone_overload",
+      "name": "超载打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/overload"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "fire_overload",
+      "values": {
+        "1": 0.042589,
+        "2": 0.084596,
+        "3": 0.163168,
+        "4": 0.264621
+      }
+    },
+    {
+      "id": "fire_sun_burst",
+      "name": "烈阳引爆",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/sun_burst"
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 1,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "arm_seconds": 2,
+        "also_entries": [
+          "E14"
+        ],
+        "aoe_radius": 3,
+        "aoe_max": 3
+      },
+      "conditions": [
+        {
+          "type": "target_burning"
+        }
+      ],
+      "values": {
+        "2": 0.389141,
+        "3": 0.750572,
+        "4": 1.217255
+      }
+    },
+    {
+      "id": "fire_molten_core",
+      "name": "熔核重芯",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/molten_core"
+      },
+      "share": 10,
+      "entry": "E06",
+      "cooldown": 1,
+      "first_hit_only": false,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire"
+      },
+      "values": {
+        "2": 0.128586,
+        "3": 0.248015,
+        "4": 0.402223
+      }
+    },
+    {
+      "id": "fire_soul_flame",
+      "name": "魂焰",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/soul_flame",
+        "keys": [
+          "slashblade/dlc3_edge/soul_flame",
+          "slashblade/dlc3_core/soul_flame"
+        ]
+      },
+      "share": 10,
+      "entry": "E13",
+      "cooldown": 60,
+      "kind": "buff_window",
+      "params": {
+        "duration": 8,
+        "consume_resource": "molten",
+        "display": "sdbf_dlc3_tetra:soul_flame",
+        "drain": {
+          "percent": 0.02,
+          "interval": 2,
+          "floor": 0.35
+        }
+      },
+      "conditions": [
+        {
+          "type": "crouching"
+        },
+        {
+          "type": "player_resource",
+          "id": "molten",
+          "min": 4
+        }
+      ],
+      "values": {
+        "2": 0.394492,
+        "3": 0.687597,
+        "4": 1.01452
+      }
+    },
+    {
+      "id": "fire_ember",
+      "name": "余烬",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:molten_heart"
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "after": [
+          "fire_flame_edge",
+          "fire_bone_melt"
+        ],
+        "ticks": 3,
+        "interval": 20
+      },
+      "values": {
+        "2": 0.272399,
+        "3": 0.5254,
+        "4": 0.852078
+      }
+    },
+    {
+      "id": "fire_molten_heart_duration",
+      "name": "熔火之心：熔火持续",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:molten_heart"
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "molten",
+        "param": "resource_duration",
+        "add": 5
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "fire_hone_blaze",
+      "name": "火焰增幅",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/blaze_amp"
+      },
+      "share": 2,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:fire_damage",
+        "operation": "addition",
+        "per_level": true
+      },
+      "values": {
+        "1": 0.041993,
+        "2": 0.583881,
+        "3": 4.038729,
+        "4": 16.806583
+      }
+    },
+    {
+      "id": "fire_hone_lava",
+      "name": "熔岩吸收",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/lava_absorb"
+      },
+      "share": 2,
+      "kind": "conditional_bonus",
+      "params": {
+        "per_level": true
+      },
+      "conditions": [
+        {
+          "type": "player_resource",
+          "id": "molten",
+          "min": 1
+        }
+      ],
+      "values": {
+        "1": 0.005452,
+        "2": 0.011689,
+        "3": 0.020373,
+        "4": 0.03006
+      }
+    },
+    {
+      "id": "fire_hone_lava_duration",
+      "name": "熔岩吸收：熔火持续",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/lava_absorb"
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "molten",
+        "param": "resource_duration",
+        "add": 2,
+        "per_level": true
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "fire_spellstone",
+      "name": "火焰法术石",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/fire_spellstone"
+      },
+      "share": 3,
+      "entry": "E17",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire",
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.101515,
+        "3": 0.195801,
+        "4": 0.317545
+      }
+    },
+    {
+      "id": "fire_spellstone_guard",
+      "name": "火焰法术石：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/fire_spellstone"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fire"
+        ],
+        "single_per_body": true
+      },
+      "values": {
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "fire_heat_lining",
+      "name": "耐热内衬",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/heat_lining"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "fire"
+        ]
+      },
+      "values": {
+        "1": 0.009375,
+        "2": 0.01875,
+        "3": 0.0375,
+        "4": 0.05625
+      }
+    }
+  ]
+}

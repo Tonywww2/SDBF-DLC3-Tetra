@@ -1,0 +1,469 @@
+{
+  "system": "frost",
+  "effects": [
+    {
+      "id": "frost_chill_hit",
+      "name": "寒意（普攻）",
+      "source": {
+        "type": "trait",
+        "key": "rime",
+        "keys": [
+          "rime",
+          "frost_edge",
+          "frost_core",
+          "arrogance"
+        ]
+      },
+      "share": 0,
+      "entry": "E01",
+      "first_hit_only": false,
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "frost_chill",
+          "stacks": 1,
+          "max": 5,
+          "duration": 5,
+          "on_full": {
+            "convert": "frost_frozen",
+            "duration": 3,
+            "root_ticks": 8,
+            "root_interval": 6
+          },
+          "interval": 10
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "frost_chill_volley",
+      "name": "寒意（幻影剑）",
+      "source": {
+        "type": "trait",
+        "key": "rime",
+        "keys": [
+          "rime",
+          "frost_edge",
+          "frost_core",
+          "arrogance"
+        ]
+      },
+      "share": 0,
+      "entry": "E15",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "frost_chill",
+          "stacks": 2,
+          "max": 5,
+          "duration": 5,
+          "on_full": {
+            "convert": "frost_frozen",
+            "duration": 3,
+            "root_ticks": 8,
+            "root_interval": 6
+          }
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "frost_rime",
+      "name": "凝霜",
+      "source": {
+        "type": "trait",
+        "key": "rime"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E15",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "cold"
+      },
+      "values": {
+        "1": 0.178875,
+        "2": 0.355303,
+        "3": 0.685305,
+        "4": 1.111406
+      }
+    },
+    {
+      "id": "frost_edge",
+      "name": "霜势",
+      "source": {
+        "type": "trait",
+        "key": "frost_edge"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material",
+        "wrap"
+      ],
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:cold_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 0.083986,
+        "2": 1.167762,
+        "3": 8.077457,
+        "4": 33.613166
+      }
+    },
+    {
+      "id": "frost_shatter",
+      "name": "碎冰",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/shatter"
+      },
+      "share": 10,
+      "entry": "E04",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "cold",
+        "consume_mark": "frost_frozen",
+        "mark_max": 1
+      },
+      "values": {
+        "1": 0.156729,
+        "2": 0.311313,
+        "3": 0.600457,
+        "4": 0.973804
+      }
+    },
+    {
+      "id": "frost_core",
+      "name": "寒核",
+      "source": {
+        "type": "trait",
+        "key": "frost_core"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "kind": "derived_damage",
+      "merge_into": "frost_shatter",
+      "values": {
+        "1": 0.125383,
+        "2": 0.24905,
+        "3": 0.480366,
+        "4": 0.779043
+      }
+    },
+    {
+      "id": "frost_trim_4",
+      "name": "霜冻纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "frost",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "frost_shatter",
+      "values": {
+        "3": 0.240183,
+        "4": 0.389522
+      }
+    },
+    {
+      "id": "frost_spike",
+      "name": "冰棱",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/ice_spike"
+      },
+      "share": 10,
+      "entry": "E15",
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "cold",
+        "consume_mark": "frost_frozen",
+        "mark_max": 1,
+        "aoe_radius": 3,
+        "aoe_max": 2
+      },
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "frost_frozen"
+        }
+      ],
+      "values": {
+        "1": 0.187393,
+        "2": 0.372222,
+        "3": 0.717938,
+        "4": 1.164331
+      }
+    },
+    {
+      "id": "frost_stasis",
+      "name": "凝滞",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/stasis"
+      },
+      "share": 10,
+      "kind": "conditional_bonus",
+      "conditions": [
+        {
+          "type": "target_mark",
+          "id": "frost_frozen"
+        }
+      ],
+      "values": {
+        "2": 0.11132,
+        "3": 0.194031,
+        "4": 0.286284
+      }
+    },
+    {
+      "id": "frost_stasis_duration",
+      "name": "凝滞：冻态延长",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/stasis"
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "frost_frozen",
+        "param": "duration",
+        "add": 1
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "frost_stasis_keep",
+      "name": "凝滞：冻态保留",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/stasis"
+      },
+      "share": 0,
+      "kind": "modifier",
+      "params": {
+        "target": "frost_frozen",
+        "param": "keep_on_consume",
+        "add": 1
+      },
+      "values": {
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "frost_arrogance",
+      "name": "嚣张",
+      "source": {
+        "type": "trait",
+        "key": "arrogance"
+      },
+      "slots": [
+        "wrap"
+      ],
+      "share": 4,
+      "entry": "E18",
+      "cooldown": 0,
+      "kind": "buff_window",
+      "params": {
+        "duration": 5,
+        "gain_action_power": {
+          "percent_max": 0.03,
+          "interval": 10
+        }
+      },
+      "values": {
+        "2": 0.135069,
+        "3": 0.235424,
+        "4": 0.347358
+      }
+    },
+    {
+      "id": "frost_spellstone",
+      "name": "冰系法术石",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/frost_spellstone"
+      },
+      "share": 3,
+      "entry": "E17",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "cold",
+        "single_per_body": true,
+        "apply_mark": {
+          "id": "frost_chill",
+          "stacks": 1,
+          "max": 5,
+          "duration": 5,
+          "on_full": {
+            "convert": "frost_frozen",
+            "duration": 3,
+            "root_ticks": 8,
+            "root_interval": 6
+          },
+          "interval": 10
+        }
+      },
+      "values": {
+        "1": 0.051107,
+        "2": 0.101515,
+        "3": 0.195801,
+        "4": 0.317545
+      }
+    },
+    {
+      "id": "frost_spellstone_guard",
+      "name": "冰系法术石：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_armor_socket/frost_spellstone"
+      },
+      "share": 2,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "cold"
+        ],
+        "single_per_body": true
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "frost_lining",
+      "name": "耐寒内衬",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_plate/cold_lining"
+      },
+      "share": 6.25,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "cold"
+        ]
+      },
+      "values": {
+        "1": 0.009375,
+        "2": 0.01875,
+        "3": 0.0375,
+        "4": 0.05625
+      }
+    },
+    {
+      "id": "frost_hone_cold",
+      "name": "冰伤打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/frost_amp"
+      },
+      "share": 2,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:cold_damage",
+        "operation": "addition",
+        "per_level": true
+      },
+      "values": {
+        "1": 0.041993,
+        "2": 0.583881,
+        "3": 4.038729,
+        "4": 16.806583
+      }
+    },
+    {
+      "id": "frost_hone_shatter",
+      "name": "碎冰打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/shatter"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "frost_shatter",
+      "values": {
+        "1": 0.031346,
+        "2": 0.062263,
+        "3": 0.120091,
+        "4": 0.194761
+      }
+    },
+    {
+      "id": "frost_seal",
+      "name": "冰霜证印",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/frost"
+      },
+      "share": 6,
+      "kind": "attribute",
+      "params": {
+        "attribute": "attributeslib:cold_damage",
+        "operation": "addition"
+      },
+      "values": {
+        "2": 1.751642,
+        "3": 12.116186,
+        "4": 50.419749
+      }
+    },
+    {
+      "id": "frost_seal_guard",
+      "name": "冰霜证印：防御",
+      "source": {
+        "type": "improvement",
+        "key": "armor/dlc3_seal/frost"
+      },
+      "share": 20,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "cold"
+        ]
+      },
+      "values": {
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.18
+      }
+    }
+  ]
+}

@@ -1,0 +1,1241 @@
+{
+ "source": "dev_docs/Tetra数值表_26_7_21.xlsx「刀魂重平衡」表（2026-11-17 重平衡后的实装值）",
+ "k": 0.1,
+ "refine_cap": {
+  "0.1": 10,
+  "1.1": 10,
+  "1.2": 10,
+  "1.3": 25,
+  "1.4": 25,
+  "2.1": 25,
+  "2.2": 25,
+  "2.3": 50,
+  "3.1": 50,
+  "3.2": 100,
+  "3.3": 100,
+  "4.1": 100,
+  "4.2": 200
+ },
+ "attack_reference": {
+  "0.1.0": 5,
+  "0.1.1": 6,
+  "0.1.2": 8,
+  "0.1.3": 9,
+  "1.1.0": 4,
+  "1.1.1": 5,
+  "1.1.2": 6,
+  "1.1.3": 8,
+  "1.1.4": 9,
+  "1.2.0": 8,
+  "1.2.1": 9,
+  "1.2.2": 10,
+  "1.2.3": 11,
+  "1.2.4": 13,
+  "1.2.5": 14,
+  "1.2.6": 16,
+  "1.2.7": 19,
+  "1.2.9": 22,
+  "1.3.0": 14,
+  "1.3.2": 24,
+  "1.4.0": 24,
+  "2.1.0": 29,
+  "2.1.1": 35,
+  "2.1.2": 40,
+  "2.2.0": 40,
+  "2.2.1": 50,
+  "2.2.2": 60,
+  "2.2.3": 70,
+  "2.2.4": 80,
+  "2.3.0": 60,
+  "2.3.1": 75,
+  "3.1.1": 90,
+  "3.1.2": 105,
+  "3.1.3": 120,
+  "3.2.1": 135,
+  "3.2.2": 165,
+  "3.2.3": 180,
+  "3.3.1": 190,
+  "3.3.2": 210,
+  "3.3.3": 230,
+  "3.3.4": 240,
+  "3.3.5": 240,
+  "3.3.6": 240,
+  "3.3.7": 240,
+  "3.3.8": 245,
+  "3.3.9": 255,
+  "4.1.1": 230,
+  "4.1.2": 240,
+  "4.1.3": 245,
+  "4.1.4": 255
+ },
+ "materials": [
+  {
+   "id": "tofucraft:tofuishi",
+   "name": "石豆腐",
+   "substage": "0.1.0",
+   "category": "stone",
+   "hardness": 1.5,
+   "density": 1.5
+  },
+  {
+   "id": "tofucraft:tofuslate",
+   "name": "天然深层豆腐岩",
+   "substage": "0.1.0",
+   "category": "stone",
+   "hardness": 1.6,
+   "density": 1.5
+  },
+  {
+   "id": "tofucraft:tofumetal",
+   "name": "钢豆腐",
+   "substage": "0.1.0",
+   "category": "metal",
+   "hardness": 1.6,
+   "density": 1.6
+  },
+  {
+   "id": "tofucraft:tofuzunda",
+   "name": "毛豆豆腐",
+   "substage": "0.1.1",
+   "category": "skin",
+   "hardness": 1.6,
+   "density": 1.8
+  },
+  {
+   "id": "tofucraft:tofugem",
+   "name": "豆腐宝石",
+   "substage": "0.1.1",
+   "category": "gem",
+   "hardness": 2.1,
+   "density": 1.7
+  },
+  {
+   "id": "tofucraft:tofudiamond",
+   "name": "钻石豆腐",
+   "substage": "0.1.2",
+   "category": "gem",
+   "hardness": 3,
+   "density": 2.6
+  },
+  {
+   "id": "tofucraft:tf_circuit",
+   "name": "豆腐能电路板",
+   "substage": "0.1.2",
+   "category": "metal",
+   "hardness": 2.7,
+   "density": 2.6
+  },
+  {
+   "id": "tofucraft:tofu_core",
+   "name": "豆腐能剑核心",
+   "substage": "0.1.3",
+   "category": "gem",
+   "hardness": 3,
+   "density": 2.9
+  },
+  {
+   "id": "#forge:ingots/copper",
+   "name": "铜",
+   "substage": "1.1.0",
+   "category": "metal",
+   "hardness": 0.9,
+   "density": 1.1
+  },
+  {
+   "id": "#forge:ingots/tin",
+   "name": "锡",
+   "substage": "1.1.0",
+   "category": "metal",
+   "hardness": 1.3,
+   "density": 1.3
+  },
+  {
+   "id": "minecraft:bone",
+   "name": "骨头",
+   "substage": "1.1（表外）",
+   "category": "bone",
+   "hardness": 0.9,
+   "density": 1.3
+  },
+  {
+   "id": "minecraft:leather",
+   "name": "皮革",
+   "substage": "1.1（表外）",
+   "category": "skin",
+   "hardness": 2.9,
+   "density": 1.7
+  },
+  {
+   "id": "#forge:obsidian",
+   "name": "黑曜石",
+   "substage": "1.1（表外）",
+   "category": "stone",
+   "hardness": 1.9,
+   "density": 0.6
+  },
+  {
+   "id": "minecraft:bamboo",
+   "name": "竹子",
+   "substage": "1.1（表外）",
+   "category": "misc",
+   "hardness": 1.1,
+   "density": 0.7
+  },
+  {
+   "id": "minecraft:rabbit_hide",
+   "name": "兔子皮",
+   "substage": "1.1（表外）",
+   "category": "skin",
+   "hardness": 1.4,
+   "density": 1.4
+  },
+  {
+   "id": "#forge:ingots/iron",
+   "name": "铁",
+   "substage": "1.1.1",
+   "category": "metal",
+   "hardness": 1.9,
+   "density": 1.6
+  },
+  {
+   "id": "#forge:ingots/silver",
+   "name": "银",
+   "substage": "1.1.1",
+   "category": "metal",
+   "hardness": 1.5,
+   "density": 1.4
+  },
+  {
+   "id": "#forge:ingots/gold",
+   "name": "金",
+   "substage": "1.1.1",
+   "category": "metal",
+   "hardness": 1.4,
+   "density": 1.5
+  },
+  {
+   "id": "#forge:ingots/lead",
+   "name": "铅",
+   "substage": "1.1.2",
+   "category": "metal",
+   "hardness": 1.8,
+   "density": 1.8
+  },
+  {
+   "id": "#forge:ingots/nickel",
+   "name": "镍",
+   "substage": "1.1.2",
+   "category": "metal",
+   "hardness": 1.9,
+   "density": 1.9
+  },
+  {
+   "id": "#forge:gems/certus_quartz",
+   "name": "赛特斯石英",
+   "substage": "1.1.2",
+   "category": "gem",
+   "hardness": 2.1,
+   "density": 1.7
+  },
+  {
+   "id": "#forge:gems/amethyst",
+   "name": "紫水晶",
+   "substage": "1.1.3",
+   "category": "gem",
+   "hardness": 2.3,
+   "density": 2.3
+  },
+  {
+   "id": "#forge:ingots/bronze",
+   "name": "青铜",
+   "substage": "1.1.3",
+   "category": "metal",
+   "hardness": 2.5,
+   "density": 2.5
+  },
+  {
+   "id": "#forge:ingots/steel",
+   "name": "钢",
+   "substage": "1.1.3",
+   "category": "metal",
+   "hardness": 2.7,
+   "density": 2.6
+  },
+  {
+   "id": "#forge:gems/diamond",
+   "name": "钻石",
+   "substage": "1.1.4",
+   "category": "gem",
+   "hardness": 2.9,
+   "density": 2.9
+  },
+  {
+   "id": "#forge:gems/emerald",
+   "name": "绿宝石",
+   "substage": "1.1.4",
+   "category": "gem",
+   "hardness": 3,
+   "density": 2.8
+  },
+  {
+   "id": "sdbf:dream_cat",
+   "name": "梦之猫",
+   "substage": "1.1.4（特殊）",
+   "category": "metal",
+   "hardness": 3,
+   "density": 1
+  },
+  {
+   "id": "twilightforest:ironwood_ingot",
+   "name": "铁木锭",
+   "substage": "1.2.0",
+   "category": "metal",
+   "hardness": 2.7,
+   "density": 2.6
+  },
+  {
+   "id": "aether:ambrosium_shard",
+   "name": "神能晶片",
+   "substage": "1.2.0",
+   "category": "gem",
+   "hardness": 2.6,
+   "density": 2.6
+  },
+  {
+   "id": "deep_aether:bio_crystal",
+   "name": "生物晶",
+   "substage": "1.2.0",
+   "category": "gem",
+   "hardness": 2.6,
+   "density": 2.7
+  },
+  {
+   "id": "twilightforest:steeleaf_ingot",
+   "name": "钢叶",
+   "substage": "1.2.1",
+   "category": "metal",
+   "hardness": 2.7,
+   "density": 2.7
+  },
+  {
+   "id": "twilightforest:raven_feather",
+   "name": "渡鸦羽毛",
+   "substage": "1.2.1",
+   "category": "fibre",
+   "hardness": 2.8,
+   "density": 2.8
+  },
+  {
+   "id": "aether:zanite_gemstone",
+   "name": "紫晶石",
+   "substage": "1.2.1",
+   "category": "gem",
+   "hardness": 2.9,
+   "density": 2.9
+  },
+  {
+   "id": "twilightforest:arctic_fur",
+   "name": "极地毛皮",
+   "substage": "1.2.2",
+   "category": "fibre",
+   "hardness": 3.3,
+   "density": 3.3
+  },
+  {
+   "id": "aether_redux:blightbunny_fang",
+   "name": "萎天兔獠牙",
+   "substage": "1.2.2",
+   "category": "metal",
+   "hardness": 3.3,
+   "density": 3.4
+  },
+  {
+   "id": "aether_redux:sentry_chip",
+   "name": "石械核芯",
+   "substage": "1.2.2",
+   "category": "metal",
+   "hardness": 3.5,
+   "density": 2.9
+  },
+  {
+   "id": "aether_redux:lightroot_clump",
+   "name": "光之根簇",
+   "substage": "1.2.3",
+   "category": "metal",
+   "hardness": 3.5,
+   "density": 3.5
+  },
+  {
+   "id": "aether_redux:refined_sentrite",
+   "name": "感应砖",
+   "substage": "1.2.3",
+   "category": "stone",
+   "hardness": 3.7,
+   "density": 3.4
+  },
+  {
+   "id": "twilightforest:naga_scale",
+   "name": "娜迦鳞片",
+   "substage": "1.2.4",
+   "category": "metal",
+   "hardness": 3.9,
+   "density": 3.9
+  },
+  {
+   "id": "aether_redux:veridium_ingot",
+   "name": "辉蓝晶锭",
+   "substage": "1.2.4",
+   "category": "metal",
+   "hardness": 4,
+   "density": 4
+  },
+  {
+   "id": "aether_redux:mykapod_shell_chunk",
+   "name": "紫霄蜗牛壳",
+   "substage": "1.2.4",
+   "category": "metal",
+   "hardness": 4.2,
+   "density": 3.8
+  },
+  {
+   "id": "#forge:ingots/desh",
+   "name": "戴斯",
+   "substage": "1.2.4",
+   "category": "metal",
+   "hardness": 2.5,
+   "density": 11
+  },
+  {
+   "id": "deep_aether:metal_mixture",
+   "name": "天晶混合锭",
+   "substage": "1.2.5",
+   "category": "metal",
+   "hardness": 4.1,
+   "density": 4.1
+  },
+  {
+   "id": "deep_aether:skyjade",
+   "name": "穹玉",
+   "substage": "1.2.5",
+   "category": "metal",
+   "hardness": 4.7,
+   "density": 4.3
+  },
+  {
+   "id": "aether_redux:gravitite_ingot",
+   "name": "重力晶锭",
+   "substage": "1.2.6",
+   "category": "metal",
+   "hardness": 4.8,
+   "density": 5
+  },
+  {
+   "id": "twilightforest:carminite",
+   "name": "砷铅铁矿石",
+   "substage": "1.2.6",
+   "category": "metal",
+   "hardness": 4.9,
+   "density": 5.3
+  },
+  {
+   "id": "twilightforest:knightmetal_ingot",
+   "name": "骑士金属",
+   "substage": "1.2.6",
+   "category": "metal",
+   "hardness": 5.4,
+   "density": 5.2
+  },
+  {
+   "id": "deep_aether:squall_plate",
+   "name": "风锻板",
+   "substage": "1.2.6",
+   "category": "metal",
+   "hardness": 5.4,
+   "density": 5.2
+  },
+  {
+   "id": "aether_treasure_reforging:neptune_mesh",
+   "name": "海神",
+   "substage": "1.2.7",
+   "category": "metal",
+   "hardness": 4.8,
+   "density": 3.5
+  },
+  {
+   "id": "aether_treasure_reforging:valkyrum_ingot",
+   "name": "女武神",
+   "substage": "1.2.7",
+   "category": "metal",
+   "hardness": 6.9,
+   "density": 3.4
+  },
+  {
+   "id": "aether_treasure_reforging:pyral_ingot",
+   "name": "炎阳",
+   "substage": "1.2.7",
+   "category": "metal",
+   "hardness": 4.8,
+   "density": 3.5
+  },
+  {
+   "id": "twilightforest:alpha_yeti_fur",
+   "name": "雪怪首领毛皮",
+   "substage": "1.2.8",
+   "category": "skin",
+   "hardness": 6.3,
+   "density": 6.3
+  },
+  {
+   "id": "twilightforest:fiery_ingot",
+   "name": "炽铁锭",
+   "substage": "1.2.8",
+   "category": "metal",
+   "hardness": 6.3,
+   "density": 6.4
+  },
+  {
+   "id": "deep_aether:stratus_ingot",
+   "name": "云母钢锭",
+   "substage": "1.2.9",
+   "category": "metal",
+   "hardness": 7.3,
+   "density": 7
+  },
+  {
+   "id": "thermal:basalz_rod",
+   "name": "岩石裂骸",
+   "substage": "1.3.0",
+   "category": "stone",
+   "hardness": 5.9,
+   "density": 1.1
+  },
+  {
+   "id": "regions_unexplored:hanging_earlight_fruit",
+   "name": "垂悬耳灯果",
+   "substage": "1.3.1",
+   "category": "fibre",
+   "hardness": 3.3,
+   "density": 6.6
+  },
+  {
+   "id": "sdbf:stationary_matter",
+   "name": "稳态物质",
+   "substage": "1.3.1（特殊）",
+   "category": "fabric",
+   "hardness": 4,
+   "density": 2
+  },
+  {
+   "id": "cataclysm:witherite_ingot",
+   "name": "凋零合金锭",
+   "substage": "1.1（Boss）",
+   "category": "metal",
+   "hardness": 4.8,
+   "density": 5.5
+  },
+  {
+   "id": "#forge:ingots/netherite",
+   "name": "下界合金",
+   "substage": "1.3.2",
+   "category": "metal",
+   "hardness": 8.1,
+   "density": 6
+  },
+  {
+   "id": "sdbf:fantasy_bubble",
+   "name": "幻之泡",
+   "substage": "1.3.2（特殊）",
+   "category": "metal",
+   "hardness": 6,
+   "density": 6
+  },
+  {
+   "id": "#forge:ingots/ostrum",
+   "name": "紫金",
+   "substage": "1.4.0",
+   "category": "metal",
+   "hardness": 7.6,
+   "density": 6.5
+  },
+  {
+   "id": "ad_astra:venus_stone",
+   "name": "金星石",
+   "substage": "2.1.0",
+   "category": "stone",
+   "hardness": 8.7,
+   "density": 6.5
+  },
+  {
+   "id": "ad_astra:infernal_spire_block",
+   "name": "炎狱尖塔块",
+   "substage": "2.1.0",
+   "category": "stone",
+   "hardness": 9.7,
+   "density": 4.3
+  },
+  {
+   "id": "enderio:vibrant_alloy_ingot",
+   "name": "震动合金",
+   "substage": "2.1.0",
+   "category": "metal",
+   "hardness": 10,
+   "density": 7.6
+  },
+  {
+   "id": "integrateddynamics:crystalized_menril_chunk",
+   "name": "门瑞欧结晶",
+   "substage": "2.1.0",
+   "category": "gem",
+   "hardness": 8.8,
+   "density": 13
+  },
+  {
+   "id": "minecraft:popped_chorus_fruit",
+   "name": "爆裂紫颂果",
+   "substage": "2.1.1",
+   "category": "misc",
+   "hardness": 9.9,
+   "density": 13
+  },
+  {
+   "id": "ad_astra:mercury_stone",
+   "name": "水星石",
+   "substage": "2.1.1",
+   "category": "stone",
+   "hardness": 11,
+   "density": 5.4
+  },
+  {
+   "id": "#forge:ingots/calorite",
+   "name": "耐热金属",
+   "substage": "2.1.2",
+   "category": "metal",
+   "hardness": 16,
+   "density": 3.2
+  },
+  {
+   "id": "integrateddynamics:logic_director",
+   "name": "逻辑导向零件",
+   "substage": "2.1.2",
+   "category": "metal",
+   "hardness": 15,
+   "density": 6.4
+  },
+  {
+   "id": "botania:manasteel_ingot",
+   "name": "魔力钢",
+   "substage": "2.1.2",
+   "category": "metal",
+   "hardness": 15,
+   "density": 5.4
+  },
+  {
+   "id": "undergarden:cloggrum_ingot",
+   "name": "扼塞锭",
+   "substage": "2.2.0",
+   "category": "metal",
+   "hardness": 15,
+   "density": 5.4
+  },
+  {
+   "id": "#forge:ingots/utherium",
+   "name": "御腐",
+   "substage": "2.2.0",
+   "category": "metal",
+   "hardness": 15,
+   "density": 5.4
+  },
+  {
+   "id": "midnight:nagrilite_ingot",
+   "name": "夜冥",
+   "substage": "2.2.0",
+   "category": "metal",
+   "hardness": 14,
+   "density": 7.5
+  },
+  {
+   "id": "midnight:ebonite",
+   "name": "黯铁",
+   "substage": "2.2.0",
+   "category": "fibre",
+   "hardness": 10,
+   "density": 18
+  },
+  {
+   "id": "kubejs:virtual_gold_ingot",
+   "name": "虚金",
+   "substage": "2.2（表外）",
+   "category": "metal",
+   "hardness": 17,
+   "density": 6.4
+  },
+  {
+   "id": "integratedterminals:chorus_glass",
+   "name": "紫菘玻璃",
+   "substage": "2.2.1",
+   "category": "gem",
+   "hardness": 19,
+   "density": 4.3
+  },
+  {
+   "id": "#forge:ingots/froststeel",
+   "name": "霜钢",
+   "substage": "2.2.1",
+   "category": "metal",
+   "hardness": 16,
+   "density": 7.5
+  },
+  {
+   "id": "#forge:ingots/extreme",
+   "name": "极限合金",
+   "substage": "2.2.1",
+   "category": "metal",
+   "hardness": 17,
+   "density": 11
+  },
+  {
+   "id": "integrateddynamics:crystalized_chorus_chunk",
+   "name": "紫颂果结晶",
+   "substage": "2.2.1",
+   "category": "gem",
+   "hardness": 14,
+   "density": 13
+  },
+  {
+   "id": "midnight:virilux",
+   "name": "幽光",
+   "substage": "2.2.1",
+   "category": "gem",
+   "hardness": 22,
+   "density": 0
+  },
+  {
+   "id": "sdbf:flammable_ingot",
+   "name": "易燃锭",
+   "substage": "2.2.1（特殊）",
+   "category": "metal",
+   "hardness": 14,
+   "density": 13
+  },
+  {
+   "id": "cataclysm:ancient_metal_ingot",
+   "name": "远古金属",
+   "substage": "2.2.2",
+   "category": "metal",
+   "hardness": 17,
+   "density": 13
+  },
+  {
+   "id": "#forge:ingots/regalium",
+   "name": "贵豪",
+   "substage": "2.2.2",
+   "category": "gem",
+   "hardness": 22,
+   "density": 11
+  },
+  {
+   "id": "#forge:ingots/forgotten_metal",
+   "name": "遗忆",
+   "substage": "2.2.2",
+   "category": "metal",
+   "hardness": 25,
+   "density": 8.6
+  },
+  {
+   "id": "#forge:ingots/neutronium",
+   "name": "中子",
+   "substage": "2.2.2",
+   "category": "metal",
+   "hardness": 19,
+   "density": 20
+  },
+  {
+   "id": "cataclysm:void_stone",
+   "name": "虚空石",
+   "substage": "2.2.2",
+   "category": "stone",
+   "hardness": 21,
+   "density": 13
+  },
+  {
+   "id": "midnight:rendium_shard",
+   "name": "铼碎片",
+   "substage": "2.2.2",
+   "category": "bone",
+   "hardness": 11,
+   "density": 1.1
+  },
+  {
+   "id": "kubejs:scoria_ingot",
+   "name": "熔渣锭",
+   "substage": "2.2.2",
+   "category": "metal",
+   "hardness": 14,
+   "density": 29
+  },
+  {
+   "id": "cataclysm:ignitium_ingot",
+   "name": "腾炎锭",
+   "substage": "2.2.3",
+   "category": "metal",
+   "hardness": 23,
+   "density": 22
+  },
+  {
+   "id": "kubejs:coil_of_sorrow",
+   "name": "悲哀线圈",
+   "substage": "2.2.3",
+   "category": "metal",
+   "hardness": 27,
+   "density": 8.6
+  },
+  {
+   "id": "nuclearcraft:xenorium_298",
+   "name": "Xenorium 298",
+   "substage": "2.2.3",
+   "category": "metal",
+   "hardness": 21,
+   "density": 25
+  },
+  {
+   "id": "kubejs:mercury_refractory_structural_component",
+   "name": "墨丘利耐火结构组件",
+   "substage": "2.2.4",
+   "category": "metal",
+   "hardness": 24,
+   "density": 24
+  },
+  {
+   "id": "kubejs:menril-silicon_sic_sic_cmc_ingot",
+   "name": "门瑞欧镀层-碳化硅陶瓷-铍青铜复合材料锭",
+   "substage": "2.2.4",
+   "category": "metal",
+   "hardness": 28,
+   "density": 21
+  },
+  {
+   "id": "cataclysm:void_core",
+   "name": "虚空核心",
+   "substage": "2.2.4",
+   "category": "gem",
+   "hardness": 20,
+   "density": 39
+  },
+  {
+   "id": "quark:myalite_crystal",
+   "name": "幻境石水晶",
+   "substage": "2.3.0",
+   "category": "gem",
+   "hardness": 15,
+   "density": 26
+  },
+  {
+   "id": "enderio:end_steel_ingot",
+   "name": "末地钢",
+   "substage": "2.3.1",
+   "category": "metal",
+   "hardness": 26,
+   "density": 14
+  },
+  {
+   "id": "kubejs:chorus_logic_composite_coil",
+   "name": "紫颂逻辑线圈",
+   "substage": "2.3.1",
+   "category": "metal",
+   "hardness": 26,
+   "density": 10
+  },
+  {
+   "id": "kubejs:silica_rich_asteroid_rock",
+   "name": "富硅小行星岩",
+   "substage": "3.1.1",
+   "category": "stone",
+   "hardness": 29,
+   "density": 13
+  },
+  {
+   "id": "kubejs:bizarre_matter_dust",
+   "name": "奇异物质尘",
+   "substage": "3.1.2",
+   "category": "scale",
+   "hardness": 34,
+   "density": 26
+  },
+  {
+   "id": "cataclysm:lacrima",
+   "name": "泪宝石",
+   "substage": "3.1.2",
+   "category": "gem",
+   "hardness": 32,
+   "density": 32
+  },
+  {
+   "id": "the_bumblezone:glistering_honey_crystal",
+   "name": "闪耀蜜蜂结晶",
+   "substage": "3.1.2",
+   "category": "gem",
+   "hardness": 32,
+   "density": 34
+  },
+  {
+   "id": "the_bumblezone:redstone_honey_web",
+   "name": "红石蜜蜂网",
+   "substage": "3.1.2",
+   "category": "fibre",
+   "hardness": 27,
+   "density": 37
+  },
+  {
+   "id": "kubejs:delta_dust",
+   "name": "δ 尘",
+   "substage": "3.1.3",
+   "category": "scale",
+   "hardness": 38,
+   "density": 31
+  },
+  {
+   "id": "cataclysm:essence_of_the_storm",
+   "name": "风暴精华",
+   "substage": "3.1.3",
+   "category": "fibre",
+   "hardness": 37,
+   "density": 27
+  },
+  {
+   "id": "pneumaticcraft:ingot_iron_compressed",
+   "name": "压缩铁锭",
+   "substage": "3.1.3",
+   "category": "metal",
+   "hardness": 34,
+   "density": 42
+  },
+  {
+   "id": "#the_bumblezone:ancient_wax/full_blocks",
+   "name": "古蜡砖",
+   "substage": "3.2.1",
+   "category": "wood",
+   "hardness": 40,
+   "density": 25
+  },
+  {
+   "id": "sdbf:chaos_anchor",
+   "name": "混沌稳定锚",
+   "substage": "3.2.1（特殊）",
+   "category": "metal",
+   "hardness": 40,
+   "density": 20
+  },
+  {
+   "id": "#forge:ingots/terrasteel",
+   "name": "泰拉钢",
+   "substage": "3.2.2",
+   "category": "metal",
+   "hardness": 51,
+   "density": 41
+  },
+  {
+   "id": "kubejs:galatic_cycle_component",
+   "name": "星空循环组件",
+   "substage": "3.2.2",
+   "category": "metal",
+   "hardness": 53,
+   "density": 36
+  },
+  {
+   "id": "the_bumblezone:royal_jelly_bottle",
+   "name": "蜂王浆",
+   "substage": "3.2.2",
+   "category": "gem",
+   "hardness": 47,
+   "density": 51
+  },
+  {
+   "id": "kubejs:multifaceted_ambrosia",
+   "name": "多面仙馔密酒",
+   "substage": "3.2.3",
+   "category": "gem",
+   "hardness": 53,
+   "density": 51
+  },
+  {
+   "id": "kubejs:alpha_dust",
+   "name": "α 尘",
+   "substage": "3.3.1",
+   "category": "scale",
+   "hardness": 59,
+   "density": 46
+  },
+  {
+   "id": "kubejs:ml_computing_ingot",
+   "name": "算力锭",
+   "substage": "3.3.2",
+   "category": "metal",
+   "hardness": 66,
+   "density": 51
+  },
+  {
+   "id": "kubejs:ancient_soul",
+   "name": "古代灵魂",
+   "substage": "3.3.2",
+   "category": "gem",
+   "hardness": 66,
+   "density": 51
+  },
+  {
+   "id": "kubejs:saturn_ring_alloy_ingot",
+   "name": "土星环合金锭",
+   "substage": "3.3.2",
+   "category": "metal",
+   "hardness": 64,
+   "density": 56
+  },
+  {
+   "id": "draconicevolution:draconium_ingot",
+   "name": "龙锭",
+   "substage": "3.3.2",
+   "category": "metal",
+   "hardness": 70,
+   "density": 41
+  },
+  {
+   "id": "kubejs:anchor_shard",
+   "name": "锚之碎片",
+   "substage": "3.3.3",
+   "category": "metal",
+   "hardness": 70,
+   "density": 62
+  },
+  {
+   "id": "kubejs:basepoint_alloy",
+   "name": "奇点合金",
+   "substage": "3.3.3",
+   "category": "metal",
+   "hardness": 76,
+   "density": 46
+  },
+  {
+   "id": "kubejs:chaotic_truth",
+   "name": "混沌真理",
+   "substage": "3.3.3",
+   "category": "fabric",
+   "hardness": 66,
+   "density": 74
+  },
+  {
+   "id": "pneumaticcraft:plastic",
+   "name": "塑料片",
+   "substage": "3.3.3",
+   "category": "fabric",
+   "hardness": 52,
+   "density": 103
+  },
+  {
+   "id": "darkerdepths:forsaken_bronze_ingot",
+   "name": "遗弃青铜锭",
+   "substage": "3.3.3",
+   "category": "metal",
+   "hardness": 62,
+   "density": 82
+  },
+  {
+   "id": "sgjourney:naquadah_ingot",
+   "name": "硅岩锭",
+   "substage": "3.3.3",
+   "category": "metal",
+   "hardness": 74,
+   "density": 51
+  },
+  {
+   "id": "kubejs:radiation_components",
+   "name": "辐射零件组",
+   "substage": "3.3.4",
+   "category": "metal",
+   "hardness": 75,
+   "density": 58
+  },
+  {
+   "id": "kubejs:compressed_proudsoul_cake",
+   "name": "压实耀魂滤饼",
+   "substage": "3.3.4",
+   "category": "scale",
+   "hardness": 54,
+   "density": 108
+  },
+  {
+   "id": "sgjourney:naquadah_iron_alloy",
+   "name": "硅岩铁合金",
+   "substage": "3.3.4",
+   "category": "metal",
+   "hardness": 84,
+   "density": 31
+  },
+  {
+   "id": "sgjourney:naquadah",
+   "name": "武器级硅岩",
+   "substage": "3.3.5",
+   "category": "metal",
+   "hardness": 86,
+   "density": 31
+  },
+  {
+   "id": "sgjourney:trinium_ingot",
+   "name": "凯金锭",
+   "substage": "3.3.5",
+   "category": "metal",
+   "hardness": 70,
+   "density": 72
+  },
+  {
+   "id": "sgjourney:unity_shard",
+   "name": "合一碎片",
+   "substage": "3.3.5",
+   "category": "gem",
+   "hardness": 72,
+   "density": 66
+  },
+  {
+   "id": "draconicevolution:wyvern_core",
+   "name": "飞龙核心",
+   "substage": "3.3.6",
+   "category": "gem",
+   "hardness": 73,
+   "density": 65
+  },
+  {
+   "id": "sgjourney:advanced_control_crystal",
+   "name": "高级控制水晶",
+   "substage": "3.3.6",
+   "category": "gem",
+   "hardness": 70,
+   "density": 72
+  },
+  {
+   "id": "kubejs:celestial_filling_alloy_ingot",
+   "name": "补天合金锭",
+   "substage": "3.3.7",
+   "category": "metal",
+   "hardness": 52,
+   "density": 119
+  },
+  {
+   "id": "sgjourney:large_control_crystal",
+   "name": "大型控制水晶",
+   "substage": "3.3.7",
+   "category": "gem",
+   "hardness": 67,
+   "density": 79
+  },
+  {
+   "id": "draconicevolution:awakened_core",
+   "name": "神龙核心",
+   "substage": "3.3.8",
+   "category": "gem",
+   "hardness": 74,
+   "density": 67
+  },
+  {
+   "id": "draconicevolution:chaotic_core",
+   "name": "混沌核心",
+   "substage": "3.3.9",
+   "category": "gem",
+   "hardness": 76,
+   "density": 72
+  },
+  {
+   "id": "titan_moon:tholin_fibre",
+   "name": "托林纤维",
+   "substage": "4.1.1",
+   "category": "fibre",
+   "hardness": 67,
+   "density": 72
+  },
+  {
+   "id": "titan_moon:tough_neural_gland",
+   "name": "强韧神经腺",
+   "substage": "4.1.1",
+   "category": "skin",
+   "hardness": 69,
+   "density": 67
+  },
+  {
+   "id": "titan_moon:meteoric_iron_ingot",
+   "name": "陨铁锭",
+   "substage": "4.1.1",
+   "category": "metal",
+   "hardness": 72,
+   "density": 59
+  },
+  {
+   "id": "titan_moon:azotosome_sheet",
+   "name": "氮质体膜片",
+   "substage": "4.1.2",
+   "category": "fabric",
+   "hardness": 71,
+   "density": 67
+  },
+  {
+   "id": "deeprealm_4th:star_slurry_crystal",
+   "name": "星浆晶体",
+   "substage": "4.1.2",
+   "category": "gem",
+   "hardness": 71,
+   "density": 67
+  },
+  {
+   "id": "titan_moon:cryo_alloy_ingot",
+   "name": "冰晶合金锭",
+   "substage": "4.1.3",
+   "category": "metal",
+   "hardness": 70,
+   "density": 72
+  },
+  {
+   "id": "kubejs:titan-ii_composite_ingot",
+   "name": "泰坦二型复合锭",
+   "substage": "4.1.3",
+   "category": "metal",
+   "hardness": 84,
+   "density": 41
+  },
+  {
+   "id": "kubejs:epsilon_dust",
+   "name": "ε尘",
+   "substage": "4.1.3",
+   "category": "scale",
+   "hardness": 79,
+   "density": 54
+  },
+  {
+   "id": "kubejs:rainbowshift_entropy",
+   "name": "虹移之熵",
+   "substage": "4.1.3",
+   "category": "fabric",
+   "hardness": 77,
+   "density": 59
+  },
+  {
+   "id": "kubejs:unmelting_ice",
+   "name": "不融冰",
+   "substage": "4.1.4",
+   "category": "gem",
+   "hardness": 64,
+   "density": 103
+  },
+  {
+   "id": "kubejs:storm_hydrogen_crystal",
+   "name": "风暴氢晶",
+   "substage": "4.1.4",
+   "category": "gem",
+   "hardness": 79,
+   "density": 64
+  },
+  {
+   "id": "elder_bosses:gate_fragment",
+   "name": "神门残片",
+   "substage": "4.1.4",
+   "category": "gem",
+   "hardness": 97,
+   "density": 18
+  }
+ ]
+}

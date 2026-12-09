@@ -1,0 +1,57 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/ascend_iv_trapezohedron",
+  "slots": [
+    "slashblade/tsuba"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 112,
+    "textureY": 240
+  },
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/socket/zanite_gemstone"
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "elder_bosses:gate_fragment"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend_socket/4_1_4/zanite_gemstone": 4
+      }
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "kubejs:storm_hydrogen_crystal"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 7
+      },
+      "improvements": {
+        "slashblade/dlc3_ascend_socket/4_1_4/zanite_gemstone": 4
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "slashblade:proudsoul_trapezohedron"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "glove/palm"
+  ],
+  "variants": [
+    {
+      "key": "glove_palm/leather",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/glove/palm"
+        }
+      ]
+    }
+  ]
+}

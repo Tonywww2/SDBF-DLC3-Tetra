@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_permafrost",
+  "category": "stone",
+  "material": {
+    "items": [
+      "ad_astra:permafrost"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "c8cfe2",
+    "texture": "c8cfe2"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 77,
+  "secondary": 42,
+  "tertiary": 36,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

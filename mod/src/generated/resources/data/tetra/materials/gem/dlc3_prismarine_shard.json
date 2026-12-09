@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_prismarine_shard",
+  "category": "gem",
+  "material": {
+    "items": [
+      "minecraft:prismarine_shard"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "6ca392",
+    "texture": "6ca392"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 9.1,
+  "secondary": 8.8,
+  "tertiary": 4.9,
+  "durability": 360,
+  "integrityCost": 6,
+  "integrityGain": 8,
+  "magicCapacity": 140,
+  "toolLevel": 4,
+  "toolEfficiency": 7.5,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

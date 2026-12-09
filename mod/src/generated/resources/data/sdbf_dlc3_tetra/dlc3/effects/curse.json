@@ -1,0 +1,487 @@
+{
+  "system": "curse",
+  "effects": [
+    {
+      "id": "curse_endure",
+      "name": "承伤之咒",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/endure",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/endure",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_curse_b/endure"
+        ]
+      },
+      "share": 0,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ],
+        "curse_layer": true
+      },
+      "values": {
+        "1": -0.005,
+        "2": -0.01,
+        "3": -0.02,
+        "4": -0.03
+      }
+    },
+    {
+      "id": "curse_erode",
+      "name": "蚀甲之咒",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/erode",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/erode",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_curse_b/erode"
+        ]
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_base",
+        "curse_layer": true
+      },
+      "values": {
+        "1": -0.005,
+        "2": -0.01,
+        "3": -0.02,
+        "4": -0.03
+      }
+    },
+    {
+      "id": "curse_soul_all",
+      "name": "咒魂：各类",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/all_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/all_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/all_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/all_4"
+        ]
+      },
+      "share": 7,
+      "kind": "conditional_bonus",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "values": {
+        "2": 0.02591,
+        "3": 0.045161,
+        "4": 0.066633
+      }
+    },
+    {
+      "id": "curse_soul_blaze",
+      "name": "咒魂：炽焰",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "fire_flame_edge,fire_bone_melt",
+      "values": {
+        "1": 0.137138,
+        "2": 0.272399,
+        "3": 0.5254,
+        "4": 0.852078
+      }
+    },
+    {
+      "id": "curse_soul_frost",
+      "name": "咒魂：冰霜",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "frost_shatter",
+      "values": {
+        "1": 0.10971,
+        "2": 0.217919,
+        "3": 0.42032,
+        "4": 0.681663
+      }
+    },
+    {
+      "id": "curse_soul_thunder",
+      "name": "咒魂：雷霆",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "thunder_call",
+      "values": {
+        "1": 0.06625,
+        "2": 0.187001,
+        "3": 0.428315,
+        "4": 0.779934
+      }
+    },
+    {
+      "id": "curse_soul_nature",
+      "name": "咒魂：自然",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "plague_burst",
+      "values": {
+        "2": 0.217919,
+        "3": 0.42032,
+        "4": 0.681663
+      }
+    },
+    {
+      "id": "curse_soul_crimson",
+      "name": "咒魂：猩红",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "bio_bite",
+      "values": {
+        "1": 0.10971,
+        "2": 0.217919,
+        "3": 0.42032,
+        "4": 0.681663
+      }
+    },
+    {
+      "id": "curse_soul_mechanic",
+      "name": "咒魂：机械",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "mech_chainsaw",
+      "values": {
+        "1": 0.10494,
+        "2": 0.208444,
+        "3": 0.402045,
+        "4": 0.652025
+      }
+    },
+    {
+      "id": "curse_soul_ender",
+      "name": "咒魂：末影",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ender_2",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ender_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ender_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ender_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "phantom_sword_qi",
+      "values": {
+        "2": 0.130278,
+        "3": 0.251278,
+        "4": 0.407516
+      }
+    },
+    {
+      "id": "curse_soul_source",
+      "name": "咒魂：源流",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "ocean_tide",
+      "values": {
+        "1": 0.2862,
+        "2": 0.568484,
+        "3": 1.096487,
+        "4": 1.77825
+      }
+    },
+    {
+      "id": "curse_soul_evoker",
+      "name": "咒魂：唤魔",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "hex_corrode",
+      "values": {
+        "1": 0.1113,
+        "2": 0.314162,
+        "3": 0.71957,
+        "4": 1.31029
+      }
+    },
+    {
+      "id": "curse_soul_ancient",
+      "name": "咒魂：远古",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "summon_soul_call",
+      "values": {
+        "1": 0.125213,
+        "2": 0.248712,
+        "3": 0.479713,
+        "4": 0.777985
+      }
+    },
+    {
+      "id": "curse_soul_holy",
+      "name": "咒魂：神圣",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_1",
+        "keys": [
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_1",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_2",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_3",
+          "sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_4"
+        ]
+      },
+      "share": 7,
+      "kind": "derived_damage",
+      "params": {
+        "curse_scale": {
+          "base": 7,
+          "per": 10
+        }
+      },
+      "merge_into": "head_thrust",
+      "values": {
+        "1": 0.274275,
+        "2": 0.544797,
+        "3": 1.0508,
+        "4": 1.704157
+      }
+    },
+    {
+      "id": "curse_core",
+      "name": "咒魂重芯：独木难支",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/curse_core"
+      },
+      "share": 10,
+      "kind": "conditional_bonus",
+      "conditions": [
+        {
+          "type": "solo_enemy",
+          "radius": 4
+        }
+      ],
+      "values": {
+        "1": 0.03453,
+        "2": 0.074028,
+        "3": 0.129031,
+        "4": 0.190379
+      }
+    },
+    {
+      "id": "curse_core_guard",
+      "name": "咒魂重芯：防御",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/curse_core"
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "conditions": [
+        {
+          "type": "solo_enemy",
+          "radius": 4
+        }
+      ],
+      "values": {
+        "1": 0.006,
+        "2": 0.012,
+        "3": 0.024,
+        "4": 0.036
+      }
+    },
+    {
+      "id": "curse_charm",
+      "name": "诅咒纸符：千咒",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_charm/curse_charm"
+      },
+      "share": 5,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "scale_by_curse_count": 4
+      },
+      "values": {
+        "1": 0.008633,
+        "2": 0.018507,
+        "3": 0.032258,
+        "4": 0.047595
+      }
+    },
+    {
+      "id": "curse_trim_4",
+      "name": "咒魂纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "cursium",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "requires_items": [
+          "sdbf_dlc3_tetra:cursed_ring"
+        ]
+      },
+      "values": {
+        "4": 0.038076
+      }
+    }
+  ]
+}

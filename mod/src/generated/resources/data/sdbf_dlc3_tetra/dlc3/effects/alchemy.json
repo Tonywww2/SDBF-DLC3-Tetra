@@ -1,0 +1,301 @@
+{
+  "system": "alchemy",
+  "effects": [
+    {
+      "id": "alch_spirit_mark",
+      "name": "灵蚀：挂标",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/spirit_etch"
+      },
+      "share": 0,
+      "entry": "E06",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "alch_spirit",
+          "max": 1,
+          "duration": 6,
+          "clear": [
+            "death",
+            "dimension",
+            "blade"
+          ]
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "alch_spirit",
+      "name": "灵蚀血槽",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/spirit_etch"
+      },
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "consume_mark": "alch_spirit",
+        "mark_max": 1
+      },
+      "values": {
+        "1": 0.217679,
+        "2": 0.614433,
+        "3": 1.407322,
+        "4": 2.562642
+      }
+    },
+    {
+      "id": "alch_berserk",
+      "name": "狂暴血槽",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_fuller/berserk"
+      },
+      "share": 10,
+      "entry": "E03",
+      "kind": "merge_hit",
+      "params": {
+        "capped": true,
+        "self_vulnerable": {
+          "value": 0.1,
+          "seconds": 3
+        }
+      },
+      "conditions": [
+        {
+          "type": "recent_entry",
+          "entry": "E06",
+          "seconds": 2
+        }
+      ],
+      "values": {
+        "1": 0.26934,
+        "2": 0.534994,
+        "3": 1.031891,
+        "4": 1.67349
+      }
+    },
+    {
+      "id": "alch_strength",
+      "name": "力量试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_2",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_3",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_4"
+        ]
+      },
+      "share": 2,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true
+      },
+      "values": {
+        "1": 0.00309,
+        "2": 0.006624,
+        "3": 0.011545,
+        "4": 0.017034
+      }
+    },
+    {
+      "id": "alch_frenzy",
+      "name": "狂热试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_2",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_3",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_4"
+        ]
+      },
+      "share": 2,
+      "kind": "conditional_bonus",
+      "conditions": [
+        {
+          "type": "low_health",
+          "below": 0.4
+        }
+      ],
+      "values": {
+        "1": 0.017265,
+        "2": 0.037014,
+        "3": 0.064515,
+        "4": 0.095189
+      }
+    },
+    {
+      "id": "alch_fireball",
+      "name": "灼球试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/fireball_2",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/fireball_2",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/fireball_3",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/fireball_4"
+        ]
+      },
+      "share": 2,
+      "entry": "E17",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "fire"
+      },
+      "values": {
+        "2": 0.045118,
+        "3": 0.087023,
+        "4": 0.141131
+      }
+    },
+    {
+      "id": "alch_resist",
+      "name": "抗性试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_2",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_3",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_4"
+        ]
+      },
+      "share": 5,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.0025,
+        "2": 0.005,
+        "3": 0.01,
+        "4": 0.015
+      }
+    },
+    {
+      "id": "alch_life",
+      "name": "生命试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_2",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_3",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_4"
+        ]
+      },
+      "share": 5,
+      "defensive": true,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.max_health",
+        "operation": "multiply_base"
+      },
+      "values": {
+        "1": 0.0025,
+        "2": 0.005,
+        "3": 0.01,
+        "4": 0.015
+      }
+    },
+    {
+      "id": "alch_swift",
+      "name": "迅捷试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/swift_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/swift_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/swift_1"
+        ]
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:sprint_cd",
+        "operation": "addition",
+        "cap_group": "sprint_cd",
+        "group_cap": 0.15
+      },
+      "values": {
+        "1": 0.05,
+        "2": 0.05,
+        "3": 0.05,
+        "4": 0.05
+      }
+    },
+    {
+      "id": "alch_third_eye",
+      "name": "第三视线试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/third_eye_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/third_eye_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/third_eye_1"
+        ]
+      },
+      "share": 0,
+      "entry": "E15",
+      "kind": "mark",
+      "params": {
+        "apply_effects": [
+          {
+            "effect": "minecraft:glowing",
+            "amplifier": 0,
+            "seconds": 3
+          }
+        ]
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "alch_emerald",
+      "name": "绿宝石试剂",
+      "source": {
+        "type": "item",
+        "key": "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/emerald_1",
+        "keys": [
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/emerald_1",
+          "sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/emerald_1"
+        ]
+      },
+      "share": 0,
+      "kind": "attribute",
+      "params": {
+        "attribute": "minecraft:generic.luck",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    }
+  ]
+}

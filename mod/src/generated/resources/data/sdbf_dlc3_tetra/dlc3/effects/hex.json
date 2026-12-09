@@ -1,0 +1,218 @@
+{
+  "system": "hex",
+  "effects": [
+    {
+      "id": "hex_corrode",
+      "name": "咒蚀",
+      "source": {
+        "type": "trait",
+        "key": "hex_corrode"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E05",
+      "cooldown": 4,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "apply_effects": [
+          {
+            "effect": "minecraft:wither",
+            "amplifier": 0,
+            "seconds": 3,
+            "interval": 3
+          }
+        ]
+      },
+      "values": {
+        "1": 0.159,
+        "2": 0.448803,
+        "3": 1.027957,
+        "4": 1.871842
+      }
+    },
+    {
+      "id": "hex_trim_4",
+      "name": "咒纹纹样 4 件",
+      "source": {
+        "type": "set",
+        "key": "hex",
+        "pieces": 4
+      },
+      "share": 4,
+      "kind": "derived_damage",
+      "merge_into": "hex_corrode",
+      "values": {
+        "2": 0.179521,
+        "3": 0.411183,
+        "4": 0.748737
+      }
+    },
+    {
+      "id": "hex_hone_corrode",
+      "name": "咒蚀打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/hex_corrode"
+      },
+      "share": 2,
+      "kind": "derived_damage",
+      "params": {
+        "per_level": true
+      },
+      "merge_into": "hex_corrode",
+      "values": {
+        "1": 0.0318,
+        "2": 0.089761,
+        "3": 0.205591,
+        "4": 0.374368
+      }
+    },
+    {
+      "id": "hex_carve",
+      "name": "咒刻",
+      "source": {
+        "type": "trait",
+        "key": "hex_carve"
+      },
+      "share": 4,
+      "kind": "attribute",
+      "params": {
+        "attribute": "slashblade_sendims:magic_penetration",
+        "operation": "addition"
+      },
+      "values": {
+        "1": 1.668359,
+        "2": 2.516956,
+        "3": 3.69435,
+        "4": 4.854664
+      }
+    },
+    {
+      "id": "hex_rage",
+      "name": "暴怒",
+      "source": {
+        "type": "trait",
+        "key": "rage"
+      },
+      "slots": [
+        "socket"
+      ],
+      "share": 8,
+      "entry": "E03",
+      "cooldown": 5,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "target_last_attacker",
+          "seconds": 3
+        }
+      ],
+      "values": {
+        "1": 0.217267,
+        "2": 0.431562,
+        "3": 0.832392,
+        "4": 1.349949
+      }
+    },
+    {
+      "id": "hex_shadow_mark",
+      "name": "咒影：挂标",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/hex_shadow"
+      },
+      "share": 0,
+      "entry": "E05",
+      "kind": "mark",
+      "params": {
+        "apply_mark": {
+          "id": "hex_shadow",
+          "max": 1,
+          "duration": 6,
+          "clear": [
+            "death",
+            "dimension"
+          ]
+        }
+      },
+      "values": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1
+      }
+    },
+    {
+      "id": "hex_shadow",
+      "name": "咒影",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_edge/hex_shadow"
+      },
+      "share": 10,
+      "entry": "E07",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "magic",
+        "consume_mark": "hex_shadow",
+        "mark_max": 1
+      },
+      "values": {
+        "1": 0.217679,
+        "2": 0.614433,
+        "3": 1.407322,
+        "4": 2.562642
+      }
+    },
+    {
+      "id": "hex_jade_shield",
+      "name": "玉璋：护盾",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/jade_seal"
+      },
+      "share": 6,
+      "defensive": true,
+      "entry": "E02",
+      "cooldown": 20,
+      "kind": "shield",
+      "params": {
+        "duration": 20
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "hex_jade",
+      "name": "玉璋",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/jade_seal"
+      },
+      "share": 10,
+      "kind": "conditional_bonus",
+      "conditions": [
+        {
+          "type": "has_shield"
+        }
+      ],
+      "values": {
+        "1": 0.032713,
+        "2": 0.070132,
+        "3": 0.12224,
+        "4": 0.180359
+      }
+    }
+  ]
+}

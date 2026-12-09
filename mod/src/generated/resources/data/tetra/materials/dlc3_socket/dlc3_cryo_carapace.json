@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_cryo_carapace",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "titan_moon:cryo_carapace"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "82a6b6",
+    "texture": "82a6b6"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

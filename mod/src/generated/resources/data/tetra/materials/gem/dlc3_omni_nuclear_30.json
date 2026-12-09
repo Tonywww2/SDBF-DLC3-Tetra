@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_omni_nuclear_30",
+  "category": "gem",
+  "material": {
+    "items": [
+      "kubejs:omni_nuclear_30"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "313640",
+    "texture": "313640"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 82,
+  "secondary": 79,
+  "tertiary": 44,
+  "durability": 650,
+  "integrityCost": 10,
+  "integrityGain": 14,
+  "magicCapacity": 218,
+  "toolLevel": 4,
+  "toolEfficiency": 8.8,
+  "textures": [
+    "shiny",
+    "crude"
+  ]
+}

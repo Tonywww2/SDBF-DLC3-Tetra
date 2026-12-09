@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_ancient_planks",
+  "category": "wood",
+  "material": {
+    "items": [
+      "quark:ancient_planks"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "e0dee0",
+    "texture": "e0dee0"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 62,
+  "secondary": 39,
+  "tertiary": 37,
+  "durability": 580,
+  "integrityCost": 8,
+  "integrityGain": 14,
+  "magicCapacity": 155,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

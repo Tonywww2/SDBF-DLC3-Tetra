@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/molten_heart_conduit",
+  "slots": [
+    "molten_heart/conduit"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:fire_charge"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "moduleKey": "molten_heart/conduit",
+      "moduleVariant": "molten_conduit/fire_charge"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:slime_ball"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

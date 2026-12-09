@@ -1,0 +1,1457 @@
+{
+  "cores": {
+    "rift_core/core_1": {
+      "tier": 1,
+      "cap": 2
+    },
+    "rift_core/core_2": {
+      "tier": 2,
+      "cap": 3
+    },
+    "rift_core/core_3": {
+      "tier": 3,
+      "cap": 4
+    },
+    "rift_core/core_4": {
+      "tier": 4,
+      "cap": 5
+    }
+  },
+  "stabilizers": {
+    "rift_stabilizer/health_copper_iron": {
+      "type": "health",
+      "value": 0.05
+    },
+    "rift_stabilizer/health_ironwood": {
+      "type": "health",
+      "value": 0.049
+    },
+    "rift_stabilizer/health_sentrite": {
+      "type": "health",
+      "value": 0.053
+    },
+    "rift_stabilizer/health_manasteel": {
+      "type": "health",
+      "value": 0.08
+    },
+    "rift_stabilizer/attack_copper_iron": {
+      "type": "attack",
+      "value": 0.05
+    },
+    "rift_stabilizer/attack_ironwood": {
+      "type": "attack",
+      "value": 0.049
+    },
+    "rift_stabilizer/attack_sentrite": {
+      "type": "attack",
+      "value": 0.053
+    },
+    "rift_stabilizer/attack_manasteel": {
+      "type": "attack",
+      "value": 0.08
+    },
+    "rift_stabilizer/time_copper_iron": {
+      "type": "time",
+      "value": 10.0
+    },
+    "rift_stabilizer/time_ironwood": {
+      "type": "time",
+      "value": 10.0
+    },
+    "rift_stabilizer/time_sentrite": {
+      "type": "time",
+      "value": 11.0
+    },
+    "rift_stabilizer/time_manasteel": {
+      "type": "time",
+      "value": 16.0
+    }
+  },
+  "probes": {
+    "rift_probe_wave/": "wave",
+    "rift_probe_count/": "count",
+    "rift_probe_swap/": "swap"
+  },
+  "overclock_pressure": {
+    "health": 0.12,
+    "attack": 0.08
+  },
+  "waves": {
+    "1": 3,
+    "2": 4,
+    "3": 5,
+    "4": 6
+  },
+  "counts": {
+    "1": [
+      4,
+      5,
+      6
+    ],
+    "2": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "3": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "4": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "wave_time": {
+    "base": 70,
+    "step": 10
+  },
+  "setup_ticks": 100,
+  "shard_base": {
+    "1": 3,
+    "2": 5,
+    "3": 7,
+    "4": 9
+  },
+  "completion": {
+    "1": [
+      {
+        "item": "slashblade:proudsoul",
+        "count": 4
+      }
+    ],
+    "2": [
+      {
+        "item": "kubejs:alter_fiery",
+        "count": 1
+      }
+    ],
+    "3": [
+      {
+        "item": "kubejs:basepoint_alloy",
+        "count": 1
+      }
+    ],
+    "4": [
+      {
+        "item": "titan_moon:tholin_fibre",
+        "count": 1
+      }
+    ]
+  },
+  "leave_distance": 128,
+  "spawn_radius": 16,
+  "mob_return_distance": 128,
+  "join_radius": 32,
+  "charge_shards": 1,
+  "torch": {
+    "min_core": 2,
+    "shards": 1,
+    "materials": 4,
+    "reward_shards": 1,
+    "reward_materials": 2
+  },
+  "regions": [
+    {
+      "id": "deep_realm_1",
+      "dims": [
+        "sdbf:deep_realm_level_1"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "minecraft:skeleton",
+            "minecraft:spider"
+          ],
+          "extras": [
+            "species:ghoul",
+            "minecraft:witch"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:deep_realm_1/terra_entity_giant_shelly",
+        "sdbf:deep_realm_1/terra_entity_tomb_crawler"
+      ],
+      "materials": [
+        "minecraft:iron_ingot",
+        "minecraft:gold_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "twilight",
+      "dims": [
+        "twilightforest:twilight_forest"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "twilightforest:kobold",
+            "twilightforest:redcap",
+            "twilightforest:skeleton_druid"
+          ],
+          "extras": [
+            "twilightforest:fire_beetle"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "twilightforest:ironwood_ingot",
+        "twilightforest:raven_feather"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "aether",
+      "dims": [
+        "aether:the_aether"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "aether:cockatrice",
+            "aether:blue_swet",
+            "deep_aether:venomite"
+          ],
+          "extras": [
+            "aether:zephyr"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "aether:ambrosium_shard",
+        "aether:zanite_gemstone"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "moon",
+      "dims": [
+        "ad_astra:moon"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "ad_astra:corrupted_lunarian",
+            "minecraft:stray"
+          ],
+          "extras": [
+            "minecraft:spider",
+            "ad_astra:star_crawler"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:moon/ad_astra_corrupted_lunarian",
+        "sdbf:moon/ad_astra_star_crawler"
+      ],
+      "materials": [
+        "ad_astra:desh_ingot",
+        "minecraft:iron_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "nether",
+      "dims": [
+        "minecraft:the_nether"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombified_piglin",
+            "terra_entity:demon_eye",
+            "minecraft:blaze"
+          ],
+          "extras": [
+            "minecraft:zoglin",
+            "minecraft:wither_skeleton"
+          ]
+        }
+      ],
+      "bosses": [
+        "apotheosis:the_nether/piglin_brute",
+        "apotheosis:the_nether/wither_skeleton",
+        "apotheosis:the_nether/zombified_piglin"
+      ],
+      "materials": [
+        "minecraft:gold_ingot",
+        "minecraft:blaze_rod"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "mars",
+      "dims": [
+        "ad_astra:mars"
+      ],
+      "tier": 1,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "ad_astra:martian_raptor",
+            "minecraft:husk",
+            "minecraft:phantom"
+          ],
+          "extras": [
+            "minecraft:zoglin",
+            "minecraft:wither_skeleton"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:mars/ad_astra_martian_raptor",
+        "sdbf:mars/ad_astra_star_crawler"
+      ],
+      "materials": [
+        "minecraft:gold_ingot",
+        "ad_astra:ostrum_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "deep_realm_2",
+      "dims": [
+        "sdbf:deep_realm_level_2"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "terra_entity:pixie",
+            "terra_entity:spore_zombie",
+            "terra_entity:spore_skeleton"
+          ],
+          "extras": [
+            "terra_entity:granite_elemental",
+            "terra_entity:possess_armor"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:deep_realm_2/terra_entity_pixie",
+        "sdbf:deep_realm_2/terra_entity_possess_armor",
+        "sdbf:deep_realm_2/terra_entity_granite_elemental"
+      ],
+      "materials": [
+        "kubejs:mysterious_alkali_crystal"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "venus",
+      "dims": [
+        "ad_astra:venus"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "ad_astra:pygro",
+            "ad_astra:zombified_pygro",
+            "ad_astra:mogler"
+          ],
+          "extras": [
+            "ad_astra:pygro_brute",
+            "ad_astra:zombified_mogler"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "ad_astra:calorite_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "mercury",
+      "dims": [
+        "ad_astra:mercury"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "ad_astra:zombified_mogler",
+            "minecraft:magma_cube",
+            "cataclysm:koboleton"
+          ],
+          "extras": [
+            "cataclysm:wadjet"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "ad_astra:mercury_stone"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "midnight",
+      "dims": [
+        "midnight:the_midnight"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "midnight:rifter",
+            "midnight:stinger",
+            "midnight:nova"
+          ],
+          "extras": [
+            "midnight:nightstag"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "midnight:nagrilite_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "undergarden",
+      "dims": [
+        "undergarden:undergarden"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "undergarden:rotling",
+            "undergarden:rotwalker",
+            "undergarden:muncher"
+          ],
+          "extras": [
+            "undergarden:rotbeast",
+            "undergarden:nargoyle"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "undergarden:froststeel_ingot",
+        "undergarden:utherium_crystal"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "the_end",
+      "dims": [
+        "minecraft:the_end"
+      ],
+      "tier": 2,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:enderman",
+            "minecraft:endermite",
+            "cataclysm:endermaptera"
+          ],
+          "extras": [
+            "minecraft:shulker"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "minecraft:ender_pearl",
+        "minecraft:popped_chorus_fruit"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "asteroid_belt",
+      "dims": [
+        "sdbf:asteroid_belt"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "minecraft:skeleton",
+            "terra_entity:meteor_head"
+          ],
+          "extras": [
+            "minecraft:cave_spider",
+            "terra_entity:demon_eye"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:asteroid_belt/minecraft_zombie",
+        "sdbf:asteroid_belt/terra_entity_meteor_head",
+        "sdbf:asteroid_belt/terra_entity_wyvern"
+      ],
+      "materials": [
+        "nuclearcraft:cobalt_ingot",
+        "nuclearcraft:platinum_ingot"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "bumblezone",
+      "dims": [
+        "the_bumblezone:the_bumblezone"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "the_bumblezone:rootmin",
+            "the_bumblezone:honey_slime"
+          ],
+          "extras": [
+            "minecraft:evoker"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "the_bumblezone:honey_crystal_shards",
+        "minecraft:honeycomb"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "saturn_ring",
+      "dims": [
+        "slashblade_sendims:saturn_ring"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "twilightforest:lower_goblin_knight",
+            "twilightforest:pinch_beetle",
+            "twilightforest:helmet_crab"
+          ],
+          "extras": [
+            "twilightforest:blockchain_goblin",
+            "twilightforest:yeti"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "tetra:geode",
+        "slashblade:proudsoul"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0
+      ],
+      "attack": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ],
+      "attack_op": "multiply_total",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "inside_the_end",
+      "dims": [
+        "sdbf:inside_the_end"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:endermite",
+            "terra_entity:ghost",
+            "terra_entity:possess_armor"
+          ],
+          "extras": [
+            "minecraft:evoker",
+            "minecraft:vindicator"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:inside_the_end/terra_entity_possess_armor",
+        "sdbf:inside_the_end/minecraft_vindicator",
+        "sdbf:inside_the_end/minecraft_shulker",
+        "sdbf:inside_the_end/minecraft_endermite",
+        "sdbf:inside_the_end/terra_entity_ghost",
+        "sdbf:inside_the_end/minecraft_evoker",
+        "sdbf:inside_the_end/terra_entity_wyvern"
+      ],
+      "materials": [
+        "draconicevolution:draconium_dust",
+        "minecraft:ender_pearl"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_abydos",
+      "dims": [
+        "sgjourney:abydos"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:husk",
+            "minecraft:spider",
+            "cataclysm:koboleton"
+          ],
+          "extras": [
+            "undergarden:sploogie",
+            "cataclysm:wadjet"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/abydos/minecraft_spider",
+        "sdbf:sgjourney/abydos/undergarden_sploogie",
+        "sdbf:sgjourney/abydos/cataclysm_koboleton",
+        "sdbf:sgjourney/abydos/cataclysm_wadjet"
+      ],
+      "materials": [
+        "sgjourney:raw_naquadah"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_athos",
+      "dims": [
+        "sgjourney:athos"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "minecraft:skeleton",
+            "minecraft:spider"
+          ],
+          "extras": [
+            "twilightforest:hostile_wolf",
+            "species:leaf_hanger"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/athos/minecraft_zombie",
+        "sdbf:sgjourney/athos/species_leaf_hanger",
+        "sdbf:sgjourney/athos/twilightforest_hostile_wolf",
+        "sdbf:sgjourney/athos/minecraft_witch"
+      ],
+      "materials": [
+        "aether:ambrosium_shard"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_chulak",
+      "dims": [
+        "sgjourney:chulak"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "twilightforest:redcap",
+            "minecraft:pillager"
+          ],
+          "extras": [
+            "twilightforest:lower_goblin_knight",
+            "species:ghoul"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/chulak/minecraft_zombie",
+        "sdbf:sgjourney/chulak/twilightforest_redcap",
+        "sdbf:sgjourney/chulak/minecraft_pillager",
+        "sdbf:sgjourney/chulak/twilightforest_lower_goblin_knight"
+      ],
+      "materials": [
+        "sgjourney:naquadah_nugget"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_lantea",
+      "dims": [
+        "sgjourney:lantea"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:drowned",
+            "cataclysm:deepling",
+            "cataclysm:symbiocto"
+          ],
+          "extras": [
+            "cataclysm:deepling_angler",
+            "cataclysm:deepling_brute"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/lantea/minecraft_drowned",
+        "sdbf:sgjourney/lantea/cataclysm_deepling",
+        "sdbf:sgjourney/lantea/cataclysm_deepling_angler",
+        "sdbf:sgjourney/lantea/cataclysm_deepling_brute"
+      ],
+      "materials": [
+        "minecraft:prismarine_shard"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_rima",
+      "dims": [
+        "sgjourney:rima"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:skeleton",
+            "minecraft:spider",
+            "species:cliff_hanger"
+          ],
+          "extras": [
+            "darkerdepths:body_snatcher",
+            "species:quake"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/rima/minecraft_skeleton",
+        "sdbf:sgjourney/rima/minecraft_enderman",
+        "sdbf:sgjourney/rima/species_cliff_hanger",
+        "sdbf:sgjourney/rima/species_quake"
+      ],
+      "materials": [
+        "sgjourney:raw_naquadah"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_tollan",
+      "dims": [
+        "sgjourney:tollan"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:magma_cube",
+            "minecraft:blaze",
+            "minecraft:wither_skeleton"
+          ],
+          "extras": [
+            "thermal:basalz",
+            "twilightforest:carminite_ghastling"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/tollan/minecraft_magma_cube",
+        "sdbf:sgjourney/tollan/minecraft_blaze",
+        "sdbf:sgjourney/tollan/minecraft_wither_skeleton",
+        "sdbf:sgjourney/tollan/thermal_basalz"
+      ],
+      "materials": [
+        "sgjourney:raw_trinium"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "sgj_unitas",
+      "dims": [
+        "sgjourney:unitas"
+      ],
+      "tier": 3,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:husk",
+            "midnight:nova",
+            "midnight:crystal_bug"
+          ],
+          "extras": [
+            "ad_astra:sulfur_creeper",
+            "undergarden:scintling"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:sgjourney/unitas/minecraft_husk",
+        "sdbf:sgjourney/unitas/ad_astra_sulfur_creeper",
+        "sdbf:sgjourney/unitas/midnight_nova",
+        "sdbf:sgjourney/unitas/species_quake"
+      ],
+      "materials": [
+        "sgjourney:unity_shard"
+      ],
+      "health": [
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75
+      ],
+      "attack": [
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.6
+    },
+    {
+      "id": "overworld",
+      "dims": [
+        "minecraft:overworld"
+      ],
+      "tier": 3,
+      "requires_tag": "sdbf.world_lock",
+      "pools": [
+        {
+          "normals": [
+            "minecraft:zombie",
+            "minecraft:skeleton",
+            "minecraft:spider"
+          ],
+          "extras": [
+            "minecraft:witch",
+            "minecraft:vindicator"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "minecraft:echo_shard",
+        "minecraft:diamond"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "glacio",
+      "dims": [
+        "ad_astra:glacio"
+      ],
+      "tier": 4,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "cataclysm:draugr",
+            "cataclysm:royal_draugr"
+          ],
+          "extras": [
+            "cataclysm:elite_draugr"
+          ]
+        }
+      ],
+      "bosses": [],
+      "materials": [
+        "ad_astra:ice_shard"
+      ],
+      "health": [
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "attack": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "attack_op": "addition",
+      "speed": 0.1,
+      "knockback": 0.9
+    },
+    {
+      "id": "titan",
+      "dims": [
+        "titan_moon:titan"
+      ],
+      "tier": 4,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "titan_moon:tholin_weaver",
+            "titan_moon:ammonia_stalker",
+            "titan_moon:corrupted_probe"
+          ],
+          "extras": [
+            "titan_moon:cryo_scavenger"
+          ]
+        }
+      ],
+      "bosses": [
+        "sdbf:titan/titan_moon_cryo_scavenger",
+        "sdbf:titan/titan_moon_tholin_weaver",
+        "sdbf:titan/titan_moon_corrupted_probe",
+        "sdbf:titan/titan_moon_ammonia_stalker"
+      ],
+      "materials": [
+        "titan_moon:meteoric_iron_ingot",
+        "titan_moon:cryo_carapace"
+      ],
+      "health": [
+        0.1,
+        0.15,
+        0.2,
+        0.3,
+        0.35,
+        0.4
+      ],
+      "attack": [
+        0.025,
+        0.025,
+        0.05,
+        0.075,
+        0.075,
+        0.1
+      ],
+      "attack_op": "multiply_base",
+      "speed": 0.05,
+      "knockback": 0.5
+    },
+    {
+      "id": "deep_realm_4",
+      "dims": [
+        "deeprealm_4th:fourth_layer"
+      ],
+      "tier": 4,
+      "requires_tag": null,
+      "pools": [
+        {
+          "normals": [
+            "minecraft:husk",
+            "cataclysm:koboleton",
+            "minecraft:skeleton"
+          ],
+          "extras": []
+        },
+        {
+          "normals": [
+            "minecraft:wither_skeleton",
+            "thermal:basalz",
+            "minecraft:blaze"
+          ],
+          "extras": []
+        },
+        {
+          "normals": [
+            "minecraft:vindicator",
+            "twilightforest:redcap",
+            "twilightforest:hostile_wolf"
+          ],
+          "extras": [
+            "twilightforest:redcap_sapper"
+          ]
+        },
+        {
+          "normals": [
+            "minecraft:drowned",
+            "cataclysm:deepling",
+            "cataclysm:deepling_priest"
+          ],
+          "extras": []
+        }
+      ],
+      "bosses": [
+        "sdbf:deep_realm_4/arid/minecraft_husk",
+        "sdbf:deep_realm_4/arid/cataclysm_koboleton",
+        "sdbf:deep_realm_4/infernal/minecraft_wither_skeleton",
+        "sdbf:deep_realm_4/infernal/thermal_basalz",
+        "sdbf:deep_realm_4/woodland/minecraft_vindicator",
+        "sdbf:deep_realm_4/woodland/twilightforest_redcap_sapper",
+        "sdbf:deep_realm_4/oceanic/minecraft_drowned",
+        "sdbf:deep_realm_4/oceanic/cataclysm_deepling"
+      ],
+      "materials": [
+        "deeprealm_4th:star_slurry_crystal"
+      ],
+      "health": [
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35
+      ],
+      "attack": [
+        0.025,
+        0.025,
+        0.05,
+        0.075,
+        0.075,
+        0.1
+      ],
+      "attack_op": "multiply_base",
+      "speed": 0.05,
+      "knockback": 0.5
+    }
+  ]
+}

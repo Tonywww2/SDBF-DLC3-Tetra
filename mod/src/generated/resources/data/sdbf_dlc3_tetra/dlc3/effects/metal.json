@@ -1,0 +1,191 @@
+{
+  "system": "metal",
+  "effects": [
+    {
+      "id": "metal_ranger",
+      "name": "游侠",
+      "source": {
+        "type": "trait",
+        "key": "ranger"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E03",
+      "cooldown": 4,
+      "kind": "merge_hit",
+      "params": {
+        "capped": true
+      },
+      "conditions": [
+        {
+          "type": "nearby_enemies",
+          "radius": 4,
+          "min": 2
+        }
+      ],
+      "values": {
+        "1": 0.37528,
+        "2": 0.745425,
+        "3": 1.437768,
+        "4": 2.331729
+      }
+    },
+    {
+      "id": "metal_lavish",
+      "name": "奢侈打击",
+      "source": {
+        "type": "trait",
+        "key": "lavish_strike"
+      },
+      "slots": [
+        "blade_material"
+      ],
+      "share": 10,
+      "entry": "E04",
+      "cooldown": 5,
+      "kind": "derived_damage",
+      "params": {
+        "damage_type": "physical",
+        "item_cost": {
+          "item": "minecraft:gold_nugget",
+          "amount": 1
+        }
+      },
+      "values": {
+        "1": 0.364556,
+        "2": 0.592228,
+        "3": 0.90737,
+        "4": 1.3264
+      }
+    },
+    {
+      "id": "metal_hard_edge",
+      "name": "坚锋",
+      "source": {
+        "type": "trait",
+        "key": "hard_edge"
+      },
+      "slots": [
+        "handle_material",
+        "scabbard_material",
+        "tsuba_material"
+      ],
+      "share": 4,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true
+      },
+      "values": {
+        "1": 0.006179,
+        "2": 0.013247,
+        "3": 0.02309,
+        "4": 0.034068
+      }
+    },
+    {
+      "id": "metal_ward",
+      "name": "护持",
+      "source": {
+        "type": "trait",
+        "key": "ward"
+      },
+      "share": 2,
+      "defensive": true,
+      "entry": "E01",
+      "cooldown": 5,
+      "first_hit_only": false,
+      "kind": "guard",
+      "params": {
+        "window": 2
+      },
+      "values": {
+        "1": 0.003333,
+        "2": 0.006667,
+        "3": 0.013333,
+        "4": 0.02
+      }
+    },
+    {
+      "id": "metal_sunk_edge",
+      "name": "沉锋",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/sunk_edge"
+      },
+      "share": 10,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true
+      },
+      "values": {
+        "1": 0.015448,
+        "2": 0.033118,
+        "3": 0.057724,
+        "4": 0.08517
+      }
+    },
+    {
+      "id": "metal_heavy_guard",
+      "name": "重护",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/heavy_guard"
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "defense",
+      "params": {
+        "categories": [
+          "hostile"
+        ]
+      },
+      "values": {
+        "1": 0.003,
+        "2": 0.006,
+        "3": 0.012,
+        "4": 0.018
+      }
+    },
+    {
+      "id": "metal_redstone_heart",
+      "name": "红石护心",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_core/redstone_heart"
+      },
+      "share": 6,
+      "defensive": true,
+      "kind": "periodic_shield",
+      "params": {
+        "interval": 30
+      },
+      "values": {
+        "2": 0.009,
+        "3": 0.018,
+        "4": 0.027
+      }
+    },
+    {
+      "id": "metal_hone_edge",
+      "name": "坚锋打磨",
+      "source": {
+        "type": "improvement",
+        "key": "slashblade/dlc3_hone/hard_edge"
+      },
+      "share": 2,
+      "kind": "conditional_bonus",
+      "params": {
+        "direct_only": true,
+        "per_level": true
+      },
+      "values": {
+        "1": 0.00309,
+        "2": 0.006624,
+        "3": 0.011545,
+        "4": 0.017034
+      }
+    }
+  ]
+}

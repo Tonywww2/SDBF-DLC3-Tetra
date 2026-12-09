@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_condensed_acetylene",
+  "category": "fibre",
+  "material": {
+    "items": [
+      "titan_moon:condensed_acetylene"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "968560",
+    "texture": "968560"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 67,
+  "secondary": 69,
+  "tertiary": 42,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "vent",
+    "metal"
+  ]
+}

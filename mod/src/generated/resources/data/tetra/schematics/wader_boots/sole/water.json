@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/wader_boots_sole_water",
+  "slots": [
+    "wader_boots/sole"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "aether:blue_aercloud"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "wader_boots/sole",
+      "moduleVariant": "wader_sole/water"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

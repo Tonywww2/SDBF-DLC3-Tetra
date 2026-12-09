@@ -1,0 +1,233 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "alchemy_ring/offense"
+  ],
+  "variants": [
+    {
+      "key": "alchemy_offense/strength_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_offense/strength_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "alchemy_offense/strength_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "alchemy_offense/strength_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "alchemy_offense/frenzy_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_offense/frenzy_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "alchemy_offense/frenzy_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "alchemy_offense/frenzy_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "alchemy_offense/fireball_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "alchemy_offense/fireball_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "alchemy_offense/fireball_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "alchemy_offense/swift_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_offense/third_eye_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_offense/emerald_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/offense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    }
+  ]
+}

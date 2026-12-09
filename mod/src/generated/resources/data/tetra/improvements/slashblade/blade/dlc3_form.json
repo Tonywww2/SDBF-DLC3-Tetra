@@ -1,0 +1,22 @@
+[
+  {
+    "key": "slashblade/dlc3_form/break",
+    "level": 0,
+    "group": "dlc3_form"
+  },
+  {
+    "key": "slashblade/dlc3_form/chain",
+    "level": 0,
+    "group": "dlc3_form"
+  },
+  {
+    "key": "slashblade/dlc3_form/spread",
+    "level": 0,
+    "group": "dlc3_form"
+  },
+  {
+    "key": "slashblade/dlc3_form/strike",
+    "level": 0,
+    "group": "dlc3_form"
+  }
+]

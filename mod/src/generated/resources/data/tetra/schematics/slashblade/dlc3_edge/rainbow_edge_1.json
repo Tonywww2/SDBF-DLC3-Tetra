@@ -1,0 +1,45 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/rainbow_edge_1",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 3,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:bone"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/rainbow_edge": 1
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "aether:zanite_gemstone"
+        ],
+        "count": 1
+      }
+    },
+    {
+      "materialSlot": 2,
+      "material": {
+        "tag": "forge:ingots/steel",
+        "count": 1
+      }
+    }
+  ]
+}

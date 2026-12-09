@@ -1,0 +1,37 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/wader_boots_shell",
+  "slots": [
+    "wader_boots/shell"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "major",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "minecraft:leather"
+        ],
+        "count": 3
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "wader_boots/shell",
+      "moduleVariant": "wader_shell/leather"
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:string"
+        ],
+        "count": 2
+      }
+    }
+  ]
+}

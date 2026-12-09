@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_toxic_gland",
+  "category": "skin",
+  "material": {
+    "items": [
+      "titan_moon:toxic_gland"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "2b5830",
+    "texture": "2b5830"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 68,
+  "secondary": 67,
+  "tertiary": 38,
+  "durability": 570,
+  "integrityCost": 9,
+  "integrityGain": 14,
+  "magicCapacity": 188,
+  "toolLevel": 4,
+  "toolEfficiency": 8.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

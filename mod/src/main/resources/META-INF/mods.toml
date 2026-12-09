@@ -1,0 +1,55 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "SDBF DLC 3 · Tetra"
+authors = "${mod_authors}"
+description = '''
+千界万锻 DLC 3 的 Tetra 内容扩展：拔刀剑特效引擎、DLC 物品与 Tetra 数据。
+'''
+
+[[dependencies.${mod_id}]]
+modId = "forge"
+mandatory = true
+versionRange = "${forge_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+mandatory = true
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "tetra"
+mandatory = true
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "slashblade"
+mandatory = true
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
+
+# 闪避成功事件（入口 E16）自 1.1.6 起提供
+[[dependencies.${mod_id}]]
+modId = "slashblade_sendims"
+mandatory = true
+versionRange = "[1.1.6,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "curios"
+mandatory = true
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

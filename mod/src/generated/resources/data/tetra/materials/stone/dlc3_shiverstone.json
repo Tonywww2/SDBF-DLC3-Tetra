@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_shiverstone",
+  "category": "stone",
+  "material": {
+    "items": [
+      "undergarden:shiverstone"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "465053",
+    "texture": "465053"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 14,
+  "secondary": 7.7,
+  "tertiary": 6.6,
+  "durability": 245,
+  "integrityCost": 4,
+  "integrityGain": 4,
+  "magicCapacity": 80,
+  "toolLevel": 3,
+  "toolEfficiency": 6.5,
+  "textures": [
+    "grainy",
+    "crude"
+  ]
+}

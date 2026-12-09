@@ -1,0 +1,28 @@
+{
+  "key": "dlc3_blue_corundum_cluster",
+  "category": "dlc3_socket",
+  "material": {
+    "items": [
+      "quark:blue_corundum_cluster"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "64bdea",
+    "texture": "64bdea"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 0,
+  "secondary": 0,
+  "tertiary": 0,
+  "durability": 0,
+  "integrityCost": 0,
+  "integrityGain": 0,
+  "magicCapacity": 0,
+  "textures": [
+    "default"
+  ]
+}

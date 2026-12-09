@@ -1,0 +1,41 @@
+{
+  "localizationKey": "sdbf_dlc3_tetra/dlc3_edge/tribulation_2",
+  "slots": [
+    "slashblade/blade"
+  ],
+  "materialSlotCount": 2,
+  "displayType": "improvement",
+  "glyph": {
+    "textureX": 95,
+    "textureY": 32
+  },
+  "requirement": {
+    "type": "tetra:never"
+  },
+  "outcomes": [
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "enderio:vibrant_alloy_ingot"
+        ],
+        "count": 2
+      },
+      "requiredTools": {
+        "hammer_dig": 2
+      },
+      "improvements": {
+        "slashblade/dlc3_edge/tribulation": 2
+      }
+    },
+    {
+      "materialSlot": 1,
+      "material": {
+        "items": [
+          "minecraft:lightning_rod"
+        ],
+        "count": 1
+      }
+    }
+  ]
+}

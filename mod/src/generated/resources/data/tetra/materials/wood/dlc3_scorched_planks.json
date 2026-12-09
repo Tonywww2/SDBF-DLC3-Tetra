@@ -1,0 +1,31 @@
+{
+  "key": "dlc3_scorched_planks",
+  "category": "wood",
+  "material": {
+    "items": [
+      "sdbf_dlc3_tetra:scorched_planks"
+    ],
+    "count": 1
+  },
+  "tints": {
+    "glyph": "4a2f1d",
+    "texture": "4a2f1d"
+  },
+  "requiredTools": {
+    "hammer_dig": 1
+  },
+  "replace": true,
+  "primary": 1.5,
+  "secondary": 0.9,
+  "tertiary": 0.9,
+  "durability": 245,
+  "integrityCost": 1,
+  "integrityGain": 3,
+  "magicCapacity": 90,
+  "toolLevel": 3,
+  "toolEfficiency": 6.0,
+  "textures": [
+    "crude",
+    "default"
+  ]
+}

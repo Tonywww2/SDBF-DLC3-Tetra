@@ -1,0 +1,81 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "rift_pearl/probe"
+  ],
+  "variants": [
+    {
+      "materials": [
+        "tetra:metal/"
+      ],
+      "key": "rift_probe_wave/",
+      "effects": {
+        "dlc3_rift_probe": 1
+      },
+      "extract": {
+        "glyph": {
+          "textureX": 0,
+          "textureY": 0,
+          "tint": "ffffff"
+        },
+        "availableTextures": [
+          "default"
+        ],
+        "models": [
+          {
+            "location": "sdbf_dlc3_tetra:item/rift_pearl/probe/"
+          }
+        ]
+      }
+    },
+    {
+      "materials": [
+        "tetra:stone/"
+      ],
+      "key": "rift_probe_count/",
+      "effects": {
+        "dlc3_rift_probe": 2
+      },
+      "extract": {
+        "glyph": {
+          "textureX": 0,
+          "textureY": 0,
+          "tint": "ffffff"
+        },
+        "availableTextures": [
+          "default"
+        ],
+        "models": [
+          {
+            "location": "sdbf_dlc3_tetra:item/rift_pearl/probe/"
+          }
+        ]
+      }
+    },
+    {
+      "materials": [
+        "tetra:gem/"
+      ],
+      "key": "rift_probe_swap/",
+      "effects": {
+        "dlc3_rift_probe": 3
+      },
+      "extract": {
+        "glyph": {
+          "textureX": 0,
+          "textureY": 0,
+          "tint": "ffffff"
+        },
+        "availableTextures": [
+          "default"
+        ],
+        "models": [
+          {
+            "location": "sdbf_dlc3_tetra:item/rift_pearl/probe/"
+          }
+        ]
+      }
+    }
+  ]
+}

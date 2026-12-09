@@ -1,0 +1,185 @@
+{
+  "replace": true,
+  "type": "tetra:basic_major_module",
+  "slots": [
+    "alchemy_ring/defense"
+  ],
+  "variants": [
+    {
+      "key": "alchemy_defense/resist_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_defense/resist_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "alchemy_defense/resist_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "alchemy_defense/resist_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "alchemy_defense/life_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_defense/life_2",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 2
+      }
+    },
+    {
+      "key": "alchemy_defense/life_3",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 3
+      }
+    },
+    {
+      "key": "alchemy_defense/life_4",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 4
+      }
+    },
+    {
+      "key": "alchemy_defense/swift_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_defense/third_eye_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    },
+    {
+      "key": "alchemy_defense/emerald_1",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/alchemy_ring/defense"
+        }
+      ],
+      "effects": {
+        "dlc3_tier": 1
+      }
+    }
+  ]
+}
