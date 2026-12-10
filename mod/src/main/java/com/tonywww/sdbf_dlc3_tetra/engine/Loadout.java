@@ -26,6 +26,8 @@ public final class Loadout {
     public final Map<String, List<EffectInstance>> after;
     /** 「目标.参数」→ 增量（kind = modifier，例如熔火持续 +5 秒、炙烤点燃 +2 秒）。 */
     public final Map<String, Double> modifiers;
+    /** 分连段内外的效果（平衡调整方案），由 {@link Families#refresh} 切换数值。 */
+    public final List<EffectInstance> tuned;
     public final long fingerprint;
 
     Loadout(List<PartTrait> traits, List<ImprovementRef> improvements, Map<String, List<EffectInstance>> byEntry,
@@ -44,6 +46,12 @@ public final class Loadout {
         this.actives = Collections.unmodifiableList(actives);
         this.after = after;
         this.modifiers = modifiers;
+        java.util.LinkedHashSet<EffectInstance> tuned = new java.util.LinkedHashSet<>();
+        for (List<EffectInstance> list : byEntry.values()) {
+            for (EffectInstance inst : list) if (inst.hasFamily()) tuned.add(inst);
+        }
+        for (EffectInstance inst : passivesAndActives) if (inst.hasFamily()) tuned.add(inst);
+        this.tuned = List.copyOf(tuned);
         this.fingerprint = fingerprint;
     }
 

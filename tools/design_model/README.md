@@ -8,13 +8,31 @@
 | `regen.py <gen_名> <文档名> [write]` | 先比对生成结果与现有文档的差异，加 `write` 才写回 |
 | `recount2.py` | 汇总各体系的配装选项数和阶段比例 |
 | `slotgen.py` | 从体系文档整理槽位与饰品总表第 5 节的占用 |
-| `export.py [--out <目录>] [--instance <实例 minecraft 目录>]` | 导出模组数据到 `mod/src/generated/resources/`：数值表、入口、材料词条表、DLC 材料的 Tetra 定义、DLC 镶嵌、升格（改造与原理图）、各体系的效果表、施工改造与打磨线（改造与原理图）、模块化饰品的模块与原理图、语言文件。读取实例的 `kubejs/server_scripts/tetra/`、`kubejs/data/tetra/`（主包材料、模块与改造）和 `mods/tetra-*.jar`；文档生成在临时目录里运行，不改 `docs/`。输出目录只放导出结果，这次没有写到的旧文件会被删除 |
+| `export.py [--out <目录>] [--instance <实例 minecraft 目录>]` | 导出模组数据到 `mod/src/generated/resources/`：数值表、入口、材料词条表、DLC 材料的 Tetra 定义、DLC 镶嵌、升格（改造与原理图）、各体系的效果表、施工改造与打磨线（改造与原理图）、模块化饰品的模块与原理图、语言文件。读取实例的 `kubejs/server_scripts/tetra/`、`kubejs/data/tetra/`（主包材料、模块与改造）和 `mods/tetra-*.jar`；文档生成在临时目录里运行，不改 `docs/`。输出目录只放导出结果，这次没有写到的旧文件会被删除。导出给模组的效果数值（连段内、连段外、变体）与升格的攻击修饰、刀魂强化按 `nice` 取整：100、10、5、1、0.5、0.1、0.05、0.01 的倍数里改动不超过 5% 的最粗一级，百分数类按百分数取整；`ROUND_FINER` 里的效果，改动超过 1% 的数值再细一级（作者 2026-12-09） |
+| `plan_effects.json` | [平衡调整方案](../../docs/DLC3-平衡调整方案.md)的结果，由 `tools/balance_sim/plan_export.py` 生成，不要手改。每条效果记调整前数值的倍数与连段族（字段见下文「平衡调整方案」），`export.py` 导出时乘到体系脚本的数值上；体系文档第 2 节末的「平衡调整后的数值」也按它生成 |
 | `tints.py` | 从实例的模组 jar 与资源目录取 DLC 材料物品贴图的主色，写进 `dlc_material_tints.json`（材料的 Tetra 着色）；需要 Pillow |
 | `main_tetra_reference.json` | 主包「刀魂重平衡」表的快照：刀魂预期系数 k、各阶段精炼上限、各子档攻击参考、主包材料的子档与硬度、密度 |
 | `dlc_material_tints.json` | DLC 材料物品 → 着色。`kubejs:astral_gem_badge`、`kubejs:capacitor`、`kubejs:corrupted_crystalotus` 在实例里没有找到贴图，导出时用灰色 `9a9a9a` |
 | `lang/zh_cn.json`、`lang/en_us.json` | 导出时并入模组语言文件的手写条目（物品、饰品位、按键、消息、伤害类型、状态效果、物品提示、DLC 镶嵌）；材料名、升格名与体系的改造名由导出生成 |
 
 运行环境：Python 3；`tints.py` 另需 Pillow，其余无第三方依赖。设置环境变量 `DLC3_DOCS` 可把文档输出写到别的目录，用来比对全部生成结果是否与仓库文档一致。导出结果是确定的，同一输入两次导出逐字节相同。
+
+体系文档第 2 节末的「平衡调整后的数值」读取导出结果（默认 `mod/src/generated/resources/`，环境变量 `DLC3_GENERATED` 可改读别处），所以先运行 `export.py` 再生成文档。`export.py` 另把调整前的数值写到 `tools/balance_sim/out/base_values.json`，平衡调整方案按它重算。
+
+## 平衡调整方案
+
+`plan_effects.json` 的 `effects` 按效果 id 给出下列字段，导出时写进效果表（倍数乘到体系脚本的数值上，其余照抄）：
+
+| 字段 | 含义 |
+| --- | --- |
+| `values` | 连段内（不分内外的效果就是数值本身）的倍数，按档 |
+| `values_out` | 连段外的倍数；导出为连段外数值 `values_out`。并入项按所并入效果的连段内外比例 |
+| `family` | 「连段内」的判定：`combo_family`、`recent_entry`、`recent_dodge` 全部成立时取 `values`，否则取 `values_out` |
+| `window_family`、`window_out` | 这条效果给的增益窗口只在该连段族里全额生效，族外 × `window_out`；溢出窗口族外为 0 |
+| `overflow_base` | 溢出按定值手法的主包基线折算（× 平衡模型的基线输出）；带这个字段的效果溢出时只加成直击，每次单独计时、可以叠加 |
+| `variants` | 按关键部件分的变体：`form`（刀式）、`requires_traits`（刀条词条）或 `requires_improvements`（改造 key 前缀，装着其中之一）加上同样的字段。配装装着变体的部件时用变体，都不符合时用效果本身（体系第一套配装） |
+
+模组按玩家的当前连段族切换连段内外的数值（`engine/Families`），属性类的同时改写属性修饰。
 
 ## 体系脚本的导出数据
 
@@ -32,7 +50,7 @@
 | `ITEMS` | 用料中文名 → 物品 ID（`#` 开头为标签）。导出先按材料词条表与主包材料自动对上名称，再用 `items.py` 的共用表与各体系的 `ITEMS` 补齐 |
 | `EN` | 改造、饰品与模块的英文名称和说明 |
 
-条件（`conditions`）：target_burning、target_mark、player_resource、crouching、rank、in_water_or_rain、target_airborne、player_airborne、low_health、night、boss、not_boss、on_cooldown、any、source_melee、sa_recent、target_effects（目标身上至少几种列出的状态）、health_above（玩家生命不低于最大生命的比例）、chance_attribute（按玩家属性值 × `scale` 的概率成立，例如暴击率）、recent_kill、recent_dodge（上一次击杀、闪避成功在 `seconds` 秒内）、recent_entry（本玩家上一次在 `entry` 入口命中在 `seconds` 秒内）、food_level（饥饿值不低于 `min`）、nearby_enemies（目标 `radius` 格内的敌人含目标不少于 `min`）、target_far（命中距离不小于触及 × `fraction`）、durability_above（主手刀耐久比例）、moved_recently（前 `seconds` 秒内移动过 `blocks` 格）、target_last_attacker（目标是 `seconds` 秒内最近打过本玩家的敌人）、recent_hostile_hit、has_shield（DLC 吸收护盾还在）、hp_after_hit_below（这次受伤后生命低于 `below`，E17 用）、target_within（目标在 `radius` 格内）、light_below（玩家所在位置的光照低于 `level`）、solo_enemy（玩家 `radius` 格内恰好只有一个敌人，每秒判一次）。并入项带条件时，条件在生效时判定，不满足就不计它的数值和 `merge_params`。
+条件（`conditions`）：target_burning、target_mark、player_resource、crouching、rank、in_water_or_rain、target_airborne、player_airborne、low_health、night、boss、not_boss、on_cooldown、any、source_melee、sa_recent、target_effects（目标身上至少几种列出的状态）、health_above（玩家生命不低于最大生命的比例）、chance_attribute（按玩家属性值 × `scale` 的概率成立，例如暴击率）、recent_kill、recent_dodge（上一次击杀、闪避成功在 `seconds` 秒内）、recent_entry（本玩家上一次在 `entry` 入口命中在 `seconds` 秒内）、food_level（饥饿值不低于 `min`）、nearby_enemies（目标 `radius` 格内的敌人含目标不少于 `min`）、target_far（命中距离不小于触及 × `fraction`）、durability_above（主手刀耐久比例）、moved_recently（前 `seconds` 秒内移动过 `blocks` 格）、target_last_attacker（目标是 `seconds` 秒内最近打过本玩家的敌人）、recent_hostile_hit、has_shield（DLC 吸收护盾还在）、hp_after_hit_below（这次受伤后生命低于 `below`，E17 用）、target_within（目标在 `radius` 格内）、light_below（玩家所在位置的光照低于 `level`）、solo_enemy（玩家 `radius` 格内恰好只有一个敌人，每秒判一次）、combo_family（当前连段族属于 `families` 之一；带 `seconds` 时为这些族的招式在 `seconds` 秒内出过，连段族见触发入口分配表第 1 节）、recent_effect（效果 `id` 在 `seconds` 秒内生效过）。并入项带条件时，条件在生效时判定，不满足就不计它的数值和 `merge_params`。
 
 材料词条表里写「附直觉」的词条，导出时在同一部件多一个功能词条 `intuition`（直觉）。
 
@@ -72,4 +90,4 @@
 | `merge_hit` | 并入命中：这一击 ×(1 + 数值)；`capped` 时超出单次上限的部分转为全伤害窗口；`random_range`（增伤乘区间内随机数）、`self_vulnerable`（`value`、`seconds`：之后自己受到的敌对直接伤害提高，不叠加）；可带 `cost` |
 | `shield`、`heal`、`self_damage`、`vulnerable`、`mark`、`resource` | 见 `mod` 的 `effect/EffectKinds.java` |
 
-通用参数：`item_cost`（`item`、`amount`：从背包扣物品）、`slow`（`percent`、`seconds`：DLC 状态效果「移速降低」，每级 −1%，首领不吃）、`knockback_target`（只击退主目标）、`delay`（第一跳推迟的刻数）、`retarget`（延迟期间目标死亡时改打这么多格内最近的敌人）、`visual`（`crystal`：晶柱粒子）、`cap_group` 与 `group_cap`（功能类全身上限：同组合计超出时按比例压回）、`cost`（`id`、`amount`：付玩家资源的固定层数，付不起不生效；`defer` 推迟到下一击再付；配装有「资源.fe_cost」时另扣刀上的 FE）、`food_cost`（扣饥饿值）、`split`（`damage_type`、`ratio`：一部分换成另一种伤害类型）、`visual`（`sword`：剑影粒子；`vex`：恼鬼）、`ignore_iframes`（命中前清掉目标的受击无敌时间，首领除外）、`xp_cost`（扣经验点，不够不生效）、`cap_value`（并入后的数值上限）、`gain_resource`（`id`、`amount`、`max`、`duration`、`interval`（tick，两次加层的最短间隔，间隔内只续时间）、`persistent`、`clear`、`display`）、`apply_mark`（`id`、`stacks`、`max`、`duration`、`interval` 按目标限速、`exclusive` 同一玩家最多标几个目标、`clear`、`on_full` 叠满转成另一标记并可定身、`apply_effects` 施加时附带状态效果）、`ignite_seconds`、`self_damage`（`percent`、`floor`、`of`：`current` 按当前生命）、`apply_effects`（施加状态效果：`effect`、`amplifier`、`seconds`、`interval` 同一目标限速）、`spray_effects`（`radius`、`count`、`effects`：主目标和周围敌人）、`spread_mark`（`apply_mark` 的写法加 `radius`、`count`：把标记传给附近敌人）、`gain_action_power`（`percent_max`、`interval`）、`levitate`、`knockback`、`visual`（`lightning`）、`scale_by_charge`、`once_per_sa`、`merge_params`（并入时合进目标效果的参数）、`host_if_absent`（目标效果不在时顺位成目标）、`requires_traits`（这些词条都在配装里才生效）、`arm_seconds`（入口时上膛，时限内满足条件的下一次直击生效）、`also_entries`（另挂到这些入口）、`after`（这些效果生效后接着触发）、`per_level`（打磨线：档取 min(等级, 4)，数值 × 等级）、`requires_items`（饰品位上戴着这些物品或「物品#变体」之一时才生效，末尾 `*` 为前缀）、`curse_layer`（诅咒层：每个来源算一层）、`curse_scale`（`base`、`per`：数值与份额 ×（base ＋ per × 诅咒层数）÷ base）、`single_per_body`（护甲镶嵌的「一枚生效」：输出项不分种类共用一个位置，只认头盔、胸甲、护腿、靴子顺序的第一件；防御项只是同一种不叠加）。靴子两只合算一件，每只的数值、份额与套装件数按一半计。
+通用参数：`item_cost`（`item`、`amount`：从背包扣物品）、`slow`（`percent`、`seconds`：DLC 状态效果「移速降低」，每级 −1%，首领不吃）、`knockback_target`（只击退主目标）、`delay`（第一跳推迟的刻数）、`retarget`（延迟期间目标死亡时改打这么多格内最近的敌人）、`visual`（`crystal`：晶柱粒子）、`cap_group` 与 `group_cap`（功能类全身上限：同组合计超出时按比例压回）、`cost`（`id`、`amount`：付玩家资源的固定层数，付不起不生效；`defer` 推迟到下一击再付；配装有「资源.fe_cost」时另扣刀上的 FE）、`food_cost`（扣饥饿值）、`split`（`damage_type`、`ratio`：一部分换成另一种伤害类型）、`visual`（`sword`：剑影粒子；`vex`：恼鬼）、`ignore_iframes`（命中前清掉目标的受击无敌时间，首领除外）、`xp_cost`（扣经验点，不够不生效）、`cap_value`（并入后的数值上限）、`gain_resource`（`id`、`amount`、`max`、`duration`、`interval`（tick，两次加层的最短间隔，间隔内只续时间）、`persistent`、`clear`、`display`）、`apply_mark`（`id`、`stacks`、`max`、`duration`、`interval` 按目标限速、`exclusive` 同一玩家最多标几个目标、`clear`、`on_full` 叠满转成另一标记并可定身、`apply_effects` 施加时附带状态效果）、`ignite_seconds`、`self_damage`（`percent`、`floor`、`of`：`current` 按当前生命）、`apply_effects`（施加状态效果：`effect`、`amplifier`、`seconds`、`interval` 同一目标限速）、`spray_effects`（`radius`、`count`、`effects`：主目标和周围敌人）、`spread_mark`（`apply_mark` 的写法加 `radius`、`count`：把标记传给附近敌人）、`gain_action_power`（`percent_max`、`interval`）、`levitate`、`knockback`、`visual`（`lightning`）、`scale_by_charge`、`once_per_sa`、`merge_params`（并入时合进目标效果的参数）、`host_if_absent`（目标效果不在时顺位成目标）、`requires_traits`（这些词条都在配装里才生效）、`requires_improvements`（装着这些改造之一才生效，按 key 前缀）、`arm_seconds`（入口时上膛，时限内满足条件的下一次直击生效）、`also_entries`（另挂到这些入口）、`after`（这些效果生效后接着触发）、`per_level`（打磨线：档取 min(等级, 4)，数值 × 等级）、`requires_items`（饰品位上戴着这些物品或「物品#变体」之一时才生效，末尾 `*` 为前缀）、`curse_layer`（诅咒层：每个来源算一层）、`curse_scale`（`base`、`per`：数值与份额 ×（base ＋ per × 诅咒层数）÷ base）、`single_per_body`（护甲镶嵌的「一枚生效」：输出项不分种类共用一个位置，只认头盔、胸甲、护腿、靴子顺序的第一件；防御项只是同一种不叠加）。靴子两只合算一件，每只的数值、份额与套装件数按一半计。

@@ -299,7 +299,13 @@ public final class EffectKinds {
             refreshResourceDisplay(ctx, resource, shown);
         }
         int ticks = seconds(p, "duration", 3);
-        ctx.state().addWindow(inst.id(), inst.value, ticks, ctx.now());
+        // 平衡调整方案：窗口只在效果的连段族里全额生效，族外按 window_out 折算
+        if (inst.tuning != null && !inst.tuning.windowFamily().isEmpty()) {
+            ctx.state().addWindow(inst.id(), inst.value, ticks, ctx.now(), inst.tuning.windowFamily(),
+                    inst.tuning.windowOut(inst.tier), false);
+        } else {
+            ctx.state().addWindow(inst.id(), inst.value, ticks, ctx.now());
+        }
         display(ctx.player(), p, ticks, 0);
         if (p.has("drain")) drain(ctx, inst, p.getAsJsonObject("drain"), ctx.now() + ticks);
         return true;

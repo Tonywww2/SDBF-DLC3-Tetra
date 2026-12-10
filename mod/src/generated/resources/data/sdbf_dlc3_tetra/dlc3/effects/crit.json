@@ -19,11 +19,104 @@
         "operation": "addition"
       },
       "values": {
-        "1": 0.110709,
-        "2": 0.237345,
-        "3": 0.41369,
-        "4": 0.610382
-      }
+        "1": 0.085,
+        "2": 0.13,
+        "3": 0.19,
+        "4": 0.25
+      },
+      "values_out": {
+        "1": 0.08,
+        "2": 0.13,
+        "3": 0.19,
+        "4": 0.25
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.095,
+            "2": 0.15,
+            "3": 0.18,
+            "4": 0.25
+          },
+          "values_out": {
+            "1": 0.08,
+            "2": 0.15,
+            "3": 0.18,
+            "4": 0.25
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_precision",
@@ -44,11 +137,104 @@
         "operation": "addition"
       },
       "values": {
-        "1": 0.013285,
-        "2": 0.028481,
-        "3": 0.049643,
-        "4": 0.073246
-      }
+        "1": 0.011,
+        "2": 0.019,
+        "3": 0.03,
+        "4": 0.045
+      },
+      "values_out": {
+        "1": 0.009,
+        "2": 0.019,
+        "3": 0.03,
+        "4": 0.045
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.013,
+            "2": 0.021,
+            "3": 0.03,
+            "4": 0.045
+          },
+          "values_out": {
+            "1": 0.009,
+            "2": 0.02,
+            "3": 0.03,
+            "4": 0.045
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_lucky",
@@ -67,11 +253,104 @@
         "operation": "addition"
       },
       "values": {
-        "1": 0.02657,
-        "2": 0.056963,
-        "3": 0.099286,
-        "4": 0.146492
-      }
+        "1": 0.023,
+        "2": 0.037,
+        "3": 0.06,
+        "4": 0.09
+      },
+      "values_out": {
+        "1": 0.019,
+        "2": 0.037,
+        "3": 0.06,
+        "4": 0.09
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.025,
+            "2": 0.045,
+            "3": 0.06,
+            "4": 0.09
+          },
+          "values_out": {
+            "1": 0.019,
+            "2": 0.04,
+            "3": 0.06,
+            "4": 0.09
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_lucky_luck",
@@ -110,11 +389,104 @@
         "operation": "addition"
       },
       "values": {
-        "1": 0.016606,
-        "2": 0.035602,
-        "3": 0.062054,
-        "4": 0.091557
-      }
+        "1": 0.014,
+        "2": 0.023,
+        "3": 0.04,
+        "4": 0.055
+      },
+      "values_out": {
+        "1": 0.012,
+        "2": 0.023,
+        "3": 0.04,
+        "4": 0.055
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.015,
+            "2": 0.027,
+            "3": 0.04,
+            "4": 0.055
+          },
+          "values_out": {
+            "1": 0.012,
+            "2": 0.025,
+            "3": 0.04,
+            "4": 0.055
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_lucky_charm",
@@ -131,11 +503,104 @@
         "single_per_body": true
       },
       "values": {
-        "1": 0.033213,
-        "2": 0.071203,
-        "3": 0.124107,
-        "4": 0.183115
-      }
+        "1": 0.025,
+        "2": 0.04,
+        "3": 0.06,
+        "4": 0.08
+      },
+      "values_out": {
+        "1": 0.024,
+        "2": 0.04,
+        "3": 0.06,
+        "4": 0.08
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.027,
+            "2": 0.045,
+            "3": 0.055,
+            "4": 0.075
+          },
+          "values_out": {
+            "1": 0.024,
+            "2": 0.045,
+            "3": 0.055,
+            "4": 0.075
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_sweep",
@@ -155,11 +620,104 @@
         "aoe_ratio": 0.3
       },
       "values": {
-        "1": 0.262342,
-        "2": 0.389198,
-        "3": 0.515767,
-        "4": 0.691311
-      }
+        "1": 0.75,
+        "2": 1.3,
+        "3": 1.6,
+        "4": 2.2
+      },
+      "values_out": {
+        "1": 0.75,
+        "2": 1.1,
+        "3": 1.4,
+        "4": 1.6
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.85,
+            "2": 1.4,
+            "3": 2.5,
+            "4": 4
+          },
+          "values_out": {
+            "1": 0.8,
+            "2": 1.1,
+            "3": 1.4,
+            "4": 1.6
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_trim_mint",
@@ -173,8 +731,12 @@
       "kind": "derived_damage",
       "merge_into": "crit_sweep",
       "values": {
-        "3": 0.143588,
-        "4": 0.232866
+        "3": 0.45,
+        "4": 0.75
+      },
+      "values_out": {
+        "3": 0.4,
+        "4": 0.55
       }
     },
     {
@@ -199,11 +761,104 @@
         }
       ],
       "values": {
-        "1": 0.222592,
-        "2": 0.310242,
-        "3": 0.363477,
-        "4": 0.444332
-      }
+        "1": 0.32,
+        "2": 0.4,
+        "3": 0.55,
+        "4": 0.7
+      },
+      "values_out": {
+        "1": 0.27,
+        "2": 0.35,
+        "3": 0.45,
+        "4": 0.55
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 0.35,
+            "2": 0.55,
+            "3": 0.5,
+            "4": 0.7
+          },
+          "values_out": {
+            "1": 0.27,
+            "2": 0.35,
+            "3": 0.45,
+            "4": 0.55
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_gambler",
@@ -230,11 +885,104 @@
         }
       ],
       "values": {
-        "1": 0.518479,
-        "2": 1.029863,
-        "3": 1.98639,
-        "4": 3.221468
-      }
+        "1": 3.6,
+        "2": 8.0,
+        "3": 7.0,
+        "4": 5.6
+      },
+      "values_out": {
+        "1": 1.3,
+        "2": 2.3,
+        "3": 4.4,
+        "4": 5.6
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_hone/gambler"
+          ],
+          "values": {
+            "1": 2.3,
+            "2": 4.0,
+            "3": 6.0,
+            "4": 6.0
+          },
+          "values_out": {
+            "1": 1.3,
+            "2": 2.3,
+            "3": 4.4,
+            "4": 6.0
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E03",
+              "seconds": 15.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.102499,
+            "2": 2.07141,
+            "3": 2.134366,
+            "4": 2.19748
+          }
+        }
+      ]
     },
     {
       "id": "crit_trim_pearl",
@@ -248,9 +996,14 @@
       "kind": "merge_hit",
       "merge_into": "crit_gambler",
       "values": {
-        "2": 0.411945,
-        "3": 0.794556,
-        "4": 1.288587
+        "2": 1.6,
+        "3": 2.3,
+        "4": 2.3
+      },
+      "values_out": {
+        "2": 0.9,
+        "3": 1.8,
+        "4": 2.3
       }
     },
     {
@@ -286,10 +1039,50 @@
         "per_level": true
       },
       "values": {
-        "1": 0.022142,
-        "2": 0.047469,
-        "3": 0.082738,
-        "4": 0.122076
+        "1": 0.022,
+        "2": 0.045,
+        "3": 0.08,
+        "4": 0.11
+      },
+      "values_out": {
+        "1": 0.015,
+        "2": 0.035,
+        "3": 0.06,
+        "4": 0.09
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.110142,
+        "2": 2.076298,
+        "3": 2.127324,
+        "4": 2.170016
       }
     },
     {
@@ -306,10 +1099,16 @@
       },
       "merge_into": "crit_gambler",
       "values": {
-        "1": 0.103696,
-        "2": 0.205973,
-        "3": 0.397278,
-        "4": 0.644294
+        "1": 0.45,
+        "2": 0.8,
+        "3": 1.2,
+        "4": 1.2
+      },
+      "values_out": {
+        "1": 0.26,
+        "2": 0.45,
+        "3": 0.9,
+        "4": 1.2
       }
     },
     {
@@ -326,10 +1125,16 @@
       },
       "merge_into": "crit_sweep",
       "values": {
-        "1": 0.018739,
-        "2": 0.037222,
-        "3": 0.071794,
-        "4": 0.116433
+        "1": 0.053426,
+        "2": 0.12,
+        "3": 0.22,
+        "4": 0.38
+      },
+      "values_out": {
+        "1": 0.053426,
+        "2": 0.1,
+        "3": 0.2,
+        "4": 0.27
       }
     }
   ]

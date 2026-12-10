@@ -95,11 +95,104 @@
         "damage_type": "cold"
       },
       "values": {
-        "1": 0.178875,
-        "2": 0.355303,
-        "3": 0.685305,
-        "4": 1.111406
-      }
+        "1": 0.35,
+        "2": 0.7,
+        "3": 1.3,
+        "4": 2
+      },
+      "values_out": {
+        "1": 0.21,
+        "2": 0.4,
+        "3": 0.8,
+        "4": 1.4
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.42,
+            "2": 0.65,
+            "3": 1.2,
+            "4": 1.5
+          },
+          "values_out": {
+            "1": 0.21,
+            "2": 0.4,
+            "3": 0.8,
+            "4": 1.4
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.140085,
+            "2": 2.109526,
+            "3": 2.163868,
+            "4": 2.211512
+          }
+        }
+      ]
     },
     {
       "id": "frost_edge",
@@ -121,11 +214,104 @@
         "operation": "addition"
       },
       "values": {
-        "1": 0.083986,
-        "2": 1.167762,
-        "3": 8.077457,
-        "4": 33.613166
-      }
+        "1": 0.08,
+        "2": 1.2,
+        "3": 7,
+        "4": 30
+      },
+      "values_out": {
+        "1": 0.034709,
+        "2": 0.45,
+        "3": 3.3,
+        "4": 14
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.11,
+            "2": 1.1,
+            "3": 7,
+            "4": 22
+          },
+          "values_out": {
+            "1": 0.034709,
+            "2": 0.45,
+            "3": 3.3,
+            "4": 14
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.140085,
+            "2": 2.109526,
+            "3": 2.163868,
+            "4": 2.211512
+          }
+        }
+      ]
     },
     {
       "id": "frost_shatter",
@@ -144,11 +330,104 @@
         "mark_max": 1
       },
       "values": {
-        "1": 0.156729,
-        "2": 0.311313,
-        "3": 0.600457,
-        "4": 0.973804
-      }
+        "1": 0.64,
+        "2": 1.2,
+        "3": 2.5,
+        "4": 4.5
+      },
+      "values_out": {
+        "1": 0.44,
+        "2": 0.75,
+        "3": 1.52,
+        "4": 2.1
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.62,
+            "2": 0.9,
+            "3": 1.5,
+            "4": 3.9
+          },
+          "values_out": {
+            "1": 0.44,
+            "2": 0.75,
+            "3": 1.5,
+            "4": 2.1
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.140085,
+            "2": 2.109526,
+            "3": 2.163868,
+            "4": 2.211512
+          }
+        }
+      ]
     },
     {
       "id": "frost_core",
@@ -164,11 +443,36 @@
       "kind": "derived_damage",
       "merge_into": "frost_shatter",
       "values": {
-        "1": 0.125383,
-        "2": 0.24905,
-        "3": 0.480366,
-        "4": 0.779043
-      }
+        "1": 0.5,
+        "2": 1,
+        "3": 2,
+        "4": 3.5
+      },
+      "values_out": {
+        "1": 0.35,
+        "2": 0.6,
+        "3": 1.2,
+        "4": 1.7
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.5,
+            "2": 0.7,
+            "3": 1.2,
+            "4": 3
+          },
+          "values_out": {
+            "1": 0.35,
+            "2": 0.6,
+            "3": 1.2,
+            "4": 1.7
+          }
+        }
+      ]
     },
     {
       "id": "frost_trim_4",
@@ -182,9 +486,28 @@
       "kind": "derived_damage",
       "merge_into": "frost_shatter",
       "values": {
-        "3": 0.240183,
-        "4": 0.389522
-      }
+        "3": 1,
+        "4": 1.8
+      },
+      "values_out": {
+        "3": 0.6,
+        "4": 0.8
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "3": 0.6,
+            "4": 1.5
+          },
+          "values_out": {
+            "3": 0.6,
+            "4": 0.8
+          }
+        }
+      ]
     },
     {
       "id": "frost_spike",
@@ -210,10 +533,50 @@
         }
       ],
       "values": {
-        "1": 0.187393,
-        "2": 0.372222,
-        "3": 0.717938,
-        "4": 1.164331
+        "1": 0.6,
+        "2": 1.3,
+        "3": 2.5,
+        "4": 3.2
+      },
+      "values_out": {
+        "1": 0.22,
+        "2": 0.45,
+        "3": 0.9,
+        "4": 1.5
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
       }
     },
     {
@@ -232,9 +595,28 @@
         }
       ],
       "values": {
-        "2": 0.11132,
-        "3": 0.194031,
-        "4": 0.286284
+        "2": 0.0375,
+        "3": 0.074,
+        "4": 0.085
+      },
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "2": 2.109526,
+        "3": 2.163868,
+        "4": 2.211512
       }
     },
     {
@@ -299,9 +681,52 @@
         }
       },
       "values": {
-        "2": 0.135069,
-        "3": 0.235424,
-        "4": 0.347358
+        "2": 0.11,
+        "3": 0.19,
+        "4": 0.25
+      },
+      "values_out": {
+        "2": 0.06,
+        "3": 0.11,
+        "4": 0.15
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_out": {
+        "2": 0.562701,
+        "3": 0.570665,
+        "4": 0.644853
+      },
+      "overflow_base": {
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
       }
     },
     {
@@ -333,11 +758,104 @@
         }
       },
       "values": {
-        "1": 0.051107,
-        "2": 0.101515,
-        "3": 0.195801,
-        "4": 0.317545
-      }
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 0.9
+      },
+      "values_out": {
+        "1": 0.06,
+        "2": 0.12,
+        "3": 0.24,
+        "4": 0.4
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.2,
+            "2": 0.3,
+            "3": 0.55,
+            "4": 0.7
+          },
+          "values_out": {
+            "1": 0.06,
+            "2": 0.12,
+            "3": 0.24,
+            "4": 0.4
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 2.140085,
+            "2": 2.109526,
+            "3": 2.163868,
+            "4": 2.211512
+          }
+        }
+      ]
     },
     {
       "id": "frost_spellstone_guard",
@@ -378,10 +896,10 @@
         ]
       },
       "values": {
-        "1": 0.009375,
-        "2": 0.01875,
-        "3": 0.0375,
-        "4": 0.05625
+        "1": 0.009,
+        "2": 0.019,
+        "3": 0.038,
+        "4": 0.055
       }
     },
     {
@@ -399,10 +917,50 @@
         "per_level": true
       },
       "values": {
-        "1": 0.041993,
-        "2": 0.583881,
-        "3": 4.038729,
-        "4": 16.806583
+        "1": 0.036209,
+        "2": 0.45,
+        "3": 3.2,
+        "4": 12
+      },
+      "values_out": {
+        "1": 0.017354,
+        "2": 0.24,
+        "3": 1.7,
+        "4": 7
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 2.10673,
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
       }
     },
     {
@@ -419,11 +977,36 @@
       },
       "merge_into": "frost_shatter",
       "values": {
-        "1": 0.031346,
-        "2": 0.062263,
-        "3": 0.120091,
-        "4": 0.194761
-      }
+        "1": 0.13,
+        "2": 0.25,
+        "3": 0.5,
+        "4": 0.9
+      },
+      "values_out": {
+        "1": 0.09,
+        "2": 0.15,
+        "3": 0.3,
+        "4": 0.4
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "1": 0.12,
+            "2": 0.18,
+            "3": 0.3,
+            "4": 0.8
+          },
+          "values_out": {
+            "1": 0.09,
+            "2": 0.15,
+            "3": 0.3,
+            "4": 0.4
+          }
+        }
+      ]
     },
     {
       "id": "frost_seal",
@@ -439,10 +1022,98 @@
         "operation": "addition"
       },
       "values": {
-        "2": 1.751642,
-        "3": 12.116186,
-        "4": 50.419749
-      }
+        "2": 1.8,
+        "3": 11,
+        "4": 45
+      },
+      "values_out": {
+        "2": 0.7,
+        "3": 5,
+        "4": 21
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "2": 2.095472,
+        "3": 2.149319,
+        "4": 2.213308
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_core/stasis"
+          ],
+          "values": {
+            "2": 1.7,
+            "3": 10,
+            "4": 33
+          },
+          "values_out": {
+            "2": 0.7,
+            "3": 5,
+            "4": 21
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 9.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "2": 2.109526,
+            "3": 2.163868,
+            "4": 2.211512
+          }
+        }
+      ]
     },
     {
       "id": "frost_seal_guard",

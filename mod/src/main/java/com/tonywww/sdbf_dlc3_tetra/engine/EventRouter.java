@@ -5,6 +5,7 @@ import com.tonywww.sdbf_dlc3_tetra.damage.DamageKind;
 import com.tonywww.sdbf_dlc3_tetra.damage.DerivedDamage;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
 import com.tonywww.sdbf_dlc3_tetra.state.TargetStates;
+import com.tonywww.slashblade_sendims.api.ComboHitContext;
 import com.tonywww.slashblade_sendims.api.leader.event.LeaderParriedEvent;
 import com.tonywww.slashblade_sendims.events.SprintDodgeSuccessEvent;
 import com.tonywww.slashblade_sendims.events.SuperSlashArtsReleaseEvent;
@@ -45,7 +46,8 @@ public final class EventRouter {
         if (loadout.isEmpty() && !state.trace) return;
         ISlashBladeState blade = event.getSlashBladeState();
         syncAction(state, blade);
-        ResourceLocation combo = blade.getComboSeq();
+        ResourceLocation combo = hitCombo(player, blade);
+        Families.observe(state, combo, Scheduler.now());
         String entry = EntryResolver.entry(combo);
         EffectRuntime.trace(player, state, "命中 " + combo + " → " + (entry == null ? "无入口" : entry));
         LivingEntity target = event.getTarget();
@@ -54,6 +56,21 @@ public final class EventRouter {
         long now = Scheduler.now();
         state.lastEntryHit.put("E01", now);
         if (entry != null) state.lastEntryHit.put(entry, now);
+    }
+
+    /**
+     * 出招（每次斩击）：记下这一招的连段族，并按它切换分连段内外的数值（属性类的改写属性修饰），
+     * 让这一招的命中按新的连段族结算（平衡调整方案）。
+     */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void onDoSlash(SlashBladeEvent.DoSlashEvent event) {
+        if (DerivedDamage.active() || !(event.getUser() instanceof ServerPlayer player)) return;
+        Loadout loadout = ProfileCache.peek(player);
+        if (loadout.tuned.isEmpty()) return;
+        PlayerState state = PlayerState.get(player);
+        long now = Scheduler.now();
+        Families.observe(state, event.getSlashBladeState().getComboSeq(), now);
+        Families.refresh(player, loadout, state, now);
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -115,13 +132,16 @@ public final class EventRouter {
             Loadout loadout = ProfileCache.peek(player);
             if (!loadout.isEmpty()) {
                 PlayerState state = PlayerState.get(player);
-                double shredOverflow = target == null ? 0 : target.shredOverflow(player.getUUID(), now);
-                amount *= (float) (1 + state.damageBonus(now) + EffectRuntime.conditionalBonus(player, victim, loadout, state, now, false)
-                        + ChargeTracker.followupBonus(player, event.getSource(), loadout, state, now) + shredOverflow);
                 var blade = player.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).resolve();
+                ResourceLocation combo = blade.isPresent() ? hitCombo(player, blade.get()) : null;
+                if (combo != null) Families.observe(state, combo, now);
+                Families.refresh(player, loadout, state, now);
+                double shredOverflow = target == null ? 0 : target.shredOverflow(player.getUUID(), now);
+                amount *= (float) (1 + state.damageBonus(now, true) + EffectRuntime.conditionalBonus(player, victim, loadout, state, now, false)
+                        + ChargeTracker.followupBonus(player, event.getSource(), loadout, state, now) + shredOverflow);
                 if (blade.isPresent()) {
                     syncAction(state, blade.get());
-                    String entry = EntryResolver.entry(blade.get().getComboSeq());
+                    String entry = EntryResolver.entry(combo);
                     amount *= (float) EffectRuntime.mergeMultiplier(player, victim, entry, loadout, state, amount);
                 }
                 if (event.getSource().getDirectEntity() == player) {
@@ -244,6 +264,7 @@ public final class EventRouter {
         state.recentPositions.addLast(player.position());
         while (state.recentPositions.size() > 5) state.recentPositions.removeFirst();
         if (player.tickCount % 20 != 0) return;
+        Families.refresh(player, loadout, state, Scheduler.now());
         com.tonywww.sdbf_dlc3_tetra.effect.EffectKinds.periodic(player, loadout, state, Scheduler.now());
     }
 
@@ -314,6 +335,15 @@ public final class EventRouter {
         if (loadout.isEmpty() && !state.trace) return;
         EffectRuntime.trace(player, state, what + " → " + entry);
         EffectRuntime.fire(player, target, entry, loadout, state);
+    }
+
+    /**
+     * 这次命中所属的招式：斩击实体造成的命中取斩击生成时记下的招式（SenDims {@link ComboHitContext}），
+     * 其余（召唤剑、SA 实体、直接挥砍等）取刀当前的招式。
+     */
+    private static ResourceLocation hitCombo(LivingEntity attacker, ISlashBladeState blade) {
+        ResourceLocation combo = ComboHitContext.current(attacker);
+        return combo != null ? combo : blade.getComboSeq();
     }
 
     /** 刀状态的「上次出招时间」变了就是新的一次动作，清空「首个有效直击」记录。 */

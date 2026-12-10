@@ -22,6 +22,16 @@ for e in ENTRIES:
 w()
 w('评分门槛可以叠加在任何入口上：要求 S／SS／SSS 评分时，k 分别 +0.05／+0.10／+0.20。超过单次上限（1.x 0.6 B、2.x 1.0 B、3.x 1.6 B、4.x 2.4 B）的部分改为增益窗口，招架、超 SA 和闪避常会触到这个上限。')
 w()
+w('**连段族**（[平衡调整方案](DLC3-平衡调整方案.md)，作者 2026-12-09 审定）：招式按下表归族，玩家的「当前连段族」是最近一次出招所属的族，'
+  'SA 等不在表里的招式不改变它。收招的 `_end`、`_end2` 等子状态归到所属招式。条件 `combo_family` 判当前连段族；迅冲族带 `seconds`，'
+  '迅冲斩、升龙斩之后若干秒内算迅冲中。')
+w()
+FAM_CN={'A':'A 系（含 EX）','B':'B 系','C':'C 系','AIR':'空中（上挑、空中连段、下劈）','RUSH':'迅冲（迅冲斩、升龙斩）'}
+w('| 连段族 | 招式 |')
+w('| --- | --- |')
+for f,cs in FAMILIES.items():
+    w(f'| {f} {FAM_CN[f]} | '+'、'.join(f'`{c}`' for c in cs)+' |')
+w()
 w('## 2. 体系分配')
 w()
 alloc=[
@@ -90,7 +100,7 @@ w('## 4. 事件来源')
 w()
 w('| 入口 | 服务端事件 | 识别方式 |')
 w('| --- | --- | --- |')
-w('| 连段（E02–E12） | `SlashBladeEvent.HitEvent` | 命中时读取刀状态里的当前招式（ComboState），配合 `BladeMotionEvent` 校验出招 |')
+w('| 连段（E02–E12） | `SlashBladeEvent.HitEvent` | 命中所属的招式：斩击实体的命中取斩击生成时记下的招式（SenDims `ComboHitContext`，1.1.10 起），其余取刀状态里的当前招式（ComboState）；配合 `BladeMotionEvent` 校验出招 |')
 w('| 斩击生成 | `SlashBladeEvent.DoSlashEvent` | 识别原生斩击，用于幻影刃类效果 |')
 w('| SA（E13） | `PerformSlashArtEvent` | 通过取消、`Fail` 和行动力校验后建立一次释放记录；延迟伤害按释放时快照 |')
 w('| 超 SA（E14） | `SuperSlashArtsReleaseEvent` | 同上 |')

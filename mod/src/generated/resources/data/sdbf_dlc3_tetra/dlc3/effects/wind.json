@@ -61,10 +61,60 @@
         }
       ],
       "values": {
-        "1": 0.272572,
-        "2": 0.541414,
-        "3": 1.044274,
-        "4": 1.693572
+        "1": 0.8,
+        "2": 2.3,
+        "3": 3.3,
+        "4": 3.8
+      },
+      "values_out": {
+        "1": 0.8,
+        "2": 1.8,
+        "3": 3.3,
+        "4": 3.8
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.67986,
+        "2": 1.671738,
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -86,10 +136,16 @@
       },
       "merge_into": "wind_blade",
       "values": {
-        "1": 0.272572,
-        "2": 0.541414,
-        "3": 1.044274,
-        "4": 1.693572
+        "1": 0.8,
+        "2": 2.3,
+        "3": 3.3,
+        "4": 3.8
+      },
+      "values_out": {
+        "1": 0.8,
+        "2": 1.8,
+        "3": 3.3,
+        "4": 3.8
       }
     },
     {
@@ -149,8 +205,54 @@
         }
       ],
       "values": {
-        "3": 1.762212,
-        "4": 2.857902
+        "3": 23,
+        "4": 30
+      },
+      "values_out": {
+        "3": 5.5,
+        "4": 8
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -173,10 +275,66 @@
         ]
       },
       "values": {
-        "1": 0.029078,
-        "2": 0.062339,
-        "3": 0.108657,
-        "4": 0.160319
+        "1": 0.05,
+        "2": 0.15,
+        "3": 0.2,
+        "4": 0.2
+      },
+      "values_out": {
+        "1": 0.05,
+        "2": 0.12,
+        "3": 0.2,
+        "4": 0.2
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_out": {
+        "1": 1.0,
+        "2": 0.795479,
+        "3": 1.0,
+        "4": 1.0
+      },
+      "overflow_base": {
+        "1": 1.67986,
+        "2": 1.671738,
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -195,15 +353,66 @@
       },
       "conditions": [
         {
-          "type": "on_cooldown",
-          "id": "wind_blade"
+          "type": "recent_effect",
+          "id": "wind_blade",
+          "seconds": 10
         }
       ],
       "values": {
-        "1": 0.129472,
-        "2": 0.257171,
-        "3": 0.49603,
-        "4": 0.804447
+        "1": 1,
+        "2": 3.5,
+        "3": 3.7,
+        "4": 4
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.67986,
+        "2": 1.671738,
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -236,10 +445,60 @@
         }
       ],
       "values": {
-        "1": 0.019732,
-        "2": 0.042302,
-        "3": 0.073732,
-        "4": 0.108788
+        "1": 0.17,
+        "2": 0.3,
+        "3": 0.5,
+        "4": 0.6
+      },
+      "values_out": {
+        "1": 0.01,
+        "2": 0.021,
+        "3": 0.035,
+        "4": 0.055
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.67986,
+        "2": 1.671738,
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -291,10 +550,60 @@
         }
       ],
       "values": {
-        "1": 0.034071,
-        "2": 0.067677,
-        "3": 0.130534,
-        "4": 0.211696
+        "1": 0.25,
+        "2": 0.35,
+        "3": 0.8,
+        "4": 0.9
+      },
+      "values_out": {
+        "1": 0.036751,
+        "2": 0.07,
+        "3": 0.14,
+        "4": 0.24
+      },
+      "family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "AIR",
+            "B"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E06",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.67986,
+        "2": 1.671738,
+        "3": 1.725368,
+        "4": 1.771195
       }
     },
     {
@@ -335,10 +644,16 @@
       },
       "merge_into": "wind_blade",
       "values": {
-        "1": 0.054514,
-        "2": 0.108283,
-        "3": 0.208855,
-        "4": 0.338714
+        "1": 0.15,
+        "2": 0.45,
+        "3": 0.65,
+        "4": 0.75
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.35,
+        "3": 0.65,
+        "4": 0.75
       }
     },
     {
@@ -355,10 +670,16 @@
       },
       "merge_into": "wind_breeze",
       "values": {
-        "1": 0.025894,
-        "2": 0.051434,
-        "3": 0.099206,
-        "4": 0.160889
+        "1": 0.2,
+        "2": 0.7,
+        "3": 0.75,
+        "4": 0.8
+      },
+      "values_out": {
+        "1": 0.03,
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.2
       }
     },
     {
@@ -375,10 +696,16 @@
       },
       "merge_into": "wind_return",
       "values": {
-        "1": 0.00727,
-        "2": 0.015585,
-        "3": 0.027164,
-        "4": 0.04008
+        "1": 0.011,
+        "2": 0.035,
+        "3": 0.045,
+        "4": 0.045
+      },
+      "values_out": {
+        "1": 0.011,
+        "2": 0.028,
+        "3": 0.045,
+        "4": 0.045
       }
     }
   ]

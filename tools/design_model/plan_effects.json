@@ -1,0 +1,11540 @@
+{
+ "effects": {
+  "alch_berserk": {
+   "name": "狂暴血槽",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "alchemy",
+   "values": {
+    "1": 2.55173,
+    "2": 2.281002,
+    "3": 2.235458,
+    "4": 1.864939
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "alch_fireball": {
+   "name": "灼球试剂",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "alchemy",
+   "values": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "alch_frenzy": {
+   "name": "狂热试剂",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "alchemy",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "alch_spirit": {
+   "name": "灵蚀血槽",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "alchemy",
+   "values": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "alch_strength": {
+   "name": "力量试剂",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "alchemy",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "armor_hone_recoil": {
+   "name": "反震打磨",
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "armor_recoil": {
+   "name": "反震",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "armor_recoil_part": {
+   "name": "反震（柄、鞘）",
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "armor_recoil_stud": {
+   "name": "反震镶件",
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "armor_recoil_stud_iv": {
+   "name": "反震镶件 IV：波及",
+   "system": "armor",
+   "values": {
+    "4": 2.218447
+   }
+  },
+  "armor_recoil_tsuba": {
+   "name": "反震（镡）",
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "armor_rib_4": {
+   "name": "骸骨纹样 4 件",
+   "system": "armor",
+   "values": {
+    "1": 1.922072,
+    "2": 1.856933,
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "bio_activation": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "原初温床：活化",
+   "overflow_base": {
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "bio",
+   "values": {
+    "2": 0.505531,
+    "3": 1.019803,
+    "4": 0.775012
+   },
+   "values_out": {
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "2": 0.987158,
+    "3": 0.488834,
+    "4": 0.643871
+   }
+  },
+  "bio_bite": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "活体刃：撕咬",
+   "overflow_base": {
+    "1": 2.140085,
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "bio",
+   "values": {
+    "1": 2.450334,
+    "2": 1.945074,
+    "3": 1.982456,
+    "4": 2.103485
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067439,
+    "4": 0.911048
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "bio_flesh": {
+   "name": "血肉",
+   "system": "bio",
+   "values": {
+    "1": 2.450334,
+    "2": 1.945074,
+    "3": 1.982456,
+    "4": 2.103485
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067439,
+    "4": 0.911048
+   }
+  },
+  "bio_hone_living": {
+   "name": "活体打磨",
+   "system": "bio",
+   "values": {
+    "1": 2.450334,
+    "2": 1.945074,
+    "3": 1.982456,
+    "4": 2.103485
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067439,
+    "4": 0.911048
+   }
+  },
+  "bio_hone_sacrifice": {
+   "name": "祭炼",
+   "system": "bio",
+   "values": {
+    "1": 0.913724,
+    "2": 0.505531,
+    "3": 1.019803,
+    "4": 0.775012
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "bio_malignant": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "恶性刃",
+   "overflow_base": {
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "bio",
+   "values": {
+    "2": 3.146768,
+    "3": 3.183584,
+    "4": 2.94716
+   },
+   "values_out": {
+    "2": 1.055424,
+    "3": 1.067439,
+    "4": 0.911048
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "bio_orifice": {
+   "name": "孔腔",
+   "overflow_base": {
+    "1": 2.140085,
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "bio",
+   "values": {
+    "1": 1.144971,
+    "2": 0.922043,
+    "3": 0.916163,
+    "4": 0.951152
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "bio_primal_core": {
+   "name": "原初核心",
+   "system": "bio",
+   "values": {
+    "1": 0.913724,
+    "2": 0.505531,
+    "3": 1.019803,
+    "4": 0.775012
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "bio_serum_frenzy": {
+   "name": "狂乱血清",
+   "overflow_base": {
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "bio",
+   "values": {
+    "2": 0.922043,
+    "3": 0.916163,
+    "4": 0.951152
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "2": 1.0,
+    "3": 1.0,
+    "4": 1.0
+   }
+  },
+  "cata_abyssal_egg": {
+   "name": "深渊之卵",
+   "system": "cataclysm",
+   "values": {
+    "2": 1.802112,
+    "3": 3.030972,
+    "4": 2.634274
+   },
+   "values_out": {
+    "2": 1.802112,
+    "3": 2.263399,
+    "4": 1.780147
+   }
+  },
+  "cata_sandstorm": {
+   "name": "沙暴瓶",
+   "overflow_base": {
+    "2": 0.727968,
+    "3": 0.720059,
+    "4": 0.719091
+   },
+   "system": "cataclysm",
+   "values": {
+    "2": 3.913802,
+    "3": 3.7629,
+    "4": 2.959494
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "cata_storm": {
+   "name": "风暴插件",
+   "system": "cataclysm",
+   "values": {
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "cata_witherite": {
+   "name": "凋灵合金块",
+   "overflow_base": {
+    "1": 1.083355,
+    "2": 1.10005,
+    "3": 1.078222,
+    "4": 1.069775
+   },
+   "system": "cataclysm",
+   "values": {
+    "1": 3.717659,
+    "2": 3.332877,
+    "3": 3.268456,
+    "4": 2.644504
+   },
+   "window_family": [
+    {
+     "families": [
+      "RUSH"
+     ],
+     "seconds": 3.0,
+     "type": "combo_family"
+    }
+   ]
+  },
+  "charge_edge": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "虹刃：贯虹斩",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "charge",
+   "values": {
+    "1": 2.722681,
+    "2": 2.343321,
+    "3": 2.456052,
+    "4": 2.418268
+   },
+   "values_out": {
+    "1": 1.307435,
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "charge_hone_pierce": {
+   "name": "贯虹打磨",
+   "system": "charge",
+   "values": {
+    "1": 2.273344,
+    "2": 1.676586,
+    "3": 1.829046,
+    "4": 1.785785
+   },
+   "values_out": {
+    "1": 1.307435,
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "charge_hone_recharge": {
+   "name": "回蓄打磨",
+   "system": "charge",
+   "values": {
+    "1": 0.551128,
+    "2": 0.548944,
+    "3": 0.548366,
+    "4": 0.548909
+   },
+   "values_out": {
+    "1": 0.250513,
+    "2": 0.24952,
+    "3": 0.249257,
+    "4": 0.249504
+   }
+  },
+  "charge_memory": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "忆念",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "charge",
+   "values": {
+    "1": 3.207224,
+    "2": 2.580865,
+    "3": 2.47307,
+    "4": 2.227483
+   },
+   "values_out": {
+    "1": 0.599241,
+    "2": 0.585939,
+    "3": 0.605945,
+    "4": 0.624122
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "charge_momentum": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "蓄势",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "charge",
+   "values": {
+    "1": 0.547369,
+    "2": 0.408396,
+    "3": 0.449142,
+    "4": 0.613729
+   },
+   "values_out": {
+    "1": 0.250513,
+    "2": 0.24952,
+    "3": 0.249257,
+    "4": 0.249384
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "charge_pierce": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "贯虹",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "charge",
+   "values": {
+    "1": 2.273344,
+    "2": 1.676586,
+    "3": 1.829046,
+    "4": 1.785785
+   },
+   "values_out": {
+    "1": 1.307435,
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "charge_recharge": {
+   "name": "回蓄",
+   "system": "charge",
+   "values": {
+    "1": 2.273344,
+    "2": 1.676586,
+    "3": 1.829046,
+    "4": 1.785785
+   },
+   "values_out": {
+    "1": 1.307435,
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "charge_sheath": {
+   "name": "贯虹鞘",
+   "system": "charge",
+   "values": {
+    "1": 2.273344,
+    "2": 1.676586,
+    "3": 1.829046,
+    "4": 1.785785
+   },
+   "values_out": {
+    "1": 1.307435,
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "charge_steady": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "稳蓄",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "charge",
+   "values": {
+    "1": 0.551128,
+    "2": 0.548944,
+    "3": 0.548366,
+    "4": 0.548909
+   },
+   "values_out": {
+    "1": 0.250513,
+    "2": 0.24952,
+    "3": 0.249257,
+    "4": 0.249504
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "window_out": {
+    "1": 0.454545,
+    "2": 0.454545,
+    "3": 0.454545,
+    "4": 0.454545
+   }
+  },
+  "charge_trim_4": {
+   "name": "天顶纹样 4 件",
+   "system": "charge",
+   "values": {
+    "2": 1.676586,
+    "3": 1.829046,
+    "4": 1.785785
+   },
+   "values_out": {
+    "2": 1.278412,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "crit_damage": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "暴伤",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.764119,
+    "2": 0.553708,
+    "3": 0.456065,
+    "4": 0.419072
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.553708,
+    "3": 0.456065,
+    "4": 0.419072
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 0.859648,
+      "2": 0.617656,
+      "3": 0.44353,
+      "4": 0.421915
+     },
+     "values_out": {
+      "1": 0.707832,
+      "2": 0.617656,
+      "3": 0.44353,
+      "4": 0.421915
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_gambler": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "赌徒",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 6.932873,
+    "2": 7.499884,
+    "3": 3.423069,
+    "4": 1.735271
+   },
+   "values_out": {
+    "1": 2.55173,
+    "2": 2.281002,
+    "3": 2.235458,
+    "4": 1.735271
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 4.410768,
+      "2": 3.855488,
+      "3": 2.895633,
+      "4": 1.816191
+     },
+     "values_out": {
+      "1": 2.55173,
+      "2": 2.281002,
+      "3": 2.235458,
+      "4": 1.816191
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_hone_damage": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "暴击打磨",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.990074,
+    "2": 0.965676,
+    "3": 0.958812,
+    "4": 0.908364
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.706427,
+    "3": 0.706056,
+    "4": 0.706405
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_hone_gambler": {
+   "name": "赌徒打磨",
+   "system": "crit",
+   "values": {
+    "1": 4.410768,
+    "2": 3.855488,
+    "3": 2.895633,
+    "4": 1.816191
+   },
+   "values_out": {
+    "1": 2.55173,
+    "2": 2.281002,
+    "3": 2.235458,
+    "4": 1.816191
+   }
+  },
+  "crit_hone_sweep": {
+   "name": "横扫打磨",
+   "system": "crit",
+   "values": {
+    "1": 2.851002,
+    "2": 3.340974,
+    "3": 3.064074,
+    "4": 3.244258
+   },
+   "values_out": {
+    "1": 2.851002,
+    "2": 2.773871,
+    "3": 2.750036,
+    "4": 2.300091
+   }
+  },
+  "crit_insight": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "会心",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 1.455416,
+    "2": 1.302313,
+    "3": 1.473294,
+    "4": 1.604891
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171558,
+    "3": 1.209699,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 1.568563,
+      "2": 1.706244,
+      "3": 1.422737,
+      "4": 1.57127
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.138203,
+      "3": 1.20637,
+      "4": 1.245592
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_lucky": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "幸运暴击",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.858281,
+    "2": 0.657686,
+    "3": 0.630112,
+    "4": 0.618402
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.657686,
+    "3": 0.630112,
+    "4": 0.618402
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 0.947713,
+      "2": 0.755664,
+      "3": 0.611547,
+      "4": 0.612373
+     },
+     "values_out": {
+      "1": 0.707832,
+      "2": 0.680576,
+      "3": 0.611547,
+      "4": 0.612373
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_lucky_charm": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "幸运护符",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.764112,
+    "2": 0.538025,
+    "3": 0.472486,
+    "4": 0.419071
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.538025,
+    "3": 0.472486,
+    "4": 0.419071
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 0.824417,
+      "2": 0.632066,
+      "3": 0.457065,
+      "4": 0.410932
+     },
+     "values_out": {
+      "1": 0.707832,
+      "2": 0.632066,
+      "3": 0.457065,
+      "4": 0.410932
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_paper": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "暴击纸符",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.858295,
+    "2": 0.652642,
+    "3": 0.636308,
+    "4": 0.618406
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.652642,
+    "3": 0.636308,
+    "4": 0.618406
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 0.937246,
+      "2": 0.760343,
+      "3": 0.617622,
+      "4": 0.609242
+     },
+     "values_out": {
+      "1": 0.707832,
+      "2": 0.689976,
+      "3": 0.617622,
+      "4": 0.609242
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_precision": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "精准",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 0.858281,
+    "2": 0.662884,
+    "3": 0.624183,
+    "4": 0.618402
+   },
+   "values_out": {
+    "1": 0.707832,
+    "2": 0.662884,
+    "3": 0.624183,
+    "4": 0.618402
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 0.958564,
+      "2": 0.751473,
+      "3": 0.606814,
+      "4": 0.616986
+     },
+     "values_out": {
+      "1": 0.707832,
+      "2": 0.671597,
+      "3": 0.606814,
+      "4": 0.616986
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_sweep": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "横扫",
+   "overflow_base": {
+    "1": 2.110142,
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "crit",
+   "values": {
+    "1": 2.851002,
+    "2": 3.340974,
+    "3": 3.064074,
+    "4": 3.244258
+   },
+   "values_out": {
+    "1": 2.851002,
+    "2": 2.773871,
+    "3": 2.750036,
+    "4": 2.300091
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.102499,
+      "2": 2.07141,
+      "3": 2.134366,
+      "4": 2.19748
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_hone/gambler"
+     ],
+     "values": {
+      "1": 3.222367,
+      "2": 3.513699,
+      "3": 4.982198,
+      "4": 5.716513
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.747668,
+      "3": 2.74903,
+      "4": 2.297753
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 15.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "crit_trim_mint": {
+   "name": "薄荷纹样 4 件",
+   "system": "crit",
+   "values": {
+    "3": 3.064074,
+    "4": 3.244258
+   },
+   "values_out": {
+    "3": 2.750036,
+    "4": 2.300091
+   }
+  },
+  "crit_trim_pearl": {
+   "name": "珠光纹样 4 件",
+   "system": "crit",
+   "values": {
+    "2": 3.855488,
+    "3": 2.895633,
+    "4": 1.816191
+   },
+   "values_out": {
+    "2": 2.281002,
+    "3": 2.235458,
+    "4": 1.816191
+   }
+  },
+  "curse_charm": {
+   "name": "诅咒纸符：千咒",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "curse",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "curse_core": {
+   "name": "咒魂重芯：独木难支",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "curse",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "curse_soul_all": {
+   "name": "咒魂：各类",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "curse",
+   "values": {
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "curse_soul_ancient": {
+   "name": "咒魂：远古",
+   "system": "curse",
+   "values": {
+    "1": 3.970765,
+    "2": 3.888326,
+    "3": 4.753041,
+    "4": 2.94573
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "curse_soul_blaze": {
+   "name": "咒魂：炽焰",
+   "system": "curse",
+   "values": {
+    "1": 4.802912,
+    "2": 2.249911,
+    "3": 2.520903,
+    "4": 2.577025
+   }
+  },
+  "curse_soul_crimson": {
+   "name": "咒魂：猩红",
+   "system": "curse",
+   "values": {
+    "1": 2.450334,
+    "2": 1.945074,
+    "3": 1.982456,
+    "4": 2.103485
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067439,
+    "4": 0.911048
+   }
+  },
+  "curse_soul_ender": {
+   "name": "咒魂：末影",
+   "system": "curse",
+   "values": {
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "curse_soul_evoker": {
+   "name": "咒魂：唤魔",
+   "system": "curse",
+   "values": {
+    "1": 8.275876,
+    "2": 7.385265,
+    "3": 6.922752,
+    "4": 6.4486
+   },
+   "values_out": {
+    "1": 3.827984,
+    "2": 3.380785,
+    "3": 3.398015,
+    "4": 2.865444
+   }
+  },
+  "curse_soul_frost": {
+   "name": "咒魂：冰霜",
+   "system": "curse",
+   "values": {
+    "1": 4.103871,
+    "2": 3.865534,
+    "3": 4.175444,
+    "4": 4.663904
+   },
+   "values_out": {
+    "1": 2.802616,
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   }
+  },
+  "curse_soul_holy": {
+   "name": "咒魂：神圣",
+   "system": "curse",
+   "values": {
+    "1": 4.775815,
+    "2": 4.29181,
+    "3": 4.145308,
+    "4": 3.298059
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "curse_soul_mechanic": {
+   "name": "咒魂：机械",
+   "system": "curse",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "curse_soul_nature": {
+   "name": "咒魂：自然",
+   "system": "curse",
+   "values": {
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "curse_soul_source": {
+   "name": "咒魂：源流",
+   "system": "curse",
+   "values": {
+    "1": 4.902258,
+    "2": 1.802112,
+    "3": 3.030972,
+    "4": 2.634274
+   },
+   "values_out": {
+    "1": 2.616786,
+    "2": 1.802112,
+    "3": 2.263399,
+    "4": 1.780147
+   }
+  },
+  "curse_soul_thunder": {
+   "name": "咒魂：雷霆",
+   "system": "curse",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   }
+  },
+  "curse_trim_4": {
+   "name": "咒魂纹样 4 件",
+   "overflow_base": {
+    "4": 2.501449
+   },
+   "system": "curse",
+   "values": {
+    "4": 0.499008
+   }
+  },
+  "fire_blaze": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "焰势",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 0.788837,
+    "2": 0.559745,
+    "3": 0.618196,
+    "4": 0.61544
+   },
+   "values_out": {
+    "1": 0.206635,
+    "2": 0.201469,
+    "3": 0.205841,
+    "4": 0.212016
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_blaze_core": {
+   "name": "灼核",
+   "system": "fire",
+   "values": {
+    "1": 4.802912,
+    "2": 2.249911,
+    "3": 2.520903,
+    "4": 2.577025
+   }
+  },
+  "fire_bone_melt": {
+   "name": "融骸刃：熔火兑现",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 4.50001,
+    "3": 4.653661,
+    "4": 4.793255
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_ember": {
+   "name": "余烬",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 2.249911,
+    "3": 2.520903,
+    "4": 2.577025
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_flame_edge": {
+   "name": "焰形刃：熔火兑现",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 4.802912,
+    "2": 2.249911,
+    "3": 2.520903,
+    "4": 2.577025
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_hone_blaze": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "火焰增幅",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 0.454597,
+    "2": 0.443232,
+    "3": 0.452851,
+    "4": 0.466435
+   },
+   "values_out": {
+    "1": 0.206635,
+    "2": 0.201469,
+    "3": 0.205841,
+    "4": 0.212016
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_hone_lava": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "熔岩吸收",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 0.551128,
+    "2": 0.548944,
+    "3": 0.548366,
+    "4": 0.548909
+   },
+   "values_out": {
+    "1": 0.250513,
+    "2": 0.24952,
+    "3": 0.249257,
+    "4": 0.249504
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_hone_overload": {
+   "name": "超载打磨",
+   "system": "fire",
+   "values": {
+    "1": 3.586094,
+    "2": 3.20772,
+    "3": 3.275441,
+    "4": 2.434463
+   },
+   "values_out": {
+    "1": 1.634294,
+    "2": 1.598015,
+    "3": 1.514864,
+    "4": 1.560304
+   }
+  },
+  "fire_inferno_4": {
+   "name": "炼狱 4 件",
+   "system": "fire",
+   "values": {
+    "3": 2.520903,
+    "4": 2.577025
+   }
+  },
+  "fire_molten_core": {
+   "name": "熔核重芯",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 0.68934,
+    "3": 0.699168,
+    "4": 0.72014
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_overload": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "超载",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 3.586094,
+    "2": 3.20772,
+    "3": 3.275441,
+    "4": 2.434463
+   },
+   "values_out": {
+    "1": 1.634294,
+    "2": 1.598015,
+    "3": 1.514864,
+    "4": 1.560304
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_scorch": {
+   "name": "炙烤",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "1": 2.190204,
+    "2": 1.553518,
+    "3": 1.741966,
+    "4": 1.767747
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_soul_flame": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "魂焰",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 0.548944,
+    "3": 0.548366,
+    "4": 0.548909
+   },
+   "values_out": {
+    "2": 0.24952,
+    "3": 0.249257,
+    "4": 0.249504
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "window_out": {
+    "2": 0.454545,
+    "3": 0.454545,
+    "4": 0.454545
+   }
+  },
+  "fire_spellstone": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "火焰法术石",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 2.02928,
+    "3": 2.275446,
+    "4": 2.309119
+   },
+   "values_out": {
+    "2": 0.585939,
+    "3": 0.605945,
+    "4": 0.624122
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "fire_sun_burst": {
+   "family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "烈阳引爆",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "fire",
+   "values": {
+    "2": 4.440468,
+    "3": 2.776947,
+    "4": 2.790694
+   },
+   "values_out": {
+    "2": 1.598015,
+    "3": 1.514864,
+    "4": 1.560304
+   },
+   "window_family": [
+    {
+     "families": [
+      "B"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "forge_refined": {
+   "name": "精锻",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "forge",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "forge_tempered": {
+   "name": "调质",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "forge",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "frenzy_burning_heart": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "燃心",
+   "overflow_base": {
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "frenzy",
+   "values": {
+    "2": 1.715115,
+    "3": 1.712401,
+    "4": 1.562467
+   },
+   "values_out": {
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frenzy_burst": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "癫狂：癫火爆发",
+   "overflow_base": {
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "frenzy",
+   "values": {
+    "2": 4.117564,
+    "3": 4.127368,
+    "4": 3.775201
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frenzy_fervor": {
+   "name": "狂热",
+   "system": "frenzy",
+   "values": {
+    "2": 1.715115,
+    "3": 1.712401,
+    "4": 1.562467
+   },
+   "values_out": {
+    "2": 0.48813,
+    "3": 0.502801,
+    "4": 0.516619
+   }
+  },
+  "frenzy_flame": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "狂焰",
+   "overflow_base": {
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "frenzy",
+   "values": {
+    "2": 4.604187,
+    "3": 4.821146,
+    "4": 4.408569
+   },
+   "values_out": {
+    "2": 2.556824,
+    "3": 2.423782,
+    "4": 2.496487
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frenzy_hone_fervor": {
+   "name": "狂热打磨",
+   "system": "frenzy",
+   "values": {
+    "2": 1.715115,
+    "3": 1.712401,
+    "4": 1.562467
+   },
+   "values_out": {
+    "2": 0.48813,
+    "3": 0.502801,
+    "4": 0.516619
+   }
+  },
+  "frenzy_hone_heart": {
+   "name": "燃心打磨",
+   "system": "frenzy",
+   "values": {
+    "2": 1.715115,
+    "3": 1.712401,
+    "4": 1.562467
+   },
+   "values_out": {
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   }
+  },
+  "frenzy_spread": {
+   "name": "蔓延",
+   "system": "frenzy",
+   "values": {
+    "2": 1.715115,
+    "3": 1.712401,
+    "4": 1.562467
+   },
+   "values_out": {
+    "2": 0.48813,
+    "3": 0.502801,
+    "4": 0.516619
+   }
+  },
+  "frenzy_strike": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "狂击",
+   "overflow_base": {
+    "2": 2.076298,
+    "3": 2.127324,
+    "4": 2.170016
+   },
+   "system": "frenzy",
+   "values": {
+    "2": 3.156402,
+    "3": 2.933542,
+    "4": 2.995461
+   },
+   "values_out": {
+    "2": 2.516871,
+    "3": 2.543344,
+    "4": 2.214559
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_arrogance": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "嚣张",
+   "overflow_base": {
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "2": 0.798179,
+    "3": 0.78621,
+    "4": 0.696449
+   },
+   "values_out": {
+    "2": 0.449136,
+    "3": 0.448663,
+    "4": 0.449107
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "2": 0.562701,
+    "3": 0.570665,
+    "4": 0.644853
+   }
+  },
+  "frost_core": {
+   "name": "寒核",
+   "system": "frost",
+   "values": {
+    "1": 4.103871,
+    "2": 3.865534,
+    "3": 4.175444,
+    "4": 4.663904
+   },
+   "values_out": {
+    "1": 2.802616,
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 3.974118,
+      "2": 2.875423,
+      "3": 2.489547,
+      "4": 4.010665
+     },
+     "values_out": {
+      "1": 2.802616,
+      "2": 2.462655,
+      "3": 2.489547,
+      "4": 2.156148
+     }
+    }
+   ]
+  },
+  "frost_edge": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "霜势",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 0.999961,
+    "2": 1.014055,
+    "3": 0.904765,
+    "4": 0.90223
+   },
+   "values_out": {
+    "1": 0.41327,
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.140085,
+      "2": 2.109526,
+      "3": 2.163868,
+      "4": 2.211512
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 1.258765,
+      "2": 0.976501,
+      "3": 0.865867,
+      "4": 0.654975
+     },
+     "values_out": {
+      "1": 0.41327,
+      "2": 0.402938,
+      "3": 0.411683,
+      "4": 0.424032
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_hone_cold": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "冰伤打磨",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 0.86226,
+    "2": 0.787317,
+    "3": 0.789227,
+    "4": 0.706972
+   },
+   "values_out": {
+    "1": 0.41327,
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_hone_shatter": {
+   "name": "碎冰打磨",
+   "system": "frost",
+   "values": {
+    "1": 4.103871,
+    "2": 3.865534,
+    "3": 4.175444,
+    "4": 4.663904
+   },
+   "values_out": {
+    "1": 2.802616,
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 3.974118,
+      "2": 2.875423,
+      "3": 2.489547,
+      "4": 4.010665
+     },
+     "values_out": {
+      "1": 2.802616,
+      "2": 2.462655,
+      "3": 2.489547,
+      "4": 2.156148
+     }
+    }
+   ]
+  },
+  "frost_rime": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凝霜",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 1.890706,
+    "2": 1.912064,
+    "3": 1.882405,
+    "4": 1.86123
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.140085,
+      "2": 2.109526,
+      "3": 2.163868,
+      "4": 2.211512
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 2.363365,
+      "2": 1.842706,
+      "3": 1.814685,
+      "4": 1.387815
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_seal": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "冰霜证印",
+   "overflow_base": {
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "2": 1.014055,
+    "3": 0.904765,
+    "4": 0.90223
+   },
+   "values_out": {
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "2": 2.109526,
+      "3": 2.163868,
+      "4": 2.211512
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "2": 0.976502,
+      "3": 0.865867,
+      "4": 0.654975
+     },
+     "values_out": {
+      "2": 0.402938,
+      "3": 0.411683,
+      "4": 0.424032
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_shatter": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "碎冰",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 4.103871,
+    "2": 3.865534,
+    "3": 4.175444,
+    "4": 4.663904
+   },
+   "values_out": {
+    "1": 2.802616,
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.140085,
+      "2": 2.109526,
+      "3": 2.163868,
+      "4": 2.211512
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 3.974118,
+      "2": 2.875423,
+      "3": 2.489547,
+      "4": 4.010665
+     },
+     "values_out": {
+      "1": 2.802616,
+      "2": 2.462655,
+      "3": 2.489547,
+      "4": 2.156148
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_spellstone": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "冰系法术石",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 3.03593,
+    "2": 3.067726,
+    "3": 3.019194,
+    "4": 2.979977
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.140085,
+      "2": 2.109526,
+      "3": 2.163868,
+      "4": 2.211512
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "1": 3.735433,
+      "2": 2.945334,
+      "3": 2.864359,
+      "4": 2.237622
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_spike": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "冰棱",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "frost",
+   "values": {
+    "1": 3.331871,
+    "2": 3.432728,
+    "3": 3.436164,
+    "4": 2.744377
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_stasis": {
+   "name": "凝滞",
+   "overflow_base": {
+    "2": 2.109526,
+    "3": 2.163868,
+    "4": 2.211512
+   },
+   "system": "frost",
+   "values": {
+    "2": 0.337313,
+    "3": 0.380157,
+    "4": 0.290684
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "frost_trim_4": {
+   "name": "霜冻纹样 4 件",
+   "system": "frost",
+   "values": {
+    "3": 4.175444,
+    "4": 4.663904
+   },
+   "values_out": {
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/stasis"
+     ],
+     "values": {
+      "3": 2.489547,
+      "4": 4.010665
+     },
+     "values_out": {
+      "3": 2.489547,
+      "4": 2.156148
+     }
+    }
+   ]
+  },
+  "head_battle_will": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "战意",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 5.701926,
+    "2": 3.534312,
+    "3": 4.400895,
+    "4": 4.138583
+   },
+   "values_out": {
+    "1": 0.572601,
+    "2": 0.598848,
+    "3": 0.664686,
+    "4": 0.748512
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "chain",
+     "overflow_base": {
+      "1": 1.915255,
+      "2": 1.897602,
+      "3": 1.952378,
+      "4": 2.001769
+     },
+     "values": {
+      "1": 1.14916,
+      "2": 0.837466,
+      "3": 0.865799,
+      "4": 0.922962
+     },
+     "values_out": {
+      "1": 0.572601,
+      "2": 0.598848,
+      "3": 0.660738,
+      "4": 0.748512
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.498277,
+      "2": 0.715071,
+      "3": 0.763155,
+      "4": 0.810989
+     }
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "break",
+     "overflow_base": {
+      "1": 1.196792,
+      "2": 1.22761,
+      "3": 1.193046,
+      "4": 1.170022
+     },
+     "values": {
+      "1": 3.673155,
+      "2": 2.328234,
+      "3": 2.726542,
+      "4": 2.60436
+     },
+     "values_out": {
+      "1": 0.572601,
+      "2": 0.598848,
+      "3": 0.664686,
+      "4": 0.748512
+     },
+     "window_family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.155888,
+      "2": 0.257211,
+      "3": 0.243784,
+      "4": 0.287407
+     }
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "spread",
+     "overflow_base": {
+      "1": 1.023524,
+      "2": 1.044396,
+      "3": 1.027233,
+      "4": 1.010316
+     },
+     "values": {
+      "1": 5.035378,
+      "2": 2.800557,
+      "3": 3.164555,
+      "4": 3.033667
+     },
+     "values_out": {
+      "1": 0.572601,
+      "2": 0.598848,
+      "3": 0.664686,
+      "4": 0.748512
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.113716,
+      "2": 0.213832,
+      "3": 0.210041,
+      "4": 0.246735
+     }
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "1": 0.100422,
+    "2": 0.169438,
+    "3": 0.151034,
+    "4": 0.180862
+   }
+  },
+  "head_berserk": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "狂战符",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 8.550791,
+    "2": 7.064792,
+    "3": 7.869429,
+    "4": 5.34907
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "chain",
+     "overflow_base": {
+      "1": 1.915255,
+      "2": 1.897602,
+      "3": 1.952378,
+      "4": 2.001769
+     },
+     "values": {
+      "1": 3.097078,
+      "2": 2.352496,
+      "3": 2.460705,
+      "4": 2.818395
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.495338,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "break",
+     "overflow_base": {
+      "1": 1.196792,
+      "2": 1.22761,
+      "3": 1.193046,
+      "4": 1.170022
+     },
+     "values": {
+      "1": 6.334622,
+      "2": 5.557939,
+      "3": 7.033723,
+      "4": 5.908262
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "spread",
+     "overflow_base": {
+      "1": 1.023524,
+      "2": 1.044396,
+      "3": 1.027233,
+      "4": 1.010316
+     },
+     "values": {
+      "1": 6.798836,
+      "2": 5.685029,
+      "3": 5.492298,
+      "4": 4.890835
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_dragon_spin": {
+   "name": "龙血旋斩",
+   "overflow_base": {
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "2": 1.711849,
+    "3": 1.566545,
+    "4": 1.070508
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "chain",
+     "overflow_base": {
+      "2": 1.897602,
+      "3": 1.952378,
+      "4": 2.001769
+     },
+     "values": {
+      "2": 4.243511,
+      "3": 4.655865,
+      "4": 6.038464
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 1.305034,
+      "4": 1.644163
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "break",
+     "overflow_base": {
+      "2": 1.22761,
+      "3": 1.193046,
+      "4": 1.170022
+     },
+     "values": {
+      "2": 4.508465,
+      "3": 5.078151,
+      "4": 4.789635
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 2.150229,
+      "4": 1.644163
+     },
+     "window_family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "spread",
+     "overflow_base": {
+      "2": 1.044396,
+      "3": 1.027233,
+      "4": 1.010316
+     },
+     "values": {
+      "2": 3.298872,
+      "3": 3.411329,
+      "4": 2.670287
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 2.149984,
+      "4": 1.644163
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_ferocity_break": {
+   "name": "凶势（破势）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.084127,
+    "2": 1.846277,
+    "3": 1.895575,
+    "4": 1.701363
+   },
+   "values_out": {
+    "1": 1.335343,
+    "2": 1.179343,
+    "3": 1.158283,
+    "4": 0.976856
+   }
+  },
+  "head_ferocity_chain": {
+   "name": "凶势（连斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.676655,
+    "2": 3.454573,
+    "3": 4.849111,
+    "4": 4.366929
+   },
+   "values_out": {
+    "1": 1.150543,
+    "2": 1.125002,
+    "3": 0.974025,
+    "4": 1.198314
+   }
+  },
+  "head_ferocity_spread": {
+   "name": "凶势（扩散）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.787135,
+    "2": 2.633696,
+    "3": 2.613062,
+    "4": 2.215877
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067279,
+    "4": 0.911048
+   }
+  },
+  "head_ferocity_strike": {
+   "name": "凶势（强斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.978773,
+    "2": 4.044807,
+    "3": 4.095879,
+    "4": 3.521794
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "head_form_break": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凶器刀式：破势",
+   "overflow_base": {
+    "1": 1.196792,
+    "2": 1.22761,
+    "3": 1.193046,
+    "4": 1.170022
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 2.084127,
+    "2": 1.846277,
+    "3": 1.895575,
+    "4": 1.701363
+   },
+   "values_out": {
+    "1": 1.335343,
+    "2": 1.179343,
+    "3": 1.158283,
+    "4": 0.976856
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 13.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_form_chain": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凶器刀式：连斩",
+   "overflow_base": {
+    "1": 1.915255,
+    "2": 1.897602,
+    "3": 1.952378,
+    "4": 2.001769
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 3.676655,
+    "2": 3.454573,
+    "3": 4.849111,
+    "4": 4.366929
+   },
+   "values_out": {
+    "1": 1.150543,
+    "2": 1.125002,
+    "3": 0.974025,
+    "4": 1.198314
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_form_spread": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凶器刀式：扩散",
+   "overflow_base": {
+    "1": 1.023524,
+    "2": 1.044396,
+    "3": 1.027233,
+    "4": 1.010316
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 2.787135,
+    "2": 2.633696,
+    "3": 2.613062,
+    "4": 2.215877
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067279,
+    "4": 0.911048
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_form_strike": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凶器刀式：强斩",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 3.978773,
+    "2": 4.044807,
+    "3": 4.095879,
+    "4": 3.521794
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_hone_break": {
+   "name": "凶器打磨（破势）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.084127,
+    "2": 1.846277,
+    "3": 1.895575,
+    "4": 1.701363
+   },
+   "values_out": {
+    "1": 1.335343,
+    "2": 1.179343,
+    "3": 1.158283,
+    "4": 0.976856
+   }
+  },
+  "head_hone_chain": {
+   "name": "凶器打磨（连斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.676655,
+    "2": 3.454573,
+    "3": 4.849111,
+    "4": 4.366929
+   },
+   "values_out": {
+    "1": 1.150543,
+    "2": 1.125002,
+    "3": 0.974025,
+    "4": 1.198314
+   }
+  },
+  "head_hone_hunt": {
+   "name": "猎首打磨",
+   "system": "headhunt",
+   "values": {
+    "1": 9.832403,
+    "2": 5.965305,
+    "3": 2.577865,
+    "4": 2.041995
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.577865,
+    "4": 2.041995
+   }
+  },
+  "head_hone_spread": {
+   "name": "凶器打磨（扩散）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.787135,
+    "2": 2.633696,
+    "3": 2.613062,
+    "4": 2.215877
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067279,
+    "4": 0.911048
+   }
+  },
+  "head_hone_strike": {
+   "name": "凶器打磨（强斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.978773,
+    "2": 4.044807,
+    "3": 4.095879,
+    "4": 3.521794
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "head_hunt": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "猎首",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 9.832403,
+    "2": 5.965305,
+    "3": 2.577865,
+    "4": 2.041995
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.577865,
+    "4": 2.041995
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "chain",
+     "overflow_base": {
+      "1": 1.915255,
+      "2": 1.897602,
+      "3": 1.952378,
+      "4": 2.001769
+     },
+     "values": {
+      "1": 43.840474,
+      "2": 24.869476,
+      "3": 22.777897,
+      "4": 15.455998
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "break",
+     "overflow_base": {
+      "1": 1.196792,
+      "2": 1.22761,
+      "3": 1.193046,
+      "4": 1.170022
+     },
+     "values": {
+      "1": 6.71198,
+      "2": 4.888734,
+      "3": 2.674173,
+      "4": 1.726097
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.674173,
+      "4": 1.726097
+     },
+     "window_family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "spread",
+     "overflow_base": {
+      "1": 1.023524,
+      "2": 1.044396,
+      "3": 1.027233,
+      "4": 1.010316
+     },
+     "values": {
+      "1": 9.551189,
+      "2": 8.452407,
+      "3": 5.110927,
+      "4": 3.207469
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_thrust": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "刺击",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "headhunt",
+   "values": {
+    "1": 4.775815,
+    "2": 4.29181,
+    "3": 4.145308,
+    "4": 3.298059
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "chain",
+     "overflow_base": {
+      "1": 1.915255,
+      "2": 1.897602,
+      "3": 1.952378,
+      "4": 2.001769
+     },
+     "values": {
+      "1": 19.282903,
+      "2": 17.732179,
+      "3": 12.928458,
+      "4": 12.853856
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E07",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 17.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "break",
+     "overflow_base": {
+      "1": 1.196792,
+      "2": 1.22761,
+      "3": 1.193046,
+      "4": 1.170022
+     },
+     "values": {
+      "1": 6.565432,
+      "2": 6.235939,
+      "3": 11.634613,
+      "4": 10.863742
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "C",
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E05",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 13.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ],
+     "form": "spread",
+     "overflow_base": {
+      "1": 1.023524,
+      "2": 1.044396,
+      "3": 1.027233,
+      "4": 1.010316
+     },
+     "values": {
+      "1": 4.731258,
+      "2": 4.124128,
+      "3": 5.595756,
+      "4": 4.468614
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 10.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "head_trim_break": {
+   "name": "战斗姿态纹样 4 件（破势）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.084127,
+    "2": 1.846277,
+    "3": 1.895575,
+    "4": 1.701363
+   },
+   "values_out": {
+    "1": 1.335343,
+    "2": 1.179343,
+    "3": 1.158283,
+    "4": 0.976856
+   }
+  },
+  "head_trim_chain": {
+   "name": "战斗姿态纹样 4 件（连斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.676655,
+    "2": 3.454573,
+    "3": 4.849111,
+    "4": 4.366929
+   },
+   "values_out": {
+    "1": 1.150543,
+    "2": 1.125002,
+    "3": 0.974025,
+    "4": 1.198314
+   }
+  },
+  "head_trim_spread": {
+   "name": "战斗姿态纹样 4 件（扩散）",
+   "system": "headhunt",
+   "values": {
+    "1": 2.787135,
+    "2": 2.633696,
+    "3": 2.613062,
+    "4": 2.215877
+   },
+   "values_out": {
+    "1": 1.201121,
+    "2": 1.055424,
+    "3": 1.067279,
+    "4": 0.911048
+   }
+  },
+  "head_trim_strike": {
+   "name": "战斗姿态纹样 4 件（强斩）",
+   "system": "headhunt",
+   "values": {
+    "1": 3.978773,
+    "2": 4.044807,
+    "3": 4.095879,
+    "4": 3.521794
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "hex_carve": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "咒刻",
+   "overflow_base": {
+    "1": 1.909473,
+    "2": 1.911998,
+    "3": 1.938012,
+    "4": 1.959944
+   },
+   "system": "hex",
+   "values": {
+    "1": 1.965032,
+    "2": 1.770382,
+    "3": 1.740672,
+    "4": 1.467841
+   },
+   "values_out": {
+    "1": 0.41327,
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "hex_corrode": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "咒蚀",
+   "overflow_base": {
+    "1": 1.909473,
+    "2": 1.911998,
+    "3": 1.938012,
+    "4": 1.959944
+   },
+   "system": "hex",
+   "values": {
+    "1": 8.275876,
+    "2": 7.385265,
+    "3": 6.922752,
+    "4": 6.4486
+   },
+   "values_out": {
+    "1": 3.827984,
+    "2": 3.380785,
+    "3": 3.398015,
+    "4": 2.865444
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "hex_hone_corrode": {
+   "name": "咒蚀打磨",
+   "system": "hex",
+   "values": {
+    "1": 8.275876,
+    "2": 7.385265,
+    "3": 6.922752,
+    "4": 6.4486
+   },
+   "values_out": {
+    "1": 3.827984,
+    "2": 3.380785,
+    "3": 3.398015,
+    "4": 2.865444
+   }
+  },
+  "hex_jade": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "玉璋",
+   "overflow_base": {
+    "1": 1.909473,
+    "2": 1.911998,
+    "3": 1.938012,
+    "4": 1.959944
+   },
+   "system": "hex",
+   "values": {
+    "1": 4.944377,
+    "2": 4.261756,
+    "3": 5.287019,
+    "4": 4.812168
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "hex_rage": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "暴怒",
+   "overflow_base": {
+    "1": 1.909473,
+    "2": 1.911998,
+    "3": 1.938012,
+    "4": 1.959944
+   },
+   "system": "hex",
+   "values": {
+    "1": 6.541826,
+    "2": 4.947487,
+    "3": 4.313108,
+    "4": 3.400955
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "hex_shadow": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "咒影",
+   "overflow_base": {
+    "1": 1.909473,
+    "2": 1.911998,
+    "3": 1.938012,
+    "4": 1.959944
+   },
+   "system": "hex",
+   "values": {
+    "1": 8.678792,
+    "2": 24.151979,
+    "3": 162.154625,
+    "4": 27.209416
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E07",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "hex_trim_4": {
+   "name": "咒纹纹样 4 件",
+   "system": "hex",
+   "values": {
+    "2": 7.385265,
+    "3": 6.922752,
+    "4": 6.4486
+   },
+   "values_out": {
+    "2": 3.380785,
+    "3": 3.398015,
+    "4": 2.865444
+   }
+  },
+  "magnet_activator": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "磁力激活器",
+   "overflow_base": {
+    "3": 2.285461,
+    "4": 2.327409
+   },
+   "system": "magnet",
+   "values": {
+    "3": 1.334986,
+    "4": 1.395227
+   },
+   "values_out": {
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "3": 0.373423,
+    "4": 0.357654
+   }
+  },
+  "magnet_attract": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "磁吸",
+   "overflow_base": {
+    "3": 2.285461,
+    "4": 2.327409
+   },
+   "system": "magnet",
+   "values": {
+    "3": 1.593601,
+    "4": 1.277556
+   },
+   "values_out": {
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "magnet_damper": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "阻尼",
+   "overflow_base": {
+    "3": 2.285461,
+    "4": 2.327409
+   },
+   "system": "magnet",
+   "values": {
+    "3": 2.980611,
+    "4": 3.185155
+   },
+   "values_out": {
+    "3": 1.090702,
+    "4": 1.123419
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "magnet_discharge": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "放电",
+   "overflow_base": {
+    "3": 2.285461,
+    "4": 2.327409
+   },
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "magnet_discharge_part": {
+   "name": "放电（部件）",
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "magnet_flux": {
+   "name": "磁流核",
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "magnet_hone": {
+   "name": "磁化",
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "magnet_north_core": {
+   "name": "北极重芯",
+   "system": "magnet",
+   "values": {
+    "3": 1.593601,
+    "4": 1.277556
+   },
+   "values_out": {
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "magnet_south_core": {
+   "name": "南极重芯",
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "magnet_trim_4": {
+   "name": "极性纹样 4 件",
+   "system": "magnet",
+   "values": {
+    "3": 3.051058,
+    "4": 3.247264
+   },
+   "values_out": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "mech_chain_edge": {
+   "name": "链锯刃",
+   "system": "mech",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "mech_chainsaw": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 8.0,
+     "type": "recent_entry"
+    },
+    {
+     "seconds": 8.0,
+     "type": "recent_dodge"
+    }
+   ],
+   "name": "锯齿：链锯",
+   "overflow_base": {
+    "1": 1.47516,
+    "2": 1.523156,
+    "3": 1.477503,
+    "4": 1.439272
+   },
+   "system": "mech",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 8.0,
+     "type": "recent_entry"
+    },
+    {
+     "seconds": 8.0,
+     "type": "recent_dodge"
+    }
+   ]
+  },
+  "mech_core_saw": {
+   "name": "动力核心：链锯",
+   "system": "mech",
+   "values": {
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "mech_drive_train": {
+   "name": "传动",
+   "system": "mech",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "mech_electric_drive": {
+   "family": [
+    {
+     "families": [
+      "C",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 8.0,
+     "type": "recent_entry"
+    },
+    {
+     "seconds": 8.0,
+     "type": "recent_dodge"
+    }
+   ],
+   "name": "电驱",
+   "overflow_base": {
+    "2": 1.523156,
+    "3": 1.477503,
+    "4": 1.439272
+   },
+   "system": "mech",
+   "values": {
+    "2": 14.904141,
+    "3": 16.412652,
+    "4": 16.53328
+   },
+   "values_out": {
+    "2": 2.556824,
+    "3": 2.423782,
+    "4": 2.496487
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 8.0,
+     "type": "recent_entry"
+    },
+    {
+     "seconds": 8.0,
+     "type": "recent_dodge"
+    }
+   ]
+  },
+  "mech_hone_saw": {
+   "name": "转速",
+   "system": "mech",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "mech_hone_thrust": {
+   "name": "推进打磨",
+   "system": "mech",
+   "values": {
+    "1": 1.791455,
+    "2": 1.380417,
+    "3": 1.016201,
+    "4": 0.812123
+   }
+  },
+  "mech_star": {
+   "name": "机械之星",
+   "system": "mech",
+   "values": {
+    "1": 5.362732,
+    "2": 6.17567,
+    "3": 7.957012,
+    "4": 7.204062
+   },
+   "values_out": {
+    "1": 2.870988,
+    "2": 2.535588,
+    "3": 2.548511,
+    "4": 2.149083
+   }
+  },
+  "mech_thruster": {
+   "name": "推进器",
+   "overflow_base": {
+    "1": 1.47516,
+    "2": 1.523156,
+    "3": 1.477503,
+    "4": 1.439272
+   },
+   "system": "mech",
+   "values": {
+    "1": 1.791455,
+    "2": 1.380417,
+    "3": 1.016201,
+    "4": 0.812123
+   },
+   "window_family": [
+    {
+     "families": [
+      "C",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E05",
+     "seconds": 8.0,
+     "type": "recent_entry"
+    },
+    {
+     "seconds": 8.0,
+     "type": "recent_dodge"
+    }
+   ]
+  },
+  "metal_hard_edge": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "坚锋",
+   "overflow_base": {
+    "1": 2.24098,
+    "2": 2.218481,
+    "3": 2.271539,
+    "4": 2.332623
+   },
+   "system": "metal",
+   "values": {
+    "1": 0.574867,
+    "2": 0.616442,
+    "3": 0.658475,
+    "4": 0.669236
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.10673,
+      "2": 2.095472,
+      "3": 2.149319,
+      "4": 2.213308
+     },
+     "requires_traits": [
+      "lavish_strike"
+     ],
+     "values": {
+      "1": 0.784085,
+      "2": 0.682639,
+      "3": 0.794882,
+      "4": 0.79153
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "metal_hone_edge": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "坚锋打磨",
+   "overflow_base": {
+    "1": 2.24098,
+    "2": 2.218481,
+    "3": 2.271539,
+    "4": 2.332623
+   },
+   "system": "metal",
+   "values": {
+    "1": 0.574767,
+    "2": 0.616391,
+    "3": 0.658475,
+    "4": 0.669236
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.10673,
+      "2": 2.095472,
+      "3": 2.149319,
+      "4": 2.213308
+     },
+     "requires_traits": [
+      "lavish_strike"
+     ],
+     "values": {
+      "1": 0.783958,
+      "2": 0.682587,
+      "3": 0.794882,
+      "4": 0.79153
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "metal_lavish": {
+   "name": "奢侈打击",
+   "overflow_base": {
+    "1": 2.10673,
+    "2": 2.095472,
+    "3": 2.149319,
+    "4": 2.213308
+   },
+   "system": "metal",
+   "values": {
+    "1": 1.751249,
+    "2": 1.804059,
+    "3": 1.844712,
+    "4": 1.636804
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E04",
+     "seconds": 9.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "metal_ranger": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "游侠",
+   "overflow_base": {
+    "1": 2.24098,
+    "2": 2.218481,
+    "3": 2.271539,
+    "4": 2.332623
+   },
+   "system": "metal",
+   "values": {
+    "1": 5.502371,
+    "2": 5.138368,
+    "3": 5.286022,
+    "4": 5.011654
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "metal_sunk_edge": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "沉锋",
+   "overflow_base": {
+    "1": 2.24098,
+    "2": 2.218481,
+    "3": 2.271539,
+    "4": 2.332623
+   },
+   "system": "metal",
+   "values": {
+    "1": 0.574847,
+    "2": 0.616432,
+    "3": 0.658487,
+    "4": 0.669236
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 2.10673,
+      "2": 2.095472,
+      "3": 2.149319,
+      "4": 2.213308
+     },
+     "requires_traits": [
+      "lavish_strike"
+     ],
+     "values": {
+      "1": 0.78406,
+      "2": 0.682628,
+      "3": 0.794896,
+      "4": 0.79153
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E04",
+       "seconds": 9.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "ocean_child": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "海之子",
+   "overflow_base": {
+    "2": 1.684516,
+    "3": 1.732121,
+    "4": 1.771195
+   },
+   "system": "ocean",
+   "values": {
+    "2": 1.811297,
+    "3": 1.717044,
+    "4": 1.412243
+   },
+   "values_out": {
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "ocean_column": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "海洋之心：水柱",
+   "overflow_base": {
+    "2": 1.684516,
+    "3": 1.732121,
+    "4": 1.771195
+   },
+   "system": "ocean",
+   "values": {
+    "2": 9.092221,
+    "3": 8.496514,
+    "4": 8.599297
+   },
+   "values_out": {
+    "2": 4.399903,
+    "3": 4.287618,
+    "4": 3.618724
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "ocean_hone_column": {
+   "name": "海洋之心打磨",
+   "system": "ocean",
+   "values": {
+    "2": 9.092221,
+    "3": 8.496514,
+    "4": 8.599297
+   },
+   "values_out": {
+    "2": 4.399903,
+    "3": 4.287618,
+    "4": 3.618724
+   }
+  },
+  "ocean_hone_tide": {
+   "name": "潮汐打磨",
+   "system": "ocean",
+   "values": {
+    "2": 1.802112,
+    "3": 3.030972,
+    "4": 2.634274
+   },
+   "values_out": {
+    "2": 1.802112,
+    "3": 2.263399,
+    "4": 1.780147
+   }
+  },
+  "ocean_rite": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "深海仪式",
+   "overflow_base": {
+    "2": 1.684516,
+    "3": 1.732121,
+    "4": 1.771195
+   },
+   "system": "ocean",
+   "values": {
+    "2": 105.597678,
+    "3": 77.899985,
+    "4": 72.732693
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "ocean_surge": {
+   "name": "潮涌",
+   "system": "ocean",
+   "values": {
+    "2": 9.092221,
+    "3": 8.496514,
+    "4": 8.599297
+   },
+   "values_out": {
+    "2": 4.399903,
+    "3": 4.287618,
+    "4": 3.618724
+   }
+  },
+  "ocean_tide": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "潮汐",
+   "overflow_base": {
+    "2": 1.684516,
+    "3": 1.732121,
+    "4": 1.771195
+   },
+   "system": "ocean",
+   "values": {
+    "2": 1.802112,
+    "3": 3.030972,
+    "4": 2.634274
+   },
+   "values_out": {
+    "2": 1.802112,
+    "3": 2.263399,
+    "4": 1.780147
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E08",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "ocean_trim_4": {
+   "name": "渊海纹样 4 件",
+   "system": "ocean",
+   "values": {
+    "3": 3.030972,
+    "4": 2.634274
+   },
+   "values_out": {
+    "3": 2.263399,
+    "4": 1.780147
+   }
+  },
+  "ocean_water_blade": {
+   "name": "水刃",
+   "system": "ocean",
+   "values": {
+    "2": 9.092221,
+    "3": 8.496514,
+    "4": 8.599297
+   },
+   "values_out": {
+    "2": 4.399903,
+    "3": 4.287618,
+    "4": 3.618724
+   }
+  },
+  "paper_dream": {
+   "name": "入梦",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "paper",
+   "values": {
+    "2": 1.088814,
+    "3": 0.997029,
+    "4": 0.998016
+   }
+  },
+  "paper_dusk": {
+   "name": "暮影刻痕",
+   "overflow_base": {
+    "3": 0.720059,
+    "4": 0.719091
+   },
+   "system": "paper",
+   "values": {
+    "3": 2.5086,
+    "4": 1.972996
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "paper_hunt": {
+   "name": "狩猎指引",
+   "overflow_base": {
+    "4": 2.501449
+   },
+   "system": "paper",
+   "values": {
+    "4": 0.748512
+   }
+  },
+  "paper_lavish": {
+   "name": "奢侈打击（书页）",
+   "system": "paper",
+   "values": {
+    "4": 1.636804
+   }
+  },
+  "paper_warp": {
+   "name": "放逐",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "paper",
+   "values": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "paper_wind": {
+   "name": "风压",
+   "overflow_base": {
+    "3": 0.720059,
+    "4": 0.719091
+   },
+   "system": "paper",
+   "values": {
+    "3": 3.960948,
+    "4": 3.115257
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "phantom_aerial_qi": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "空中剑气",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "phantom",
+   "values": {
+    "1": 2.007746,
+    "2": 1.971718,
+    "3": 2.107592,
+    "4": 1.836335
+   },
+   "values_out": {
+    "1": 2.007746,
+    "2": 1.971718,
+    "3": 2.107592,
+    "4": 1.644163
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phantom_counter": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "反刃",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "phantom",
+   "values": {
+    "1": 2.292551,
+    "2": 2.644582,
+    "3": 3.798871,
+    "4": 4.113368
+   },
+   "values_out": {
+    "1": 1.078634,
+    "2": 1.05469,
+    "3": 1.090702,
+    "4": 1.123419
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phantom_earth_blade": {
+   "name": "大地之刃",
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "phantom_hone_aerial": {
+   "name": "空中打磨",
+   "system": "phantom",
+   "values": {
+    "1": 2.007746,
+    "2": 1.971718,
+    "3": 2.107592,
+    "4": 1.836335
+   },
+   "values_out": {
+    "1": 2.007746,
+    "2": 1.971718,
+    "3": 2.107592,
+    "4": 1.644163
+   }
+  },
+  "phantom_hone_qi": {
+   "name": "剑气打磨",
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "phantom_multi": {
+   "name": "多重",
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "phantom_rift_blade": {
+   "name": "裂隙刃",
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "phantom_sword_case": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "剑匣",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "phantom",
+   "values": {
+    "1": 2.817821,
+    "2": 2.897927,
+    "3": 3.307549,
+    "4": 2.950696
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phantom_sword_force": {
+   "name": "剑势",
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "phantom_sword_qi": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "剑气",
+   "overflow_base": {
+    "1": 0.911029,
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "phantom",
+   "values": {
+    "1": 5.408108,
+    "2": 5.228378,
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_armor_crack": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "裂甲",
+   "overflow_base": {
+    "1": 1.92042,
+    "2": 1.896594,
+    "3": 1.942546,
+    "4": 1.989869
+   },
+   "system": "phys",
+   "values": {
+    "1": 2.310194,
+    "2": 2.332816,
+    "3": 2.162115,
+    "4": 3.01228
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_armor_killer": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "重甲杀手",
+   "overflow_base": {
+    "1": 1.92042,
+    "2": 1.896594,
+    "3": 1.942546,
+    "4": 1.989869
+   },
+   "system": "phys",
+   "values": {
+    "1": 3.526414,
+    "2": 3.110095,
+    "3": 2.747998,
+    "4": 2.486928
+   },
+   "values_out": {
+    "1": 2.253127,
+    "2": 2.019926,
+    "3": 1.980882,
+    "4": 1.602729
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_heavy_blow": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "重击",
+   "overflow_base": {
+    "1": 1.92042,
+    "2": 1.896594,
+    "3": 1.942546,
+    "4": 1.989869
+   },
+   "system": "phys",
+   "values": {
+    "1": 1.708769,
+    "2": 1.546491,
+    "3": 1.502479,
+    "4": 2.946184
+   },
+   "values_out": {
+    "1": 0.41327,
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_hone_crack": {
+   "name": "裂甲打磨",
+   "system": "phys",
+   "values": {
+    "1": 2.310194,
+    "2": 2.332816,
+    "3": 2.162115,
+    "4": 3.01228
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "phys_hone_lunge": {
+   "name": "猛刺打磨",
+   "system": "phys",
+   "values": {
+    "1": 5.409029,
+    "2": 4.819927,
+    "3": 4.821648,
+    "4": 3.963648
+   },
+   "values_out": {
+    "1": 5.222443,
+    "2": 4.81006,
+    "3": 4.474663,
+    "4": 3.872193
+   }
+  },
+  "phys_keen": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "锐势",
+   "overflow_base": {
+    "1": 1.92042,
+    "2": 1.896594,
+    "3": 1.942546,
+    "4": 1.989869
+   },
+   "system": "phys",
+   "values": {
+    "1": 1.708779,
+    "2": 1.546491,
+    "3": 1.502479,
+    "4": 2.946184
+   },
+   "values_out": {
+    "1": 0.41327,
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_lunge": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "猛刺",
+   "overflow_base": {
+    "1": 1.92042,
+    "2": 1.896594,
+    "3": 1.942546,
+    "4": 1.989869
+   },
+   "system": "phys",
+   "values": {
+    "1": 5.409029,
+    "2": 4.819927,
+    "3": 4.821648,
+    "4": 3.963648
+   },
+   "values_out": {
+    "1": 5.222443,
+    "2": 4.81006,
+    "3": 4.474663,
+    "4": 3.872193
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "RUSH",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E11",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "phys_thrust": {
+   "name": "直刺",
+   "system": "phys",
+   "values": {
+    "1": 5.409029,
+    "2": 4.819927,
+    "3": 4.821648,
+    "4": 3.963648
+   },
+   "values_out": {
+    "1": 5.222443,
+    "2": 4.81006,
+    "3": 4.474663,
+    "4": 3.872193
+   }
+  },
+  "phys_trim_4": {
+   "name": "重甲纹样 4 件",
+   "system": "phys",
+   "values": {
+    "2": 4.819927,
+    "3": 4.821648,
+    "4": 3.963648
+   },
+   "values_out": {
+    "2": 4.81006,
+    "3": 4.474663,
+    "4": 3.872193
+   }
+  },
+  "plague_burst": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "疫伤：疫爆",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 0.911029,
+      "2": 0.923307,
+      "3": 0.915613,
+      "4": 0.908709
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 7.913194,
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_contagion": {
+   "name": "传染",
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "plague_core": {
+   "name": "疫核",
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 7.913194,
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     }
+    }
+   ]
+  },
+  "plague_hone_lost": {
+   "name": "迷失打磨",
+   "system": "plague",
+   "values": {
+    "1": 1.786274,
+    "2": 1.655075,
+    "3": 3.953179,
+    "4": 3.034535
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "plague_hone_toxin": {
+   "name": "混合毒素",
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 7.913194,
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     }
+    }
+   ]
+  },
+  "plague_lost": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "迷失",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 1.786274,
+    "2": 1.655075,
+    "3": 3.953179,
+    "4": 3.034535
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 0.911029,
+      "2": 0.923307,
+      "3": 0.915613,
+      "4": 0.908709
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 2.398628,
+      "2": 2.322812,
+      "3": 2.569811,
+      "4": 2.175069
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_madness": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E10",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "永恒疯狂",
+   "overflow_base": {
+    "2": 0.923307,
+    "3": 0.915613,
+    "4": 0.908709
+   },
+   "system": "plague",
+   "values": {
+    "2": 4.253781,
+    "3": 4.110846,
+    "4": 3.273258
+   },
+   "values_out": {
+    "2": 2.556824,
+    "3": 2.423782,
+    "4": 2.496487
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E10",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_mist": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "毒雾",
+   "overflow_base": {
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "2": 0.923307,
+      "3": 0.915613,
+      "4": 0.908709
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_power": {
+   "name": "疫强",
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 7.913194,
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     }
+    }
+   ]
+  },
+  "plague_spray_aechor": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "撒毒（箭毒花瓣）",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 4.464852,
+    "2": 4.03756,
+    "3": 3.927811,
+    "4": 3.227485
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_spray_blight": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "撒毒（疫纤孢子）",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 7.328079,
+    "2": 6.166752,
+    "3": 6.665048,
+    "4": 6.76078
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_spray_stinger": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "撒毒（毒刺）",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 4.464852,
+    "2": 4.03756,
+    "3": 3.927811,
+    "4": 3.227485
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_spray_wither": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "撒毒（凋零玫瑰）",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 4.464852,
+    "2": 4.03756,
+    "3": 3.927811,
+    "4": 3.227485
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "plague_trim_4": {
+   "name": "瘟疫纹样 4 件",
+   "system": "plague",
+   "values": {
+    "1": 12.735488,
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 7.913194,
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     }
+    }
+   ]
+  },
+  "plague_venom": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "毒液",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "plague",
+   "values": {
+    "1": 14.654262,
+    "2": 12.815168,
+    "3": 13.011898,
+    "4": 10.750096
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 0.911029,
+      "2": 0.923307,
+      "3": 0.915613,
+      "4": 0.908709
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "1": 6.48989,
+      "2": 8.098679,
+      "3": 9.27064,
+      "4": 8.197227
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E10",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E02",
+       "seconds": 7.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E06",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E10",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E02",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "scroll_cosmos": {
+   "name": "宇宙卷轴",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "scroll",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "scroll_greed": {
+   "name": "贪婪卷轴",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "scroll",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "scroll_hunter": {
+   "name": "猎手卷轴",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "scroll",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "scroll_step": {
+   "name": "步骤卷轴",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "scroll",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "scroll_thunder": {
+   "name": "万钧卷轴",
+   "system": "scroll",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   }
+  },
+  "seal_contagion": {
+   "name": "传染证印",
+   "system": "seal",
+   "values": {
+    "4": 11.754086
+   },
+   "values_out": {
+    "4": 1.248243
+   }
+  },
+  "seal_dragon": {
+   "name": "龙首证印",
+   "system": "seal",
+   "values": {
+    "2": 2.249911,
+    "3": 2.520903,
+    "4": 2.577025
+   }
+  },
+  "seal_fire": {
+   "name": "火焰证印",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "seal",
+   "values": {
+    "2": 0.402938,
+    "3": 0.411683,
+    "4": 0.424032
+   }
+  },
+  "seal_knight": {
+   "name": "骑士证印",
+   "system": "seal",
+   "values": {
+    "3": 6.048856,
+    "4": 5.356435
+   },
+   "values_out": {
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "seal_nature": {
+   "name": "自然证印",
+   "system": "seal",
+   "values": {
+    "2": 9.445952,
+    "3": 11.120548,
+    "4": 11.754086
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_edge/eternal_madness"
+     ],
+     "values": {
+      "2": 8.695182,
+      "3": 7.50674,
+      "4": 6.15962
+     },
+     "values_out": {
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     }
+    }
+   ]
+  },
+  "seal_rift": {
+   "name": "裂隙证印",
+   "system": "seal",
+   "values": {
+    "4": 5.356435
+   },
+   "values_out": {
+    "4": 2.300091
+   }
+  },
+  "seal_wind_forge": {
+   "name": "风锻证印",
+   "system": "seal",
+   "values": {
+    "2": 4.179702,
+    "3": 3.182097,
+    "4": 2.233712
+   },
+   "values_out": {
+    "2": 3.324866,
+    "3": 3.182097,
+    "4": 2.233712
+   }
+  },
+  "seal_wind_runner": {
+   "name": "风行证印",
+   "system": "seal",
+   "values": {
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "shop_bloodthirst": {
+   "name": "嗜血胸针",
+   "overflow_base": {
+    "2": 1.393235,
+    "3": 1.349384,
+    "4": 1.329961
+   },
+   "system": "shop",
+   "values": {
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "shop_chalk": {
+   "name": "白垩胸针",
+   "overflow_base": {
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "shop",
+   "values": {
+    "2": 2.281002,
+    "3": 2.235458,
+    "4": 1.864939
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "shop_echo": {
+   "name": "回响衬",
+   "overflow_base": {
+    "1": 1.350918,
+    "2": 1.393235,
+    "3": 1.349384,
+    "4": 1.329961
+   },
+   "system": "shop",
+   "values": {
+    "1": 2.802616,
+    "2": 2.462655,
+    "3": 2.526273,
+    "4": 2.156148
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "shop_ender": {
+   "name": "末影衬",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "shop",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "shop_fallen": {
+   "name": "堕落胸针",
+   "overflow_base": {
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "shop",
+   "values": {
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "socket_chaos": {
+   "name": "混沌",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "socket",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "socket_crystal_state": {
+   "name": "晶态",
+   "overflow_base": {
+    "1": 1.083355,
+    "2": 1.10005,
+    "3": 1.078222,
+    "4": 1.069775
+   },
+   "system": "socket",
+   "values": {
+    "1": 3.717659,
+    "2": 3.332877,
+    "3": 3.268456,
+    "4": 2.644504
+   },
+   "window_family": [
+    {
+     "families": [
+      "RUSH"
+     ],
+     "seconds": 3.0,
+     "type": "combo_family"
+    }
+   ]
+  },
+  "socket_edge_rim": {
+   "name": "刃缘",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "socket",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "socket_hone_crystal": {
+   "name": "晶态打磨",
+   "system": "socket",
+   "values": {
+    "1": 3.717659,
+    "2": 3.332877,
+    "3": 3.268456,
+    "4": 2.644504
+   }
+  },
+  "stone_angel": {
+   "name": "天使祝福",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "scroll",
+   "values": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "stone_hone_shatter": {
+   "name": "碎岩打磨",
+   "system": "stone",
+   "values": {
+    "1": 3.625825,
+    "2": 3.663849,
+    "3": 4.317534,
+    "4": 3.771133
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "stone_lantern": {
+   "name": "幻术迷灯",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "scroll",
+   "values": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "stone_pillar": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "晶柱",
+   "overflow_base": {
+    "1": 0.817429,
+    "2": 0.828563,
+    "3": 0.819083,
+    "4": 0.817414
+   },
+   "system": "stone",
+   "values": {
+    "1": 4.97733,
+    "2": 4.259523,
+    "3": 3.966078,
+    "4": 3.335912
+   },
+   "values_out": {
+    "1": 4.350407,
+    "2": 3.913802,
+    "3": 3.7629,
+    "4": 2.959494
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "stone_shatter": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "碎岩",
+   "overflow_base": {
+    "1": 0.817429,
+    "2": 0.828563,
+    "3": 0.819083,
+    "4": 0.817414
+   },
+   "system": "stone",
+   "values": {
+    "1": 3.625825,
+    "2": 3.663849,
+    "3": 4.317534,
+    "4": 3.771133
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 7.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "stone_shatter_part": {
+   "name": "碎岩（骨柄、晶石刀镡）",
+   "system": "stone",
+   "values": {
+    "1": 3.625825,
+    "2": 3.663849,
+    "3": 4.317534,
+    "4": 3.771133
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "stone_void_pearl": {
+   "name": "虚空珍珠",
+   "system": "scroll",
+   "values": {
+    "2": 7.385265,
+    "3": 6.922752,
+    "4": 6.4486
+   },
+   "values_out": {
+    "2": 3.380785,
+    "3": 3.398015,
+    "4": 2.865444
+   }
+  },
+  "summon_amplify_hex": {
+   "name": "增幅（咒术）",
+   "system": "summon",
+   "values": {
+    "1": 12.152168,
+    "2": 9.741833,
+    "3": 10.489134,
+    "4": 10.146263
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_amplify_pursuit": {
+   "name": "增幅（追击）",
+   "system": "summon",
+   "values": {
+    "1": 4.581976,
+    "2": 5.560153,
+    "3": 5.512705,
+    "4": 7.826707
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_amplify_raid": {
+   "name": "增幅（突袭）",
+   "system": "summon",
+   "values": {
+    "1": 7.673123,
+    "2": 9.292667,
+    "3": 11.314178,
+    "4": 10.644637
+   },
+   "values_out": {
+    "1": 7.673123,
+    "2": 8.079703,
+    "3": 7.923529,
+    "4": 6.410918
+   }
+  },
+  "summon_amplify_skim": {
+   "name": "增幅（掠空）",
+   "system": "summon",
+   "values": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.146685,
+    "4": 2.98277
+   },
+   "values_out": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.13575,
+    "4": 2.466245
+   }
+  },
+  "summon_command": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "驱役",
+   "overflow_base": {
+    "1": 1.910682,
+    "2": 1.891872,
+    "3": 1.945023,
+    "4": 1.984981
+   },
+   "system": "summon",
+   "values": {
+    "1": 1.499825,
+    "2": 1.204975,
+    "3": 1.348279,
+    "4": 0.768456
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.38878,
+    "3": 0.43595,
+    "4": 0.375773
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.596733,
+      "2": 1.590667,
+      "3": 1.622173,
+      "4": 1.655979
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/skim_core"
+     ],
+     "values": {
+      "1": 2.646784,
+      "2": 2.339017,
+      "3": 2.594405,
+      "4": 2.387185
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.189296,
+      "2": 0.213354,
+      "3": 0.19215,
+      "4": 0.209036
+     }
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.45605,
+      "2": 1.448039,
+      "3": 1.466239,
+      "4": 1.489198
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/raid_core"
+     ],
+     "values": {
+      "1": 6.785685,
+      "2": 2.779383,
+      "3": 3.046424,
+      "4": 2.693341
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.073836,
+      "2": 0.179551,
+      "3": 0.163639,
+      "4": 0.185275
+     }
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.605614,
+      "2": 1.59123,
+      "3": 1.624709,
+      "4": 1.670127
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/hex_core"
+     ],
+     "values": {
+      "1": 1.68262,
+      "2": 1.207612,
+      "3": 1.330611,
+      "4": 1.177723
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "window_out": {
+      "1": 0.297765,
+      "2": 0.413245,
+      "3": 0.374651,
+      "4": 0.423706
+     }
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "1": 0.334056,
+    "2": 0.322645,
+    "3": 0.323338,
+    "4": 0.488998
+   }
+  },
+  "summon_hex": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "咒术核心",
+   "overflow_base": {
+    "1": 1.605614,
+    "2": 1.59123,
+    "3": 1.624709,
+    "4": 1.670127
+   },
+   "system": "summon",
+   "values": {
+    "1": 12.152168,
+    "2": 9.741833,
+    "3": 10.489134,
+    "4": 10.146263
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "summon_hone_hex": {
+   "name": "援击打磨（咒术）",
+   "system": "summon",
+   "values": {
+    "1": 12.152168,
+    "2": 9.741833,
+    "3": 10.489134,
+    "4": 10.146263
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_hone_pursuit": {
+   "name": "援击打磨（追击）",
+   "system": "summon",
+   "values": {
+    "1": 4.581976,
+    "2": 5.560153,
+    "3": 5.512705,
+    "4": 7.826707
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_hone_raid": {
+   "name": "援击打磨（突袭）",
+   "system": "summon",
+   "values": {
+    "1": 7.673123,
+    "2": 9.292667,
+    "3": 11.314178,
+    "4": 10.644637
+   },
+   "values_out": {
+    "1": 7.673123,
+    "2": 8.079703,
+    "3": 7.923529,
+    "4": 6.410918
+   }
+  },
+  "summon_hone_skim": {
+   "name": "援击打磨（掠空）",
+   "system": "summon",
+   "values": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.146685,
+    "4": 2.98277
+   },
+   "values_out": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.13575,
+    "4": 2.466245
+   }
+  },
+  "summon_hone_wyvern": {
+   "name": "翼龙打磨",
+   "system": "summon",
+   "values": {
+    "1": 7.513326,
+    "2": 28.090033,
+    "3": 38.060402,
+    "4": 38.143007
+   },
+   "values_out": {
+    "1": 2.485947,
+    "2": 1.742326,
+    "3": 1.675148,
+    "4": 0.997889
+   }
+  },
+  "summon_king_soul": {
+   "name": "王魂",
+   "system": "summon",
+   "values": {
+    "1": 1.499825,
+    "2": 1.204975,
+    "3": 1.348279,
+    "4": 0.768456
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.38878,
+    "3": 0.43595,
+    "4": 0.375773
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/skim_core"
+     ],
+     "values": {
+      "1": 2.646784,
+      "2": 2.339017,
+      "3": 2.594405,
+      "4": 2.387185
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     }
+    },
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/raid_core"
+     ],
+     "values": {
+      "1": 6.785685,
+      "2": 2.779383,
+      "3": 3.046424,
+      "4": 2.693341
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     }
+    },
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/hex_core"
+     ],
+     "values": {
+      "1": 1.68262,
+      "2": 1.207612,
+      "3": 1.330611,
+      "4": 1.177723
+     },
+     "values_out": {
+      "1": 0.501025,
+      "2": 0.49904,
+      "3": 0.498514,
+      "4": 0.499008
+     }
+    }
+   ]
+  },
+  "summon_pursuit": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "追击核心",
+   "overflow_base": {
+    "1": 1.910682,
+    "2": 1.891872,
+    "3": 1.945023,
+    "4": 1.984981
+   },
+   "system": "summon",
+   "values": {
+    "1": 4.581976,
+    "2": 5.560153,
+    "3": 5.512705,
+    "4": 7.826707
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "summon_raid": {
+   "family": [
+    {
+     "families": [
+      "RUSH",
+      "A",
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E11",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "突袭核心",
+   "overflow_base": {
+    "1": 1.45605,
+    "2": 1.448039,
+    "3": 1.466239,
+    "4": 1.489198
+   },
+   "system": "summon",
+   "values": {
+    "1": 7.673123,
+    "2": 9.292667,
+    "3": 11.314178,
+    "4": 10.644637
+   },
+   "values_out": {
+    "1": 7.673123,
+    "2": 8.079703,
+    "3": 7.923529,
+    "4": 6.410918
+   },
+   "window_family": [
+    {
+     "families": [
+      "RUSH",
+      "A",
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E11",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 14.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "summon_skim": {
+   "family": [
+    {
+     "families": [
+      "A",
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "掠空核心",
+   "overflow_base": {
+    "1": 1.596733,
+    "2": 1.590667,
+    "3": 1.622173,
+    "4": 1.655979
+   },
+   "system": "summon",
+   "values": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.146685,
+    "4": 2.98277
+   },
+   "values_out": {
+    "1": 3.459864,
+    "2": 2.936578,
+    "3": 3.13575,
+    "4": 2.466245
+   },
+   "window_family": [
+    {
+     "families": [
+      "A",
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E03",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 12.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "summon_soul_call": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "招魂",
+   "overflow_base": {
+    "1": 1.910682,
+    "2": 1.891872,
+    "3": 1.945023,
+    "4": 1.984981
+   },
+   "system": "summon",
+   "values": {
+    "1": 3.970765,
+    "2": 3.888326,
+    "3": 4.753041,
+    "4": 2.94573
+   },
+   "values_out": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.596733,
+      "2": 1.590667,
+      "3": 1.622173,
+      "4": 1.655979
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/skim_core"
+     ],
+     "values": {
+      "1": 6.019441,
+      "2": 6.464762,
+      "3": 7.833513,
+      "4": 7.9355
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.45605,
+      "2": 1.448039,
+      "3": 1.466239,
+      "4": 1.489198
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/raid_core"
+     ],
+     "values": {
+      "1": 5.937192,
+      "2": 6.441081,
+      "3": 8.715358,
+      "4": 8.462691
+     },
+     "values_out": {
+      "1": 3.104605,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.605614,
+      "2": 1.59123,
+      "3": 1.624709,
+      "4": 1.670127
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/hex_core"
+     ],
+     "values": {
+      "1": 2.980442,
+      "2": 2.965354,
+      "3": 3.677554,
+      "4": 3.45572
+     },
+     "values_out": {
+      "1": 2.980442,
+      "2": 2.77522,
+      "3": 2.757065,
+      "4": 2.300091
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "summon_trim_hex": {
+   "name": "统御纹样 4 件（咒术）",
+   "system": "summon",
+   "values": {
+    "2": 9.741833,
+    "3": 10.489134,
+    "4": 10.146263
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_trim_pursuit": {
+   "name": "统御纹样 4 件（追击）",
+   "system": "summon",
+   "values": {
+    "2": 5.560153,
+    "3": 5.512705,
+    "4": 7.826707
+   },
+   "values_out": {
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "summon_trim_raid": {
+   "name": "统御纹样 4 件（突袭）",
+   "system": "summon",
+   "values": {
+    "2": 9.292667,
+    "3": 11.314178,
+    "4": 10.644637
+   },
+   "values_out": {
+    "2": 8.079703,
+    "3": 7.923529,
+    "4": 6.410918
+   }
+  },
+  "summon_trim_skim": {
+   "name": "统御纹样 4 件（掠空）",
+   "system": "summon",
+   "values": {
+    "2": 2.936578,
+    "3": 3.146685,
+    "4": 2.98277
+   },
+   "values_out": {
+    "2": 2.936578,
+    "3": 3.13575,
+    "4": 2.466245
+   }
+  },
+  "summon_wyvern": {
+   "family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "翼龙灵魂",
+   "overflow_base": {
+    "2": 1.891872,
+    "3": 1.945023,
+    "4": 1.984981
+   },
+   "system": "summon",
+   "values": {
+    "2": 28.090033,
+    "3": 38.060402,
+    "4": 38.143007
+   },
+   "values_out": {
+    "2": 1.742326,
+    "3": 1.675148,
+    "4": 0.997889
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "2": 1.590667,
+      "3": 1.622173,
+      "4": 1.655979
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/skim_core"
+     ],
+     "values": {
+      "2": 4.659963,
+      "3": 4.543227,
+      "4": 3.769934
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 2.150229,
+      "4": 1.644163
+     },
+     "window_family": [
+      {
+       "families": [
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "2": 1.448039,
+      "3": 1.466239,
+      "4": 1.489198
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/raid_core"
+     ],
+     "values": {
+      "2": 3.653193,
+      "3": 4.421806,
+      "4": 4.154234
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 2.150229,
+      "4": 1.64337
+     },
+     "window_family": [
+      {
+       "families": [
+        "RUSH",
+        "A",
+        "AIR",
+        "B"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E11",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E09",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 14.0,
+       "type": "recent_entry"
+      }
+     ]
+    },
+    {
+     "family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ],
+     "overflow_base": {
+      "2": 1.59123,
+      "3": 1.624709,
+      "4": 1.670127
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/hex_core"
+     ],
+     "values": {
+      "2": 6.040294,
+      "3": 6.537442,
+      "4": 5.595987
+     },
+     "values_out": {
+      "2": 2.236458,
+      "3": 2.150229,
+      "4": 1.644163
+     },
+     "window_family": [
+      {
+       "families": [
+        "B",
+        "AIR",
+        "A"
+       ],
+       "type": "combo_family"
+      },
+      {
+       "entry": "E09",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      },
+      {
+       "entry": "E03",
+       "seconds": 12.0,
+       "type": "recent_entry"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "B",
+      "AIR",
+      "A"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E07",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E09",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E03",
+     "seconds": 17.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "thunder_call": {
+   "name": "唤雷",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "thunder",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "overflow_base": {
+      "1": 1.520445,
+      "2": 1.567187,
+      "3": 1.530152,
+      "4": 1.491853
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "1": 6.834326,
+      "2": 5.363219,
+      "3": 6.31358,
+      "4": 5.657038
+     },
+     "window_family": [
+      {
+       "families": [
+        "C"
+       ],
+       "type": "combo_family"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "thunder_charge_core": {
+   "family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "充能核心",
+   "overflow_base": {
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "thunder",
+   "values": {
+    "2": 14.100189,
+    "3": 15.193942,
+    "4": 13.310463
+   },
+   "values_out": {
+    "2": 2.556824,
+    "3": 2.423782,
+    "4": 2.496487
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "C"
+       ],
+       "type": "combo_family"
+      }
+     ],
+     "overflow_base": {
+      "2": 1.567187,
+      "3": 1.530152,
+      "4": 1.491853
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "2": 55.163656,
+      "3": 25.263608,
+      "4": 22.095589
+     },
+     "values_out": {
+      "2": 2.556824,
+      "3": 2.423782,
+      "4": 2.496487
+     },
+     "window_family": [
+      {
+       "families": [
+        "C"
+       ],
+       "type": "combo_family"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "thunder_conduct": {
+   "family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "导雷",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "thunder",
+   "values": {
+    "1": 3.102131,
+    "2": 2.748374,
+    "3": 2.722169,
+    "4": 2.291769
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "variants": [
+    {
+     "family": [
+      {
+       "families": [
+        "C"
+       ],
+       "type": "combo_family"
+      }
+     ],
+     "overflow_base": {
+      "1": 1.520445,
+      "2": 1.567187,
+      "3": 1.530152,
+      "4": 1.491853
+     },
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "1": 9.687588,
+      "2": 10.062045,
+      "3": 11.706398,
+      "4": 9.238766
+     },
+     "values_out": {
+      "1": 1.198482,
+      "2": 1.171878,
+      "3": 1.211891,
+      "4": 1.248243
+     },
+     "window_family": [
+      {
+       "families": [
+        "C"
+       ],
+       "type": "combo_family"
+      }
+     ]
+    }
+   ],
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "thunder_focus": {
+   "name": "聚雷",
+   "system": "thunder",
+   "values": {
+    "3": 3.018153,
+    "4": 2.633378
+   }
+  },
+  "thunder_hone_call": {
+   "name": "唤雷打磨",
+   "system": "thunder",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "1": 6.834326,
+      "2": 5.363219,
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "thunder_hone_conduct": {
+   "name": "导雷打磨",
+   "system": "thunder",
+   "values": {
+    "1": 3.102131,
+    "2": 2.748374,
+    "3": 2.722169,
+    "4": 2.291769
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "thunder_hone_wrath": {
+   "name": "神怒打磨",
+   "system": "thunder",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   }
+  },
+  "thunder_roll": {
+   "name": "雷鸣",
+   "system": "thunder",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "1": 6.834326,
+      "2": 5.363219,
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "thunder_spirit": {
+   "family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ],
+   "name": "雷灵",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "thunder",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "thunder_spread": {
+   "name": "扩散",
+   "system": "thunder",
+   "values": {
+    "1": 6.834326,
+    "2": 5.363219,
+    "3": 6.31358,
+    "4": 5.657038
+   }
+  },
+  "thunder_tribulation": {
+   "name": "雷劫刃",
+   "system": "thunder",
+   "values": {
+    "1": 3.419238,
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "1": 6.834326,
+      "2": 5.363219,
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "thunder_trim_4": {
+   "name": "雷纹 4 件",
+   "system": "thunder",
+   "values": {
+    "2": 2.935772,
+    "3": 3.018153,
+    "4": 2.633378
+   },
+   "variants": [
+    {
+     "requires_improvements": [
+      "slashblade/dlc3_core/spread"
+     ],
+     "values": {
+      "2": 5.363219,
+      "3": 6.31358,
+      "4": 5.657038
+     }
+    }
+   ]
+  },
+  "thunder_wrath": {
+   "name": "神怒长槊",
+   "overflow_base": {
+    "1": 1.194488,
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "thunder",
+   "values": {
+    "1": 3.104605,
+    "2": 2.77522,
+    "3": 2.757065,
+    "4": 2.300091
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "trim_sentry_4": {
+   "name": "哨兵纹样 4 件",
+   "overflow_base": {
+    "3": 1.217706,
+    "4": 1.219482
+   },
+   "system": "trim",
+   "values": {
+    "3": 2.739082,
+    "4": 2.460439
+   },
+   "window_family": [
+    {
+     "seconds": 3.0,
+     "type": "recent_dodge"
+    }
+   ]
+  },
+  "trim_silence_4": {
+   "name": "幽静纹样 4 件",
+   "overflow_base": {
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "trim",
+   "values": {
+    "3": 2.423782,
+    "4": 2.496487
+   }
+  },
+  "trim_snout_4": {
+   "name": "猪鼻纹样 4 件",
+   "system": "trim",
+   "values": {
+    "1": 1.751249,
+    "2": 1.804059,
+    "3": 1.844712,
+    "4": 1.636804
+   }
+  },
+  "trim_spire_4": {
+   "name": "尖塔纹样 4 件",
+   "overflow_base": {
+    "2": 1.213057,
+    "3": 1.198922,
+    "4": 1.185731
+   },
+   "system": "trim",
+   "values": {
+    "2": 6.938049,
+    "3": 6.892662,
+    "4": 5.750227
+   },
+   "window_family": [
+    {
+     "families": [
+      "A"
+     ],
+     "type": "combo_family"
+    }
+   ]
+  },
+  "trim_vex_4": {
+   "name": "恼鬼纹样 4 件",
+   "overflow_base": {
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "trim",
+   "values": {
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "trim_ward_4": {
+   "name": "监守纹样 4 件",
+   "system": "trim",
+   "values": {
+    "3": 2.045728,
+    "4": 2.218447
+   }
+  },
+  "trim_wild_4": {
+   "name": "荒野纹样 4 件",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "trim",
+   "values": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "wind_blade": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凝风刃",
+   "overflow_base": {
+    "1": 1.67986,
+    "2": 1.671738,
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "1": 2.866689,
+    "2": 4.179702,
+    "3": 3.182097,
+    "4": 2.233712
+   },
+   "values_out": {
+    "1": 2.866689,
+    "2": 3.324866,
+    "3": 3.182097,
+    "4": 2.233712
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "wind_breeze": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "小凝风刃",
+   "overflow_base": {
+    "1": 1.67986,
+    "2": 1.671738,
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "1": 7.651119,
+    "2": 13.613284,
+    "3": 7.443083,
+    "4": 5.112822
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "wind_control": {
+   "name": "风控",
+   "system": "wind",
+   "values": {
+    "1": 2.866689,
+    "2": 4.179702,
+    "3": 3.182097,
+    "4": 2.233712
+   },
+   "values_out": {
+    "1": 2.866689,
+    "2": 3.324866,
+    "3": 3.182097,
+    "4": 2.233712
+   }
+  },
+  "wind_eye_blade": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "风眼：凝风刃",
+   "overflow_base": {
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "3": 12.909465,
+    "4": 10.856171
+   },
+   "values_out": {
+    "3": 3.227366,
+    "4": 2.714043
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "wind_float": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "浮空",
+   "overflow_base": {
+    "1": 1.67986,
+    "2": 1.671738,
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "1": 8.853026,
+    "2": 7.446516,
+    "3": 7.137157,
+    "4": 5.723827
+   },
+   "values_out": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "wind_hone_breeze": {
+   "name": "凝风打磨",
+   "system": "wind",
+   "values": {
+    "1": 7.651119,
+    "2": 13.613284,
+    "3": 7.443083,
+    "4": 5.112822
+   },
+   "values_out": {
+    "1": 1.198482,
+    "2": 1.171878,
+    "3": 1.211891,
+    "4": 1.248243
+   }
+  },
+  "wind_hone_force": {
+   "name": "风之力打磨",
+   "system": "wind",
+   "values": {
+    "1": 2.866689,
+    "2": 4.179702,
+    "3": 3.182097,
+    "4": 2.233712
+   },
+   "values_out": {
+    "1": 2.866689,
+    "2": 3.324866,
+    "3": 3.182097,
+    "4": 2.233712
+   }
+  },
+  "wind_hone_return": {
+   "name": "回风打磨",
+   "system": "wind",
+   "values": {
+    "1": 1.516893,
+    "2": 2.222412,
+    "3": 1.639378,
+    "4": 1.121006
+   },
+   "values_out": {
+    "1": 1.516893,
+    "2": 1.767883,
+    "3": 1.639378,
+    "4": 1.121006
+   }
+  },
+  "wind_push": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "凝风反推",
+   "overflow_base": {
+    "1": 1.67986,
+    "2": 1.671738,
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "1": 7.529496,
+    "2": 5.220798,
+    "3": 6.276181,
+    "4": 4.202493
+   },
+   "values_out": {
+    "1": 1.078634,
+    "2": 1.05469,
+    "3": 1.090702,
+    "4": 1.123419
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ]
+  },
+  "wind_return": {
+   "family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "name": "回风",
+   "overflow_base": {
+    "1": 1.67986,
+    "2": 1.671738,
+    "3": 1.725368,
+    "4": 1.771195
+   },
+   "system": "wind",
+   "values": {
+    "1": 1.706505,
+    "2": 2.500214,
+    "3": 1.8443,
+    "4": 1.261132
+   },
+   "values_out": {
+    "1": 1.706505,
+    "2": 1.988868,
+    "3": 1.8443,
+    "4": 1.261132
+   },
+   "window_family": [
+    {
+     "families": [
+      "AIR",
+      "B"
+     ],
+     "type": "combo_family"
+    },
+    {
+     "entry": "E09",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    },
+    {
+     "entry": "E06",
+     "seconds": 10.0,
+     "type": "recent_entry"
+    }
+   ],
+   "window_out": {
+    "1": 1.0,
+    "2": 0.795479,
+    "3": 1.0,
+    "4": 1.0
+   }
+  },
+  "wood_hone_light": {
+   "name": "轻锋打磨",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "wood",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  },
+  "wood_light_edge": {
+   "name": "轻锋",
+   "overflow_base": {
+    "1": 2.392058,
+    "2": 2.348266,
+    "3": 2.431005,
+    "4": 2.501449
+   },
+   "system": "wood",
+   "values": {
+    "1": 0.501025,
+    "2": 0.49904,
+    "3": 0.498514,
+    "4": 0.499008
+   }
+  }
+ },
+ "note": "平衡调整方案（docs/DLC3-平衡调整方案.md）：调整前数值的倍数与连段族，由 tools/balance_sim/plan_export.py 生成，export.py 读取。不要手改。"
+}

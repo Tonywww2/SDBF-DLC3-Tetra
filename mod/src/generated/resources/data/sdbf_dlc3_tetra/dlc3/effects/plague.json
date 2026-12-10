@@ -67,11 +67,136 @@
         ]
       },
       "values": {
-        "1": 0.156729,
-        "2": 0.311313,
-        "3": 0.600457,
-        "4": 0.973804
-      }
+        "1": 2,
+        "2": 3,
+        "3": 7,
+        "4": 11
+      },
+      "values_out": {
+        "1": 0.19,
+        "2": 0.35,
+        "3": 0.7,
+        "4": 1.2
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 1.2,
+            "2": 2.7,
+            "3": 4.5,
+            "4": 6
+          },
+          "values_out": {
+            "1": 0.19,
+            "2": 0.35,
+            "3": 0.7,
+            "4": 1.2
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 0.911029,
+            "2": 0.923307,
+            "3": 0.915613,
+            "4": 0.908709
+          }
+        }
+      ]
     },
     {
       "id": "plague_power",
@@ -93,11 +218,36 @@
       },
       "merge_into": "plague_burst",
       "values": {
-        "1": 0.062691,
-        "2": 0.124525,
-        "3": 0.240183,
-        "4": 0.389522
-      }
+        "1": 0.8,
+        "2": 1.2,
+        "3": 2.7,
+        "4": 4.5
+      },
+      "values_out": {
+        "1": 0.075135,
+        "2": 0.15,
+        "3": 0.3,
+        "4": 0.5
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 0.5,
+            "2": 1.1,
+            "3": 1.8,
+            "4": 2.5
+          },
+          "values_out": {
+            "1": 0.075135,
+            "2": 0.15,
+            "3": 0.3,
+            "4": 0.5
+          }
+        }
+      ]
     },
     {
       "id": "plague_core",
@@ -110,11 +260,36 @@
       "kind": "derived_damage",
       "merge_into": "plague_burst",
       "values": {
-        "1": 0.156729,
-        "2": 0.311313,
-        "3": 0.600457,
-        "4": 0.973804
-      }
+        "1": 2,
+        "2": 3,
+        "3": 7,
+        "4": 11
+      },
+      "values_out": {
+        "1": 0.19,
+        "2": 0.35,
+        "3": 0.7,
+        "4": 1.2
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 1.2,
+            "2": 2.7,
+            "3": 4.5,
+            "4": 6
+          },
+          "values_out": {
+            "1": 0.19,
+            "2": 0.35,
+            "3": 0.7,
+            "4": 1.2
+          }
+        }
+      ]
     },
     {
       "id": "plague_contagion",
@@ -153,10 +328,16 @@
       },
       "merge_into": "plague_burst",
       "values": {
-        "1": 0.094037,
-        "2": 0.186788,
-        "3": 0.360274,
-        "4": 0.584282
+        "1": 1.2,
+        "2": 1.8,
+        "3": 4,
+        "4": 7
+      },
+      "values_out": {
+        "1": 0.11,
+        "2": 0.22,
+        "3": 0.45,
+        "4": 0.7
       }
     },
     {
@@ -171,11 +352,36 @@
       "kind": "derived_damage",
       "merge_into": "plague_burst",
       "values": {
-        "1": 0.062691,
-        "2": 0.124525,
-        "3": 0.240183,
-        "4": 0.389522
-      }
+        "1": 0.8,
+        "2": 1.2,
+        "3": 2.7,
+        "4": 4.5
+      },
+      "values_out": {
+        "1": 0.075135,
+        "2": 0.15,
+        "3": 0.3,
+        "4": 0.5
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 0.5,
+            "2": 1.1,
+            "3": 1.8,
+            "4": 2.5
+          },
+          "values_out": {
+            "1": 0.075135,
+            "2": 0.15,
+            "3": 0.3,
+            "4": 0.5
+          }
+        }
+      ]
     },
     {
       "id": "plague_trim_2",
@@ -236,11 +442,136 @@
         ]
       },
       "values": {
-        "1": 0.04624,
-        "2": 0.091847,
-        "3": 0.177154,
-        "4": 0.287302
-      }
+        "1": 0.7,
+        "2": 1.2,
+        "3": 2.3,
+        "4": 3
+      },
+      "values_out": {
+        "1": 0.055418,
+        "2": 0.11,
+        "3": 0.21,
+        "4": 0.35
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 0.3,
+            "2": 0.75,
+            "3": 1.6,
+            "4": 2.4
+          },
+          "values_out": {
+            "1": 0.055418,
+            "2": 0.11,
+            "3": 0.21,
+            "4": 0.35
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 0.911029,
+            "2": 0.923307,
+            "3": 0.915613,
+            "4": 0.908709
+          }
+        }
+      ]
     },
     {
       "id": "plague_lost",
@@ -267,11 +598,136 @@
         }
       },
       "values": {
-        "1": 0.014539,
-        "2": 0.03117,
-        "3": 0.054329,
-        "4": 0.08016
-      }
+        "1": 0.025,
+        "2": 0.05,
+        "3": 0.21,
+        "4": 0.25
+      },
+      "values_out": {
+        "1": 0.007,
+        "2": 0.015,
+        "3": 0.027,
+        "4": 0.04
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 0.035,
+            "2": 0.07,
+            "3": 0.14,
+            "4": 0.17
+          },
+          "values_out": {
+            "1": 0.007,
+            "2": 0.015,
+            "3": 0.027,
+            "4": 0.04
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 0.911029,
+            "2": 0.923307,
+            "3": 0.915613,
+            "4": 0.908709
+          }
+        }
+      ]
     },
     {
       "id": "plague_madness",
@@ -302,9 +758,57 @@
         }
       ],
       "values": {
-        "2": 0.372222,
-        "3": 0.717938,
-        "4": 1.164331
+        "2": 1.6,
+        "3": 3,
+        "4": 4
+      },
+      "values_out": {
+        "2": 0.95,
+        "3": 1.7,
+        "4": 3
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E10",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E10",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
       }
     },
     {
@@ -333,10 +837,72 @@
         }
       },
       "values": {
-        "1": 0.129472,
-        "2": 0.257171,
-        "3": 0.49603,
-        "4": 0.804447
+        "1": 0.6,
+        "2": 1,
+        "3": 2,
+        "4": 2.5
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
       }
     },
     {
@@ -365,10 +931,72 @@
         }
       },
       "values": {
-        "1": 0.129472,
-        "2": 0.257171,
-        "3": 0.49603,
-        "4": 0.804447
+        "1": 0.95,
+        "2": 1.6,
+        "3": 3.3,
+        "4": 5.5
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
       }
     },
     {
@@ -397,10 +1025,72 @@
         }
       },
       "values": {
-        "1": 0.129472,
-        "2": 0.257171,
-        "3": 0.49603,
-        "4": 0.804447
+        "1": 0.6,
+        "2": 1,
+        "3": 2,
+        "4": 2.5
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
       }
     },
     {
@@ -429,10 +1119,72 @@
         }
       },
       "values": {
-        "1": 0.129472,
-        "2": 0.257171,
-        "3": 0.49603,
-        "4": 0.804447
+        "1": 0.6,
+        "2": 1,
+        "3": 2,
+        "4": 2.5
+      },
+      "values_out": {
+        "1": 0.15,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.605614,
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
       }
     },
     {
@@ -453,10 +1205,130 @@
         "interval": 20
       },
       "values": {
-        "2": 0.217919,
-        "3": 0.42032,
-        "4": 0.681663
-      }
+        "2": 2,
+        "3": 4.5,
+        "4": 8
+      },
+      "values_out": {
+        "2": 0.25,
+        "3": 0.5,
+        "4": 0.85
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "AIR",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E06",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E10",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E02",
+          "seconds": 12.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "2": 1.59123,
+        "3": 1.624709,
+        "4": 1.670127
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "2": 1.9,
+            "3": 3,
+            "4": 4
+          },
+          "values_out": {
+            "2": 0.25,
+            "3": 0.5,
+            "4": 0.85
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E10",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E02",
+              "seconds": 7.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "2": 0.923307,
+            "3": 0.915613,
+            "4": 0.908709
+          }
+        }
+      ]
     },
     {
       "id": "plague_vial_guard",
@@ -493,11 +1365,36 @@
       },
       "merge_into": "plague_burst",
       "values": {
-        "1": 0.031346,
-        "2": 0.062263,
-        "3": 0.120091,
-        "4": 0.194761
-      }
+        "1": 0.4,
+        "2": 0.6,
+        "3": 1.3,
+        "4": 2.3
+      },
+      "values_out": {
+        "1": 0.037567,
+        "2": 0.07,
+        "3": 0.15,
+        "4": 0.25
+      },
+      "variants": [
+        {
+          "requires_improvements": [
+            "slashblade/dlc3_edge/eternal_madness"
+          ],
+          "values": {
+            "1": 0.25,
+            "2": 0.55,
+            "3": 0.9,
+            "4": 1.2
+          },
+          "values_out": {
+            "1": 0.037567,
+            "2": 0.07,
+            "3": 0.15,
+            "4": 0.25
+          }
+        }
+      ]
     },
     {
       "id": "plague_hone_lost",
@@ -513,10 +1410,16 @@
       },
       "merge_into": "plague_lost",
       "values": {
-        "1": 0.003635,
-        "2": 0.007792,
-        "3": 0.013582,
-        "4": 0.02004
+        "1": 0.0065,
+        "2": 0.013,
+        "3": 0.055,
+        "4": 0.06
+      },
+      "values_out": {
+        "1": 0.0018,
+        "2": 0.004,
+        "3": 0.007,
+        "4": 0.01
       }
     }
   ]

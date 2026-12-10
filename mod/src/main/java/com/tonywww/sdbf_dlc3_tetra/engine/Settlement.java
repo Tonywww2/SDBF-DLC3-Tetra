@@ -9,6 +9,8 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 
 /**
  * 平衡模型第 5 节的结算：把「× B」的数值换成伤害，执行单次上限，超出部分转为 3 秒全伤害窗口。
+ * 平衡调整方案（2026-12-09）：效果带 overflow_base 时，溢出按定值手法的主包基线折算，只加成直击，
+ * 每次单独计时、可以叠加，只在效果的连段族里生效（族外为 0）。
  */
 public final class Settlement {
     /**
@@ -48,7 +50,7 @@ public final class Settlement {
         }
         long now = Scheduler.now();
         PlayerState state = PlayerState.get(player);
-        double bonus = state.damageBonus(now) + EffectRuntime.conditionalBonus(player, target, ProfileCache.peek(player), state, now, true);
+        double bonus = state.damageBonus(now, false) + EffectRuntime.conditionalBonus(player, target, ProfileCache.peek(player), state, now, true);
         return (float) (raw * bladeAttack(player) * (1 + bonus));
     }
 
@@ -57,9 +59,17 @@ public final class Settlement {
         Dlc3Data.Balance balance = Dlc3Data.get().balance;
         Dlc3Data.Group g = balance.group(inst.tier);
         double seconds = balance.windowSeconds();
-        double bonus = overflow / (g.baselineOutput() * seconds);
         int ticks = (int) Math.round(seconds * 20);
-        PlayerState.get(player).addWindow("overflow:" + inst.id(), bonus, ticks, Scheduler.now());
+        PlayerState state = PlayerState.get(player);
+        double base = inst.tuning == null ? Double.NaN : inst.tuning.overflowBase(inst.tier);
+        if (!Double.isNaN(base) && base > 0) {
+            double bonus = overflow / (g.baselineOutput() * base * seconds);
+            state.addWindow("overflow:" + inst.id() + "#" + (++state.overflowSeq), bonus, ticks, Scheduler.now(),
+                    inst.tuning.windowFamily(), 0, true);
+        } else {
+            double bonus = overflow / (g.baselineOutput() * seconds);
+            state.addWindow("overflow:" + inst.id(), bonus, ticks, Scheduler.now());
+        }
         player.addEffect(new MobEffectInstance(DlcMobEffects.OVERFLOW_WINDOW.get(), ticks, 0, true, false, true));
     }
 

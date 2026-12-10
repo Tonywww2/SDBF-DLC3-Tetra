@@ -2,6 +2,7 @@ package com.tonywww.sdbf_dlc3_tetra.engine;
 
 import com.google.gson.JsonObject;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
+import com.tonywww.slashblade_sendims.api.ComboHitContext;
 import mods.flammpfeil.slashblade.event.SlashBladeEvent;
 import mods.flammpfeil.slashblade.item.ItemSlashBlade;
 import net.minecraft.resources.ResourceLocation;
@@ -13,7 +14,8 @@ import net.minecraft.world.entity.Entity;
  * SA 蓄力记录（贯虹蓄力体系）。每次 SA 释放时记下蓄力 c：
  * 原生达到释放门槛（刀状态的 getFullChargeTicks）时 p = 0.5，继续蓄 12 刻线性升到 1；
  * c = min(1, max(p, 稳蓄保底) + 回蓄储量)。回蓄与稳蓄保底由下一次 SA 用掉。
- * 贯虹（kind = sa_followup）：同一次 SA 首个命中之后的命中伤害 + 数值 × c²；SA 的命中按招式状态认，
+ * 贯虹（kind = sa_followup）：同一次 SA 首个命中之后的命中伤害 + 数值 × c²；SA 的命中按招式认
+ * （斩击实体的命中取斩击生成时记下的招式，见 SenDims {@link ComboHitContext}，其余取刀当前的招式），
  * 这次 SA 之后生成的投射物与幻影武器也算。
  */
 public final class ChargeTracker {
@@ -72,9 +74,14 @@ public final class ChargeTracker {
             // 投射物与幻影武器：在这次 SA 释放之后生成的
             return direct.tickCount <= now - state.saTick + 1;
         }
-        var blade = player.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).resolve();
-        if (blade.isEmpty() || state.saCombo == null) return false;
-        ResourceLocation combo = blade.get().getComboSeq();
+        if (state.saCombo == null) return false;
+        // SA 收尾的斩击在玩家开始下一招后才命中时，刀当前的招式已是下一招，按斩击记下的招式认
+        ResourceLocation combo = ComboHitContext.current(player);
+        if (combo == null) {
+            var blade = player.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).resolve();
+            if (blade.isEmpty()) return false;
+            combo = blade.get().getComboSeq();
+        }
         return combo != null && base(combo).equals(base(state.saCombo));
     }
 

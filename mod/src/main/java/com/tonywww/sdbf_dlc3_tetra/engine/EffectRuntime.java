@@ -35,6 +35,7 @@ public final class EffectRuntime {
         List<EffectInstance> list = loadout.at(entry);
         if (list.isEmpty()) return;
         long now = Scheduler.now();
+        Families.refresh(player, loadout, state, now);
         EffectContext ctx = new EffectContext(player, target, entry, loadout, state, now, source);
         for (EffectInstance inst : list) {
             if (EffectKinds.isPassive(inst.def.kind())) continue;
@@ -81,6 +82,7 @@ public final class EffectRuntime {
         if (!deferCost) com.tonywww.sdbf_dlc3_tetra.effect.Costs.pay(ctx, inst);
         if (oncePerSa) state.firedForSa.put(inst.id(), state.saId);
         state.startCooldown(inst.id(), ctx.now(), inst.def.cooldownSeconds());
+        state.effectFired.put(inst.id(), ctx.now());
         trace(ctx.player(), state, String.format(Locale.ROOT, "%s %s 档 %d 值 %.3f", ctx.entry(), inst.def.name(), inst.tier, inst.value));
         // 接着触发 params.after 指向本效果的效果（例如熔火兑现后的余烬）
         for (EffectInstance next : ctx.loadout().after(inst.id())) {
@@ -190,6 +192,7 @@ public final class EffectRuntime {
             }
             bonus += add;
             state.startCooldown(inst.id(), now, inst.def.cooldownSeconds());
+            state.effectFired.put(inst.id(), now);
             trace(player, state, String.format(Locale.ROOT, "%s 并入 %s +%.1f%%", entry, inst.def.name(), inst.value * 100));
         }
         return 1 + bonus;

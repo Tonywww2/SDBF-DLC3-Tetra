@@ -12,27 +12,63 @@ import java.util.Map;
  * 配装里实际生效的一条效果：档、份额与合计数值都在解析配装时算好。
  * 同名效果按份额相加；「并入」类效果的数值加到目标效果上，自身不再单独触发；
  * 并入项的 merge_params 合进目标效果的参数（例如扩散给唤雷加范围）。
+ * 平衡调整方案（2026-12-09）：valueIn、valueOut 是连段内、连段外的合计，value 是当前用的那一个，
+ * 由 {@link Families#refresh} 按玩家的当前连段族切换；tuning 是配装选定的变体（连段族、窗口、溢出折算）。
  */
 public final class EffectInstance {
     public final Dlc3Data.EffectDef def;
     public int tier;
     public double shares;
     public double value;
+    /** 连段内、连段外的合计（不分内外的效果两者相同）。 */
+    public double valueIn;
+    public double valueOut;
+    /** 配装选定的变体；连段族、增益窗口与溢出窗口按它。 */
+    public final Dlc3Data.Tuning tuning;
     /** 来源说明，供 /dlc3 profile 显示。 */
     public final List<String> sources = new ArrayList<>();
     public final List<EffectInstance> merged = new ArrayList<>();
     private JsonObject params;
 
-    EffectInstance(Dlc3Data.EffectDef def) {
+    EffectInstance(Dlc3Data.EffectDef def, Dlc3Data.Tuning tuning) {
         this.def = def;
         this.params = def.params();
+        this.tuning = tuning;
     }
 
-    void add(int tier, double shares, double value, String source) {
+    void add(int tier, double shares, double value, double valueOut, String source) {
         this.tier = Math.max(this.tier, tier);
         this.shares += shares;
-        this.value += value;
+        this.valueIn += value;
+        this.valueOut += valueOut;
+        this.value = this.valueIn;
         this.sources.add(source);
+    }
+
+    /** 并入：把另一条效果的连段内外数值加进来。 */
+    void absorb(EffectInstance other) {
+        valueIn += other.valueIn;
+        valueOut += other.valueOut;
+        value = valueIn;
+    }
+
+    /** 数值按比例缩放（诅咒层、同组上限）。 */
+    void scale(double factor) {
+        valueIn *= factor;
+        valueOut *= factor;
+        value *= factor;
+    }
+
+    /** 数值上限（cap_value）。 */
+    void cap(double max) {
+        valueIn = Math.min(valueIn, max);
+        valueOut = Math.min(valueOut, max);
+        value = Math.min(value, max);
+    }
+
+    /** 分连段内外的效果。 */
+    public boolean hasFamily() {
+        return tuning != null && tuning.hasFamily();
     }
 
     /** 合入额外参数（不改效果定义本身）。 */

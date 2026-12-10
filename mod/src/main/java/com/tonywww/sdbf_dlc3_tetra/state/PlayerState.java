@@ -26,6 +26,8 @@ public final class PlayerState {
     public static final int CLEAR_ON_DIMENSION = 2;
     public static final int CLEAR_ON_BLADE_CHANGE = 4;
     private static final String NBT_KEY = "sdbf_dlc3_tetra";
+    /** 「上一次发生在」的初值：取 Long.MIN_VALUE / 2，now − NEVER 不会溢出成负数（原先用 MIN_VALUE 时「最近几秒内」的判断一开始就成立）。 */
+    public static final long NEVER = Long.MIN_VALUE / 2;
     private static final Map<UUID, PlayerState> STATES = new ConcurrentHashMap<>();
 
     public static PlayerState get(ServerPlayer player) {
@@ -113,16 +115,28 @@ public final class PlayerState {
 
     // ------------------------------------------------------------------ 增益窗口与护盾
 
-    public record Window(String source, double bonus, long until) {
+    /**
+     * 增益窗口。family 不为空时（平衡调整方案）只在这个连段族里全额生效，族外 × out；directOnly 只加成直击（溢出窗口）。
+     */
+    public record Window(String source, double bonus, long until, List<com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.Condition> family,
+                         double out, boolean directOnly) {
     }
 
     private final List<Window> windows = new ArrayList<>();
 
     /** 同一来源的窗口不叠加，取新值并刷新时间。 */
     public void addWindow(String source, double bonus, int durationTicks, long now) {
-        windows.removeIf(w -> w.source.equals(source) || w.until <= now);
-        windows.add(new Window(source, bonus, now + durationTicks));
+        addWindow(source, bonus, durationTicks, now, List.of(), 1, false);
     }
+
+    public void addWindow(String source, double bonus, int durationTicks, long now,
+                          List<com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.Condition> family, double out, boolean directOnly) {
+        windows.removeIf(w -> w.source.equals(source) || w.until <= now);
+        windows.add(new Window(source, bonus, now + durationTicks, family, out, directOnly));
+    }
+
+    /** 溢出窗口的编号：每次溢出单独计时、可以叠加（平衡调整方案）。 */
+    public int overflowSeq;
 
     /** 该来源的窗口仍是 until 时刻结束的那一个（没有被替换或提前结束）。 */
     public boolean hasWindow(String source, long until, long now) {
@@ -136,16 +150,31 @@ public final class PlayerState {
         windows.removeIf(w -> w.source.equals(source));
     }
 
-    /** 当前全部窗口的全伤害加成之和。 */
-    public double damageBonus(long now) {
+    /** 当前全部窗口的全伤害加成之和。direct：这次是玩家的直击（不是派生伤害）；只加成直击的窗口只在直击时算。 */
+    public double damageBonus(long now, boolean direct) {
         double sum = 0;
         for (Iterator<Window> it = windows.iterator(); it.hasNext(); ) {
             Window w = it.next();
-            if (w.until <= now) it.remove();
-            else sum += w.bonus;
+            if (w.until <= now) {
+                it.remove();
+                continue;
+            }
+            if (w.directOnly && !direct) continue;
+            double b = w.bonus;
+            if (!w.family.isEmpty() && !com.tonywww.sdbf_dlc3_tetra.engine.Families.test(w.family, this, now)) b *= w.out;
+            sum += b;
         }
         return sum;
     }
+
+    // ------------------------------------------------------------------ 连段族（平衡调整方案）
+
+    /** 当前连段族：最近一次出招的招式所属的族（A、B、C、AIR、RUSH）；SA 等不在表里的招式不改。 */
+    public String comboFamily;
+    /** 各连段族最近一次出招的时刻。 */
+    public final Map<String, Long> familyLast = new HashMap<>();
+    /** 效果最近一次生效的时刻（条件 recent_effect）。 */
+    public final Map<String, Long> effectFired = new HashMap<>();
 
     public List<Window> windows() {
         return windows;
@@ -197,14 +226,14 @@ public final class PlayerState {
 
     public long actionKey = Long.MIN_VALUE;
     public final Set<String> firedThisAction = new HashSet<>();
-    public long volleyStart = Long.MIN_VALUE;
+    public long volleyStart = NEVER;
     public boolean volleyEntryFired;
 
     // ------------------------------------------------------------------ SA 蓄力记录（贯虹蓄力）
 
     /** 当前这次 SA：编号、释放 tick、招式状态与蓄力 c；首个命中之后的命中才吃贯虹。 */
     public int saId;
-    public long saTick = Long.MIN_VALUE;
+    public long saTick = NEVER;
     public net.minecraft.resources.ResourceLocation saCombo;
     public double saCharge;
     public boolean saFirstHitDone;
@@ -221,16 +250,16 @@ public final class PlayerState {
     // ------------------------------------------------------------------ 受击记录
 
     /** 上一次受到敌对伤害的 tick（受击后若干秒内的减伤）。 */
-    public long lastHostileHit = Long.MIN_VALUE;
+    public long lastHostileHit = NEVER;
     /** 最近一次敌对近战伤害：攻击者、伤害量与 tick（蔚蓝回流）。 */
     public UUID lastMeleeAttacker;
     public float lastMeleeAmount;
-    public long lastMeleeTick = Long.MIN_VALUE;
+    public long lastMeleeTick = NEVER;
     /** 上一次受伤（任何来源）的 tick（复苏叶）；勋章证印下一次可格挡的 tick；石像之心的减伤与到期。 */
     /** 独木难支（solo_enemy）每秒判一次的缓存。 */
     public long soloCheckTick = Long.MIN_VALUE / 2;
     public boolean soloResult;
-    public long lastHurtTick = Long.MIN_VALUE;
+    public long lastHurtTick = NEVER;
     public long blockReadyAt = Long.MIN_VALUE;
     public double petrifyValue;
     public long petrifyUntil = Long.MIN_VALUE;
@@ -241,8 +270,8 @@ public final class PlayerState {
     // ------------------------------------------------------------------ 时间窗口与定时效果
 
     /** 上一次击杀、闪避成功的 tick；入口 → 上一次本玩家在该入口命中的 tick。 */
-    public long lastKill = Long.MIN_VALUE;
-    public long lastDodge = Long.MIN_VALUE;
+    public long lastKill = NEVER;
+    public long lastDodge = NEVER;
     public final Map<String, Long> lastEntryHit = new HashMap<>();
     /** 资源 → 上一次加层的 tick（加层间隔）。 */
     public final Map<String, Long> lastResourceGain = new HashMap<>();
@@ -291,7 +320,7 @@ public final class PlayerState {
     private void clearCharge() {
         chargeStorage = 0;
         chargeFloor = 0;
-        saTick = Long.MIN_VALUE;
+        saTick = NEVER;
         saFollowupActive = false;
     }
 

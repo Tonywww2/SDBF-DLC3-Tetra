@@ -10,13 +10,15 @@ STAGES=[
 MBAR=(4*0.69+4*0.494+1.0)/9   # 0.637
 HPS=4.0                       # hits per second
 SPEEDUP=0.9                   # full build kills ~10% faster
+# 平衡调整方案（作者 2026-12-09 审定）：B 系流派成套后只比主包 B 系连打高 T 的一半，怪物生命倍率随之按 (1 + T/2) 反推
+B_UPLIFT=0.5
 def derive():
     out=[]
     for k,A,ar,mr,php,mh,T in STAGES:
         r=ar/A
         dbase=HPS*(MBAR-r)          # effective baseline output per second, in units of B
-        H=max(1.0,(1+T)*SPEEDUP)
-        out.append(dict(key=k,A=A,armor=ar,mr=mr,php=php,mh=mh,T=T,r=r,dbase=dbase,H=round(H+1e-9,2),E=T*dbase,rh=1.75*ar/A))
+        H=max(1.0,(1+T*B_UPLIFT)*SPEEDUP)
+        out.append(dict(key=k,A=A,armor=ar,mr=mr,php=php,mh=mh,T=T,r=r,dbase=dbase,H=round(H,2),E=T*dbase,rh=1.75*ar/A))
     return out
 GROUPS={'1':['1_1','1_2','1_3','1_4'],'2':['2_1','2_2','2_3'],'3':['3_1','3_2','3_3'],'4':['4_1','4_2']}
 def group_avg(rows):

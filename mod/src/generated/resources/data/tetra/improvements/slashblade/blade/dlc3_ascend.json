@@ -4,7 +4,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.32
+      "generic.attack_damage": 17
     }
   },
   {
@@ -12,7 +12,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 2.95
+      "generic.attack_damage": 3
     }
   },
   {
@@ -20,7 +20,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 21.55
+      "generic.attack_damage": 22
     }
   },
   {
@@ -28,7 +28,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 29.43
+      "generic.attack_damage": 30
     }
   },
   {
@@ -36,7 +36,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 29.57
+      "generic.attack_damage": 30
     }
   },
   {
@@ -44,7 +44,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 11.86
+      "generic.attack_damage": 12
     }
   },
   {
@@ -52,7 +52,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 23.94
+      "generic.attack_damage": 25
     }
   },
   {
@@ -60,7 +60,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 14.54
+      "generic.attack_damage": 15
     }
   },
   {
@@ -68,7 +68,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 23.09
+      "generic.attack_damage": 23
     }
   },
   {
@@ -76,7 +76,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 11.43
+      "generic.attack_damage": 11
     }
   },
   {
@@ -84,7 +84,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 31.9
+      "generic.attack_damage": 32
     }
   },
   {
@@ -92,7 +92,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 19.97
+      "generic.attack_damage": 20
     }
   },
   {
@@ -100,7 +100,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 34.27
+      "generic.attack_damage": 35
     }
   },
   {
@@ -108,7 +108,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 40.95
+      "generic.attack_damage": 40
     }
   },
   {
@@ -116,10 +116,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 33.58
+      "generic.attack_damage": 35
     },
     "effects": {
-      "RefineStrengthening": 4.71
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -127,7 +127,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 34.59
+      "generic.attack_damage": 35
     }
   },
   {
@@ -135,7 +135,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 11.63
+      "generic.attack_damage": 12
     }
   },
   {
@@ -143,7 +143,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 42.34
+      "generic.attack_damage": 42
     }
   },
   {
@@ -151,7 +151,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 24.77
+      "generic.attack_damage": 25
     }
   },
   {
@@ -159,7 +159,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 44.83
+      "generic.attack_damage": 45
     }
   },
   {
@@ -167,7 +167,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 42.4
+      "generic.attack_damage": 42
     }
   },
   {
@@ -175,7 +175,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 13.04
+      "generic.attack_damage": 13
     }
   },
   {
@@ -183,7 +183,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 53.23
+      "generic.attack_damage": 55
     }
   },
   {
@@ -191,7 +191,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 41.21
+      "generic.attack_damage": 40
     }
   },
   {
@@ -199,7 +199,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 55.63
+      "generic.attack_damage": 55
     }
   },
   {
@@ -207,7 +207,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 62.47
+      "generic.attack_damage": 60
     }
   },
   {
@@ -215,7 +215,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 55.95
+      "generic.attack_damage": 55
     }
   },
   {
@@ -223,7 +223,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 58.43
+      "generic.attack_damage": 60
     }
   },
   {
@@ -231,7 +231,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.77
+      "generic.attack_damage": 65
     }
   },
   {
@@ -239,7 +239,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 66.19
+      "generic.attack_damage": 65
     }
   },
   {
@@ -247,7 +247,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.87
+      "generic.attack_damage": 65
     }
   },
   {
@@ -255,7 +255,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.61
+      "generic.attack_damage": 60
     }
   },
   {
@@ -263,7 +263,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 61.47
+      "generic.attack_damage": 60
     }
   },
   {
@@ -271,7 +271,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 68.61
+      "generic.attack_damage": 70
     }
   },
   {
@@ -279,7 +279,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 59.03
+      "generic.attack_damage": 60
     }
   },
   {
@@ -287,7 +287,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.72
+      "generic.attack_damage": 65
     }
   },
   {
@@ -295,7 +295,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 61.09
+      "generic.attack_damage": 60
     }
   },
   {
@@ -303,7 +303,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 48.61
+      "generic.attack_damage": 50
     }
   },
   {
@@ -311,7 +311,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.84
+      "generic.attack_damage": 65
     }
   },
   {
@@ -319,7 +319,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 48.02
+      "generic.attack_damage": 50
     }
   },
   {
@@ -327,7 +327,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.01
+      "generic.attack_damage": 60
     }
   },
   {
@@ -335,7 +335,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 69.84
+      "generic.attack_damage": 70
     }
   },
   {
@@ -343,10 +343,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 58.79
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 8.25
+      "RefineStrengthening": 8
     }
   },
   {
@@ -354,10 +354,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 52.94
+      "generic.attack_damage": 55
     },
     "effects": {
-      "RefineStrengthening": 13.13
+      "RefineStrengthening": 13
     }
   },
   {
@@ -365,10 +365,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 58.79
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 8.25
+      "RefineStrengthening": 8
     }
   },
   {
@@ -376,10 +376,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 64.3
+      "generic.attack_damage": 65
     },
     "effects": {
-      "RefineStrengthening": 9.2
+      "RefineStrengthening": 9
     }
   },
   {
@@ -387,7 +387,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 46.48
+      "generic.attack_damage": 45
     }
   },
   {
@@ -395,7 +395,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.11
+      "generic.attack_damage": 60
     }
   },
   {
@@ -403,7 +403,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.01
+      "generic.attack_damage": 60
     }
   },
   {
@@ -411,7 +411,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 50.71
+      "generic.attack_damage": 50
     }
   },
   {
@@ -419,7 +419,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.35
+      "generic.attack_damage": 65
     }
   },
   {
@@ -427,7 +427,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 46.23
+      "generic.attack_damage": 45
     }
   },
   {
@@ -435,7 +435,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.51
+      "generic.attack_damage": 70
     }
   },
   {
@@ -443,7 +443,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.29
+      "generic.attack_damage": 65
     }
   },
   {
@@ -451,7 +451,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.84
+      "generic.attack_damage": 65
     }
   },
   {
@@ -459,7 +459,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 40.08
+      "generic.attack_damage": 40
     }
   },
   {
@@ -467,7 +467,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 43.83
+      "generic.attack_damage": 45
     }
   },
   {
@@ -475,7 +475,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.17
+      "generic.attack_damage": 70
     }
   },
   {
@@ -483,7 +483,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 54.72
+      "generic.attack_damage": 55
     }
   },
   {
@@ -491,7 +491,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 66.02
+      "generic.attack_damage": 65
     }
   },
   {
@@ -499,7 +499,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 52.62
+      "generic.attack_damage": 50
     }
   },
   {
@@ -507,7 +507,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 53.44
+      "generic.attack_damage": 55
     }
   },
   {
@@ -515,7 +515,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.61
+      "generic.attack_damage": 70
     }
   },
   {
@@ -523,7 +523,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 54.44
+      "generic.attack_damage": 55
     }
   },
   {
@@ -531,7 +531,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.84
+      "generic.attack_damage": 65
     }
   },
   {
@@ -539,7 +539,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.58
+      "generic.attack_damage": 70
     }
   },
   {
@@ -547,7 +547,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.26
+      "generic.attack_damage": 70
     }
   },
   {
@@ -555,7 +555,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 59.4
+      "generic.attack_damage": 60
     }
   },
   {
@@ -563,7 +563,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 41.24
+      "generic.attack_damage": 40
     }
   },
   {
@@ -571,7 +571,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 47.3
+      "generic.attack_damage": 45
     }
   },
   {
@@ -579,7 +579,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 66.03
+      "generic.attack_damage": 65
     }
   },
   {
@@ -587,7 +587,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 51.41
+      "generic.attack_damage": 50
     }
   },
   {
@@ -595,7 +595,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 70.22
+      "generic.attack_damage": 70
     }
   },
   {
@@ -603,7 +603,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.3
+      "generic.attack_damage": 80
     }
   },
   {
@@ -611,7 +611,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.38
+      "generic.attack_damage": 80
     }
   },
   {
@@ -619,7 +619,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.65
+      "generic.attack_damage": 80
     }
   },
   {
@@ -627,10 +627,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.91
+      "generic.attack_damage": 70
     },
     "effects": {
-      "RefineStrengthening": 10.09
+      "RefineStrengthening": 10
     }
   },
   {
@@ -638,7 +638,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.9
+      "generic.attack_damage": 75
     }
   },
   {
@@ -646,7 +646,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 77.78
+      "generic.attack_damage": 80
     }
   },
   {
@@ -654,7 +654,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.52
+      "generic.attack_damage": 65
     }
   },
   {
@@ -662,7 +662,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.99
+      "generic.attack_damage": 60
     }
   },
   {
@@ -670,7 +670,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 88.32
+      "generic.attack_damage": 90
     }
   },
   {
@@ -678,7 +678,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.65
+      "generic.attack_damage": 80
     }
   },
   {
@@ -686,7 +686,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 69.15
+      "generic.attack_damage": 70
     }
   },
   {
@@ -694,7 +694,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 88.36
+      "generic.attack_damage": 90
     }
   },
   {
@@ -702,7 +702,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.25
+      "generic.attack_damage": 75
     }
   },
   {
@@ -710,7 +710,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 62.05
+      "generic.attack_damage": 60
     }
   },
   {
@@ -718,7 +718,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 86.18
+      "generic.attack_damage": 90
     }
   },
   {
@@ -726,7 +726,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 93.22
+      "generic.attack_damage": 90
     }
   },
   {
@@ -734,7 +734,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.29
+      "generic.attack_damage": 70
     }
   },
   {
@@ -742,7 +742,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 87.62
+      "generic.attack_damage": 90
     }
   },
   {
@@ -750,10 +750,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.66
+      "generic.attack_damage": 80
     },
     "effects": {
-      "RefineStrengthening": 11.32
+      "RefineStrengthening": 11
     }
   },
   {
@@ -761,7 +761,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 87.62
+      "generic.attack_damage": 90
     }
   },
   {
@@ -769,7 +769,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 88.02
+      "generic.attack_damage": 90
     }
   },
   {
@@ -777,7 +777,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 70.83
+      "generic.attack_damage": 70
     }
   },
   {
@@ -785,7 +785,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.18
+      "generic.attack_damage": 100
     }
   },
   {
@@ -793,7 +793,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.83
+      "generic.attack_damage": 100
     }
   },
   {
@@ -801,7 +801,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.34
+      "generic.attack_damage": 100
     }
   },
   {
@@ -809,7 +809,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.96
+      "generic.attack_damage": 80
     }
   },
   {
@@ -817,7 +817,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.21
+      "generic.attack_damage": 100
     }
   },
   {
@@ -825,7 +825,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.76
+      "generic.attack_damage": 65
     }
   },
   {
@@ -833,7 +833,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.88
+      "generic.attack_damage": 70
     }
   },
   {
@@ -841,7 +841,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.46
+      "generic.attack_damage": 100
     }
   },
   {
@@ -849,10 +849,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.04
+      "generic.attack_damage": 85
     },
     "effects": {
-      "RefineStrengthening": 11.93
+      "RefineStrengthening": 12
     }
   },
   {
@@ -860,7 +860,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 89.68
+      "generic.attack_damage": 90
     }
   },
   {
@@ -868,7 +868,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.33
+      "generic.attack_damage": 80
     }
   },
   {
@@ -876,7 +876,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 69.63
+      "generic.attack_damage": 70
     }
   },
   {
@@ -884,7 +884,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.03
+      "generic.attack_damage": 80
     }
   },
   {
@@ -892,7 +892,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 89.1
+      "generic.attack_damage": 90
     }
   },
   {
@@ -900,7 +900,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 90.13
+      "generic.attack_damage": 90
     }
   },
   {
@@ -908,7 +908,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.12
+      "generic.attack_damage": 90
     }
   },
   {
@@ -916,7 +916,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.14
+      "generic.attack_damage": 100
     }
   },
   {
@@ -924,7 +924,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 99.3
+      "generic.attack_damage": 100
     }
   },
   {
@@ -932,10 +932,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.04
+      "generic.attack_damage": 85
     },
     "effects": {
-      "RefineStrengthening": 11.93
+      "RefineStrengthening": 12
     }
   },
   {
@@ -943,7 +943,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 92.54
+      "generic.attack_damage": 90
     }
   },
   {
@@ -951,7 +951,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 75.75
+      "generic.attack_damage": 75
     }
   },
   {
@@ -959,7 +959,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.12
+      "generic.attack_damage": 100
     }
   },
   {
@@ -967,7 +967,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.46
+      "generic.attack_damage": 100
     }
   },
   {
@@ -975,7 +975,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.86
+      "generic.attack_damage": 80
     }
   },
   {
@@ -983,7 +983,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.14
+      "generic.attack_damage": 100
     }
   },
   {
@@ -991,7 +991,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.81
+      "generic.attack_damage": 100
     }
   },
   {
@@ -999,7 +999,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.8
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1007,7 +1007,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 90.73
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1015,10 +1015,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.04
+      "generic.attack_damage": 85
     },
     "effects": {
-      "RefineStrengthening": 11.93
+      "RefineStrengthening": 12
     }
   },
   {
@@ -1026,7 +1026,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.06
+      "generic.attack_damage": 75
     }
   },
   {
@@ -1034,7 +1034,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 94.9
+      "generic.attack_damage": 95
     }
   },
   {
@@ -1042,7 +1042,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 69.63
+      "generic.attack_damage": 70
     }
   },
   {
@@ -1050,7 +1050,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.03
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1058,7 +1058,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 90.73
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1066,7 +1066,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.06
+      "generic.attack_damage": 75
     }
   },
   {
@@ -1074,7 +1074,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 94.9
+      "generic.attack_damage": 95
     }
   },
   {
@@ -1082,7 +1082,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 70.66
+      "generic.attack_damage": 70
     }
   },
   {
@@ -1090,7 +1090,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.93
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1098,7 +1098,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 92.15
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1106,7 +1106,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 82.8
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1114,7 +1114,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.58
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1122,7 +1122,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.78
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1130,7 +1130,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.06
+      "generic.attack_damage": 85
     }
   },
   {
@@ -1138,7 +1138,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 84.17
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1156,7 +1156,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.94
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1164,7 +1164,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.78
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1172,7 +1172,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.79
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1180,7 +1180,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 90.52
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1188,7 +1188,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 107.76
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1196,10 +1196,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 7.97
+      "generic.attack_damage": 8
     },
     "effects": {
-      "RefineStrengthening": 2.06
+      "RefineStrengthening": 2
     }
   },
   {
@@ -1207,7 +1207,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.13
+      "generic.attack_damage": 70
     }
   },
   {
@@ -1215,7 +1215,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 84.75
+      "generic.attack_damage": 85
     }
   },
   {
@@ -1223,7 +1223,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 75.39
+      "generic.attack_damage": 75
     }
   },
   {
@@ -1231,7 +1231,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.33
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1239,7 +1239,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 53.52
+      "generic.attack_damage": 55
     }
   },
   {
@@ -1247,7 +1247,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 89.96
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1265,7 +1265,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 99.28
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1273,7 +1273,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 110.71
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1281,7 +1281,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 108.2
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1299,7 +1299,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 84.15
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1307,7 +1307,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.76
+      "generic.attack_damage": 65
     }
   },
   {
@@ -1320,7 +1320,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 113.16
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1328,7 +1328,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.23
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1336,7 +1336,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 92.54
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1344,10 +1344,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.65
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 23.62
+      "RefineStrengthening": 24
     }
   },
   {
@@ -1355,10 +1355,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 11.36
+      "generic.attack_damage": 11
     },
     "effects": {
-      "RefineStrengthening": 2.84
+      "RefineStrengthening": 2.8
     }
   },
   {
@@ -1366,7 +1366,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.9
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1374,7 +1374,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 92.95
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1382,7 +1382,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.46
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1390,7 +1390,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.76
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1398,7 +1398,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.95
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1406,7 +1406,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.29
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1414,7 +1414,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 28.39
+      "generic.attack_damage": 28
     }
   },
   {
@@ -1422,7 +1422,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 93.6
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1430,7 +1430,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.6
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1438,7 +1438,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 29.11
+      "generic.attack_damage": 30
     }
   },
   {
@@ -1456,7 +1456,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.7
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1464,7 +1464,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.0
+      "generic.attack_damage": 95
     }
   },
   {
@@ -1472,10 +1472,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 93.64
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 24.13
+      "RefineStrengthening": 25
     }
   },
   {
@@ -1483,10 +1483,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 87.22
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 12.24
+      "RefineStrengthening": 12
     }
   },
   {
@@ -1494,10 +1494,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 13.37
+      "generic.attack_damage": 13
     },
     "effects": {
-      "RefineStrengthening": 3.34
+      "RefineStrengthening": 3.5
     }
   },
   {
@@ -1505,10 +1505,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 87.22
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 12.24
+      "RefineStrengthening": 12
     }
   },
   {
@@ -1516,10 +1516,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 13.95
+      "generic.attack_damage": 14
     },
     "effects": {
-      "RefineStrengthening": 3.6
+      "RefineStrengthening": 3.5
     }
   },
   {
@@ -1527,10 +1527,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 13.95
+      "generic.attack_damage": 14
     },
     "effects": {
-      "RefineStrengthening": 3.6
+      "RefineStrengthening": 3.5
     }
   },
   {
@@ -1538,7 +1538,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 5.23
+      "generic.attack_damage": 5
     }
   },
   {
@@ -1546,7 +1546,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 115.09
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1554,7 +1554,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.36
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1562,7 +1562,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 114.02
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1570,7 +1570,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.0
+      "generic.attack_damage": 95
     }
   },
   {
@@ -1578,7 +1578,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.42
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1586,7 +1586,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 117.84
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1594,7 +1594,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.21
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1602,7 +1602,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.59
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1610,7 +1610,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 72.1
+      "generic.attack_damage": 70
     }
   },
   {
@@ -1618,7 +1618,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.23
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1626,7 +1626,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 113.27
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1644,7 +1644,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.42
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1652,7 +1652,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.11
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1660,7 +1660,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.42
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1668,7 +1668,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.5
+      "generic.attack_damage": 85
     }
   },
   {
@@ -1676,7 +1676,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.76
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1684,7 +1684,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 30.85
+      "generic.attack_damage": 30
     }
   },
   {
@@ -1692,7 +1692,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 5.44
+      "generic.attack_damage": 5.5
     }
   },
   {
@@ -1700,7 +1700,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 86.31
+      "generic.attack_damage": 90
     }
   },
   {
@@ -1708,7 +1708,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 117.83
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1721,7 +1721,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.6
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1729,7 +1729,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.11
+      "generic.attack_damage": 70
     }
   },
   {
@@ -1742,7 +1742,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 79.25
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1750,7 +1750,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1763,7 +1763,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.51
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1771,7 +1771,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.54
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1779,7 +1779,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.53
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1787,7 +1787,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.89
+      "generic.attack_damage": 80
     }
   },
   {
@@ -1795,7 +1795,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 34.04
+      "generic.attack_damage": 35
     }
   },
   {
@@ -1803,7 +1803,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 121.17
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1816,7 +1816,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 95.97
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1824,7 +1824,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 10.3
+      "generic.attack_damage": 10
     }
   },
   {
@@ -1837,7 +1837,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.54
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1845,7 +1845,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1853,7 +1853,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 119.24
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1861,7 +1861,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.8
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1869,7 +1869,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.78
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1877,7 +1877,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.08
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1885,7 +1885,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 61.51
+      "generic.attack_damage": 60
     }
   },
   {
@@ -1898,7 +1898,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1906,7 +1906,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 98.15
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1914,7 +1914,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.63
+      "generic.attack_damage": 85
     }
   },
   {
@@ -1922,7 +1922,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.87
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1930,7 +1930,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.06
+      "generic.attack_damage": 85
     }
   },
   {
@@ -1938,7 +1938,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.56
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1946,7 +1946,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 99.92
+      "generic.attack_damage": 100
     }
   },
   {
@@ -1954,7 +1954,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.67
+      "generic.attack_damage": 110
     }
   },
   {
@@ -1962,7 +1962,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1970,7 +1970,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.06
+      "generic.attack_damage": 120
     }
   },
   {
@@ -1978,10 +1978,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.6
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 15.11
+      "RefineStrengthening": 15
     }
   },
   {
@@ -1989,10 +1989,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2000,10 +2000,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.63
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 25.16
+      "RefineStrengthening": 25
     }
   },
   {
@@ -2011,10 +2011,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 110.25
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 14.49
+      "RefineStrengthening": 15
     }
   },
   {
@@ -2022,10 +2022,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.6
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 12.86
+      "RefineStrengthening": 13
     }
   },
   {
@@ -2033,10 +2033,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.06
+      "generic.attack_damage": 80
     },
     "effects": {
-      "RefineStrengthening": 20.6
+      "RefineStrengthening": 20
     }
   },
   {
@@ -2044,10 +2044,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.38
+      "generic.attack_damage": 17
     },
     "effects": {
-      "RefineStrengthening": 4.34
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2055,10 +2055,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.6
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 12.86
+      "RefineStrengthening": 13
     }
   },
   {
@@ -2066,10 +2066,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.38
+      "generic.attack_damage": 17
     },
     "effects": {
-      "RefineStrengthening": 4.34
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2077,10 +2077,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.38
+      "generic.attack_damage": 17
     },
     "effects": {
-      "RefineStrengthening": 4.34
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2088,10 +2088,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2099,10 +2099,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2110,10 +2110,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.04
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 13.88
+      "RefineStrengthening": 14
     }
   },
   {
@@ -2121,10 +2121,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2132,10 +2132,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2143,10 +2143,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.6
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 15.11
+      "RefineStrengthening": 15
     }
   },
   {
@@ -2154,10 +2154,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.6
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 15.11
+      "RefineStrengthening": 15
     }
   },
   {
@@ -2165,10 +2165,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2176,10 +2176,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2187,10 +2187,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 17.94
+      "generic.attack_damage": 18
     },
     "effects": {
-      "RefineStrengthening": 4.63
+      "RefineStrengthening": 4.5
     }
   },
   {
@@ -2198,7 +2198,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 10.16
+      "generic.attack_damage": 10
     }
   },
   {
@@ -2206,7 +2206,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.01
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2214,7 +2214,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.46
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2222,7 +2222,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.08
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2230,7 +2230,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 114.28
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2238,7 +2238,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.94
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2246,7 +2246,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 99.92
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2254,7 +2254,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 87.74
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2267,7 +2267,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.35
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2275,7 +2275,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 58.85
+      "generic.attack_damage": 60
     }
   },
   {
@@ -2283,7 +2283,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 35.61
+      "generic.attack_damage": 35
     }
   },
   {
@@ -2291,7 +2291,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.76
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2299,7 +2299,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.39
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2307,7 +2307,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.13
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2315,7 +2315,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 110.52
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2323,7 +2323,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 57.87
+      "generic.attack_damage": 60
     }
   },
   {
@@ -2331,7 +2331,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.16
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2339,7 +2339,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.63
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2347,7 +2347,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2355,7 +2355,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.83
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2363,7 +2363,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.82
+      "generic.attack_damage": 65
     }
   },
   {
@@ -2371,7 +2371,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.11
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2379,7 +2379,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.3
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2387,7 +2387,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.87
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2395,7 +2395,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 77.02
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2403,7 +2403,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.73
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2411,7 +2411,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 108.16
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2419,7 +2419,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 10.3
+      "generic.attack_damage": 10
     }
   },
   {
@@ -2427,7 +2427,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.52
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2435,7 +2435,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.19
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2443,7 +2443,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.0
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2466,7 +2466,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 117.34
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2474,7 +2474,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 111.6
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2482,7 +2482,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 89.51
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2490,7 +2490,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2498,7 +2498,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.05
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2506,7 +2506,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 117.34
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2519,7 +2519,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 90.43
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2527,7 +2527,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 110.71
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2535,7 +2535,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 35.77
+      "generic.attack_damage": 35
     }
   },
   {
@@ -2543,7 +2543,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 10.37
+      "generic.attack_damage": 10
     }
   },
   {
@@ -2551,7 +2551,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.21
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2559,7 +2559,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 119.34
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2567,7 +2567,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.75
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2575,7 +2575,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.6
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2583,7 +2583,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 115.52
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2591,7 +2591,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.5
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2599,7 +2599,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.56
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2607,7 +2607,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.03
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2615,7 +2615,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.04
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2633,7 +2633,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 102.87
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2641,7 +2641,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 114.72
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2649,7 +2649,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 110.53
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2657,7 +2657,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 108.2
+      "generic.attack_damage": 110
     }
   },
   {
@@ -2665,7 +2665,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 96.53
+      "generic.attack_damage": 100
     }
   },
   {
@@ -2673,7 +2673,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.01
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2681,7 +2681,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.65
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2689,7 +2689,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.08
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2702,7 +2702,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 84.17
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2710,7 +2710,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 120.06
+      "generic.attack_damage": 120
     }
   },
   {
@@ -2718,7 +2718,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 21.41
+      "generic.attack_damage": 21
     }
   },
   {
@@ -2726,7 +2726,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 29.08
+      "generic.attack_damage": 30
     }
   },
   {
@@ -2734,7 +2734,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 37.55
+      "generic.attack_damage": 38
     }
   },
   {
@@ -2742,7 +2742,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 40.49
+      "generic.attack_damage": 40
     }
   },
   {
@@ -2750,7 +2750,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 47.16
+      "generic.attack_damage": 45
     }
   },
   {
@@ -2758,10 +2758,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 40.06
+      "generic.attack_damage": 40
     },
     "effects": {
-      "RefineStrengthening": 6.48
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -2769,7 +2769,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 51.35
+      "generic.attack_damage": 50
     }
   },
   {
@@ -2777,7 +2777,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 30.03
+      "generic.attack_damage": 30
     }
   },
   {
@@ -2785,7 +2785,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 55.97
+      "generic.attack_damage": 55
     }
   },
   {
@@ -2793,7 +2793,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 14.76
+      "generic.attack_damage": 15
     }
   },
   {
@@ -2801,7 +2801,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 62.83
+      "generic.attack_damage": 60
     }
   },
   {
@@ -2809,7 +2809,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 65.9
+      "generic.attack_damage": 65
     }
   },
   {
@@ -2817,7 +2817,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 72.24
+      "generic.attack_damage": 70
     }
   },
   {
@@ -2825,7 +2825,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 77.43
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2833,7 +2833,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 82.66
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2841,7 +2841,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 71.54
+      "generic.attack_damage": 70
     }
   },
   {
@@ -2849,7 +2849,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.22
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2857,7 +2857,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 75.54
+      "generic.attack_damage": 75
     }
   },
   {
@@ -2865,7 +2865,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.65
+      "generic.attack_damage": 75
     }
   },
   {
@@ -2873,7 +2873,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.76
+      "generic.attack_damage": 80
     }
   },
   {
@@ -2881,10 +2881,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 70.13
+      "generic.attack_damage": 70
     },
     "effects": {
-      "RefineStrengthening": 11.35
+      "RefineStrengthening": 11
     }
   },
   {
@@ -2892,10 +2892,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 60.46
+      "generic.attack_damage": 60
     },
     "effects": {
-      "RefineStrengthening": 18.06
+      "RefineStrengthening": 18
     }
   },
   {
@@ -2903,10 +2903,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 68.63
+      "generic.attack_damage": 70
     },
     "effects": {
-      "RefineStrengthening": 12.21
+      "RefineStrengthening": 12
     }
   },
   {
@@ -2914,10 +2914,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 70.13
+      "generic.attack_damage": 70
     },
     "effects": {
-      "RefineStrengthening": 11.35
+      "RefineStrengthening": 11
     }
   },
   {
@@ -2925,10 +2925,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 76.63
+      "generic.attack_damage": 80
     },
     "effects": {
-      "RefineStrengthening": 12.64
+      "RefineStrengthening": 13
     }
   },
   {
@@ -2936,10 +2936,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 66.07
+      "generic.attack_damage": 65
     },
     "effects": {
-      "RefineStrengthening": 20.67
+      "RefineStrengthening": 20
     }
   },
   {
@@ -2947,10 +2947,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 68.63
+      "generic.attack_damage": 70
     },
     "effects": {
-      "RefineStrengthening": 12.21
+      "RefineStrengthening": 12
     }
   },
   {
@@ -2958,7 +2958,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 89.54
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2966,7 +2966,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 86.42
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2974,7 +2974,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 62.69
+      "generic.attack_damage": 60
     }
   },
   {
@@ -2982,7 +2982,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 64.85
+      "generic.attack_damage": 65
     }
   },
   {
@@ -2990,7 +2990,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 91.93
+      "generic.attack_damage": 90
     }
   },
   {
@@ -2998,7 +2998,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 88.0
+      "generic.attack_damage": 90
     }
   },
   {
@@ -3006,7 +3006,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.8
+      "generic.attack_damage": 75
     }
   },
   {
@@ -3014,7 +3014,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 46.91
+      "generic.attack_damage": 45
     }
   },
   {
@@ -3022,7 +3022,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 64.69
+      "generic.attack_damage": 65
     }
   },
   {
@@ -3030,7 +3030,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 81.65
+      "generic.attack_damage": 80
     }
   },
   {
@@ -3038,7 +3038,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 94.61
+      "generic.attack_damage": 90
     }
   },
   {
@@ -3046,10 +3046,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 85.79
+      "generic.attack_damage": 90
     },
     "effects": {
-      "RefineStrengthening": 13.88
+      "RefineStrengthening": 14
     }
   },
   {
@@ -3057,7 +3057,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 107.57
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3065,7 +3065,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.68
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3073,7 +3073,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 93.5
+      "generic.attack_damage": 90
     }
   },
   {
@@ -3081,7 +3081,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.87
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3089,7 +3089,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.8
+      "generic.attack_damage": 100
     }
   },
   {
@@ -3097,10 +3097,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 96.23
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 15.57
+      "RefineStrengthening": 15
     }
   },
   {
@@ -3108,7 +3108,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 119.59
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3116,7 +3116,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.37
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3124,7 +3124,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.81
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3132,7 +3132,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 117.46
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3140,7 +3140,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.8
+      "generic.attack_damage": 75
     }
   },
   {
@@ -3148,10 +3148,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 101.45
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 16.41
+      "RefineStrengthening": 16
     }
   },
   {
@@ -3159,7 +3159,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.77
+      "generic.attack_damage": 100
     }
   },
   {
@@ -3167,7 +3167,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.2
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3175,7 +3175,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.39
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3183,7 +3183,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 113.0
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3191,7 +3191,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 114.84
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3199,10 +3199,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 101.45
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 16.41
+      "RefineStrengthening": 16
     }
   },
   {
@@ -3210,7 +3210,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 125.6
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3218,7 +3218,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.35
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3226,7 +3226,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.2
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3234,10 +3234,10 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 101.45
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 16.41
+      "RefineStrengthening": 16
     }
   },
   {
@@ -3245,7 +3245,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.77
+      "generic.attack_damage": 100
     }
   },
   {
@@ -3253,7 +3253,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.2
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3261,7 +3261,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 80.38
+      "generic.attack_damage": 80
     }
   },
   {
@@ -3269,7 +3269,7 @@
     "level": 3,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 115.32
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3287,7 +3287,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 130.42
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3295,7 +3295,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.09
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3303,7 +3303,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 127.2
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3311,10 +3311,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 9.07
+      "generic.attack_damage": 9
     },
     "effects": {
-      "RefineStrengthening": 2.83
+      "RefineStrengthening": 2.8
     }
   },
   {
@@ -3322,7 +3322,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 63.18
+      "generic.attack_damage": 65
     }
   },
   {
@@ -3330,7 +3330,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 136.02
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3338,7 +3338,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 82.38
+      "generic.attack_damage": 80
     }
   },
   {
@@ -3351,7 +3351,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 105.97
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3359,7 +3359,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 74.8
+      "generic.attack_damage": 75
     }
   },
   {
@@ -3367,7 +3367,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 133.34
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3375,7 +3375,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.63
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3383,10 +3383,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 104.25
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 32.48
+      "RefineStrengthening": 32
     }
   },
   {
@@ -3394,10 +3394,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 104.25
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 32.48
+      "RefineStrengthening": 32
     }
   },
   {
@@ -3405,7 +3405,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.36
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3413,7 +3413,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 128.99
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3421,7 +3421,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 33.38
+      "generic.attack_damage": 35
     }
   },
   {
@@ -3429,7 +3429,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 116.06
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3437,7 +3437,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 139.62
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3445,7 +3445,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 73.39
+      "generic.attack_damage": 70
     }
   },
   {
@@ -3463,7 +3463,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 112.54
+      "generic.attack_damage": 110
     }
   },
   {
@@ -3471,10 +3471,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.52
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 33.19
+      "RefineStrengthening": 33
     }
   },
   {
@@ -3482,10 +3482,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 104.06
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 16.83
+      "RefineStrengthening": 17
     }
   },
   {
@@ -3493,10 +3493,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 104.06
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 16.83
+      "RefineStrengthening": 17
     }
   },
   {
@@ -3504,10 +3504,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 106.52
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 33.19
+      "RefineStrengthening": 33
     }
   },
   {
@@ -3515,10 +3515,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 15.87
+      "generic.attack_damage": 16
     },
     "effects": {
-      "RefineStrengthening": 4.95
+      "RefineStrengthening": 5
     }
   },
   {
@@ -3526,10 +3526,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 15.87
+      "generic.attack_damage": 16
     },
     "effects": {
-      "RefineStrengthening": 4.95
+      "RefineStrengthening": 5
     }
   },
   {
@@ -3537,7 +3537,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 136.31
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3545,7 +3545,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 128.6
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3553,7 +3553,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 125.35
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3561,7 +3561,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 145.12
+      "generic.attack_damage": 150
     }
   },
   {
@@ -3569,7 +3569,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 103.76
+      "generic.attack_damage": 100
     }
   },
   {
@@ -3577,7 +3577,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 132.07
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3585,7 +3585,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 36.27
+      "generic.attack_damage": 35
     }
   },
   {
@@ -3598,7 +3598,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 126.3
+      "generic.attack_damage": 130
     }
   },
   {
@@ -3606,7 +3606,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 83.17
+      "generic.attack_damage": 80
     }
   },
   {
@@ -3624,7 +3624,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 115.1
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3632,7 +3632,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.19
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3645,7 +3645,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 143.04
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3653,7 +3653,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 12.3
+      "generic.attack_damage": 12
     }
   },
   {
@@ -3661,7 +3661,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 141.63
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3674,7 +3674,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 145.75
+      "generic.attack_damage": 150
     }
   },
   {
@@ -3682,7 +3682,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 142.04
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3690,7 +3690,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 79.27
+      "generic.attack_damage": 80
     }
   },
   {
@@ -3698,7 +3698,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 144.14
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3706,7 +3706,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 142.84
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3724,7 +3724,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 121.37
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3732,7 +3732,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 118.37
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3740,7 +3740,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 123.36
+      "generic.attack_damage": 120
     }
   },
   {
@@ -3748,7 +3748,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 141.72
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3756,7 +3756,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 143.18
+      "generic.attack_damage": 140
     }
   },
   {
@@ -3764,10 +3764,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 78.31
+      "generic.attack_damage": 80
     },
     "effects": {
-      "RefineStrengthening": 13.89
+      "RefineStrengthening": 14
     }
   },
   {
@@ -3775,10 +3775,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3786,10 +3786,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 111.05
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 34.6
+      "RefineStrengthening": 35
     }
   },
   {
@@ -3797,10 +3797,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 131.98
+      "generic.attack_damage": 130
     },
     "effects": {
-      "RefineStrengthening": 19.93
+      "RefineStrengthening": 20
     }
   },
   {
@@ -3808,10 +3808,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.27
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 17.68
+      "RefineStrengthening": 18
     }
   },
   {
@@ -3819,10 +3819,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 94.86
+      "generic.attack_damage": 95
     },
     "effects": {
-      "RefineStrengthening": 28.33
+      "RefineStrengthening": 28
     }
   },
   {
@@ -3830,10 +3830,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 107.14
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 19.07
+      "RefineStrengthening": 20
     }
   },
   {
@@ -3841,10 +3841,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.27
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 17.68
+      "RefineStrengthening": 18
     }
   },
   {
@@ -3852,10 +3852,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3863,10 +3863,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3874,10 +3874,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 111.05
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 34.6
+      "RefineStrengthening": 35
     }
   },
   {
@@ -3885,10 +3885,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 115.64
+      "generic.attack_damage": 120
     },
     "effects": {
-      "RefineStrengthening": 19.08
+      "RefineStrengthening": 20
     }
   },
   {
@@ -3896,10 +3896,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 122.86
+      "generic.attack_damage": 120
     },
     "effects": {
-      "RefineStrengthening": 21.46
+      "RefineStrengthening": 21
     }
   },
   {
@@ -3907,10 +3907,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3918,10 +3918,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 100.04
+      "generic.attack_damage": 100
     },
     "effects": {
-      "RefineStrengthening": 31.3
+      "RefineStrengthening": 30
     }
   },
   {
@@ -3929,10 +3929,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3940,10 +3940,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 22.27
+      "generic.attack_damage": 22
     },
     "effects": {
-      "RefineStrengthening": 3.94
+      "RefineStrengthening": 4
     }
   },
   {
@@ -3951,10 +3951,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 22.27
+      "generic.attack_damage": 22
     },
     "effects": {
-      "RefineStrengthening": 3.94
+      "RefineStrengthening": 4
     }
   },
   {
@@ -3962,10 +3962,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 107.14
+      "generic.attack_damage": 110
     },
     "effects": {
-      "RefineStrengthening": 19.07
+      "RefineStrengthening": 20
     }
   },
   {
@@ -3973,10 +3973,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -3984,10 +3984,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 126.55
+      "generic.attack_damage": 130
     },
     "effects": {
-      "RefineStrengthening": 21.84
+      "RefineStrengthening": 22
     }
   },
   {
@@ -3995,10 +3995,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -4006,10 +4006,10 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 20.4
+      "generic.attack_damage": 20
     },
     "effects": {
-      "RefineStrengthening": 6.36
+      "RefineStrengthening": 6.5
     }
   },
   {
@@ -4017,7 +4017,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 142.13
+      "generic.attack_damage": 140
     }
   },
   {
@@ -4025,7 +4025,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 147.12
+      "generic.attack_damage": 150
     }
   },
   {
@@ -4033,7 +4033,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 142.88
+      "generic.attack_damage": 140
     }
   },
   {
@@ -4041,7 +4041,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 134.61
+      "generic.attack_damage": 130
     }
   },
   {
@@ -4049,7 +4049,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 77.7
+      "generic.attack_damage": 80
     }
   },
   {
@@ -4057,7 +4057,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 131.34
+      "generic.attack_damage": 130
     }
   },
   {
@@ -4065,7 +4065,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 104.85
+      "generic.attack_damage": 100
     }
   },
   {
@@ -4073,7 +4073,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 151.18
+      "generic.attack_damage": 150
     }
   },
   {
@@ -4081,7 +4081,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.74
+      "generic.attack_damage": 110
     }
   },
   {
@@ -4089,7 +4089,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 138.25
+      "generic.attack_damage": 140
     }
   },
   {
@@ -4097,7 +4097,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 42.05
+      "generic.attack_damage": 40
     }
   },
   {
@@ -4105,7 +4105,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 97.4
+      "generic.attack_damage": 100
     }
   },
   {
@@ -4118,7 +4118,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 132.19
+      "generic.attack_damage": 130
     }
   },
   {
@@ -4126,7 +4126,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 121.55
+      "generic.attack_damage": 120
     }
   },
   {
@@ -4134,7 +4134,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 88.74
+      "generic.attack_damage": 90
     }
   },
   {
@@ -4142,7 +4142,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 109.23
+      "generic.attack_damage": 110
     }
   },
   {
@@ -4155,7 +4155,7 @@
     "level": 4,
     "group": "dlc3_ascend",
     "attributes": {
-      "generic.attack_damage": 141.72
+      "generic.attack_damage": 140
     }
   }
 ]

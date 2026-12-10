@@ -44,6 +44,7 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
         Dlc3Data.Balance balance = Dlc3Data.Balance.EMPTY;
         Map<String, Dlc3Data.EntryDef> entries = new LinkedHashMap<>();
         Map<String, String> comboToEntry = new HashMap<>();
+        Map<String, String> comboToFamily = new HashMap<>();
         Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits = new HashMap<>();
         Map<String, String> traitNames = new HashMap<>();
         Map<String, Dlc3Data.MaterialInfo> materials = new HashMap<>();
@@ -57,7 +58,7 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                 if (path.equals("balance")) {
                     balance = parseBalance(json);
                 } else if (path.equals("entries")) {
-                    parseEntries(json, entries, comboToEntry);
+                    parseEntries(json, entries, comboToEntry, comboToFamily);
                 } else if (path.equals("material_traits")) {
                     parseTraits(json, traits, traitNames, materials);
                 } else if (path.equals("tribulation")) {
@@ -121,7 +122,7 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
             }
         }
 
-        Dlc3Data.set(new Dlc3Data(balance, entries, comboToEntry, traits, traitNames, materials, byId,
+        Dlc3Data.set(new Dlc3Data(balance, entries, comboToEntry, Map.copyOf(comboToFamily), traits, traitNames, materials, byId,
                 byTrait, byImprovement, byItem, bySet, clientPayload(traits, traitNames, byId, byTrait, byImprovement, entries),
                 Map.copyOf(tribulation)));
         ProfileCache.invalidateAll();
@@ -232,7 +233,8 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                 json.get("secondary_target_cap").getAsDouble(), rank);
     }
 
-    private static void parseEntries(JsonObject json, Map<String, Dlc3Data.EntryDef> entries, Map<String, String> comboToEntry) {
+    private static void parseEntries(JsonObject json, Map<String, Dlc3Data.EntryDef> entries, Map<String, String> comboToEntry,
+                                     Map<String, String> comboToFamily) {
         for (JsonElement el : json.getAsJsonArray("entries")) {
             JsonObject e = el.getAsJsonObject();
             String id = e.get("id").getAsString();
@@ -240,6 +242,11 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
             entries.put(id, new Dlc3Data.EntryDef(id, e.get("name").getAsString(), freq, e.get("k").getAsDouble()));
             for (JsonElement c : e.getAsJsonArray("combos")) {
                 comboToEntry.put(c.getAsString(), id);
+            }
+        }
+        if (json.has("families")) {
+            for (Map.Entry<String, JsonElement> f : json.getAsJsonObject("families").entrySet()) {
+                for (JsonElement c : f.getValue().getAsJsonArray()) comboToFamily.put(c.getAsString(), f.getKey());
             }
         }
     }
@@ -279,18 +286,15 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                 int pieces = source.has("pieces") ? source.get("pieces").getAsInt() : 0;
                 List<String> slots = new ArrayList<>();
                 if (e.has("slots")) e.getAsJsonArray("slots").forEach(x -> slots.add(x.getAsString()));
-                double[] values = new double[5];
-                Arrays.fill(values, Double.NaN);
-                if (e.has("values")) {
-                    for (Map.Entry<String, JsonElement> v : e.getAsJsonObject("values").entrySet()) {
-                        values[Integer.parseInt(v.getKey())] = v.getValue().getAsDouble();
-                    }
-                }
-                List<Dlc3Data.Condition> conditions = new ArrayList<>();
-                if (e.has("conditions")) {
-                    for (JsonElement c : e.getAsJsonArray("conditions")) {
-                        JsonObject co = c.getAsJsonObject();
-                        conditions.add(new Dlc3Data.Condition(co.get("type").getAsString(), co));
+                List<Dlc3Data.Condition> conditions = conditions(e, "conditions");
+                Dlc3Data.Tuning tuning = tuning(e);
+                double[] values = tuning.values();
+                List<Dlc3Data.Variant> variants = new ArrayList<>();
+                if (e.has("variants")) {
+                    for (JsonElement ve : e.getAsJsonArray("variants")) {
+                        JsonObject v = ve.getAsJsonObject();
+                        variants.add(new Dlc3Data.Variant(str(v, "form", null), strings(v, "requires_traits"),
+                                strings(v, "requires_improvements"), tuning(v)));
                     }
                 }
                 out.add(new Dlc3Data.EffectDef(
@@ -298,11 +302,51 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                         sourceKey, List.copyOf(sourceKeys), pieces, List.copyOf(slots), num(e, "share", 0), bool(e, "defensive", false),
                         str(e, "entry", null), num(e, "cooldown", 0), bool(e, "first_hit_only", true),
                         e.get("kind").getAsString(), e.has("params") ? e.getAsJsonObject("params") : new JsonObject(),
-                        values, str(e, "merge_into", null), List.copyOf(conditions), bool(e, "active", false)));
+                        values, str(e, "merge_into", null), conditions, bool(e, "active", false), tuning,
+                        List.copyOf(variants)));
             } catch (RuntimeException ex) {
                 errors.add(file + " / " + e.get("id") + ": " + ex.getMessage());
             }
         }
+    }
+
+    /** 档 → 数值（"1"–"4"），没有的档为 NaN；整个字段没有时为 null。 */
+    static double[] tiers(JsonObject o, String key) {
+        if (!o.has(key)) return null;
+        double[] out = new double[5];
+        Arrays.fill(out, Double.NaN);
+        for (Map.Entry<String, JsonElement> v : o.getAsJsonObject(key).entrySet()) {
+            out[Integer.parseInt(v.getKey())] = v.getValue().getAsDouble();
+        }
+        return out;
+    }
+
+    static List<Dlc3Data.Condition> conditions(JsonObject o, String key) {
+        List<Dlc3Data.Condition> out = new ArrayList<>();
+        if (o.has(key)) {
+            for (JsonElement c : o.getAsJsonArray(key)) {
+                JsonObject co = c.getAsJsonObject();
+                out.add(new Dlc3Data.Condition(co.get("type").getAsString(), co));
+            }
+        }
+        return List.copyOf(out);
+    }
+
+    static List<String> strings(JsonObject o, String key) {
+        List<String> out = new ArrayList<>();
+        if (o.has(key)) o.getAsJsonArray(key).forEach(x -> out.add(x.getAsString()));
+        return List.copyOf(out);
+    }
+
+    /** 平衡调整方案的字段：values、values_out、family、window_family、window_out、overflow_base。 */
+    static Dlc3Data.Tuning tuning(JsonObject o) {
+        double[] values = tiers(o, "values");
+        if (values == null) {
+            values = new double[5];
+            Arrays.fill(values, Double.NaN);
+        }
+        return new Dlc3Data.Tuning(values, tiers(o, "values_out"), conditions(o, "family"), conditions(o, "window_family"),
+                tiers(o, "window_out"), tiers(o, "overflow_base"));
     }
 
     static String str(JsonObject o, String key, String fallback) {

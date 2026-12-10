@@ -24,6 +24,8 @@ public final class Dlc3Data {
     public final Balance balance;
     public final Map<String, EntryDef> entries;
     public final Map<String, String> comboToEntry;
+    /** 招式 → 连段族（A、B、C、AIR、RUSH），平衡调整方案的「连段内」判定用。 */
+    public final Map<String, String> comboToFamily;
     /** 部件位 → 材料 key → 词条。部件位：blade、brittle_blade、handle、scabbard、tsuba、wrap、socket。 */
     public final Map<String, Map<String, List<TraitRef>>> traitsBySlot;
     public final Map<String, String> traitNames;
@@ -39,7 +41,7 @@ public final class Dlc3Data {
     public final Map<String, Double> tribulation;
 
     Dlc3Data(Balance balance, Map<String, EntryDef> entries, Map<String, String> comboToEntry,
-             Map<String, Map<String, List<TraitRef>>> traitsBySlot, Map<String, String> traitNames,
+             Map<String, String> comboToFamily, Map<String, Map<String, List<TraitRef>>> traitsBySlot, Map<String, String> traitNames,
              Map<String, MaterialInfo> materials, Map<String, EffectDef> effectsById,
              Map<String, List<EffectDef>> effectsByTrait, Map<String, List<EffectDef>> effectsByImprovement,
              Map<String, List<EffectDef>> effectsByItem, Map<String, List<EffectDef>> effectsBySet,
@@ -47,6 +49,7 @@ public final class Dlc3Data {
         this.balance = balance;
         this.entries = entries;
         this.comboToEntry = comboToEntry;
+        this.comboToFamily = comboToFamily;
         this.traitsBySlot = traitsBySlot;
         this.traitNames = traitNames;
         this.materials = materials;
@@ -60,7 +63,7 @@ public final class Dlc3Data {
     }
 
     static Dlc3Data empty() {
-        return new Dlc3Data(Balance.EMPTY, Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(),
+        return new Dlc3Data(Balance.EMPTY, Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(),
                 Map.of(), Map.of(), Map.of(), Map.of(), new byte[0], Map.of());
     }
 
@@ -113,12 +116,14 @@ public final class Dlc3Data {
      * key「*」表示任何纹样）。同一效果可以有几个来源 key（sourceKeys，例如魂焰的刀刃版与刀鞘版）。
      * values[1..4] 是文档里该行份额（share）下各档的数值，没有的档为 NaN；材料词条按部件实际份额线性换算。
      * mergeInto 可写几个效果 id（逗号分隔），并入配装里实际有的那一个。
+     * tuning：平衡调整方案（2026-12-09）的连段外数值、连段族与溢出折算，values 与 tuning.values() 相同；
+     * variants：按关键部件分的变体，配装装着变体的部件时用变体的 tuning。
      */
     public record EffectDef(String id, String name, String system, String sourceType, String sourceKey,
                             List<String> sourceKeys, int setPieces,
                             List<String> slots, double share, boolean defensive, String entry, double cooldownSeconds,
                             boolean firstHitOnly, String kind, JsonObject params, double[] values, String mergeInto,
-                            List<Condition> conditions, boolean active) {
+                            List<Condition> conditions, boolean active, Tuning tuning, List<Variant> variants) {
         public double value(int tier) {
             if (tier < 1 || tier > 4) return Double.NaN;
             return values[tier];
@@ -134,5 +139,45 @@ public final class Dlc3Data {
     }
 
     public record Condition(String type, JsonObject params) {
+    }
+
+    /**
+     * 平衡调整方案（2026-12-09）给一条效果（或它的一个变体）的数值与连段族。数组下标 1–4 为档，没有的档为 NaN。
+     * values：连段内（不分内外的效果就是数值本身）；valuesOut：连段外，null 表示不分内外；
+     * family：连段内的判定（combo_family、recent_entry、recent_dodge，全部成立为连段内）；
+     * windowFamily、windowOut：这条效果给的增益窗口与溢出窗口只在该族里全额生效，族外 × windowOut（溢出窗口族外为 0）；
+     * overflowBase：溢出按定值手法的主包基线折算（× 平衡模型的基线输出），null 时按原规则。
+     */
+    public record Tuning(double[] values, double[] valuesOut, List<Condition> family, List<Condition> windowFamily,
+                         double[] windowOut, double[] overflowBase) {
+        public boolean hasFamily() {
+            return valuesOut != null && !family.isEmpty();
+        }
+
+        public double value(int tier) {
+            return tier < 1 || tier > 4 ? Double.NaN : values[tier];
+        }
+
+        /** 连段外的数值；不分内外或该档没有时同连段内。 */
+        public double valueOut(int tier) {
+            if (valuesOut == null || tier < 1 || tier > 4 || Double.isNaN(valuesOut[tier])) return value(tier);
+            return valuesOut[tier];
+        }
+
+        /** 增益窗口在族外的比例；没有给出时为 0。 */
+        public double windowOut(int tier) {
+            if (windowOut == null) return 0;
+            double x = windowOut[Math.max(1, Math.min(4, tier))];
+            return Double.isNaN(x) ? 0 : x;
+        }
+
+        /** 溢出折算的基线倍数；没有给出时为 NaN（按原规则）。 */
+        public double overflowBase(int tier) {
+            return overflowBase == null ? Double.NaN : overflowBase[Math.max(1, Math.min(4, tier))];
+        }
+    }
+
+    /** 按关键部件分的变体：form（刀式）、traits（刀条词条，全部在配装里）、improvements（装着其中之一）任一给出的条件成立时用 tuning。 */
+    public record Variant(String form, List<String> traits, List<String> improvements, Tuning tuning) {
     }
 }

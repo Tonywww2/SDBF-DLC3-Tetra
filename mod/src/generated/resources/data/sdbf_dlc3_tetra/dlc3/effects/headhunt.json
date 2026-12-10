@@ -21,10 +21,60 @@
         "damage_type": "physical"
       },
       "values": {
-        "1": 0.27086,
-        "2": 0.406117,
-        "3": 0.548401,
-        "4": 0.744235
+        "1": 1.1,
+        "2": 1.6,
+        "3": 2.2,
+        "4": 2.5
+      },
+      "values_out": {
+        "1": 0.8,
+        "2": 1.1,
+        "3": 1.5,
+        "4": 1.7
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 0.911029,
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
       }
     },
     {
@@ -48,10 +98,16 @@
       },
       "merge_into": "head_form_strike",
       "values": {
-        "1": 0.040886,
-        "2": 0.081212,
-        "3": 0.156641,
-        "4": 0.254036
+        "1": 0.16,
+        "2": 0.33,
+        "3": 0.65,
+        "4": 0.9
+      },
+      "values_out": {
+        "1": 0.13,
+        "2": 0.23,
+        "3": 0.45,
+        "4": 0.6
       }
     },
     {
@@ -70,10 +126,16 @@
       },
       "merge_into": "head_form_strike",
       "values": {
-        "1": 0.040886,
-        "2": 0.081212,
-        "3": 0.156641,
-        "4": 0.254036
+        "1": 0.16,
+        "2": 0.33,
+        "3": 0.65,
+        "4": 0.9
+      },
+      "values_out": {
+        "1": 0.13,
+        "2": 0.23,
+        "3": 0.45,
+        "4": 0.6
       }
     },
     {
@@ -92,10 +154,16 @@
       },
       "merge_into": "head_form_strike",
       "values": {
-        "1": 0.020443,
-        "2": 0.040606,
-        "3": 0.078321,
-        "4": 0.127018
+        "1": 0.08,
+        "2": 0.16,
+        "3": 0.32,
+        "4": 0.45
+      },
+      "values_out": {
+        "1": 0.063467,
+        "2": 0.11,
+        "3": 0.22,
+        "4": 0.3
       }
     },
     {
@@ -118,10 +186,72 @@
         "damage_type": "physical"
       },
       "values": {
-        "1": 0.34752,
-        "2": 0.55839,
-        "3": 0.842103,
-        "4": 1.220552
+        "1": 1.3,
+        "2": 2,
+        "3": 4,
+        "4": 5.5
+      },
+      "values_out": {
+        "1": 0.4,
+        "2": 0.6,
+        "3": 0.8,
+        "4": 1.5
+      },
+      "family": [
+        {
+          "families": [
+            "B",
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E07",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "B",
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E07",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 17.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.915255,
+        "2": 1.897602,
+        "3": 1.952378,
+        "4": 2.001769
       }
     },
     {
@@ -145,10 +275,16 @@
       },
       "merge_into": "head_form_chain",
       "values": {
-        "1": 0.07155,
-        "2": 0.142121,
-        "3": 0.274122,
-        "4": 0.444563
+        "1": 0.25,
+        "2": 0.5,
+        "3": 1.3,
+        "4": 2
+      },
+      "values_out": {
+        "1": 0.08,
+        "2": 0.16,
+        "3": 0.27,
+        "4": 0.55
       }
     },
     {
@@ -167,10 +303,16 @@
       },
       "merge_into": "head_form_chain",
       "values": {
-        "1": 0.07155,
-        "2": 0.142121,
-        "3": 0.274122,
-        "4": 0.444563
+        "1": 0.25,
+        "2": 0.5,
+        "3": 1.3,
+        "4": 2
+      },
+      "values_out": {
+        "1": 0.08,
+        "2": 0.16,
+        "3": 0.27,
+        "4": 0.55
       }
     },
     {
@@ -189,10 +331,16 @@
       },
       "merge_into": "head_form_chain",
       "values": {
-        "1": 0.035775,
-        "2": 0.071061,
-        "3": 0.137061,
-        "4": 0.222281
+        "1": 0.13,
+        "2": 0.25,
+        "3": 0.65,
+        "4": 1
+      },
+      "values_out": {
+        "1": 0.04,
+        "2": 0.08,
+        "3": 0.13,
+        "4": 0.27
       }
     },
     {
@@ -215,10 +363,72 @@
         "damage_type": "physical"
       },
       "values": {
-        "1": 0.311745,
-        "2": 0.487329,
-        "3": 0.705042,
-        "4": 0.998271
+        "1": 0.65,
+        "2": 0.9,
+        "3": 1.3,
+        "4": 1.7
+      },
+      "values_out": {
+        "1": 0.4,
+        "2": 0.6,
+        "3": 0.8,
+        "4": 1
+      },
+      "family": [
+        {
+          "families": [
+            "C",
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "C",
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 13.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.196792,
+        "2": 1.22761,
+        "3": 1.193046,
+        "4": 1.170022
       }
     },
     {
@@ -242,10 +452,16 @@
       },
       "merge_into": "head_form_break",
       "values": {
-        "1": 0.05724,
-        "2": 0.113697,
-        "3": 0.219297,
-        "4": 0.35565
+        "1": 0.12,
+        "2": 0.2,
+        "3": 0.4,
+        "4": 0.6
+      },
+      "values_out": {
+        "1": 0.08,
+        "2": 0.13,
+        "3": 0.25,
+        "4": 0.35
       }
     },
     {
@@ -264,10 +480,16 @@
       },
       "merge_into": "head_form_break",
       "values": {
-        "1": 0.05724,
-        "2": 0.113697,
-        "3": 0.219297,
-        "4": 0.35565
+        "1": 0.12,
+        "2": 0.2,
+        "3": 0.4,
+        "4": 0.6
+      },
+      "values_out": {
+        "1": 0.08,
+        "2": 0.13,
+        "3": 0.25,
+        "4": 0.35
       }
     },
     {
@@ -286,10 +508,16 @@
       },
       "merge_into": "head_form_break",
       "values": {
-        "1": 0.02862,
-        "2": 0.056848,
-        "3": 0.109649,
-        "4": 0.177825
+        "1": 0.06,
+        "2": 0.1,
+        "3": 0.2,
+        "4": 0.3
+      },
+      "values_out": {
+        "1": 0.04,
+        "2": 0.07,
+        "3": 0.13,
+        "4": 0.17
       }
     },
     {
@@ -315,10 +543,70 @@
         "aoe_ratio": 0.3
       },
       "values": {
-        "1": 0.31856,
-        "2": 0.500865,
-        "3": 0.731149,
-        "4": 1.04061
+        "1": 0.9,
+        "2": 1.3,
+        "3": 2,
+        "4": 2.3
+      },
+      "values_out": {
+        "1": 0.4,
+        "2": 0.55,
+        "3": 0.8,
+        "4": 0.95
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E04",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E03",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 10.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 1.023524,
+        "2": 1.044396,
+        "3": 1.027233,
+        "4": 1.010316
       }
     },
     {
@@ -342,10 +630,16 @@
       },
       "merge_into": "head_form_spread",
       "values": {
-        "1": 0.059966,
-        "2": 0.119111,
-        "3": 0.22974,
-        "4": 0.372586
+        "1": 0.17,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 0.8
+      },
+      "values_out": {
+        "1": 0.07,
+        "2": 0.13,
+        "3": 0.25,
+        "4": 0.35
       }
     },
     {
@@ -364,10 +658,16 @@
       },
       "merge_into": "head_form_spread",
       "values": {
-        "1": 0.059966,
-        "2": 0.119111,
-        "3": 0.22974,
-        "4": 0.372586
+        "1": 0.17,
+        "2": 0.3,
+        "3": 0.6,
+        "4": 0.8
+      },
+      "values_out": {
+        "1": 0.07,
+        "2": 0.13,
+        "3": 0.25,
+        "4": 0.35
       }
     },
     {
@@ -386,10 +686,16 @@
       },
       "merge_into": "head_form_spread",
       "values": {
-        "1": 0.029983,
-        "2": 0.059556,
-        "3": 0.11487,
-        "4": 0.186293
+        "1": 0.08,
+        "2": 0.15,
+        "3": 0.3,
+        "4": 0.4
+      },
+      "values_out": {
+        "1": 0.036013,
+        "2": 0.06,
+        "3": 0.12,
+        "4": 0.17
       }
     },
     {
@@ -413,11 +719,274 @@
         }
       ],
       "values": {
-        "1": 0.259239,
-        "2": 0.514931,
-        "3": 0.993195,
-        "4": 1.610734
-      }
+        "1": 2.5,
+        "2": 3.0,
+        "3": 2.6,
+        "4": 3.3
+      },
+      "values_out": {
+        "1": 0.8,
+        "2": 1.4,
+        "3": 2.6,
+        "4": 3.3
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 0.911029,
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
+      },
+      "variants": [
+        {
+          "form": "chain",
+          "values": {
+            "1": 11.0,
+            "2": 13.0,
+            "3": 23.0,
+            "4": 25.0
+          },
+          "values_out": {
+            "1": 0.8,
+            "2": 1.4,
+            "3": 2.7,
+            "4": 3.7
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.915255,
+            "2": 1.897602,
+            "3": 1.952378,
+            "4": 2.001769
+          }
+        },
+        {
+          "form": "break",
+          "values": {
+            "1": 1.7,
+            "2": 2.5,
+            "3": 2.7,
+            "4": 2.8
+          },
+          "values_out": {
+            "1": 0.8,
+            "2": 1.4,
+            "3": 2.7,
+            "4": 2.8
+          },
+          "family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.196792,
+            "2": 1.22761,
+            "3": 1.193046,
+            "4": 1.170022
+          }
+        },
+        {
+          "form": "spread",
+          "values": {
+            "1": 2.5,
+            "2": 4.4,
+            "3": 5.0,
+            "4": 5.0
+          },
+          "values_out": {
+            "1": 0.8,
+            "2": 1.4,
+            "3": 2.7,
+            "4": 3.7
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.023524,
+            "2": 1.044396,
+            "3": 1.027233,
+            "4": 1.010316
+          }
+        }
+      ]
     },
     {
       "id": "head_hone_hunt",
@@ -433,10 +1002,16 @@
       },
       "merge_into": "head_hunt",
       "values": {
-        "1": 0.051848,
-        "2": 0.102986,
-        "3": 0.198639,
-        "4": 0.322147
+        "1": 0.5,
+        "2": 0.6,
+        "3": 0.5,
+        "4": 0.65
+      },
+      "values_out": {
+        "1": 0.16,
+        "2": 0.3,
+        "3": 0.5,
+        "4": 0.65
       }
     },
     {
@@ -460,11 +1035,274 @@
         }
       ],
       "values": {
-        "1": 0.560467,
-        "2": 0.981369,
-        "3": 1.657942,
-        "4": 2.543655
-      }
+        "1": 2.7,
+        "2": 4.2,
+        "3": 7,
+        "4": 8
+      },
+      "values_out": {
+        "1": 1.7,
+        "2": 2.7,
+        "3": 4.5,
+        "4": 6
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 0.911029,
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
+      },
+      "variants": [
+        {
+          "form": "chain",
+          "values": {
+            "1": 11,
+            "2": 17,
+            "3": 21,
+            "4": 33
+          },
+          "values_out": {
+            "1": 1.7,
+            "2": 2.7,
+            "3": 4.5,
+            "4": 6
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.915255,
+            "2": 1.897602,
+            "3": 1.952378,
+            "4": 2.001769
+          }
+        },
+        {
+          "form": "break",
+          "values": {
+            "1": 3.5,
+            "2": 6,
+            "3": 20,
+            "4": 28
+          },
+          "values_out": {
+            "1": 1.7,
+            "2": 2.7,
+            "3": 4.5,
+            "4": 6
+          },
+          "family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.196792,
+            "2": 1.22761,
+            "3": 1.193046,
+            "4": 1.170022
+          }
+        },
+        {
+          "form": "spread",
+          "values": {
+            "1": 2.7,
+            "2": 4,
+            "3": 9,
+            "4": 11
+          },
+          "values_out": {
+            "1": 1.7,
+            "2": 2.7,
+            "3": 4.5,
+            "4": 6
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.023524,
+            "2": 1.044396,
+            "3": 1.027233,
+            "4": 1.010316
+          }
+        }
+      ]
     },
     {
       "id": "head_dragon_spin",
@@ -483,10 +1321,238 @@
         "aoe_ratio": 0.3
       },
       "values": {
-        "2": 0.721942,
-        "3": 1.15756,
-        "4": 1.732152
-      }
+        "2": 1.2,
+        "3": 1.8,
+        "4": 1.9
+      },
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
+      },
+      "variants": [
+        {
+          "form": "chain",
+          "values": {
+            "2": 3,
+            "3": 5.5,
+            "4": 10
+          },
+          "values_out": {
+            "2": 1.6,
+            "3": 1.5,
+            "4": 2.8
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "2": 1.897602,
+            "3": 1.952378,
+            "4": 2.001769
+          }
+        },
+        {
+          "form": "break",
+          "values": {
+            "2": 3.3,
+            "3": 6,
+            "4": 8
+          },
+          "values_out": {
+            "2": 1.6,
+            "3": 2.5,
+            "4": 2.8
+          },
+          "family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "2": 1.22761,
+            "3": 1.193046,
+            "4": 1.170022
+          }
+        },
+        {
+          "form": "spread",
+          "values": {
+            "2": 2.5,
+            "3": 4,
+            "4": 4.5
+          },
+          "values_out": {
+            "2": 1.6,
+            "3": 2.5,
+            "4": 2.8
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "2": 1.044396,
+            "3": 1.027233,
+            "4": 1.010316
+          }
+        }
+      ]
     },
     {
       "id": "head_battle_will",
@@ -505,11 +1571,298 @@
         "duration": 5
       },
       "values": {
-        "1": 0.024232,
-        "2": 0.05195,
-        "3": 0.090548,
-        "4": 0.133599
-      }
+        "1": 0.14,
+        "2": 0.18,
+        "3": 0.4,
+        "4": 0.55
+      },
+      "values_out": {
+        "1": 0.014,
+        "2": 0.03,
+        "3": 0.06,
+        "4": 0.1
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_out": {
+        "1": 0.100422,
+        "2": 0.169438,
+        "3": 0.151034,
+        "4": 0.180862
+      },
+      "overflow_base": {
+        "1": 0.911029,
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
+      },
+      "variants": [
+        {
+          "form": "chain",
+          "values": {
+            "1": 0.028,
+            "2": 0.045,
+            "3": 0.08,
+            "4": 0.12
+          },
+          "values_out": {
+            "1": 0.014,
+            "2": 0.03,
+            "3": 0.06,
+            "4": 0.1
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_out": {
+            "1": 0.498277,
+            "2": 0.715071,
+            "3": 0.763155,
+            "4": 0.810989
+          },
+          "overflow_base": {
+            "1": 1.915255,
+            "2": 1.897602,
+            "3": 1.952378,
+            "4": 2.001769
+          }
+        },
+        {
+          "form": "break",
+          "values": {
+            "1": 0.09,
+            "2": 0.12,
+            "3": 0.25,
+            "4": 0.35
+          },
+          "values_out": {
+            "1": 0.014,
+            "2": 0.03,
+            "3": 0.06,
+            "4": 0.1
+          },
+          "family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_out": {
+            "1": 0.155888,
+            "2": 0.257211,
+            "3": 0.243784,
+            "4": 0.287407
+          },
+          "overflow_base": {
+            "1": 1.196792,
+            "2": 1.22761,
+            "3": 1.193046,
+            "4": 1.170022
+          }
+        },
+        {
+          "form": "spread",
+          "values": {
+            "1": 0.12,
+            "2": 0.15,
+            "3": 0.3,
+            "4": 0.4
+          },
+          "values_out": {
+            "1": 0.014,
+            "2": 0.03,
+            "3": 0.06,
+            "4": 0.1
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_out": {
+            "1": 0.113716,
+            "2": 0.213832,
+            "3": 0.210041,
+            "4": 0.246735
+          },
+          "overflow_base": {
+            "1": 1.023524,
+            "2": 1.044396,
+            "3": 1.027233,
+            "4": 1.010316
+          }
+        }
+      ]
     },
     {
       "id": "head_berserk",
@@ -530,11 +1883,274 @@
         }
       ],
       "values": {
-        "1": 0.018537,
-        "2": 0.039741,
-        "3": 0.069269,
-        "4": 0.102203
-      }
+        "1": 0.16,
+        "2": 0.28,
+        "3": 0.55,
+        "4": 0.55
+      },
+      "values_out": {
+        "1": 0.009,
+        "2": 0.02,
+        "3": 0.035,
+        "4": 0.05
+      },
+      "family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "A",
+            "AIR"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E03",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        },
+        {
+          "entry": "E09",
+          "seconds": 7.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "1": 0.911029,
+        "2": 0.923307,
+        "3": 0.915613,
+        "4": 0.908709
+      },
+      "variants": [
+        {
+          "form": "chain",
+          "values": {
+            "1": 0.06,
+            "2": 0.09,
+            "3": 0.17,
+            "4": 0.3
+          },
+          "values_out": {
+            "1": 0.009,
+            "2": 0.02,
+            "3": 0.035,
+            "4": 0.05
+          },
+          "family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "B",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E07",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 17.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.915255,
+            "2": 1.897602,
+            "3": 1.952378,
+            "4": 2.001769
+          }
+        },
+        {
+          "form": "break",
+          "values": {
+            "1": 0.12,
+            "2": 0.22,
+            "3": 0.5,
+            "4": 0.6
+          },
+          "values_out": {
+            "1": 0.009,
+            "2": 0.02,
+            "3": 0.035,
+            "4": 0.05
+          },
+          "family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "C",
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E05",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 13.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.196792,
+            "2": 1.22761,
+            "3": 1.193046,
+            "4": 1.170022
+          }
+        },
+        {
+          "form": "spread",
+          "values": {
+            "1": 0.13,
+            "2": 0.23,
+            "3": 0.38,
+            "4": 0.5
+          },
+          "values_out": {
+            "1": 0.009,
+            "2": 0.02,
+            "3": 0.035,
+            "4": 0.05
+          },
+          "family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "window_family": [
+            {
+              "families": [
+                "A",
+                "AIR"
+              ],
+              "type": "combo_family"
+            },
+            {
+              "entry": "E04",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E03",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            },
+            {
+              "entry": "E09",
+              "seconds": 10.0,
+              "type": "recent_entry"
+            }
+          ],
+          "overflow_base": {
+            "1": 1.023524,
+            "2": 1.044396,
+            "3": 1.027233,
+            "4": 1.010316
+          }
+        }
+      ]
     },
     {
       "id": "head_stance_2",

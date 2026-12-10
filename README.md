@@ -9,9 +9,10 @@
 | `pack/metadata/pack.dc` | DLC Manager 的包 ID、版本、语言和整合包兼容性 |
 | `pack/mods/` | 随 DLC 发布的模组 JAR |
 | `pack/config/` | DLC 需要安装的配置文件；`ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt` 是玩家说明的任务章节「Tetra 拓展」 |
-| `pack/kubejs/contentpacks/sdbf_dlc3_tetra/` | KubeLoader 内容包：Tetra JS 注册的模块化饰品（`startup_scripts`）、配方与怪物生命倍率（`server_scripts`）、JEI 信息页（`client_scripts`），以及用 KLM 对主包脚本的修改（`mixin_scripts`） |
+| `pack/kubejs/contentpacks/sdbf_dlc3_tetra/` | KubeLoader 内容包：Tetra JS 注册的模块化饰品（`startup_scripts`）、配方与怪物生命倍率（`server_scripts`）、JEI 信息页（`client_scripts`），用 KLM 对主包脚本的修改（`mixin_scripts`），以及覆盖随附模组数据的数据包（`data/`，目前是 AE Tetra 的磁盘模块） |
 | `mod/` | DLC 模组 `sdbf_dlc3_tetra` 的 Gradle 工程（Forge 47.4.0、Java 17）。代码在 `src/main/java`，Tetra、Curios、伤害类型等数据在 `src/main/resources/data` |
 | `tools/design_model/` | 设计模型脚本，生成设计文档的数值表 |
+| `tools/balance_sim/` | 理论平衡验证：按引擎规则模拟配装输出与承伤，生成 `docs/DLC3-理论平衡验证.md`；平衡调整方案的校准与验证，生成 `docs/DLC3-平衡调整方案.md` |
 
 新增资源和数据使用 `sdbf_dlc3_tetra` 命名空间。依赖已有模组时，优先使用整合包已安装的版本。向此公开仓库添加第三方 JAR 前，确认该文件允许再分发。
 

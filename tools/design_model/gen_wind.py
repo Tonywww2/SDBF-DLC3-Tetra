@@ -21,7 +21,7 @@ w()
 w('## 1. 循环'); w()
 for t in ['1. **风标。** 刀条材料带风之力时，上挑的首个有效直击给目标挂风标 4 秒。上挑本身照常消耗主包的行动力。',
  '2. **凝风刃。** 空中连段收尾的首个有效直击打在风标目标上时，消耗风标，放出凝风刃。玩家冷却 6 秒。刀条风之力、鞘芯风控和风之力打磨的份额相加。镶嵌装回风时，凝风刃命中后 4 秒内全伤害提高。',
- '3. **小凝风刃。** 血槽装凝风时，风之力冷却中，B 系中段的首个有效直击放出小凝风刃，冷却 4 秒。不需要风标，地面也能打。',
+ '3. **小凝风刃。** 血槽装凝风时，凝风刃触发后 10 秒内，B 系中段的首个有效直击放出小凝风刃，冷却 4 秒。不需要风标，地面也能打（2026-12-09 作者定：原为凝风刃冷却中，放宽到 10 秒）。',
  '4. **浮空。** 刀柄、刀鞘、刀镡和缠带带浮空时，对真实在空中、或带本玩家风标的目标，全伤害提高。',
  '5. **鞘芯（二选一）。** 风控：凝风刃 +10 份，命中时把普通怪浮空 0.6 秒（同一目标 6 秒一次）。风眼（3.x 起）：评分达到 SSS 期间，上挑可以无视冷却再挂一次风标，额外的凝风刃按风眼份额结算。']: w(t)
 w()
@@ -34,7 +34,7 @@ effects(d,[
 ('风控','鞘芯','10','并入凝风刃；普通怪浮空 0.6 秒','元素','1.20',v(R['风控'])),
 ('凝风刃合计','—','20','刀条＋风控','元素','—',v(R['合28'])),
 ('风眼','鞘芯（二选一）','10','SSS 评分期间额外风标','元素','1.35',v(R['风眼'])),
-('小凝风刃','血槽','10','E06 B 系中段，风之力冷却中，4 秒','元素','0.95',v(R['凝风'])),
+('小凝风刃','血槽','10','E06 B 系中段，凝风刃触发后 10 秒内，4 秒','元素','0.95',v(R['凝风'])),
 ('浮空（每件）','刀柄、刀鞘材料；缠带','各 4','E20 目标在空中或带风标','增益：全伤害 +x%','0.95',v(R['浮空4'],'pct')),
 ('浮空（每件）','刀镡材料','3','同上','同上','0.95',v(R['浮空3'],'pct')),
 ('凝风反推','护甲镶嵌（一枚生效）','3','E17 受到近战伤害，2 秒','元素；推开 3 格内最近 3 个敌人','1.00',v(R['反推'])),
@@ -114,7 +114,8 @@ for k in ['浮空4','反推防']: print(k, v(R[k],'pct'))
 
 # ---------------------------------------------------------------- 导出（export.py 读取，写法见 README）
 # 风标：上挑挂在目标上 4 秒，同一玩家只标一个目标（风眼的额外风标另记），换刀、死亡、跨维度清除。
-# 凝风刃：空中连段收尾打在风标目标上时消耗风标。小凝风刃要求刀上有风之力且凝风刃在冷却中（2026-12-02 作者定）。
+# 凝风刃：空中连段收尾打在风标目标上时消耗风标。小凝风刃要求刀上有风之力且凝风刃在 10 秒内触发过
+# （2026-12-02 作者定为凝风刃冷却中，2026-12-09 放宽为触发后 10 秒内，条件 recent_effect）。
 ONE = {'1': 1, '2': 1, '3': 1, '4': 1}
 MARK = {'id': 'wind_mark', 'stacks': 1, 'max': 1, 'duration': 4, 'exclusive': 1, 'clear': ['blade', 'death', 'dimension']}
 EYE_MARK = dict(MARK, id='wind_mark_eye')
@@ -136,7 +137,7 @@ EFFECTS = [
  dict(id='wind_return', name='回风', source=('trait', 'return_wind'), slots=['socket'], share=8, kind='buff_window',
       params={'duration': 4, 'after': ['wind_blade', 'wind_eye_blade']}, values=R['回风']),
  dict(id='wind_breeze', name='小凝风刃', source=('improvement', 'slashblade/dlc3_fuller/breeze'), share=10, entry='E06',
-      cooldown=4, kind='derived_damage', conditions=[{'type': 'on_cooldown', 'id': 'wind_blade'}],
+      cooldown=4, kind='derived_damage', conditions=[{'type': 'recent_effect', 'id': 'wind_blade', 'seconds': 10}],
       params={'damage_type': 'wind'}, values=R['凝风']),
  dict(id='wind_float', name='浮空', source=('trait', 'airborne'),
       slots=['handle_material', 'scabbard_material', 'tsuba_material', 'wrap'], share=4, kind='conditional_bonus',
@@ -159,7 +160,7 @@ EFFECTS = [
       kind='buff_window', merge_into='wind_return', params={'per_level': True}, values=R['回风级']),
 ]
 CONS = {
- '凝风': dict(key='slashblade/dlc3_fuller/breeze', desc='凝风刃冷却时，B 系中段的首个命中放出小凝风刃，造成风伤。'),
+ '凝风': dict(key='slashblade/dlc3_fuller/breeze', desc='凝风刃触发后不久，B 系中段的首个命中放出小凝风刃，造成风伤。'),
  '风控': dict(key='slashblade/dlc3_core/wind_control', desc='加强凝风刃，命中时把普通敌人浮空。'),
  '风眼': dict(key='slashblade/dlc3_core/wind_eye', desc='评分达到 SSS 时，上挑可再挂一个风标，由它放出的凝风刃不受冷却限制。'),
  '凝风反推': dict(key='armor/dlc3_armor_socket/wind_push', desc='受到近战伤害时造成风伤并推开周围敌人；受击后短时间内受到的伤害降低。全身只有一枚生效。'),
@@ -172,7 +173,7 @@ HONES = [
 HONE_LEVELS = {1: ('云母钢锭', 1), 2: [[('风锻板', 1)], [('虚空核心', 1)]], 3: ('怒涛海皇锭', 1), 4: ('风暴氢晶', 1),
                5: ('浮游薄膜', 1)}
 EN = {
- 'slashblade/dlc3_fuller/breeze': ('Breeze', 'While Gale Blade is on cooldown, the first hit of the B-combo middle releases a small gale blade for wind damage.'),
+ 'slashblade/dlc3_fuller/breeze': ('Breeze', 'Shortly after Gale Blade triggers, the first hit of the B-combo middle releases a small gale blade for wind damage.'),
  'slashblade/dlc3_core/wind_control': ('Wind Control', 'Strengthens Gale Blade; hits lift normal enemies into the air.'),
  'slashblade/dlc3_core/wind_eye': ('Wind Eye', 'At SSS rank, Upper Slash can place one more Wind Mark, whose Gale Blade ignores the cooldown.'),
  'armor/dlc3_armor_socket/wind_push': ('Gale Repulse', 'Deals wind damage and pushes nearby enemies away when hit in melee; briefly reduces damage taken after being hit. Only one takes effect per body.'),

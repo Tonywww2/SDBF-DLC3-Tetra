@@ -55,8 +55,46 @@
         }
       ],
       "values": {
-        "3": 0.118844,
-        "4": 0.175349
+        "3": 0.19,
+        "4": 0.22
+      },
+      "values_out": {
+        "3": 0.06,
+        "4": 0.09
+      },
+      "family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "3": 2.285461,
+        "4": 2.327409
       }
     },
     {
@@ -70,8 +108,12 @@
       "kind": "conditional_bonus",
       "merge_into": "magnet_attract",
       "values": {
-        "3": 0.118844,
-        "4": 0.175349
+        "3": 0.19,
+        "4": 0.22
+      },
+      "values_out": {
+        "3": 0.06,
+        "4": 0.09
       }
     },
     {
@@ -107,8 +149,46 @@
         }
       ],
       "values": {
-        "3": 0.874736,
-        "4": 1.273476
+        "3": 2.7,
+        "4": 4
+      },
+      "values_out": {
+        "3": 1.1,
+        "4": 1.6
+      },
+      "family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "3": 2.285461,
+        "4": 2.327409
       }
     },
     {
@@ -130,8 +210,12 @@
       },
       "merge_into": "magnet_discharge",
       "values": {
-        "3": 0.287175,
-        "4": 0.465732
+        "3": 0.9,
+        "4": 1.5
+      },
+      "values_out": {
+        "3": 0.35,
+        "4": 0.6
       }
     },
     {
@@ -154,8 +238,12 @@
       },
       "merge_into": "magnet_discharge",
       "values": {
-        "3": 0.574351,
-        "4": 0.931464
+        "3": 1.8,
+        "4": 3
+      },
+      "values_out": {
+        "3": 0.7,
+        "4": 1.2
       }
     },
     {
@@ -169,8 +257,12 @@
       "kind": "derived_damage",
       "merge_into": "magnet_discharge",
       "values": {
-        "3": 0.717938,
-        "4": 1.164331
+        "3": 2.2,
+        "4": 3.8
+      },
+      "values_out": {
+        "3": 0.9,
+        "4": 1.5
       }
     },
     {
@@ -185,8 +277,12 @@
       "kind": "derived_damage",
       "merge_into": "magnet_discharge",
       "values": {
-        "3": 0.287175,
-        "4": 0.465732
+        "3": 0.9,
+        "4": 1.5
+      },
+      "values_out": {
+        "3": 0.35,
+        "4": 0.6
       }
     },
     {
@@ -230,8 +326,50 @@
         ]
       },
       "values": {
-        "3": 0.124503,
-        "4": 0.183699
+        "3": 0.17,
+        "4": 0.25
+      },
+      "values_out": {
+        "3": 0.06,
+        "4": 0.09
+      },
+      "family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_out": {
+        "3": 0.373423,
+        "4": 0.357654
+      },
+      "overflow_base": {
+        "3": 2.285461,
+        "4": 2.327409
       }
     },
     {
@@ -250,8 +388,46 @@
         "single_per_body": true
       },
       "values": {
-        "3": 0.287332,
-        "4": 0.320842
+        "3": 0.85,
+        "4": 1
+      },
+      "values_out": {
+        "3": 0.3,
+        "4": 0.35
+      },
+      "family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "window_family": [
+        {
+          "families": [
+            "C",
+            "B",
+            "A"
+          ],
+          "type": "combo_family"
+        },
+        {
+          "entry": "E05",
+          "seconds": 9.0,
+          "type": "recent_entry"
+        }
+      ],
+      "overflow_base": {
+        "3": 2.285461,
+        "4": 2.327409
       }
     },
     {
@@ -290,8 +466,12 @@
       },
       "merge_into": "magnet_discharge",
       "values": {
-        "3": 0.143588,
-        "4": 0.232866
+        "3": 0.45,
+        "4": 0.75
+      },
+      "values_out": {
+        "3": 0.17,
+        "4": 0.3
       }
     }
   ]

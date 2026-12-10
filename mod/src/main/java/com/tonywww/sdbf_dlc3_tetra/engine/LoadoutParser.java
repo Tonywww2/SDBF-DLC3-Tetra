@@ -225,6 +225,14 @@ public final class LoadoutParser {
                 }
                 if (!any) return false;
             }
+            // requires_improvements：装着这些改造（按 key 前缀）之一时才生效（2026-12-09 作者批准）
+            if (def.params().has("requires_improvements")) {
+                boolean any = false;
+                for (JsonElement t : def.params().getAsJsonArray("requires_improvements")) {
+                    if (hasImprovement(improvements, t.getAsString())) any = true;
+                }
+                if (!any) return false;
+            }
             if (!def.params().has("requires_traits")) return true;
             for (JsonElement t : def.params().getAsJsonArray("requires_traits")) {
                 if (!traitIds.contains(t.getAsString())) return false;
@@ -240,16 +248,29 @@ public final class LoadoutParser {
             String form = def.params().get("form").getAsString();
             return chosenForm == null ? def.flag("default_form") : form.equals(chosenForm);
         };
+        // 平衡调整方案的变体：按刀式、刀条词条或改造选定，都不符合时用效果本身的数值（体系第一套配装）
+        Map<String, Dlc3Data.Tuning> tunings = new HashMap<>();
+        java.util.function.Function<Dlc3Data.EffectDef, Dlc3Data.Tuning> tuningOf = def -> tunings.computeIfAbsent(def.id(), k -> {
+            for (Dlc3Data.Variant v : def.variants()) {
+                boolean ok = v.form() != null ? v.form().equals(chosenForm)
+                        : !v.traits().isEmpty() ? traitIds.containsAll(v.traits())
+                        : v.improvements().stream().anyMatch(key -> hasImprovement(improvements, key));
+                if (ok) return v.tuning();
+            }
+            return def.tuning();
+        });
+        java.util.function.Function<Dlc3Data.EffectDef, EffectInstance> create = def -> new EffectInstance(def, tuningOf.apply(def));
         // 材料词条：同名效果按各部件份额相加，部件档不同时分别换算
         for (Loadout.PartTrait pt : traits) {
             for (Dlc3Data.EffectDef def : data.effectsByTrait.getOrDefault(pt.trait().trait(), List.of())) {
                 if (!def.slots().isEmpty() && !def.slots().contains(pt.balanceSlot())) continue;
                 if (!allowed.test(def)) continue;
-                double v = def.value(pt.tier());
+                Dlc3Data.Tuning t = tuningOf.apply(def);
+                double v = t.value(pt.tier());
                 if (Double.isNaN(v)) continue;
-                double scaled = def.share() > 0 ? v * pt.shares() / def.share() : v;
-                byId.computeIfAbsent(def.id(), k -> new EffectInstance(def))
-                        .add(pt.tier(), pt.shares(), scaled, pt.part() + ":" + pt.materialKey());
+                double k = def.share() > 0 ? pt.shares() / def.share() : 1;
+                byId.computeIfAbsent(def.id(), x -> create.apply(def))
+                        .add(pt.tier(), pt.shares(), v * k, t.valueOut(pt.tier()) * k, pt.part() + ":" + pt.materialKey());
             }
         }
         // 改造：按 key 前缀匹配，档 = 改造等级。打磨线（per_level）每级一份：档取 min(等级, 4)，数值 × 等级。
@@ -262,17 +283,22 @@ public final class LoadoutParser {
                     if (!allowed.test(def)) continue;
                     boolean perLevel = def.flag("per_level");
                     int tier = perLevel ? Math.min(imp.level(), 4) : imp.level();
-                    double v = def.value(tier);
+                    Dlc3Data.Tuning t = tuningOf.apply(def);
+                    double v = t.value(tier);
                     if (Double.isNaN(v)) continue;
-                    if (perLevel) v *= imp.level();
+                    double vo = t.valueOut(tier);
+                    if (perLevel) {
+                        v *= imp.level();
+                        vo *= imp.level();
+                    }
                     if (def.flag("single_per_body") && imp.piece() != null) {
                         // 护甲镶嵌的输出项全身只有一枚生效：各种输出项共用一个位置，取头盔、胸甲、护腿、靴子顺序的第一件；
                         // 防御项只是同一种不叠加，不同镶嵌的防御照常生效
                         String chosen = singlePiece.putIfAbsent(def.defensive() ? def.id() : "*", imp.piece());
                         if (chosen != null && !chosen.equals(imp.piece())) continue;
                     }
-                    byId.computeIfAbsent(def.id(), k -> new EffectInstance(def))
-                            .add(tier, def.share() * imp.weight(), v * imp.weight(), imp.location() + ":" + imp.key());
+                    byId.computeIfAbsent(def.id(), k -> create.apply(def))
+                            .add(tier, def.share() * imp.weight(), v * imp.weight(), vo * imp.weight(), imp.location() + ":" + imp.key());
                 }
             }
         }
@@ -281,9 +307,10 @@ public final class LoadoutParser {
             int tier = curioTiers.getOrDefault(itemId, 1);
             for (Dlc3Data.EffectDef def : data.effectsByItem.getOrDefault(itemId, List.of())) {
                 if (!allowed.test(def)) continue;
-                double v = def.value(tier);
+                Dlc3Data.Tuning t = tuningOf.apply(def);
+                double v = t.value(tier);
                 if (Double.isNaN(v)) continue;
-                byId.computeIfAbsent(def.id(), k -> new EffectInstance(def)).add(tier, def.share(), v, itemId);
+                byId.computeIfAbsent(def.id(), k -> create.apply(def)).add(tier, def.share(), v, t.valueOut(tier), itemId);
             }
         }
         // 纹饰套装：改造组 dlc3_trim，key 的最后一段是纹样，等级是着色档；件数按护甲计（靴子每只半件），
@@ -303,10 +330,11 @@ public final class LoadoutParser {
             defs.addAll(data.effectsBySet.getOrDefault("*", List.of()));
             for (Dlc3Data.EffectDef def : defs) {
                 if (pieces + 1e-9 < def.setPieces() || !allowed.test(def)) continue;
-                double v = def.value(tier);
+                Dlc3Data.Tuning t = tuningOf.apply(def);
+                double v = t.value(tier);
                 if (Double.isNaN(v)) continue;
-                byId.computeIfAbsent(def.id(), k -> new EffectInstance(def))
-                        .add(tier, def.share(), v, "set:" + set.getKey() + "×" + pieces);
+                byId.computeIfAbsent(def.id(), k -> create.apply(def))
+                        .add(tier, def.share(), v, t.valueOut(tier), "set:" + set.getKey() + "×" + pieces);
             }
         }
         // 诅咒层（诅咒戒指）：带 curse_layer 的效果每个来源算一层；带 curse_scale 的效果（咒魂）
@@ -322,7 +350,7 @@ public final class LoadoutParser {
                 double base = cs.has("base") ? cs.get("base").getAsDouble() : 7;
                 double per = cs.has("per") ? cs.get("per").getAsDouble() : 10;
                 double factor = (base + per * curseLayers) / base;
-                inst.value *= factor;
+                inst.scale(factor);
                 inst.shares *= factor;
             }
         }
@@ -336,7 +364,7 @@ public final class LoadoutParser {
             List<String> targets = inst.def.mergeTargets();
             if (targets.stream().noneMatch(byId::containsKey) && inst.def.flag("host_if_absent")) {
                 Dlc3Data.EffectDef hostDef = data.effectsById.get(targets.get(0));
-                if (hostDef != null) byId.put(hostDef.id(), new EffectInstance(hostDef));
+                if (hostDef != null) byId.put(hostDef.id(), create.apply(hostDef));
             }
         }
         List<EffectInstance> mergedAway = new ArrayList<>();
@@ -344,7 +372,7 @@ public final class LoadoutParser {
             for (String target : inst.def.mergeTargets()) {
                 EffectInstance into = byId.get(target);
                 if (into != null && into != inst) {
-                    into.value += inst.value;
+                    into.absorb(inst);
                     into.tier = Math.max(into.tier, inst.tier);
                     into.merged.add(inst);
                     // 带条件的并入项在生效时才判条件（EffectKinds.effectiveValue / effectiveParams）
@@ -358,7 +386,7 @@ public final class LoadoutParser {
         }
         // cap_value：并入后的数值上限（例如渊海纹样 2 件与水息的游速不叠加）
         for (EffectInstance inst : byId.values()) {
-            if (inst.params().has("cap_value")) inst.value = Math.min(inst.value, inst.params().get("cap_value").getAsDouble());
+            if (inst.params().has("cap_value")) inst.cap(inst.params().get("cap_value").getAsDouble());
         }
         // cap_group 与 group_cap：功能类的全身上限（触及、短时移速、特殊行动冷却），同组合计超出时按比例压回（2026-12-03 作者定）
         Map<String, double[]> groups = new HashMap<>();
@@ -371,7 +399,7 @@ public final class LoadoutParser {
         for (EffectInstance inst : byId.values()) {
             if (mergedAway.contains(inst) || !inst.params().has("cap_group")) continue;
             double[] g = groups.get(inst.params().get("cap_group").getAsString());
-            if (g[0] > g[1] && g[0] > 0) inst.value *= g[1] / g[0];
+            if (g[0] > g[1] && g[0] > 0) inst.scale(g[1] / g[0]);
         }
         Map<String, List<EffectInstance>> byEntry = new HashMap<>();
         Map<String, List<EffectInstance>> after = new HashMap<>();
@@ -407,6 +435,14 @@ public final class LoadoutParser {
     }
 
     // ------------------------------------------------------------------ 工具
+
+    /** 配装里有 key 前缀匹配的改造。 */
+    static boolean hasImprovement(List<Loadout.ImprovementRef> improvements, String key) {
+        for (Loadout.ImprovementRef i : improvements) {
+            if (i.key().startsWith(key)) return true;
+        }
+        return false;
+    }
 
     public static boolean isSlashBlade(ItemStack stack) {
         return !stack.isEmpty() && stack.getCapability(ItemSlashBlade.BLADESTATE).isPresent();

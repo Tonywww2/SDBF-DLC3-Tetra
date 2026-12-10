@@ -22,3 +22,13 @@ ENTRIES=[
 ('E20','常驻与环境条件','装备即生效，或水中、低血、夜晚等',None,0.85,'按生效时间折算'),
 ]
 RANK=[('S',1.05),('SS',1.10),('SSS',1.20)]
+# 招式 → 连段族（平衡调整方案的「连段内」判定）。收招的 _end、_end2 等子状态归到所属招式；
+# SA 等不在表里的招式不改变当前连段族。迅冲族在迅冲斩、升龙斩之后若干秒内算「迅冲中」，由条件的 seconds 给出。
+FAMILIES = {
+ 'A': ['combo_a1', 'combo_a2', 'combo_a3', 'combo_a4', 'combo_a4_ex', 'combo_a5ex'],
+ 'B': ['combo_b', 'combo_b1', 'combo_b2', 'combo_b3', 'combo_b4', 'combo_b5', 'combo_b6', 'combo_b7'],
+ 'C': ['combo_c'],
+ 'AIR': ['upperslash', 'upperslash_jump', 'aerial_rave_a1', 'aerial_rave_a2', 'aerial_rave_a3', 'aerial_rave_b3',
+         'aerial_rave_b4', 'aerial_cleave', 'aerial_cleave_loop', 'aerial_cleave_landing'],
+ 'RUSH': ['rapid_slash', 'rapid_slash_quick', 'rising_star'],
+}

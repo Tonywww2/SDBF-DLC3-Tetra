@@ -2,7 +2,7 @@ import sys,importlib,io,contextlib,os,difflib
 import tpl
 name=sys.argv[1]; doc=sys.argv[2]
 out={}
-def save(s,p): out['t']=s.o.getvalue(); out['p']=p; return len(out['t'])
+def save(s,p): out['t']=s.text() if hasattr(s,'text') else s.o.getvalue(); out['p']=p; return len(out['t'])
 tpl.Doc.save=save
 with contextlib.redirect_stdout(io.StringIO()):
     m=importlib.import_module(name)

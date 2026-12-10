@@ -1005,7 +1005,7 @@
         }
       ],
       "attributes": {
-        "terra_curio:aggro": -15.0,
+        "confluence_magic_lib:player.aggro": -15.0,
         "attributeslib:armor_pierce": 0.75
       }
     },

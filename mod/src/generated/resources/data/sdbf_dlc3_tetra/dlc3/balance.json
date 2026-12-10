@@ -65,7 +65,7 @@
     "1_2": {
       "group": "1",
       "target": 0.13,
-      "monster_health": 1.02,
+      "monster_health": 1.0,
       "armor_ratio": 0.1053,
       "magic_resistance": 10,
       "baseline_output": 2.1283
@@ -73,7 +73,7 @@
     "1_3": {
       "group": "1",
       "target": 0.16,
-      "monster_health": 1.04,
+      "monster_health": 1.0,
       "armor_ratio": 0.1875,
       "magic_resistance": 10,
       "baseline_output": 1.7993
@@ -81,7 +81,7 @@
     "1_4": {
       "group": "1",
       "target": 0.2,
-      "monster_health": 1.08,
+      "monster_health": 1.0,
       "armor_ratio": 0.1818,
       "magic_resistance": 20,
       "baseline_output": 1.8221
@@ -89,7 +89,7 @@
     "2_1": {
       "group": "2",
       "target": 0.3,
-      "monster_health": 1.17,
+      "monster_health": 1.03,
       "armor_ratio": 0.1942,
       "magic_resistance": 35,
       "baseline_output": 1.7726
@@ -97,7 +97,7 @@
     "2_2": {
       "group": "2",
       "target": 0.35,
-      "monster_health": 1.22,
+      "monster_health": 1.06,
       "armor_ratio": 0.2381,
       "magic_resistance": 35,
       "baseline_output": 1.597
@@ -105,7 +105,7 @@
     "2_3": {
       "group": "2",
       "target": 0.4,
-      "monster_health": 1.26,
+      "monster_health": 1.08,
       "armor_ratio": 0.177,
       "magic_resistance": 40,
       "baseline_output": 1.8414
@@ -113,7 +113,7 @@
     "3_1": {
       "group": "3",
       "target": 0.55,
-      "monster_health": 1.4,
+      "monster_health": 1.15,
       "armor_ratio": 0.1713,
       "magic_resistance": 45,
       "baseline_output": 1.8641
@@ -121,7 +121,7 @@
     "3_2": {
       "group": "3",
       "target": 0.65,
-      "monster_health": 1.49,
+      "monster_health": 1.19,
       "armor_ratio": 0.1558,
       "magic_resistance": 45,
       "baseline_output": 1.9261
@@ -129,7 +129,7 @@
     "3_3": {
       "group": "3",
       "target": 0.75,
-      "monster_health": 1.58,
+      "monster_health": 1.24,
       "armor_ratio": 0.1433,
       "magic_resistance": 50,
       "baseline_output": 1.9762
@@ -137,7 +137,7 @@
     "4_1": {
       "group": "4",
       "target": 0.9,
-      "monster_health": 1.71,
+      "monster_health": 1.3,
       "armor_ratio": 0.1197,
       "magic_resistance": 50,
       "baseline_output": 2.0706
@@ -145,7 +145,7 @@
     "4_2": {
       "group": "4",
       "target": 1.1,
-      "monster_health": 1.89,
+      "monster_health": 1.4,
       "armor_ratio": 0.0986,
       "magic_resistance": 55,
       "baseline_output": 2.1549

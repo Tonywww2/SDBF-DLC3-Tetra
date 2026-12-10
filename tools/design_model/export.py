@@ -7,17 +7,21 @@
 
 导出内容
 - data/sdbf_dlc3_tetra/dlc3/balance.json         平衡模型的常数（1 份、单次上限、防御预算、配装位份额、阶段）
-- data/sdbf_dlc3_tetra/dlc3/entries.json         入口 E01–E20 与招式
+- data/sdbf_dlc3_tetra/dlc3/entries.json         入口 E01–E20 与招式，招式所属的连段族
 - data/sdbf_dlc3_tetra/dlc3/material_traits.json 材料词条表（272 行合并后按材料 key 列出）
 - data/tetra/materials/<类别>/<key>.json          DLC 单品材料与注册材料的 Tetra 定义
 - data/tetra/improvements|schematics/...          DLC 镶嵌（与主包 socket 同组）、升格（dlc3_ascend 组）
-- data/sdbf_dlc3_tetra/dlc3/effects/<体系>.json  体系脚本 EFFECTS 给出的效果表（P3 起逐体系加入）
+- data/sdbf_dlc3_tetra/dlc3/effects/<体系>.json  体系脚本 EFFECTS 给出的效果表，套上平衡调整方案（plan_effects.json）
 - data/tetra/improvements|schematics|modules/... 体系的施工改造、打磨线、模块化饰品的模块与原理图
 - assets/sdbf_dlc3_tetra/lang/*.json              材料名称与 lang/ 下的补充条目
 
 DLC 材料的基础属性按主包「数值设计-阶段数值与 Tetra 拔刀剑」第 5 节的检查清单计算：
 取子档的攻击参考 A，按类别的硬度占比 r 解 2.0h + 0.5d + w(0.5h + 0.5d) = A；
 其余参数取主包同阶段、同类别材料的中位数。参考数据见 main_tetra_reference.json。
+
+平衡调整方案：plan_effects.json 由 tools/balance_sim/plan_export.py 生成，记每条效果调整前数值的倍数、连段外数值、
+连段族与按关键部件分的变体（字段见 README）。导出时按「体系脚本的数值 × 倍数」写入；调整前的数值另存到
+tools/balance_sim/out/base_values.json，供 balance_sim 按调整前的数值重算方案。
 """
 import os, sys, re, json, io, contextlib, importlib, statistics, argparse, tempfile, math
 
@@ -35,7 +39,7 @@ os.environ['DLC3_DOCS'] = TMP          # 导入 gen_*.py 时生成的文档写�
 sys.path.insert(0, HERE)
 import tpl
 tpl.Doc.save = lambda s, p: 0          # 只取数据，不写文档
-from entries import ENTRIES, RANK
+from entries import ENTRIES, RANK, FAMILIES
 from model import G, SLOTS, AVAIL, S_DEF, unit, dunit, rows as STAGE_ROWS, GROUPS
 from calc import CAP, REPB
 
@@ -81,7 +85,7 @@ def export_entries():
     for eid, name, state, freq, k, note in ENTRIES:
         combos = re.findall(r'[a-z][a-z0-9_]+', state) if re.match(r'^[a-z_0-9、 ]+$', state) else []
         out.append({'id': eid, 'name': name, 'combos': combos, 'frequency': freq, 'k': k})
-    write(f'data/{NS}/dlc3/entries.json', {'entries': out})
+    write(f'data/{NS}/dlc3/entries.json', {'entries': out, 'families': FAMILIES})
 
 # ---------------------------------------------------------------- 材料词条表
 TRAIT_IDS = {
@@ -600,9 +604,9 @@ def export_ascend(entries, dlc_stats):
                     if e['origin'] not in ('dlc', 'registered'):
                         atk, rs = atk + w * rs, 0
                     if abs(atk) >= 0.005:
-                        imp['attributes'] = {'generic.attack_damage': round(atk, 2)}
+                        imp['attributes'] = {'generic.attack_damage': nice(round(atk, 2))}
                     if abs(rs) >= 0.005:
-                        imp['effects'] = {'RefineStrengthening': round(rs, 2)}
+                        imp['effects'] = {'RefineStrengthening': nice(round(rs, 2))}
                     rows.append((e['key'], slot, e['stage'], sub, round(h, 2), round(d, 2),
                                  imp.get('attributes', {}).get('generic.attack_damage', 0),
                                  imp.get('effects', {}).get('RefineStrengthening', 0)))
@@ -836,6 +840,95 @@ def construction_hammer(items, tier, subs):
 def values_json(d):
     return {g: round(x, 6) for g, x in sorted(d.items())}
 
+# ---------------------------------------------------------------- 数值取整（作者 2026-12-09）
+# 每个数值取整到 100、10、5、1、0.5、0.1、0.05、0.01 的倍数里最粗、改动不超过 5% 的一级，都超过 5% 时保持原值。
+# 百分数类（增伤、减伤、护盾、回复、按比例的属性等）按百分数取整，倍数（× B）与点数按原值取整。
+# 只改导出给模组的数值；调整前的数值（base_values.json）不取整。
+ROUND_STEPS = (100, 10, 5, 1, 0.5, 0.1, 0.05, 0.01)
+ROUND_TOL = 0.05
+# 取再细一级的效果（作者 2026-12-09）：按上面的规则取整后，渊海 4.x、冰霜·凝滞 4.x 的主打手法偏离方案超过 5%。
+# 这几条里改动超过 1% 的数值再细一级
+ROUND_FINER = {'ocean_column', 'ocean_tide', 'frost_shatter', 'frost_stasis'}
+ROUND_FINER_TOL = 0.01
+PCT_KINDS = {'conditional_bonus', 'buff_window', 'vulnerable', 'armor_shred', 'merge_hit', 'next_hit', 'defense', 'guard',
+             'periodic_shield', 'periodic_heal', 'heal', 'shield', 'effect_shorten', 'heal_penalty', 'retaliate_heal',
+             'hone_progress'}
+PCT_ATTRS = ('crit_chance', 'crit_damage', 'slashblade_damage', 'armor_shred', 'ap_gain_percentage')
+
+def nice(x, finer=False):
+    """取整到改动不超过 5% 的最粗一级。finer 时，改动超过 1% 的再细一级：往更细的倍数找第一个取整结果不同的
+    （例如 9.56 → 10 改为 9.5，6.69 → 7 改为 6.5）。"""
+    if x == 0:
+        return x
+    ok = lambda r: r != 0 and abs(r - x) <= ROUND_TOL * abs(x) + 1e-12
+    for i, step in enumerate(ROUND_STEPS):
+        r = round(x / step) * step
+        if ok(r):
+            if finer and abs(r - x) > ROUND_FINER_TOL * abs(x):
+                for f in ROUND_STEPS[i + 1:]:
+                    rf = round(x / f) * f
+                    if abs(rf - r) > 1e-9:
+                        r = rf if ok(rf) else r
+                        break
+            return round(r, 2)
+    return x
+
+def is_percent(e):
+    """这条效果的数值是不是按百分数写（同体系文档与数据看板的写法）。"""
+    k = e['kind']
+    p = e.get('params', {})
+    attr = (p.get('attribute') or '').split(':')[-1]
+    if k in PCT_KINDS or attr in PCT_ATTRS:
+        return True
+    if k in ('attribute', 'attribute_window') and p.get('operation', '').startswith('multiply'):
+        return True
+    return k == 'active' and p.get('action') in ('petrify', 'sands_of_time')
+
+def nice_values(d, pct, finer=False):
+    return {g: round(nice(x * 100, finer) / 100, 6) if pct else nice(x, finer) for g, x in d.items()}
+
+def round_effect(e, out):
+    """导出的数值、连段外数值与变体按上面的规则取整。"""
+    pct = is_percent(e)
+    finer = e['id'] in ROUND_FINER
+    for o in [out] + out.get('variants', []):
+        for k in ('values', 'values_out'):
+            if k in o:
+                o[k] = nice_values(o[k], pct, finer)
+
+# ---------------------------------------------------------------- 平衡调整方案
+PLAN_PATH = os.path.join(HERE, 'plan_effects.json')
+PLAN = json.load(open(PLAN_PATH, encoding='utf-8'))['effects'] if os.path.exists(PLAN_PATH) else {}
+PLAN_USED = set()
+BASE_VALUES = {}            # 效果 id → 调整前的数值（给 balance_sim）
+PLAN_KEYS = ('family', 'window_family', 'window_out', 'overflow_base')
+REQUIRE_KEYS = ('form', 'requires_traits', 'requires_improvements')
+
+def scaled(base, factors):
+    """调整前的数值 × 方案的倍数（倍数缺的档保持原值）。"""
+    return {g: x * factors.get(g, 1.0) for g, x in base.items()}
+
+def plan_fields(base, f):
+    out = {'values': values_json(scaled(base, f.get('values', {})))}
+    if 'values_out' in f:
+        out['values_out'] = values_json(scaled({g: x for g, x in base.items() if g in f['values_out']}, f['values_out']))
+    for k in PLAN_KEYS:
+        if k in f:
+            out[k] = f[k]
+    return out
+
+def apply_plan(e, out):
+    """按方案改写效果的数值，加上连段外数值、连段族与变体。"""
+    base = {g: float(x) for g, x in e['values'].items()}
+    BASE_VALUES[e['id']] = values_json(base)
+    f = PLAN.get(e['id'])
+    if f is None:
+        return
+    PLAN_USED.add(e['id'])
+    out.update(plan_fields(base, f))
+    if f.get('variants'):
+        out['variants'] = [dict({k: v[k] for k in REQUIRE_KEYS if k in v}, **plan_fields(base, v)) for v in f['variants']]
+
 def effect_json(e):
     src = e['source']
     source = {'type': src[0]}
@@ -851,6 +944,8 @@ def effect_json(e):
         if k in e:
             out[k] = e[k]
     out['values'] = values_json(e['values'])
+    apply_plan(e, out)
+    round_effect(e, out)
     return out
 
 def material_json(item, count):
@@ -1383,10 +1478,18 @@ def main():
                 removed += 1
         if root != ARGS.out and not os.listdir(root):
             os.rmdir(root)
+    base_path = os.path.normpath(os.path.join(REPO, 'tools', 'balance_sim', 'out', 'base_values.json'))
+    os.makedirs(os.path.dirname(base_path), exist_ok=True)
+    with open(base_path, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump(dict(sorted(BASE_VALUES.items())), f, ensure_ascii=False, indent=0)
+        f.write('\n')
+    for eid in sorted(set(PLAN) - PLAN_USED):
+        warn(f'平衡调整方案里的效果 {eid} 已不在体系脚本里，重跑 tools/balance_sim 的 plan_run.py 与 plan_export.py')
     n_dlc = sum(1 for e in entries if e['origin'] in ('dlc', 'registered'))
     print(f'材料 {len(entries)} 项（其中 DLC 定义 {n_dlc} 项），写入 {ARGS.out}；DLC 材料参数表 {report}')
     print(f'升格：改造 {ascend["improvements"]} 项，原理图 {ascend["schematics"]} 张；数值表 {ascend_report}')
     print(f'体系：效果 {systems["effects"]} 条，施工与打磨改造 {systems["improvements"]} 项，原理图 {systems["schematics"]} 张')
+    print(f'平衡调整：{len(PLAN_USED)} 条效果按方案调整；调整前的数值 {base_path}')
     if removed:
         print(f'删除旧文件 {removed} 个')
     for w in WARN:

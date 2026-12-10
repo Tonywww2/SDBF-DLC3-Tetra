@@ -168,5 +168,45 @@
       "frequency": null,
       "k": 0.85
     }
-  ]
+  ],
+  "families": {
+    "A": [
+      "combo_a1",
+      "combo_a2",
+      "combo_a3",
+      "combo_a4",
+      "combo_a4_ex",
+      "combo_a5ex"
+    ],
+    "B": [
+      "combo_b",
+      "combo_b1",
+      "combo_b2",
+      "combo_b3",
+      "combo_b4",
+      "combo_b5",
+      "combo_b6",
+      "combo_b7"
+    ],
+    "C": [
+      "combo_c"
+    ],
+    "AIR": [
+      "upperslash",
+      "upperslash_jump",
+      "aerial_rave_a1",
+      "aerial_rave_a2",
+      "aerial_rave_a3",
+      "aerial_rave_b3",
+      "aerial_rave_b4",
+      "aerial_cleave",
+      "aerial_cleave_loop",
+      "aerial_cleave_landing"
+    ],
+    "RUSH": [
+      "rapid_slash",
+      "rapid_slash_quick",
+      "rising_star"
+    ]
+  }
 }

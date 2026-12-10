@@ -32,6 +32,8 @@ public final class ProfileCache {
         if (cached != null) return cached;
         Loadout built = LoadoutParser.parse(player, Dlc3Data.get());
         CACHE.put(player.getUUID(), built);
+        // 分连段内外的数值先按玩家当前的连段族取值，属性修饰按这个值写入
+        Families.refresh(player, built, PlayerState.get(player), Scheduler.now());
         AttributeApplier.apply(player, built);
         return built;
     }

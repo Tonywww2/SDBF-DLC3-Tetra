@@ -39,11 +39,11 @@ versionRange = "*"
 ordering = "AFTER"
 side = "BOTH"
 
-# 闪避成功事件（入口 E16）自 1.1.6 起提供
+# 闪避成功事件（入口 E16）自 1.1.6 起提供，斩击命中的招式（ComboHitContext）自 1.1.10 起提供
 [[dependencies.${mod_id}]]
 modId = "slashblade_sendims"
 mandatory = true
-versionRange = "[1.1.6,)"
+versionRange = "[1.1.10,)"
 ordering = "AFTER"
 side = "BOTH"
 

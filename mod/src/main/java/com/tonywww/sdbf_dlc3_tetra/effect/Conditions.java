@@ -26,7 +26,9 @@ import java.util.List;
  * durability_above（min：主手刀耐久比例不低于）；moved_recently（blocks、seconds：前这么多秒内移动过的距离）；
  * target_last_attacker（seconds：目标是这么多秒内最近一次打过本玩家的敌人）；recent_hostile_hit（seconds）；has_shield（DLC 吸收护盾还在）；
  * hp_after_hit_below（below：这次受伤后生命低于最大生命的比例，E17 用）；target_within（radius：目标在这么多格内）；
- * light_below（level：玩家所在位置的光照低于）；solo_enemy（radius：玩家周围恰好只有一个敌人，每秒判一次）。
+ * light_below（level：玩家所在位置的光照低于）；solo_enemy（radius：玩家周围恰好只有一个敌人，每秒判一次）；
+ * combo_family（families：当前招式属于其中一族；带 seconds 时为这些族的招式在这么多秒内出过，见 engine.Families）；
+ * recent_effect（id、seconds：另一效果在这么多秒内生效过）。
  */
 public final class Conditions {
     public static boolean all(List<Dlc3Data.Condition> conditions, EffectContext ctx) {
@@ -77,6 +79,8 @@ public final class Conditions {
             case "recent_kill" -> ctx.now() - ctx.state().lastKill <= ticks(p);
             case "recent_dodge" -> ctx.now() - ctx.state().lastDodge <= ticks(p);
             case "recent_entry" -> ctx.now() - ctx.state().lastEntryHit.getOrDefault(p.get("entry").getAsString(), Long.MIN_VALUE / 2) <= ticks(p);
+            case "combo_family" -> com.tonywww.sdbf_dlc3_tetra.engine.Families.test(c, ctx.state(), ctx.now());
+            case "recent_effect" -> ctx.now() - ctx.state().effectFired.getOrDefault(p.get("id").getAsString(), Long.MIN_VALUE / 2) <= ticks(p);
             case "food_level" -> player.getFoodData().getFoodLevel() >= min(p);
             case "nearby_enemies" -> target != null && 1 + EffectKinds.nearbyEnemies(player, target, p.get("radius").getAsDouble(),
                     min(p)).size() >= min(p);

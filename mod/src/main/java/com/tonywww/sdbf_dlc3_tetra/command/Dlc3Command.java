@@ -155,7 +155,7 @@ public final class Dlc3Command {
         if (loadout.byId.isEmpty()) lines.add("没有生效的效果（效果数据随各体系实装）");
         loadout.modifiers.forEach((k, v) -> lines.add(String.format(Locale.ROOT, "修正 %s %+.2f", k, v)));
         state.resources().forEach((id, r) -> lines.add("资源 " + id + " = " + state.resource(id, now) + " / " + r.max));
-        double bonus = state.damageBonus(now);
+        double bonus = state.damageBonus(now, true);
         if (bonus > 0) lines.add(String.format(Locale.ROOT, "增益窗口合计 +%.1f%%", bonus * 100));
         if (state.shieldGranted > 0 && state.shieldUntil > now) lines.add(String.format(Locale.ROOT, "护盾 %.1f", state.shieldGranted));
         send(source, lines);
