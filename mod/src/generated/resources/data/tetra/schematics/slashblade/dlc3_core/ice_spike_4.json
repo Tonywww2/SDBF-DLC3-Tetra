@@ -9,6 +9,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/dlc3_core/ice_spike",
+    "level": 3
+  },
   "outcomes": [
     {
       "materialSlot": 0,

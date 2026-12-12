@@ -4137,6 +4137,28 @@
       ]
     },
     {
+      "key": "adamantite",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "精金",
+      "stage": "2.1.2",
+      "group": "2",
+      "systems": [
+        "metal"
+      ],
+      "traits": [
+        {
+          "slot": "blade",
+          "trait": "ranger",
+          "tier": 2,
+          "share": "offense",
+          "tags": [],
+          "system": "metal"
+        }
+      ]
+    },
+    {
       "key": "alter_fiery",
       "category": "metal",
       "origin": "main",
@@ -4471,14 +4493,6 @@
       ],
       "traits": [
         {
-          "slot": "blade",
-          "trait": "ranger",
-          "tier": 1,
-          "share": "offense",
-          "tags": [],
-          "system": "metal"
-        },
-        {
           "slot": "handle",
           "trait": "hard_edge",
           "tier": 1,
@@ -4513,8 +4527,7 @@
       "stage": "2.1.2",
       "group": "2",
       "systems": [
-        "frenzy",
-        "metal"
+        "frenzy"
       ],
       "traits": [
         {
@@ -4540,14 +4553,6 @@
           "share": "offense",
           "tags": [],
           "system": "frenzy"
-        },
-        {
-          "slot": "blade",
-          "trait": "ranger",
-          "tier": 2,
-          "share": "offense",
-          "tags": [],
-          "system": "metal"
         }
       ]
     },
@@ -4778,6 +4783,28 @@
           "share": "offense",
           "tags": [],
           "system": "phys"
+        }
+      ]
+    },
+    {
+      "key": "cobalt",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "钴",
+      "stage": "2.1.0",
+      "group": "2",
+      "systems": [
+        "thunder"
+      ],
+      "traits": [
+        {
+          "slot": "tsuba",
+          "trait": "thunder",
+          "tier": 2,
+          "share": "offense",
+          "tags": [],
+          "system": "thunder"
         }
       ]
     },
@@ -6306,14 +6333,6 @@
       ],
       "traits": [
         {
-          "slot": "blade",
-          "trait": "rainbow_pierce",
-          "tier": 2,
-          "share": "offense",
-          "tags": [],
-          "system": "charge"
-        },
-        {
           "slot": "handle",
           "trait": "momentum",
           "tier": 2,
@@ -6566,6 +6585,28 @@
             "north"
           ],
           "system": "magnet"
+        }
+      ]
+    },
+    {
+      "key": "meteorite",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "月球陨铁",
+      "stage": "1.2.4",
+      "group": "1",
+      "systems": [
+        "metal"
+      ],
+      "traits": [
+        {
+          "slot": "tsuba",
+          "trait": "hard_edge",
+          "tier": 1,
+          "share": "offense",
+          "tags": [],
+          "system": "metal"
         }
       ]
     },
@@ -7042,14 +7083,6 @@
       ],
       "traits": [
         {
-          "slot": "handle",
-          "trait": "hard_edge",
-          "tier": 1,
-          "share": "offense",
-          "tags": [],
-          "system": "metal"
-        },
-        {
           "slot": "scabbard",
           "trait": "hard_edge",
           "tier": 1,
@@ -7148,6 +7181,28 @@
           "share": "offense",
           "tags": [],
           "system": "fire"
+        }
+      ]
+    },
+    {
+      "key": "platinum",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "铂金",
+      "stage": "1.1.3",
+      "group": "1",
+      "systems": [
+        "metal"
+      ],
+      "traits": [
+        {
+          "slot": "blade",
+          "trait": "ranger",
+          "tier": 1,
+          "share": "offense",
+          "tags": [],
+          "system": "metal"
         }
       ]
     },
@@ -7712,6 +7767,28 @@
       ]
     },
     {
+      "key": "titanium",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "钛金",
+      "stage": "2.1.2",
+      "group": "2",
+      "systems": [
+        "charge"
+      ],
+      "traits": [
+        {
+          "slot": "blade",
+          "trait": "rainbow_pierce",
+          "tier": 2,
+          "share": "offense",
+          "tags": [],
+          "system": "charge"
+        }
+      ]
+    },
+    {
       "key": "trinium_ingot",
       "category": "metal",
       "origin": "main",
@@ -7754,6 +7831,28 @@
           "share": "offense",
           "tags": [],
           "system": "charge"
+        }
+      ]
+    },
+    {
+      "key": "tungsten",
+      "category": "metal",
+      "origin": "main",
+      "item": null,
+      "name": "钨",
+      "stage": "1.1.2",
+      "group": "1",
+      "systems": [
+        "metal"
+      ],
+      "traits": [
+        {
+          "slot": "handle",
+          "trait": "hard_edge",
+          "tier": 1,
+          "share": "offense",
+          "tags": [],
+          "system": "metal"
         }
       ]
     },
@@ -7876,14 +7975,6 @@
           "share": "offense",
           "tags": [],
           "system": "metal"
-        },
-        {
-          "slot": "tsuba",
-          "trait": "hard_edge",
-          "tier": 1,
-          "share": "offense",
-          "tags": [],
-          "system": "metal"
         }
       ]
     },
@@ -7917,14 +8008,6 @@
         },
         {
           "slot": "scabbard",
-          "trait": "thunder",
-          "tier": 2,
-          "share": "offense",
-          "tags": [],
-          "system": "thunder"
-        },
-        {
-          "slot": "tsuba",
           "trait": "thunder",
           "tier": 2,
           "share": "offense",

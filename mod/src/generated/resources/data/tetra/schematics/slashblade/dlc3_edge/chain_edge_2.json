@@ -9,6 +9,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/dlc3_edge/chain_edge",
+    "level": 1
+  },
   "outcomes": [
     {
       "materialSlot": 0,
@@ -29,9 +35,9 @@
       "materialSlot": 1,
       "material": {
         "items": [
-          "thermal:steel_gear"
+          "confluence:soul_of_might"
         ],
-        "count": 2
+        "count": 1
       }
     }
   ]

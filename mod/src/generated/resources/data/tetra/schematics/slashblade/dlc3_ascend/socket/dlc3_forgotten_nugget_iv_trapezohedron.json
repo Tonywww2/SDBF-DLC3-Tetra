@@ -9,9 +9,20 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:improvement",
-    "improvement": "slashblade/dlc3_socket/dlc3_forgotten_nugget"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_socket/dlc3_forgotten_nugget"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_ascend_socket/3_2_3/dlc3_forgotten_nugget",
+        "level": 3
+      }
+    ]
   },
   "outcomes": [
     {

@@ -9,9 +9,23 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "handle/radiation_components"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "handle/radiation_components"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "slashblade/dlc3_ascend/4_1_4/radiation_components",
+          "level": 4
+        }
+      }
+    ]
   },
   "outcomes": [
     {

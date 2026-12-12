@@ -1,0 +1,52 @@
+[
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/unity_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/venus_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/virilux",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/void_core",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/void_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/wyvern_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/zanite_gemstone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  }
+]

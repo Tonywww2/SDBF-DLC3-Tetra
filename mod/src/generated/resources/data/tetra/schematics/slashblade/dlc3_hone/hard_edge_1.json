@@ -11,6 +11,7 @@
   },
   "hone": true,
   "rarity": "hone",
+  "preview": "applicable",
   "requirement": {
     "type": "tetra:not",
     "requirement": {

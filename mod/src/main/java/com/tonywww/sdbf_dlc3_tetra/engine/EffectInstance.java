@@ -26,13 +26,33 @@ public final class EffectInstance {
     /** 配装选定的变体；连段族、增益窗口与溢出窗口按它。 */
     public final Dlc3Data.Tuning tuning;
     /** 来源说明，供 /dlc3 profile 显示。 */
-    public final List<String> sources = new ArrayList<>();
-    public final List<EffectInstance> merged = new ArrayList<>();
+    public final List<String> sources = new ArrayList<>(1);
+    public final List<EffectInstance> merged = new ArrayList<>(0);
     private JsonObject params;
+    // 参数会被无条件合并改写，派生标志也要一同刷新。
+    boolean hasCost;
+    boolean deferredCost;
+    boolean oncePerSa;
+    boolean directOnly;
+    boolean flatBonus;
+    double armSeconds;
+
+    private void setParams(JsonObject params) {
+        this.params = params;
+        hasCost = params.has("cost") || params.has("food_cost") || params.has("xp_cost") || params.has("item_cost");
+        deferredCost = com.tonywww.sdbf_dlc3_tetra.effect.Costs.deferred(params);
+        oncePerSa = params.has("once_per_sa") && params.get("once_per_sa").getAsBoolean();
+        if ("conditional_bonus".equals(def.kind())) {
+            directOnly = params.has("direct_only") && params.get("direct_only").getAsBoolean();
+            flatBonus = !params.has("per_effect") && !params.has("scale_by_enchant")
+                    && !params.has("scale_by_curse_count") && !params.has("scale_by_enchant_count");
+        }
+        armSeconds = params.has("arm_seconds") ? params.get("arm_seconds").getAsDouble() : 0;
+    }
 
     EffectInstance(Dlc3Data.EffectDef def, Dlc3Data.Tuning tuning) {
         this.def = def;
-        this.params = def.params();
+        setParams(def.params());
         this.tuning = tuning;
     }
 
@@ -78,7 +98,7 @@ public final class EffectInstance {
         for (Map.Entry<String, JsonElement> e : extra.entrySet()) {
             copy.add(e.getKey(), e.getValue().deepCopy());
         }
-        params = copy;
+        setParams(copy);
     }
 
     /** 生效时用的参数：效果定义的参数，加上并入项合进来的参数。 */

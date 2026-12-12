@@ -9,9 +9,27 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "(blade/dlc3_forsaken_bronze_scrap|blade/dlc3_koboleton_bone|blade/steeleaf|brittle_blade/dlc3_koboleton_bone)"
+    "type": "tetra:or",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/dlc3_forsaken_bronze_scrap"
+      },
+      {
+        "type": "tetra:module",
+        "variant": "blade/dlc3_koboleton_bone"
+      },
+      {
+        "type": "tetra:module",
+        "variant": "blade/steeleaf"
+      },
+      {
+        "type": "tetra:module",
+        "variant": "brittle_blade/dlc3_koboleton_bone"
+      }
+    ]
   },
   "outcomes": [
     {

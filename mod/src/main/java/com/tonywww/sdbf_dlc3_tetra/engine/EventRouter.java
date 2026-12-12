@@ -19,6 +19,7 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraftforge.event.entity.EntityJoinLevelEvent;
 import net.minecraftforge.event.entity.living.LivingDamageEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
@@ -49,7 +50,7 @@ public final class EventRouter {
         ResourceLocation combo = hitCombo(player, blade);
         Families.observe(state, combo, Scheduler.now());
         String entry = EntryResolver.entry(combo);
-        EffectRuntime.trace(player, state, "命中 " + combo + " → " + (entry == null ? "无入口" : entry));
+        if (state.trace) EffectRuntime.trace(player, state, "命中 " + combo + " → " + (entry == null ? "无入口" : entry));
         LivingEntity target = event.getTarget();
         EffectRuntime.fire(player, target, "E01", loadout, state);
         if (entry != null) EffectRuntime.fire(player, target, entry, loadout, state);
@@ -76,8 +77,16 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onSlashArt(SlashBladeEvent.PerformSlashArtEvent event) {
         if (!(event.getEntityLiving() instanceof ServerPlayer player) || event.getType() == SlashArts.ArtsType.Fail) return;
-        ChargeTracker.onSlashArt(player, event, ProfileCache.peek(player), PlayerState.get(player));
-        route(player, null, "E13", "SA " + event.getComboState() + "（" + event.getType() + "）");
+        Loadout loadout = ProfileCache.peek(player);
+        PlayerState state = PlayerState.get(player);
+        ChargeTracker.onSlashArt(player, event, loadout, state);
+        if (state.trace) EffectRuntime.trace(player, state, "SA " + event.getComboState() + "（" + event.getType() + "） → E13");
+        if (!loadout.isEmpty() || state.trace) EffectRuntime.fire(player, null, "E13", loadout, state);
+    }
+
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public static void onProjectileSpawn(EntityJoinLevelEvent event) {
+        if (!event.getLevel().isClientSide() && !event.loadedFromDisk()) ChargeTracker.recordProjectile(event.getEntity());
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)
@@ -122,6 +131,7 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onLivingHurt(LivingHurtEvent event) {
         LivingEntity victim = event.getEntity();
+        if (victim.level().isClientSide()) return;
         long now = Scheduler.now();
         float amount = event.getAmount();
         TargetStates.Target target = TargetStates.peek(victim);
@@ -132,17 +142,20 @@ public final class EventRouter {
             Loadout loadout = ProfileCache.peek(player);
             if (!loadout.isEmpty()) {
                 PlayerState state = PlayerState.get(player);
-                var blade = player.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).resolve();
-                ResourceLocation combo = blade.isPresent() ? hitCombo(player, blade.get()) : null;
+                var blade = player.getMainHandItem().getCapability(ItemSlashBlade.BLADESTATE).orElse(null);
+                ResourceLocation combo = blade != null ? hitCombo(player, blade) : null;
                 if (combo != null) Families.observe(state, combo, now);
                 Families.refresh(player, loadout, state, now);
                 double shredOverflow = target == null ? 0 : target.shredOverflow(player.getUUID(), now);
+                double followup = amount > 0 ? ChargeTracker.followupBonus(player, event.getSource(), loadout, state, now) : 0;
                 amount *= (float) (1 + state.damageBonus(now, true) + EffectRuntime.conditionalBonus(player, victim, loadout, state, now, false)
-                        + ChargeTracker.followupBonus(player, event.getSource(), loadout, state, now) + shredOverflow);
-                if (blade.isPresent()) {
-                    syncAction(state, blade.get());
-                    String entry = EntryResolver.entry(combo);
-                    amount *= (float) EffectRuntime.mergeMultiplier(player, victim, entry, loadout, state, amount);
+                        + followup + shredOverflow);
+                if (blade != null) {
+                    syncAction(state, blade);
+                    if (loadout.hasMerges()) {
+                        String entry = EntryResolver.entry(combo);
+                        amount *= (float) EffectRuntime.mergeMultiplier(player, victim, entry, loadout, state, amount);
+                    }
                 }
                 if (event.getSource().getDirectEntity() == player) {
                     amount *= (float) EffectRuntime.nextHitMultiplier(player, victim, loadout, state, amount);
@@ -157,6 +170,7 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOW)
     public static void onLivingDamage(LivingDamageEvent event) {
         LivingEntity victim = event.getEntity();
+        if (victim.level().isClientSide()) return;
         DamageSource source = event.getSource();
         if (source.getEntity() instanceof ServerPlayer attacker && attacker != victim) {
             PlayerState.Meter meter = PlayerState.get(attacker).meter;
@@ -229,9 +243,9 @@ public final class EventRouter {
         ResourceLocation id = net.minecraftforge.registries.ForgeRegistries.MOB_EFFECTS.getKey(added.getEffect());
         if (id == null) return;
         double cut = 0;
-        for (EffectInstance inst : loadout.passives) {
-            if (!"effect_shorten".equals(inst.def.kind())) continue;
-            if (id.toString().equals(inst.params().get("effect").getAsString())) cut = Math.max(cut, inst.value);
+        String key = id.toString();
+        for (EffectInstance inst : loadout.ofKind("effect_shorten")) {
+            if (key.equals(inst.params().get("effect").getAsString())) cut = Math.max(cut, inst.value);
         }
         if (cut <= 0) return;
         ((com.tonywww.sdbf_dlc3_tetra.mixin.MobEffectInstanceAccessor) added)
@@ -272,8 +286,8 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onDrops(net.minecraftforge.event.entity.living.LivingDropsEvent event) {
         if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getSource().getDirectEntity() != player
-                || DerivedDamage.active() || com.tonywww.sdbf_dlc3_tetra.effect.Conditions.isBoss(event.getEntity())) return;
-        if (!ProfileCache.peek(player).hasKind("scavenge")) return;
+                || DerivedDamage.active() || !ProfileCache.peek(player).hasKind("scavenge")
+                || com.tonywww.sdbf_dlc3_tetra.effect.Conditions.isBoss(event.getEntity())) return;
         event.getDrops().removeIf(item -> {
             var stack = item.getItem();
             player.getInventory().add(stack);
@@ -314,10 +328,11 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onDeath(LivingDeathEvent event) {
         LivingEntity victim = event.getEntity();
+        if (victim.level().isClientSide()) return;
         if (event.getSource().getEntity() instanceof ServerPlayer player && player != victim && !(victim instanceof Player)) {
-            PlayerState.get(player).lastKill = Scheduler.now();
-            Loadout loadout = ProfileCache.peek(player);
             PlayerState state = PlayerState.get(player);
+            state.lastKill = Scheduler.now();
+            Loadout loadout = ProfileCache.peek(player);
             if (!loadout.isEmpty() || state.trace) {
                 EffectRuntime.trace(player, state, "击杀 → E19");
                 EffectRuntime.fire(player, victim, "E19", loadout, state, event.getSource());
@@ -333,7 +348,7 @@ public final class EventRouter {
         PlayerState state = PlayerState.get(player);
         Loadout loadout = ProfileCache.peek(player);
         if (loadout.isEmpty() && !state.trace) return;
-        EffectRuntime.trace(player, state, what + " → " + entry);
+        if (state.trace) EffectRuntime.trace(player, state, what + " → " + entry);
         EffectRuntime.fire(player, target, entry, loadout, state);
     }
 

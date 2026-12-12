@@ -7,7 +7,10 @@ KLM.type('EventSubscription')
     .in('EntityEvents.spawned')
     .locate(0)
     .inject(function sdbfDlc3DragonSpawned(event) {
-        if (global.sdbfDlc3ApplyMobHealth) global.sdbfDlc3ApplyMobHealth(additionalStageScale)
+        if (typeof additionalStageScale !== 'undefined' && additionalStageScale && !additionalStageScale.__sdbf_dlc3_health
+                && global.sdbfDlc3ApplyMobHealth) {
+            global.sdbfDlc3ApplyMobHealth(additionalStageScale)
+        }
     })
 
 KLM.type('EventSubscription')
@@ -15,5 +18,8 @@ KLM.type('EventSubscription')
     .in('EntityEvents.spawned')
     .locate(1)
     .inject(function sdbfDlc3Spawned(event) {
-        if (global.sdbfDlc3ApplyMobHealth) global.sdbfDlc3ApplyMobHealth(additionalStageScale)
+        if (typeof additionalStageScale !== 'undefined' && additionalStageScale && !additionalStageScale.__sdbf_dlc3_health
+                && global.sdbfDlc3ApplyMobHealth) {
+            global.sdbfDlc3ApplyMobHealth(additionalStageScale)
+        }
     })

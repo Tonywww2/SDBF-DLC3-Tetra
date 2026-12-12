@@ -9,6 +9,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/dlc3_core/crystal_pillar",
+    "level": 1
+  },
   "outcomes": [
     {
       "materialSlot": 0,
@@ -29,9 +35,9 @@
       "materialSlot": 1,
       "material": {
         "items": [
-          "minecraft:amethyst_block"
+          "confluence:crystal_shards"
         ],
-        "count": 1
+        "count": 2
       }
     }
   ]

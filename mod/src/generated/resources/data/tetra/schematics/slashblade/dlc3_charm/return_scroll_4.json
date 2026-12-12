@@ -9,6 +9,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/dlc3_charm/return_scroll",
+    "level": 3
+  },
   "outcomes": [
     {
       "materialSlot": 0,

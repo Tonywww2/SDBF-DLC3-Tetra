@@ -9,9 +9,23 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "brittle_blade/bone"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "brittle_blade/bone"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "slashblade/dlc3_ascend_brittle/4_1_4/bone",
+          "level": 4
+        }
+      }
+    ]
   },
   "outcomes": [
     {

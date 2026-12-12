@@ -6,6 +6,8 @@ import com.tonywww.sdbf_dlc3_tetra.engine.ActiveSkills;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.OnDatapackSyncEvent;
+import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.minecraftforge.event.server.ServerStoppedEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;
@@ -83,6 +85,16 @@ public final class Dlc3Network {
         } else {
             CHANNEL.send(PacketDistributor.ALL.noArg(), msg);
         }
+    }
+
+    @SubscribeEvent
+    public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
+        if (event.getEntity() instanceof ServerPlayer player) LAST.remove(player.getUUID());
+    }
+
+    @SubscribeEvent
+    public static void onStop(ServerStoppedEvent event) {
+        LAST.clear();
     }
 
     private Dlc3Network() {

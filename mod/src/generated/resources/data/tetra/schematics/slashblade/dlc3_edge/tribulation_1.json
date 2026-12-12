@@ -9,6 +9,7 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
   "requirement": {
     "type": "tetra:never"
   },

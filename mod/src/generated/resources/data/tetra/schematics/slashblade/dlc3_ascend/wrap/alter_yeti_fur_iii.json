@@ -9,9 +9,58 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:improvement",
-    "improvement": "handle/wrap/alter_yeti_fur"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:improvement",
+        "improvement": "handle/wrap/alter_yeti_fur"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:or",
+          "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/3_1_3/alter_yeti_fur",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/3_2_2/alter_yeti_fur",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/3_2_3/alter_yeti_fur",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/3_3_3/alter_yeti_fur",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/4_1_2/alter_yeti_fur",
+              "level": 4
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/4_1_3/alter_yeti_fur",
+              "level": 4
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_wrap/4_1_4/alter_yeti_fur",
+              "level": 4
+            }
+          ]
+        }
+      }
+    ]
   },
   "outcomes": [
     {

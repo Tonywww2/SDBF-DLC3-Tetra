@@ -1,6 +1,7 @@
 package com.tonywww.sdbf_dlc3_tetra.effect;
 
 import com.google.gson.JsonObject;
+import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.engine.EffectInstance;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
 import net.minecraft.server.level.ServerPlayer;
@@ -36,7 +37,7 @@ public final class Costs {
         if (p.has("item_cost")) {
             JsonObject c = p.getAsJsonObject("item_cost");
             var item = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(
-                    new net.minecraft.resources.ResourceLocation(c.get("item").getAsString()));
+                    Dlc3Data.get().location(c.get("item").getAsString()));
             if (item == null || player.getInventory().countItem(item) < amount(c)) return false;
         }
         return true;
@@ -67,7 +68,7 @@ public final class Costs {
             // 从背包扣物品（奢侈打击：1 个金粒）
             JsonObject c = p.getAsJsonObject("item_cost");
             var item = net.minecraftforge.registries.ForgeRegistries.ITEMS.getValue(
-                    new net.minecraft.resources.ResourceLocation(c.get("item").getAsString()));
+                    Dlc3Data.get().location(c.get("item").getAsString()));
             int left = amount(c);
             var inv = player.getInventory();
             for (int i = 0; i < inv.getContainerSize() && left > 0; i++) {

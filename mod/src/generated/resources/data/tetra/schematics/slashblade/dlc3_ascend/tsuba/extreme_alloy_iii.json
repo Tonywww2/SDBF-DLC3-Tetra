@@ -9,9 +9,58 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "tsuba/extreme_alloy"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "tsuba/extreme_alloy"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:or",
+          "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_1_2/extreme_alloy",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_2_3/extreme_alloy",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_2/extreme_alloy",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_4/extreme_alloy",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_8/extreme_alloy",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/4_1_1/extreme_alloy",
+              "level": 4
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/4_1_4/extreme_alloy",
+              "level": 4
+            }
+          ]
+        }
+      }
+    ]
   },
   "outcomes": [
     {

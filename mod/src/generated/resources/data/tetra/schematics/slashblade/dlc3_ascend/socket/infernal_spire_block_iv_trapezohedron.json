@@ -9,9 +9,40 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:improvement",
-    "improvement": "slashblade/socket/infernal_spire_block"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/socket/infernal_spire_block"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend_socket/3_2_3/infernal_spire_block",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend_socket/3_3_2/infernal_spire_block",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend_socket/3_3_3/infernal_spire_block",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend_socket/3_3_5/infernal_spire_block",
+            "level": 3
+          }
+        ]
+      }
+    ]
   },
   "outcomes": [
     {

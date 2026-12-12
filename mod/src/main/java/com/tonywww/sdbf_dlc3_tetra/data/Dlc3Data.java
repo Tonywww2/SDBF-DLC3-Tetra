@@ -1,10 +1,12 @@
 package com.tonywww.sdbf_dlc3_tetra.data;
 
 import com.google.gson.JsonObject;
+import net.minecraft.resources.ResourceLocation;
 
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
 
 /**
  * 从 data/&lt;命名空间&gt;/dlc3/ 读出的全部数值，由 tools/design_model/export.py 导出。
@@ -33,6 +35,11 @@ public final class Dlc3Data {
     public final Map<String, EffectDef> effectsById;
     public final Map<String, List<EffectDef>> effectsByTrait;
     public final Map<String, List<EffectDef>> effectsByImprovement;
+    // 一个数据版本一份，重载自然失效。上限只限制缓存大小，不限制可识别的改造。
+    private final Map<String, List<EffectDef>> improvementMatches = new ConcurrentHashMap<>();
+
+    private final Map<String, ResourceLocation> locations = new ConcurrentHashMap<>();
+    private final Map<String, String> comboBases = new ConcurrentHashMap<>();
     public final Map<String, List<EffectDef>> effectsByItem;
     public final Map<String, List<EffectDef>> effectsBySet;
     /** 发给客户端的物品提示用数据（材料词条表与词条名，gzip 后的 JSON），见 network.Dlc3Network。 */
@@ -65,6 +72,37 @@ public final class Dlc3Data {
     static Dlc3Data empty() {
         return new Dlc3Data(Balance.EMPTY, Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(), Map.of(),
                 Map.of(), Map.of(), Map.of(), Map.of(), new byte[0], Map.of());
+    }
+
+    /** 收招名的同一前缀会用于入口和连段族两次查询。 */
+    public String comboBase(String path, int end) {
+        String cached = comboBases.get(path);
+        if (cached != null) return cached;
+        String base = path.substring(0, end);
+        if (comboBases.size() < 512) comboBases.put(path, base);
+        return base;
+    }
+
+    /** 仅复用数据中的资源名，具体效果、附魔、属性仍向当前注册表查询。 */
+    public ResourceLocation location(String id) {
+        ResourceLocation cached = locations.get(id);
+        if (cached != null) return cached;
+        ResourceLocation parsed = ResourceLocation.parse(id);
+        if (locations.size() < 1024) locations.put(id, parsed);
+        return parsed;
+    }
+
+    public List<EffectDef> improvementEffects(String key) {
+        List<EffectDef> cached = improvementMatches.get(key);
+        if (cached != null) return cached;
+        List<EffectDef> matches = new java.util.ArrayList<>();
+        // 原规则是任意前缀，允许多条匹配，顺序关系到全身唯一镶嵌的选择。
+        for (var entry : effectsByImprovement.entrySet()) {
+            if (key.startsWith(entry.getKey())) matches.addAll(entry.getValue());
+        }
+        List<EffectDef> result = List.copyOf(matches);
+        if (improvementMatches.size() < 2048) improvementMatches.put(key, result);
+        return result;
     }
 
     public List<TraitRef> traits(String slot, String materialKey) {
@@ -115,22 +153,18 @@ public final class Dlc3Data {
      * 一条效果。来源四选一：材料词条（trait）、改造（improvement，按 key 前缀匹配）、饰品物品（item）、纹饰套装（set，
      * key「*」表示任何纹样）。同一效果可以有几个来源 key（sourceKeys，例如魂焰的刀刃版与刀鞘版）。
      * values[1..4] 是文档里该行份额（share）下各档的数值，没有的档为 NaN；材料词条按部件实际份额线性换算。
-     * mergeInto 可写几个效果 id（逗号分隔），并入配装里实际有的那一个。
+     * mergeTargets 来自 merge_into 的多个效果 id（逗号分隔），并入配装里实际有的那一个。
      * tuning：平衡调整方案（2026-12-09）的连段外数值、连段族与溢出折算，values 与 tuning.values() 相同；
      * variants：按关键部件分的变体，配装装着变体的部件时用变体的 tuning。
      */
     public record EffectDef(String id, String name, String system, String sourceType, String sourceKey,
                             List<String> sourceKeys, int setPieces,
                             List<String> slots, double share, boolean defensive, String entry, double cooldownSeconds,
-                            boolean firstHitOnly, String kind, JsonObject params, double[] values, String mergeInto,
+                            boolean firstHitOnly, String kind, JsonObject params, double[] values, List<String> mergeTargets,
                             List<Condition> conditions, boolean active, Tuning tuning, List<Variant> variants) {
         public double value(int tier) {
             if (tier < 1 || tier > 4) return Double.NaN;
             return values[tier];
-        }
-
-        public List<String> mergeTargets() {
-            return mergeInto == null ? List.of() : List.of(mergeInto.split(","));
         }
 
         public boolean flag(String param) {
@@ -138,7 +172,13 @@ public final class Dlc3Data {
         }
     }
 
-    public record Condition(String type, JsonObject params) {
+    /** 连段和窗口每次结算都要读，秒数换算、族列表和 any 子条件只在加载数据时解析。 */
+    public record Condition(String type, JsonObject params, long ticks, List<String> families, List<Condition> alternatives) {
+        public Condition(String type, JsonObject params) {
+            this(type, params, params.has("seconds") ? Math.round(params.get("seconds").getAsDouble() * 20) : -1,
+                    "combo_family".equals(type) ? Dlc3DataLoader.strings(params, "families") : List.of(),
+                    "any".equals(type) ? Dlc3DataLoader.conditions(params, "conditions") : List.of());
+        }
     }
 
     /**

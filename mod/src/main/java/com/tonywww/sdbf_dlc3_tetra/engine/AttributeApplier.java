@@ -2,7 +2,7 @@ package com.tonywww.sdbf_dlc3_tetra.engine;
 
 import com.google.gson.JsonObject;
 import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
-import net.minecraft.resources.ResourceLocation;
+import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
@@ -10,53 +10,77 @@ import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraftforge.registries.ForgeRegistries;
 
 import java.nio.charset.StandardCharsets;
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.function.Function;
 
 /**
- * 属性类词条（E20 常驻）：配装重建时以固定 UUID 写成临时属性修饰，旧的先全部移除。
+ * 属性类词条（E20 常驻）：重建时只更新发生变化的修饰，卸装时移除。
  * 效果数据：kind = "attribute"，params.attribute 为属性 id，params.operation 为 addition / multiply_base / multiply_total。
  * 分连段内外的属性（平衡调整方案）按当前连段族取值，连段族变了由 {@link #update} 改写（命中时取值）。
  */
 public final class AttributeApplier {
-    private static final Map<UUID, List<Applied>> APPLIED = new ConcurrentHashMap<>();
+    private static final Map<UUID, Map<String, Applied>> APPLIED = new ConcurrentHashMap<>();
 
-    private record Applied(Attribute attribute, UUID uuid) {
+    private record Applied(Attribute attribute, UUID uuid, String name, AttributeModifier.Operation operation) {
+        void remove(Function<Attribute, AttributeInstance> lookup) {
+            AttributeInstance target = lookup.apply(attribute);
+            if (target != null) target.removeModifier(uuid);
+        }
+
+        void write(AttributeInstance target, double value) {
+            AttributeModifier existing = target.getModifier(uuid);
+            if (existing != null) {
+                if (existing.getAmount() == value && existing.getOperation() == operation && name.equals(existing.getName())) return;
+                target.removeModifier(uuid);
+            }
+            target.addTransientModifier(new AttributeModifier(uuid, name, value, operation));
+        }
     }
 
     public static void apply(ServerPlayer player, Loadout loadout) {
-        forgetAndRemove(player);
-        List<Applied> now = new ArrayList<>();
-        for (EffectInstance inst : loadout.passives) {
-            if (!"attribute".equals(inst.def.kind()) || !inst.def.conditions().isEmpty()) continue;
+        reconcile(player.getUUID(), loadout, player::getAttribute,
+                id -> ForgeRegistries.ATTRIBUTES.getValue(Dlc3Data.get().location(id)));
+    }
+
+    static void reconcile(UUID owner, Loadout loadout, Function<Attribute, AttributeInstance> lookup,
+                          Function<String, Attribute> registry) {
+        Map<String, Applied> old = APPLIED.remove(owner);
+        var effects = loadout.ofKind("attribute");
+        if (old == null && effects.isEmpty()) return;
+        Map<String, Applied> next = new HashMap<>();
+        for (EffectInstance inst : effects) {
+            if (!inst.def.conditions().isEmpty()) continue;
             JsonObject p = inst.params();
-            Attribute attribute = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation(p.get("attribute").getAsString()));
-            AttributeInstance target = attribute == null ? null : player.getAttribute(attribute);
+            Attribute attribute = registry.apply(p.get("attribute").getAsString());
+            AttributeInstance target = attribute == null ? null : lookup.apply(attribute);
             if (target == null) {
                 SdbfDlc3Tetra.LOGGER.warn("DLC3：{} 的属性 {} 不存在", inst.id(), p.get("attribute"));
                 continue;
             }
-            UUID uuid = uuid(inst);
-            target.removeModifier(uuid);
-            target.addTransientModifier(new AttributeModifier(uuid, "DLC3 " + inst.def.name(), inst.value, operation(p)));
-            now.add(new Applied(attribute, uuid));
+            Applied previous = old == null ? null : old.remove(inst.id());
+            if (previous != null && previous.attribute() != attribute) previous.remove(lookup);
+            UUID uuid = previous == null ? uuid(inst) : previous.uuid();
+            Applied applied = new Applied(attribute, uuid, "DLC3 " + inst.def.name(), operation(p));
+            applied.write(target, inst.value);
+            next.put(inst.id(), applied);
         }
-        APPLIED.put(player.getUUID(), now);
+        if (old != null) {
+            for (Applied removed : old.values()) removed.remove(lookup);
+        }
+        if (!next.isEmpty()) APPLIED.put(owner, next);
     }
 
-    /** 分连段内外的属性换了数值：改写这一条属性修饰。 */
+    /** 切换连段时复用已解析的属性、UUID 和运算方式。 */
     static void update(ServerPlayer player, EffectInstance inst) {
         if (!inst.def.conditions().isEmpty()) return;
-        Attribute attribute = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation(inst.params().get("attribute").getAsString()));
-        AttributeInstance target = attribute == null ? null : player.getAttribute(attribute);
-        if (target == null) return;
-        UUID uuid = uuid(inst);
-        if (target.getModifier(uuid) == null) return;
-        target.removeModifier(uuid);
-        target.addTransientModifier(new AttributeModifier(uuid, "DLC3 " + inst.def.name(), inst.value, operation(inst.params())));
+        var current = APPLIED.get(player.getUUID());
+        Applied applied = current == null ? null : current.get(inst.id());
+        if (applied == null) return;
+        AttributeInstance target = player.getAttribute(applied.attribute());
+        if (target != null && target.getModifier(applied.uuid()) != null) applied.write(target, inst.value);
     }
 
     private static UUID uuid(EffectInstance inst) {
@@ -71,17 +95,12 @@ public final class AttributeApplier {
         };
     }
 
-    static void forget(ServerPlayer player) {
-        APPLIED.remove(player.getUUID());
+    static void clear() {
+        APPLIED.clear();
     }
 
-    private static void forgetAndRemove(ServerPlayer player) {
-        List<Applied> old = APPLIED.remove(player.getUUID());
-        if (old == null) return;
-        for (Applied a : old) {
-            AttributeInstance inst = player.getAttribute(a.attribute());
-            if (inst != null) inst.removeModifier(a.uuid());
-        }
+    static void forget(ServerPlayer player) {
+        APPLIED.remove(player.getUUID());
     }
 
     private AttributeApplier() {

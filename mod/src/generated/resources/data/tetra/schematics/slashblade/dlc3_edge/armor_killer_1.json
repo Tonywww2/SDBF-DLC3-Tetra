@@ -9,12 +9,20 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:not",
+    "requirement": {
+      "type": "tetra:improvement",
+      "improvement": "slashblade/dlc3_edge/armor_killer"
+    }
+  },
   "outcomes": [
     {
       "materialSlot": 0,
       "material": {
         "items": [
-          "minecraft:bone"
+          "confluence:sturdy_fossil"
         ],
         "count": 1
       },

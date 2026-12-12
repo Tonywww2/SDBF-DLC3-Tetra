@@ -9,9 +9,35 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "handle/calorite"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "handle/calorite"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_1_2/calorite",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_2_3/calorite",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_9/calorite",
+            "level": 3
+          }
+        ]
+      }
+    ]
   },
   "outcomes": [
     {

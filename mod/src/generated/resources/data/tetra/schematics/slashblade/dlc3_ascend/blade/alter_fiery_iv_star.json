@@ -9,9 +9,40 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/alter_fiery"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/alter_fiery"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_2_3/alter_fiery",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_2/alter_fiery",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_3/alter_fiery",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_5/alter_fiery",
+            "level": 3
+          }
+        ]
+      }
+    ]
   },
   "outcomes": [
     {

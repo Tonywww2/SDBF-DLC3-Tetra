@@ -9,9 +9,23 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:improvement",
-    "improvement": "handle/wrap/raven_feather"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:improvement",
+        "improvement": "handle/wrap/raven_feather"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "slashblade/dlc3_ascend_wrap/4_1_4/raven_feather",
+          "level": 4
+        }
+      }
+    ]
   },
   "outcomes": [
     {

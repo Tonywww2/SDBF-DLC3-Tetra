@@ -9,9 +9,58 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "tsuba/cloggrum"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "tsuba/cloggrum"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:or",
+          "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_1_2/cloggrum",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_2_3/cloggrum",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_2/cloggrum",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_4/cloggrum",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_8/cloggrum",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/4_1_1/cloggrum",
+              "level": 4
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/4_1_4/cloggrum",
+              "level": 4
+            }
+          ]
+        }
+      }
+    ]
   },
   "outcomes": [
     {

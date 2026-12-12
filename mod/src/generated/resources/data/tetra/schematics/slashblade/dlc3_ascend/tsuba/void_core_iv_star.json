@@ -9,9 +9,40 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "tsuba/void_core"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "tsuba/void_core"
+      },
+      {
+        "type": "tetra:or",
+        "requirements": [
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_1_3/void_core",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_2_3/void_core",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_3/void_core",
+            "level": 3
+          },
+          {
+            "type": "tetra:improvement",
+            "improvement": "slashblade/dlc3_ascend/3_3_7/void_core",
+            "level": 3
+          }
+        ]
+      }
+    ]
   },
   "outcomes": [
     {

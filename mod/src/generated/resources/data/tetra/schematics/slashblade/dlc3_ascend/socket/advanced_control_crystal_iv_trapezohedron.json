@@ -9,9 +9,33 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:improvement",
-    "improvement": "slashblade/socket/advanced_control_crystal"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/socket/advanced_control_crystal"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:or",
+          "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_socket/4_1_1/advanced_control_crystal",
+              "level": 4
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend_socket/4_1_4/advanced_control_crystal",
+              "level": 4
+            }
+          ]
+        }
+      }
+    ]
   },
   "outcomes": [
     {

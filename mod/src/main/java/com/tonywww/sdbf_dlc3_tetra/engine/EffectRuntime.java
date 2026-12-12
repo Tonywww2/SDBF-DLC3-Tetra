@@ -3,10 +3,13 @@ package com.tonywww.sdbf_dlc3_tetra.engine;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.effect.Conditions;
+import com.tonywww.sdbf_dlc3_tetra.effect.Costs;
 import com.tonywww.sdbf_dlc3_tetra.effect.EffectContext;
 import com.tonywww.sdbf_dlc3_tetra.effect.EffectKinds;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
+import com.tonywww.sdbf_dlc3_tetra.state.TargetStates;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -32,20 +35,24 @@ public final class EffectRuntime {
     /** source：触发入口的伤害（E17 受击时为玩家受到的伤害）。 */
     public static void fire(ServerPlayer player, LivingEntity target, String entry, Loadout loadout, PlayerState state,
                             DamageSource source) {
-        List<EffectInstance> list = loadout.at(entry);
-        if (list.isEmpty()) return;
+        List<EffectInstance> list = loadout.triggersAt(entry);
+        if (list.isEmpty()) {
+            // 仅有 merge_hit 时仍按原时机刷新连段属性。
+            if (!loadout.tuned.isEmpty() && !loadout.at(entry).isEmpty()) Families.refresh(player, loadout, state, Scheduler.now());
+            return;
+        }
         long now = Scheduler.now();
         Families.refresh(player, loadout, state, now);
         EffectContext ctx = new EffectContext(player, target, entry, loadout, state, now, source);
-        for (EffectInstance inst : list) {
-            if (EffectKinds.isPassive(inst.def.kind())) continue;
-            double arm = inst.params().has("arm_seconds") ? inst.params().get("arm_seconds").getAsDouble() : 0;
+        for (int i = 0; i < list.size(); i++) {
+            EffectInstance inst = list.get(i);
+            double arm = inst.armSeconds;
             // 入口事件没有目标时才上膛；有目标的入口（例如一轮幻影剑的首中）直接生效
             if (arm > 0 && target == null) {
                 if (state.ready(inst.id(), now)) {
                     state.armed.removeIf(a -> a.inst().id().equals(inst.id()));
                     state.armed.add(new PlayerState.Armed(inst, entry, now + Math.round(arm * 20)));
-                    trace(player, state, "上膛 " + inst.def.name() + "（" + entry + "）");
+                    if (state.trace) trace(player, state, "上膛 " + inst.def.name() + "（" + entry + "）");
                 }
                 continue;
             }
@@ -72,21 +79,24 @@ public final class EffectRuntime {
         if (!state.ready(inst.id(), ctx.now())) return false;
         if (!Conditions.all(inst.def.conditions(), ctx)) return false;
         // once_per_sa：每次 SA 只结算一次（例如忆念）
-        boolean oncePerSa = inst.params().has("once_per_sa") && inst.params().get("once_per_sa").getAsBoolean();
-        if (oncePerSa && Integer.valueOf(state.saId).equals(state.firedForSa.get(inst.id()))) return false;
+        if (inst.oncePerSa) {
+            Integer last = state.firedForSa.get(inst.id());
+            if (last != null && last == state.saId) return false;
+        }
         // 付费（cost、food_cost）：付不起就不生效；推迟付费的（推进器）等下一击再付
-        boolean deferCost = com.tonywww.sdbf_dlc3_tetra.effect.Costs.deferred(inst.params());
-        if (!deferCost && !com.tonywww.sdbf_dlc3_tetra.effect.Costs.canPay(ctx, inst)) return false;
+        boolean payNow = inst.hasCost && !inst.deferredCost;
+        if (payNow && !Costs.canPay(ctx, inst)) return false;
         if (inst.def.firstHitOnly() && isHitEntry(ctx.entry()) && !state.firedThisAction.add(inst.id())) return false;
         if (!EffectKinds.run(ctx, inst)) return false;
-        if (!deferCost) com.tonywww.sdbf_dlc3_tetra.effect.Costs.pay(ctx, inst);
-        if (oncePerSa) state.firedForSa.put(inst.id(), state.saId);
+        if (payNow) Costs.pay(ctx, inst);
+        if (inst.oncePerSa) state.firedForSa.put(inst.id(), state.saId);
         state.startCooldown(inst.id(), ctx.now(), inst.def.cooldownSeconds());
         state.effectFired.put(inst.id(), ctx.now());
-        trace(ctx.player(), state, String.format(Locale.ROOT, "%s %s 档 %d 值 %.3f", ctx.entry(), inst.def.name(), inst.tier, inst.value));
+        if (state.trace) trace(ctx.player(), state, String.format(Locale.ROOT, "%s %s 档 %d 值 %.3f", ctx.entry(), inst.def.name(), inst.tier, inst.value));
         // 接着触发 params.after 指向本效果的效果（例如熔火兑现后的余烬）
-        for (EffectInstance next : ctx.loadout().after(inst.id())) {
-            tryFire(ctx, next);
+        var after = ctx.loadout().after(inst.id());
+        for (int i = 0; i < after.size(); i++) {
+            tryFire(ctx, after.get(i));
         }
         return true;
     }
@@ -99,13 +109,18 @@ public final class EffectRuntime {
                                           boolean derived) {
         double sum = 0;
         EffectContext ctx = null;
-        for (EffectInstance inst : loadout.passives) {
-            if (!"conditional_bonus".equals(inst.def.kind())) continue;
-            if (derived && inst.params().has("direct_only") && inst.params().get("direct_only").getAsBoolean()) continue;
-            if (ctx == null) ctx = new EffectContext(player, target, null, loadout, state, now);
-            if (!Conditions.all(inst.def.conditions(), ctx)) continue;
-            if (inst.params().has("per_effect")) {
-                // 按目标身上列出的状态种数计（迷失），最多 max 种
+        int curses = -1, normalEnchants = -1;
+        List<EffectInstance> effects = loadout.ofKind("conditional_bonus");
+        for (int i = 0; i < effects.size(); i++) {
+            EffectInstance inst = effects.get(i);
+            if (derived && inst.directOnly) continue;
+            if (!inst.def.conditions().isEmpty()) {
+                if (ctx == null) ctx = new EffectContext(player, target, null, loadout, state, now);
+                if (!Conditions.all(inst.def.conditions(), ctx)) continue;
+            }
+            if (inst.flatBonus) {
+                sum += inst.value;
+            } else if (inst.params().has("per_effect")) {
                 if (target == null) continue;
                 JsonObject pe = inst.params().getAsJsonObject("per_effect");
                 int n = EffectKinds.countEffects(target, pe.getAsJsonArray("effects"));
@@ -114,25 +129,20 @@ public final class EffectRuntime {
                 // 按主手刀上某附魔的等级折算（贪婪卷轴：抢夺 III 满值）
                 JsonObject se = inst.params().getAsJsonObject("scale_by_enchant");
                 var ench = net.minecraftforge.registries.ForgeRegistries.ENCHANTMENTS.getValue(
-                        new net.minecraft.resources.ResourceLocation(se.get("id").getAsString()));
+                        Dlc3Data.get().location(se.get("id").getAsString()));
                 int lv = ench == null ? 0 : player.getMainHandItem().getEnchantmentLevel(ench);
                 sum += inst.value * Math.min(1.0, lv / se.get("max").getAsDouble());
-            } else if (inst.params().has("scale_by_curse_count")) {
-                // 按主手刀上诅咒附魔的种数折算（千咒：4 种满值）
-                int n = 0;
-                for (var e : player.getMainHandItem().getAllEnchantments().keySet()) {
-                    if (e.isCurse()) n++;
-                }
-                sum += inst.value * Math.min(1.0, n / inst.params().get("scale_by_curse_count").getAsDouble());
-            } else if (inst.params().has("scale_by_enchant_count")) {
-                // 按主手刀上普通附魔（不含诅咒）的种数折算（宇宙卷轴：8 种满值）
-                int n = 0;
-                for (var e : player.getMainHandItem().getAllEnchantments().keySet()) {
-                    if (!e.isCurse()) n++;
-                }
-                sum += inst.value * Math.min(1.0, n / inst.params().get("scale_by_enchant_count").getAsDouble());
             } else {
-                sum += inst.value;
+                if (curses < 0) {
+                    curses = normalEnchants = 0;
+                    for (var e : player.getMainHandItem().getAllEnchantments().keySet()) {
+                        if (e.isCurse()) curses++;
+                        else normalEnchants++;
+                    }
+                }
+                boolean curse = inst.params().has("scale_by_curse_count");
+                double max = inst.params().get(curse ? "scale_by_curse_count" : "scale_by_enchant_count").getAsDouble();
+                sum += inst.value * Math.min(1.0, (curse ? curses : normalEnchants) / max);
             }
         }
         return sum;
@@ -141,7 +151,7 @@ public final class EffectRuntime {
     /** 连段入口（E01–E12）按动作判「首个有效直击」；其余入口本身就是一次性事件。 */
     static boolean isHitEntry(String entry) {
         if (entry == null || entry.length() < 3) return false;
-        int n = Integer.parseInt(entry.substring(1));
+        int n = Integer.parseInt(entry, 1, entry.length(), 10);
         return n >= 1 && n <= 12;
     }
 
@@ -152,21 +162,28 @@ public final class EffectRuntime {
     public static double mergeMultiplier(ServerPlayer player, LivingEntity target, String entry, Loadout loadout, PlayerState state,
                                          float amount) {
         if (entry == null) return 1;
+        List<EffectInstance> merges = loadout.mergesAt(entry);
+        if (merges.isEmpty()) return 1;
         long now = Scheduler.now();
-        EffectContext ctx = new EffectContext(player, target, entry, loadout, state, now);
+        EffectContext ctx = null;
         double bonus = 0;
-        for (EffectInstance inst : loadout.at(entry)) {
-            if (!"merge_hit".equals(inst.def.kind())) continue;
+        for (int i = 0; i < merges.size(); i++) {
+            EffectInstance inst = merges.get(i);
             if (!state.ready(inst.id(), now)) continue;
             // 先记「本动作已判」再判条件：带概率的条件（赌徒）每个动作只判一次
             if (inst.def.firstHitOnly() && !state.firedThisAction.add(inst.id())) continue;
-            if (!Conditions.all(inst.def.conditions(), ctx)) continue;
-            if (!com.tonywww.sdbf_dlc3_tetra.effect.Costs.canPay(ctx, inst)) continue;
-            com.tonywww.sdbf_dlc3_tetra.effect.Costs.pay(ctx, inst);
+            if (!inst.def.conditions().isEmpty() || inst.hasCost) {
+                if (ctx == null) ctx = new EffectContext(player, target, entry, loadout, state, now);
+                if (!Conditions.all(inst.def.conditions(), ctx)) continue;
+            }
+            if (inst.hasCost) {
+                if (!Costs.canPay(ctx, inst)) continue;
+                Costs.pay(ctx, inst);
+            }
             if (inst.params().has("consume_mark") && target != null) {
                 // 兑现标记（尖塔纹样、白垩胸针）
-                com.tonywww.sdbf_dlc3_tetra.state.TargetStates.get(target).consume(inst.params().get("consume_mark").getAsString(),
-                        player.getUUID(), now);
+                TargetStates.Target marks = TargetStates.peek(target);
+                if (marks != null) marks.consume(inst.params().get("consume_mark").getAsString(), player.getUUID(), now);
             }
             double add = inst.value;
             if (inst.params().has("random_range")) {
@@ -183,7 +200,7 @@ public final class EffectRuntime {
             }
             if (inst.params().has("capped") && inst.params().get("capped").getAsBoolean() && amount > 0) {
                 double b = Settlement.bladeAttack(player);
-                double cap = com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.get().balance.group(inst.tier).cap() * b;
+                double cap = Dlc3Data.get().balance.group(inst.tier).cap() * b;
                 double extra = amount * add;
                 if (extra > cap && b > 0) {
                     Settlement.grantOverflowWindow(player, inst, (extra - cap) / b);
@@ -193,7 +210,7 @@ public final class EffectRuntime {
             bonus += add;
             state.startCooldown(inst.id(), now, inst.def.cooldownSeconds());
             state.effectFired.put(inst.id(), now);
-            trace(player, state, String.format(Locale.ROOT, "%s 并入 %s +%.1f%%", entry, inst.def.name(), inst.value * 100));
+            if (state.trace) trace(player, state, String.format(Locale.ROOT, "%s 并入 %s +%.1f%%", entry, inst.def.name(), inst.value * 100));
         }
         return 1 + bonus;
     }
@@ -210,19 +227,21 @@ public final class EffectRuntime {
             state.nextHits.remove(n);
             if (n.until() < now) continue;
             JsonObject p = n.inst().params();
-            if (!com.tonywww.sdbf_dlc3_tetra.effect.Costs.canPay(player, state, loadout, p, now)) continue;
-            com.tonywww.sdbf_dlc3_tetra.effect.Costs.pay(player, state, loadout, p, now);
+            if (n.inst().hasCost) {
+                if (!Costs.canPay(player, state, loadout, p, now)) continue;
+                Costs.pay(player, state, loadout, p, now);
+            }
             double add = n.inst().value;
             if (p.has("capped") && p.get("capped").getAsBoolean() && amount > 0) {
                 double b = Settlement.bladeAttack(player);
-                double cap = com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.get().balance.group(n.inst().tier).cap() * b;
+                double cap = Dlc3Data.get().balance.group(n.inst().tier).cap() * b;
                 if (amount * add > cap && b > 0) {
                     Settlement.grantOverflowWindow(player, n.inst(), (amount * add - cap) / b);
                     add = cap / amount;
                 }
             }
             bonus += add;
-            trace(player, state, String.format(Locale.ROOT, "下一击 %s +%.1f%%", n.inst().def.name(), add * 100));
+            if (state.trace) trace(player, state, String.format(Locale.ROOT, "下一击 %s +%.1f%%", n.inst().def.name(), add * 100));
         }
         return 1 + bonus;
     }
@@ -234,8 +253,10 @@ public final class EffectRuntime {
     public static double defenseReduction(DamageSource source, Loadout loadout, PlayerState state, long now, LivingEntity victim) {
         double total = 0;
         EffectContext ctx = null;
-        for (EffectInstance inst : loadout.passives) {
-            if (!"defense".equals(inst.def.kind())) continue;
+        List<EffectInstance> effects = loadout.ofKind("defense");
+        for (int i = 0; i < effects.size(); i++) {
+            EffectInstance inst = effects.get(i);
+            JsonArray cats = inst.params().getAsJsonArray("categories");
             // 带条件的减伤（有动力时、生命低于、本玩家 B 系中段命中后）与付费的减伤（以太防护每次付营养）
             if (!inst.def.conditions().isEmpty() || inst.params().has("cost")) {
                 if (!(victim instanceof ServerPlayer player)) continue;
@@ -244,17 +265,16 @@ public final class EffectRuntime {
                             now, source);
                 }
                 if (!Conditions.all(inst.def.conditions(), ctx)) continue;
-                JsonArray cats0 = inst.params().has("categories") ? inst.params().getAsJsonArray("categories") : null;
-                if (cats0 != null && !matches(cats0, source, victim)) continue;
+                if (cats != null && !matches(cats, source, victim)) continue;
+                cats = null; // 付费前已经验证，不再查一次伤害标签。
                 if (inst.params().has("cost")) {
-                    if (!com.tonywww.sdbf_dlc3_tetra.effect.Costs.canPay(ctx, inst)) continue;
-                    com.tonywww.sdbf_dlc3_tetra.effect.Costs.pay(ctx, inst);
+                    if (!Costs.canPay(ctx, inst)) continue;
+                    Costs.pay(ctx, inst);
                 }
             }
             // after_hit_seconds：只在上一次受到敌对伤害后这么多秒内生效（阻尼、凝风反推）
             if (inst.params().has("after_hit_seconds")
                     && now - state.lastHostileHit > Math.round(inst.params().get("after_hit_seconds").getAsDouble() * 20)) continue;
-            JsonArray cats = inst.params().has("categories") ? inst.params().getAsJsonArray("categories") : null;
             if (cats != null && !matches(cats, source, victim)) continue;
             if (inst.params().has("per_resource")) {
                 // 按玩家资源层数计（宙斯盾：每格剩余动力），最多 max 层

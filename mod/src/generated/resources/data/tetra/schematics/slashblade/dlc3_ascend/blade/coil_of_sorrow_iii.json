@@ -9,9 +9,43 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/coil_of_sorrow"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/coil_of_sorrow"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:or",
+          "requirements": [
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_1_2/coil_of_sorrow",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_2_3/coil_of_sorrow",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/3_3_9/coil_of_sorrow",
+              "level": 3
+            },
+            {
+              "type": "tetra:improvement",
+              "improvement": "slashblade/dlc3_ascend/4_1_4/coil_of_sorrow",
+              "level": 4
+            }
+          ]
+        }
+      }
+    ]
   },
   "outcomes": [
     {

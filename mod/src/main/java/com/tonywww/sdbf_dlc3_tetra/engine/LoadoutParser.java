@@ -4,6 +4,7 @@ import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import mods.flammpfeil.slashblade.item.ItemSlashBlade;
+import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
@@ -33,6 +34,7 @@ public final class LoadoutParser {
     public static final String SLOT_HEX_RING = "hex_ring";
     /** 读取的饰品位：DLC 的锻核、咒戒，以及独立饰品所在的主包饰品位（主包饰品位只认本模组的物品）。 */
     public static final String[] CURIO_SLOTS = {SLOT_FORGE_HEART, SLOT_HEX_RING, "necklace", "hands", "feet", "head", "charm"};
+    static final java.util.Set<String> TRACKED_CURIOS = java.util.Set.of(CURIO_SLOTS);
     public static final String NAMESPACE = "sdbf_dlc3_tetra";
     private static final EquipmentSlot[] ARMOR = {EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET};
 
@@ -43,7 +45,7 @@ public final class LoadoutParser {
         Map<String, Integer> curioTiers = new HashMap<>();
 
         ItemStack blade = player.getMainHandItem();
-        if (isSlashBlade(blade) && blade.getItem() instanceof IModularItem item) {
+        if (blade.getItem() instanceof IModularItem item && isSlashBlade(blade)) {
             List<RawTrait> raw = new ArrayList<>();
             readBlade(blade, item, data::traits, raw, improvements);
             for (RawTrait r : raw) traits.add(withShares(data, r));
@@ -54,38 +56,49 @@ public final class LoadoutParser {
                 readArmor(stack, item, slot.getName(), improvements);
             }
         }
-        for (String slotId : CURIO_SLOTS) {
-            boolean dlcSlot = SLOT_FORGE_HEART.equals(slotId) || SLOT_HEX_RING.equals(slotId);
-            for (ItemStack stack : curios(player, slotId)) {
-                String itemId = Objects.toString(ForgeRegistries.ITEMS.getKey(stack.getItem()));
-                if (!dlcSlot && !itemId.startsWith(NAMESPACE + ":")) continue;
-                curioItems.add(itemId);
-                int tier = 1;
-                if (stack.getItem() instanceof IModularItem item) {
-                    // 饰品的档：模块变体上的 Tetra 效果 dlc3_tier（例如熔火之心的火芯）；几个模块都带档时取最高
-                    int variantMax = 0;
-                    for (ItemModule module : item.getAllModules(stack)) {
-                        variantMax = Math.max(variantMax, variantTier(module.getVariantData(stack)));
-                    }
-                    tier = Math.max(1, variantMax > 0 ? variantMax : item.getEffectLevel(stack, TIER_EFFECT));
-                    readImprovements(stack, item, "curio/" + slotId, improvements);
-                }
-                curioTiers.merge(itemId, tier, Math::max);
-                if (stack.getItem() instanceof IModularItem item) {
-                    // 模块变体也作为来源：「物品#变体 key」（例如动力核心的电机、活体核心的血清）；
-                    // 变体自带档时按自己的档（灾变之心的插件、炼金戒指的试剂各自定档），否则同饰品
-                    for (ItemModule module : item.getAllModules(stack)) {
-                        VariantData v = module.getVariantData(stack);
-                        if (v == null || v.key == null) continue;
-                        String key = itemId + "#" + v.key;
-                        int own = variantTier(v);
-                        curioItems.add(key);
-                        curioTiers.merge(key, own > 0 ? own : tier, Math::max);
+        long fingerprint = scanCurios(player, equipmentHash(player), (slotId, stack) ->
+                readCurio(stack, slotId, improvements, curioItems, curioTiers));
+        return build(data, traits, improvements, curioItems, curioTiers, fingerprint);
+    }
+
+    private static void readCurio(ItemStack stack, String slotId, List<Loadout.ImprovementRef> improvements,
+                                  List<String> curioItems, Map<String, Integer> curioTiers) {
+        var key = ForgeRegistries.ITEMS.getKey(stack.getItem());
+        if (!SLOT_FORGE_HEART.equals(slotId) && !SLOT_HEX_RING.equals(slotId)
+                && (key == null || !NAMESPACE.equals(key.getNamespace()))) return;
+        String itemId = Objects.toString(key);
+        curioItems.add(itemId);
+        if (!(stack.getItem() instanceof IModularItem item)) {
+            curioTiers.merge(itemId, 1, Math::max);
+            return;
+        }
+
+        // Tetra 的 getAllModules 会遍历 NBT 并创建集合。一次读取同时收集档位、变体和改造。
+        var modules = item.getAllModules(stack);
+        List<VariantData> variants = new ArrayList<>(modules.size());
+        int max = 0;
+        for (ItemModule module : modules) {
+            VariantData v = module.getVariantData(stack);
+            max = Math.max(max, variantTier(v));
+            if (v != null && v.key != null) variants.add(v);
+            if (module instanceof ItemModuleMajor major) {
+                for (ImprovementData imp : major.getImprovements(stack)) {
+                    if (imp != null && imp.key != null) {
+                        improvements.add(new Loadout.ImprovementRef("curio/" + slotId + "/" + module.getSlot(),
+                                imp.key, imp.level, imp.group, null, 1));
                     }
                 }
             }
         }
-        return build(data, traits, improvements, curioItems, curioTiers, fingerprint(player));
+        int tier = Math.max(1, max > 0 ? max : item.getEffectLevel(stack, TIER_EFFECT));
+        curioTiers.merge(itemId, tier, Math::max);
+        // 模块变体也是独立来源，优先取自己的档（如插件、试剂），否则跟随饰品。
+        for (VariantData v : variants) {
+            String variantKey = itemId + "#" + v.key;
+            int own = variantTier(v);
+            curioItems.add(variantKey);
+            curioTiers.merge(variantKey, own > 0 ? own : tier, Math::max);
+        }
     }
 
     /** 刀式改造的 key 前缀。 */
@@ -112,7 +125,7 @@ public final class LoadoutParser {
         for (ItemModule module : item.getAllModules(stack)) {
             VariantData variant = module.getVariantData(stack);
             String part = variant == null ? null : partOf(variant.key);
-            String material = variant == null ? null : variant.key.substring(variant.key.indexOf('/') + 1);
+            String material = variant == null || variant.key == null ? null : variant.key.substring(variant.key.indexOf('/') + 1);
             String socket = null;
             String wrap = null;
             int ascend = 0;
@@ -167,19 +180,6 @@ public final class LoadoutParser {
                 if (imp != null && imp.key != null) {
                     out.add(new Loadout.ImprovementRef("armor/" + piece + "/" + module.getSlot(), imp.key, imp.level,
                             imp.group, piece, weight));
-                }
-            }
-        }
-    }
-
-    private static void readImprovements(ItemStack stack, IModularItem item, String location, List<Loadout.ImprovementRef> out) {
-        for (ItemModule module : item.getAllModules(stack)) {
-            if (module instanceof ItemModuleMajor major) {
-                for (ImprovementData imp : major.getImprovements(stack)) {
-                    if (imp != null && imp.key != null) {
-                        out.add(new Loadout.ImprovementRef(location + "/" + module.getSlot(), imp.key, imp.level, imp.group,
-                                null, 1));
-                    }
                 }
             }
         }
@@ -240,8 +240,7 @@ public final class LoadoutParser {
             return true;
         };
         // 刀式（猎首的凶器）：改造组 dlc3_form 选定的刀式；没选时 default_form 的效果生效（强斩）
-        String chosenForm = improvements.stream().filter(i -> i.key().startsWith(FORM_PREFIX))
-                .map(i -> lastSegment(i.key())).findFirst().orElse(null);
+        String chosenForm = chosenForm(improvements);
         java.util.function.Predicate<Dlc3Data.EffectDef> allowed = def -> {
             if (!allowedBase.test(def)) return false;
             if (!def.params().has("form")) return true;
@@ -250,16 +249,30 @@ public final class LoadoutParser {
         };
         // 平衡调整方案的变体：按刀式、刀条词条或改造选定，都不符合时用效果本身的数值（体系第一套配装）
         Map<String, Dlc3Data.Tuning> tunings = new HashMap<>();
-        java.util.function.Function<Dlc3Data.EffectDef, Dlc3Data.Tuning> tuningOf = def -> tunings.computeIfAbsent(def.id(), k -> {
+        java.util.function.Function<Dlc3Data.EffectDef, Dlc3Data.Tuning> tuningOf = def -> {
+            if (def.variants().isEmpty()) return def.tuning();
+            Dlc3Data.Tuning cached = tunings.get(def.id());
+            if (cached != null) return cached;
             for (Dlc3Data.Variant v : def.variants()) {
                 boolean ok = v.form() != null ? v.form().equals(chosenForm)
                         : !v.traits().isEmpty() ? traitIds.containsAll(v.traits())
                         : v.improvements().stream().anyMatch(key -> hasImprovement(improvements, key));
-                if (ok) return v.tuning();
+                if (ok) {
+                    tunings.put(def.id(), v.tuning());
+                    return v.tuning();
+                }
             }
+            tunings.put(def.id(), def.tuning());
             return def.tuning();
-        });
+        };
         java.util.function.Function<Dlc3Data.EffectDef, EffectInstance> create = def -> new EffectInstance(def, tuningOf.apply(def));
+        java.util.function.Function<Dlc3Data.EffectDef, EffectInstance> instance = def -> {
+            EffectInstance existing = byId.get(def.id());
+            if (existing != null) return existing;
+            EffectInstance built = create.apply(def);
+            byId.put(def.id(), built);
+            return built;
+        };
         // 材料词条：同名效果按各部件份额相加，部件档不同时分别换算
         for (Loadout.PartTrait pt : traits) {
             for (Dlc3Data.EffectDef def : data.effectsByTrait.getOrDefault(pt.trait().trait(), List.of())) {
@@ -269,7 +282,7 @@ public final class LoadoutParser {
                 double v = t.value(pt.tier());
                 if (Double.isNaN(v)) continue;
                 double k = def.share() > 0 ? pt.shares() / def.share() : 1;
-                byId.computeIfAbsent(def.id(), x -> create.apply(def))
+                instance.apply(def)
                         .add(pt.tier(), pt.shares(), v * k, t.valueOut(pt.tier()) * k, pt.part() + ":" + pt.materialKey());
             }
         }
@@ -277,29 +290,26 @@ public final class LoadoutParser {
         // 只认一枚的效果（single_per_body）取头盔、胸甲、护腿、靴子顺序的第一件（两只靴子合算一件）。
         Map<String, String> singlePiece = new HashMap<>();
         for (Loadout.ImprovementRef imp : improvements) {
-            for (Map.Entry<String, List<Dlc3Data.EffectDef>> e : data.effectsByImprovement.entrySet()) {
-                if (!imp.key().startsWith(e.getKey())) continue;
-                for (Dlc3Data.EffectDef def : e.getValue()) {
-                    if (!allowed.test(def)) continue;
-                    boolean perLevel = def.flag("per_level");
-                    int tier = perLevel ? Math.min(imp.level(), 4) : imp.level();
-                    Dlc3Data.Tuning t = tuningOf.apply(def);
-                    double v = t.value(tier);
-                    if (Double.isNaN(v)) continue;
-                    double vo = t.valueOut(tier);
-                    if (perLevel) {
-                        v *= imp.level();
-                        vo *= imp.level();
-                    }
-                    if (def.flag("single_per_body") && imp.piece() != null) {
-                        // 护甲镶嵌的输出项全身只有一枚生效：各种输出项共用一个位置，取头盔、胸甲、护腿、靴子顺序的第一件；
-                        // 防御项只是同一种不叠加，不同镶嵌的防御照常生效
-                        String chosen = singlePiece.putIfAbsent(def.defensive() ? def.id() : "*", imp.piece());
-                        if (chosen != null && !chosen.equals(imp.piece())) continue;
-                    }
-                    byId.computeIfAbsent(def.id(), k -> create.apply(def))
-                            .add(tier, def.share() * imp.weight(), v * imp.weight(), vo * imp.weight(), imp.location() + ":" + imp.key());
+            for (Dlc3Data.EffectDef def : data.improvementEffects(imp.key())) {
+                if (!allowed.test(def)) continue;
+                boolean perLevel = def.flag("per_level");
+                int tier = perLevel ? Math.min(imp.level(), 4) : imp.level();
+                Dlc3Data.Tuning t = tuningOf.apply(def);
+                double v = t.value(tier);
+                if (Double.isNaN(v)) continue;
+                double vo = t.valueOut(tier);
+                if (perLevel) {
+                    v *= imp.level();
+                    vo *= imp.level();
                 }
+                if (def.flag("single_per_body") && imp.piece() != null) {
+                    // 护甲镶嵌的输出项全身只有一枚生效：各种输出项共用一个位置，取头盔、胸甲、护腿、靴子顺序的第一件；
+                    // 防御项只是同一种不叠加，不同镶嵌的防御照常生效
+                    String chosen = singlePiece.putIfAbsent(def.defensive() ? def.id() : "*", imp.piece());
+                    if (chosen != null && !chosen.equals(imp.piece())) continue;
+                }
+                instance.apply(def)
+                        .add(tier, def.share() * imp.weight(), v * imp.weight(), vo * imp.weight(), imp.location() + ":" + imp.key());
             }
         }
         // 饰品物品
@@ -310,7 +320,7 @@ public final class LoadoutParser {
                 Dlc3Data.Tuning t = tuningOf.apply(def);
                 double v = t.value(tier);
                 if (Double.isNaN(v)) continue;
-                byId.computeIfAbsent(def.id(), k -> create.apply(def)).add(tier, def.share(), v, t.valueOut(tier), itemId);
+                instance.apply(def).add(tier, def.share(), v, t.valueOut(tier), itemId);
             }
         }
         // 纹饰套装：改造组 dlc3_trim，key 的最后一段是纹样，等级是着色档；件数按护甲计（靴子每只半件），
@@ -333,7 +343,7 @@ public final class LoadoutParser {
                 Dlc3Data.Tuning t = tuningOf.apply(def);
                 double v = t.value(tier);
                 if (Double.isNaN(v)) continue;
-                byId.computeIfAbsent(def.id(), k -> create.apply(def))
+                instance.apply(def)
                         .add(tier, def.share(), v, t.valueOut(tier), "set:" + set.getKey() + "×" + pieces);
             }
         }
@@ -362,12 +372,11 @@ public final class LoadoutParser {
         }
         for (EffectInstance inst : pending) {
             List<String> targets = inst.def.mergeTargets();
-            if (targets.stream().noneMatch(byId::containsKey) && inst.def.flag("host_if_absent")) {
+            if (inst.def.flag("host_if_absent") && java.util.Collections.disjoint(targets, byId.keySet())) {
                 Dlc3Data.EffectDef hostDef = data.effectsById.get(targets.get(0));
                 if (hostDef != null) byId.put(hostDef.id(), create.apply(hostDef));
             }
         }
-        List<EffectInstance> mergedAway = new ArrayList<>();
         for (EffectInstance inst : pending) {
             for (String target : inst.def.mergeTargets()) {
                 EffectInstance into = byId.get(target);
@@ -382,7 +391,6 @@ public final class LoadoutParser {
                     break;
                 }
             }
-            mergedAway.add(inst);
         }
         // cap_value：并入后的数值上限（例如渊海纹样 2 件与水息的游速不叠加）
         for (EffectInstance inst : byId.values()) {
@@ -391,13 +399,13 @@ public final class LoadoutParser {
         // cap_group 与 group_cap：功能类的全身上限（触及、短时移速、特殊行动冷却），同组合计超出时按比例压回（2026-12-03 作者定）
         Map<String, double[]> groups = new HashMap<>();
         for (EffectInstance inst : byId.values()) {
-            if (mergedAway.contains(inst) || !inst.params().has("cap_group")) continue;
+            if (pending.contains(inst) || !inst.params().has("cap_group")) continue;
             double[] g = groups.computeIfAbsent(inst.params().get("cap_group").getAsString(), k -> new double[]{0, Double.MAX_VALUE});
             g[0] += inst.value;
             if (inst.params().has("group_cap")) g[1] = Math.min(g[1], inst.params().get("group_cap").getAsDouble());
         }
         for (EffectInstance inst : byId.values()) {
-            if (mergedAway.contains(inst) || !inst.params().has("cap_group")) continue;
+            if (pending.contains(inst) || !inst.params().has("cap_group")) continue;
             double[] g = groups.get(inst.params().get("cap_group").getAsString());
             if (g[0] > g[1] && g[0] > 0) inst.scale(g[1] / g[0]);
         }
@@ -406,7 +414,7 @@ public final class LoadoutParser {
         Map<String, Double> modifiers = new HashMap<>();
         List<EffectInstance> passivesAndActives = new ArrayList<>();
         for (EffectInstance inst : byId.values()) {
-            if (mergedAway.contains(inst)) continue;
+            if (pending.contains(inst)) continue;
             JsonObject p = inst.params();
             if ("modifier".equals(inst.def.kind())) {
                 // 改别的效果或资源的参数：target.param += add × 数值（打磨线的数值已乘等级）
@@ -415,17 +423,17 @@ public final class LoadoutParser {
             }
             if (p.has("after")) {
                 for (JsonElement id : p.getAsJsonArray("after")) {
-                    after.computeIfAbsent(id.getAsString(), k -> new ArrayList<>()).add(inst);
+                    after.computeIfAbsent(id.getAsString(), k -> new ArrayList<>(1)).add(inst);
                 }
             }
             String entry = inst.def.entry();
             if (inst.def.active() || entry == null || entry.equals("E20")) {
                 passivesAndActives.add(inst);
             } else {
-                byEntry.computeIfAbsent(entry, k -> new ArrayList<>()).add(inst);
+                byEntry.computeIfAbsent(entry, k -> new ArrayList<>(1)).add(inst);
                 if (p.has("also_entries")) {
                     for (JsonElement also : p.getAsJsonArray("also_entries")) {
-                        byEntry.computeIfAbsent(also.getAsString(), k -> new ArrayList<>()).add(inst);
+                        byEntry.computeIfAbsent(also.getAsString(), k -> new ArrayList<>(1)).add(inst);
                     }
                 }
             }
@@ -435,6 +443,13 @@ public final class LoadoutParser {
     }
 
     // ------------------------------------------------------------------ 工具
+
+    private static String chosenForm(List<Loadout.ImprovementRef> improvements) {
+        for (var imp : improvements) {
+            if (imp.key().startsWith(FORM_PREFIX)) return lastSegment(imp.key());
+        }
+        return null;
+    }
 
     /** 配装里有 key 前缀匹配的改造。 */
     static boolean hasImprovement(List<Loadout.ImprovementRef> improvements, String key) {
@@ -475,35 +490,81 @@ public final class LoadoutParser {
         return key.substring(key.lastIndexOf('/') + 1);
     }
 
-    public static List<ItemStack> curios(ServerPlayer player, String slotId) {
-        List<ItemStack> out = new ArrayList<>();
-        CuriosApi.getCuriosInventory(player).ifPresent(inv -> inv.getStacksHandler(slotId).ifPresent(handler -> {
-            for (int i = 0; i < handler.getSlots(); i++) {
-                ItemStack stack = handler.getStacks().getStackInSlot(i);
-                if (!stack.isEmpty()) out.add(stack);
-            }
-        }));
-        return out;
+    /** 主手和护甲只用于解析 Tetra，饰品还要识别普通物品及其完整档位数据。 */
+    public static long fingerprint(ServerPlayer player) {
+        return scanCurios(player, equipmentHash(player), null);
     }
 
-    /** 主手、四件护甲、两个饰品位的物品与 NBT 摘要，用来抽查漏掉的变化。 */
-    public static long fingerprint(ServerPlayer player) {
-        long h = stackHash(player.getMainHandItem());
-        for (EquipmentSlot slot : ARMOR) {
-            h = h * 31 + stackHash(player.getItemBySlot(slot));
-        }
+    private static long scanCurios(ServerPlayer player, long hash, java.util.function.BiConsumer<String, ItemStack> visitor) {
+        var inv = CuriosApi.getCuriosInventory(player).resolve().orElse(null);
+        if (inv == null) return hash;
         for (String slotId : CURIO_SLOTS) {
-            for (ItemStack stack : curios(player, slotId)) {
-                h = h * 31 + stackHash(stack);
+            hash = hash * 31 + slotId.hashCode();
+            var handler = inv.getStacksHandler(slotId).orElse(null);
+            if (handler == null) continue;
+            var stacks = handler.getStacks();
+            for (int i = 0; i < handler.getSlots(); i++) {
+                ItemStack stack = stacks.getStackInSlot(i);
+                if (stack.isEmpty()) continue;
+                if (visitor != null) visitor.accept(slotId, stack);
+                hash = hash * 31 + System.identityHashCode(stack.getItem());
+                hash = hash * 31 + Objects.hashCode(stack.getTag());
             }
         }
+        return hash;
+    }
+
+    private static long equipmentHash(ServerPlayer player) {
+        long h = modularHash(player.getMainHandItem(), true);
+        for (EquipmentSlot slot : ARMOR) h = h * 31 + modularHash(player.getItemBySlot(slot), false);
         return h;
     }
 
-    private static long stackHash(ItemStack stack) {
-        if (stack.isEmpty()) return 0;
+    private static long modularHash(ItemStack stack, boolean mainHand) {
+        if (!(stack.getItem() instanceof IModularItem) || (mainHand && !isSlashBlade(stack))) return 0;
         long h = System.identityHashCode(stack.getItem());
-        return h * 31 + (stack.getTag() == null ? 0 : stack.getTag().hashCode());
+        return h * 31 + moduleTagHash(stack.getTag());
+    }
+
+    // Tetra 6.9.0 的 tickHoningProgression 及 ItemModuleMajor.tickProgression 每次使用都会改进度。
+    // 最终得到的改造是「槽:改造键」，仍要重新解析。饰品、嵌套标签不走这条过滤。
+    private static boolean progressKey(String key) {
+        return "Damage".equals(key) || "honing_progress".equals(key) || "honing_available".equals(key)
+                || (key.endsWith("/settle_progress") && key.indexOf(':') < 0);
+    }
+
+    static int moduleTagHash(CompoundTag tag) {
+        if (tag == null) return 0;
+        int hash = 0;
+        for (String key : tag.getAllKeys()) {
+            if (!progressKey(key)) hash += key.hashCode() ^ Objects.hashCode(tag.get(key));
+        }
+        return hash;
+    }
+
+    static boolean sameModuleTags(CompoundTag a, CompoundTag b) {
+        if (a == b) return true;
+        int compared = 0;
+        if (a != null) {
+            for (String key : a.getAllKeys()) {
+                if (progressKey(key)) continue;
+                if (b == null || !Objects.equals(a.get(key), b.get(key))) return false;
+                compared++;
+            }
+        }
+        if (b == null || b.size() == compared) return true;
+        int relevant = 0;
+        for (String key : b.getAllKeys()) {
+            if (!progressKey(key)) relevant++;
+        }
+        return relevant == compared;
+    }
+
+    static boolean sameEquipmentInput(EquipmentSlot slot, ItemStack from, ItemStack to) {
+        if (!(from.getItem() instanceof IModularItem) && !(to.getItem() instanceof IModularItem)) return true;
+        return from.getItem() == to.getItem()
+                && (slot != EquipmentSlot.MAINHAND || isSlashBlade(from) == isSlashBlade(to))
+                && sameModuleTags(from.getTag(), to.getTag());
     }
 
     private LoadoutParser() {

@@ -9,14 +9,16 @@ import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.engine.EffectInstance;
 import com.tonywww.sdbf_dlc3_tetra.engine.Scheduler;
 import com.tonywww.sdbf_dlc3_tetra.engine.Settlement;
+import com.tonywww.sdbf_dlc3_tetra.registry.DlcMobEffects;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
 import com.tonywww.sdbf_dlc3_tetra.state.TargetStates;
-import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.level.entity.EntityTypeTest;
 import net.minecraft.world.entity.LightningBolt;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -183,7 +185,8 @@ public final class EffectKinds {
             int max = integer(p, "mark_max", 1);
             String markId = p.get("consume_mark").getAsString();
             boolean keep = ctx.loadout().modifier(markId, "keep_on_consume") > 0;
-            int stacks = TargetStates.get(target).consume(markId, ctx.player().getUUID(), ctx.now(), keep);
+            TargetStates.Target marks = TargetStates.peek(target);
+            int stacks = marks == null ? 0 : marks.consume(markId, ctx.player().getUUID(), ctx.now(), keep);
             if (stacks <= 0 && bool(p, "require_mark", true)) return false;
             multiplier *= Math.min(1.0, stacks / (double) max);
         }
@@ -218,11 +221,7 @@ public final class EffectKinds {
         int sideBlades = integer(p, "side_blades", 0) + integer(p, "parallel_blades", 0);
         List<LivingEntity> sideTargets = List.of();
         if (sideBlades > 0) {
-            List<LivingEntity> exclude = lineTargets;
-            sideTargets = nearbyEnemies(ctx.player(), target, num(p, "side_radius", 5), sideBlades + exclude.size(), true).stream()
-                    .filter(e -> !exclude.contains(e))
-                    .limit(sideBlades)
-                    .toList();
+            sideTargets = nearbyEnemies(ctx.player(), target, num(p, "side_radius", 5), sideBlades, true, lineTargets);
         }
         if (radius > 0) {
             secondary = nearbyEnemies(ctx.player(), target, radius, integer(p, "aoe_max", 2), bool(p, "aoe_front", false));
@@ -408,7 +407,8 @@ public final class EffectKinds {
                     AttributeModifier.Operation.MULTIPLY_TOTAL));
             long until = state.armorShredUntil;
             Scheduler.schedule(ticks, () -> {
-                if (TargetStates.get(target).armorShredUntil <= until) armor.removeModifier(SHRED_UUID);
+                TargetStates.Target current = TargetStates.peek(target);
+                if (current == null || current.armorShredUntil <= until) armor.removeModifier(SHRED_UUID);
             });
         }
         return true;
@@ -505,7 +505,7 @@ public final class EffectKinds {
     private static boolean attributeWindow(EffectContext ctx, EffectInstance inst) {
         JsonObject p = inst.params();
         ServerPlayer player = ctx.player();
-        var attr = ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation(p.get("attribute").getAsString()));
+        var attr = ForgeRegistries.ATTRIBUTES.getValue(Dlc3Data.get().location(p.get("attribute").getAsString()));
         AttributeInstance ai = attr == null ? null : player.getAttribute(attr);
         if (ai == null) return false;
         UUID uuid = WINDOW_UUIDS.computeIfAbsent(inst.id(), k -> UUID.nameUUIDFromBytes(("dlc3_window:" + k).getBytes()));
@@ -518,11 +518,13 @@ public final class EffectKinds {
         ai.addTransientModifier(new AttributeModifier(uuid, "DLC3 " + inst.id(), inst.value, op));
         int ticks = seconds(p, "duration", 12);
         long until = ctx.now() + ticks;
-        ctx.state().attributeWindows.put(inst.id(), until);
+        PlayerState state = ctx.state();
+        String effectId = inst.id();
+        state.attributeWindows.put(effectId, until);
         Scheduler.schedule(ticks, () -> {
-            Long current = ctx.state().attributeWindows.get(inst.id());
+            Long current = state.attributeWindows.get(effectId);
             if (current == null || current != until) return;
-            ctx.state().attributeWindows.remove(inst.id());
+            state.attributeWindows.remove(effectId);
             float oldMax = player.getMaxHealth();
             float health = player.getHealth();
             ai.removeModifier(uuid);
@@ -545,9 +547,10 @@ public final class EffectKinds {
     /** 进食（kind = gain_on_eat）：按这次恢复的饥饿值 × value 加资源（营养），配装有「资源 id.eat_bonus」修正时再乘 (1 + 修正)。 */
     public static void onEat(ServerPlayer player, com.tonywww.sdbf_dlc3_tetra.engine.Loadout loadout, PlayerState state,
                              int nutrition, long now) {
+        List<EffectInstance> effects = loadout.ofKind("gain_on_eat");
+        if (effects.isEmpty()) return;
         java.util.Set<String> done = new java.util.HashSet<>();
-        for (EffectInstance inst : loadout.passives) {
-            if (!"gain_on_eat".equals(inst.def.kind())) continue;
+        for (EffectInstance inst : effects) {
             JsonObject r = inst.params().getAsJsonObject("gain_resource");
             String id = r.get("id").getAsString();
             if (!done.add(id)) continue;
@@ -562,7 +565,7 @@ public final class EffectKinds {
      * water_affinity（玩家在水中时续水下呼吸与夜视，不显示粒子）。
      */
     public static void periodic(ServerPlayer player, com.tonywww.sdbf_dlc3_tetra.engine.Loadout loadout, PlayerState state, long now) {
-        for (EffectInstance inst : loadout.passives) {
+        for (EffectInstance inst : loadout.periodic) {
             String kind = inst.def.kind();
             if ("periodic_heal".equals(kind)) {
                 JsonObject p = inst.params();
@@ -612,10 +615,10 @@ public final class EffectKinds {
 
     /** 带标记时持续掉血（kind = mark_dot）：标记施加时开始，每 interval 一跳，标记消失就停；第一跳施加 first_effects。 */
     static void startMarkDots(EffectContext ctx, LivingEntity target, String markId) {
-        for (EffectInstance inst : ctx.loadout().passives) {
-            if (!"mark_dot".equals(inst.def.kind()) || !markId.equals(str(inst.params(), "mark", ""))) continue;
+        for (EffectInstance inst : ctx.loadout().ofKind("mark_dot")) {
+            if (!markId.equals(str(inst.params(), "mark", ""))) continue;
             TargetStates.Target state = TargetStates.get(target);
-            String key = inst.id() + ":" + ctx.player().getUUID();
+            var key = new TargetStates.Target.DotKey(inst.id(), ctx.player().getUUID());
             if (!state.dots.add(key)) continue;
             JsonObject p = inst.params();
             int interval = Math.max(1, seconds(p, "interval", 1));
@@ -645,7 +648,7 @@ public final class EffectKinds {
     static void applyEffects(LivingEntity target, com.google.gson.JsonArray list, long now) {
         for (JsonElement e : list) {
             JsonObject o = e.getAsJsonObject();
-            MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(o.get("effect").getAsString()));
+            MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(Dlc3Data.get().location(o.get("effect").getAsString()));
             if (effect == null) continue;
             int interval = seconds(o, "interval", 0);
             if (interval > 0 && !TargetStates.get(target).tryControl("effect:" + o.get("effect").getAsString(), interval, now)) continue;
@@ -657,7 +660,7 @@ public final class EffectKinds {
     public static int countEffects(LivingEntity entity, com.google.gson.JsonArray effects) {
         int n = 0;
         for (JsonElement e : effects) {
-            MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(e.getAsString()));
+            MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(Dlc3Data.get().location(e.getAsString()));
             if (effect != null && entity.hasEffect(effect)) n++;
         }
         return n;
@@ -857,7 +860,7 @@ public final class EffectKinds {
 
     private static void removeDisplay(LivingEntity entity, String id) {
         if (id == null) return;
-        MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(id));
+        MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(Dlc3Data.get().location(id));
         if (effect != null) entity.removeEffect(effect);
     }
 
@@ -867,9 +870,9 @@ public final class EffectKinds {
     }
 
     private static void applyDisplay(LivingEntity entity, String id, int ticks, int amplifier) {
-        MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(id));
+        MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(Dlc3Data.get().location(id));
         if (effect != null) {
-            entity.addEffect(new MobEffectInstance(effect, ticks, Math.max(0, amplifier), true, false, true));
+            DlcMobEffects.show(entity, effect, ticks, Math.max(0, amplifier));
         }
     }
 
@@ -878,6 +881,7 @@ public final class EffectKinds {
      */
     public static double effectiveValue(EffectContext ctx, EffectInstance inst) {
         double v = inst.value;
+        if (inst.merged.isEmpty()) return v;
         for (EffectInstance m : inst.merged) {
             if (!m.def.conditions().isEmpty() && !Conditions.all(m.def.conditions(), ctx)) v -= m.value;
         }
@@ -887,11 +891,17 @@ public final class EffectKinds {
     /** 生效时用的参数：带条件的并入项，条件满足时才合入它的 merge_params。 */
     public static JsonObject effectiveParams(EffectContext ctx, EffectInstance inst) {
         JsonObject p = inst.params();
+        if (inst.merged.isEmpty()) return p;
         for (EffectInstance m : inst.merged) {
             if (m.def.conditions().isEmpty() || !m.def.params().has("merge_params")) continue;
             if (!Conditions.all(m.def.conditions(), ctx)) continue;
-            p = p.deepCopy();
-            for (var e : m.def.params().getAsJsonObject("merge_params").entrySet()) p.add(e.getKey(), e.getValue().deepCopy());
+            // 原语只读参数。命中首个条件合并时复制顶层，后续覆盖仍按原顺序。
+            if (p == inst.params()) {
+                JsonObject copy = new JsonObject();
+                for (var e : p.entrySet()) copy.add(e.getKey(), e.getValue());
+                p = copy;
+            }
+            for (var e : m.def.params().getAsJsonObject("merge_params").entrySet()) p.add(e.getKey(), e.getValue());
         }
         return p;
     }
@@ -902,18 +912,13 @@ public final class EffectKinds {
         net.minecraft.world.phys.Vec3 start = player.getEyePosition();
         net.minecraft.world.phys.Vec3 dir = player.getLookAngle().normalize();
         net.minecraft.world.phys.AABB box = player.getBoundingBox().expandTowards(dir.scale(length)).inflate(1.5);
-        return player.level().getEntitiesOfClass(LivingEntity.class, box,
-                        e -> e != first && e != player && e.isAlive()
-                                && (e instanceof Enemy || (e instanceof Mob mob && mob.getTarget() == player)))
-                .stream()
-                .filter(e -> {
-                    net.minecraft.world.phys.Vec3 to = e.getBoundingBox().getCenter().subtract(start);
-                    double along = to.dot(dir);
-                    return along > 0 && along <= length && to.subtract(dir.scale(along)).length() <= 1.5 + e.getBbWidth() / 2;
-                })
-                .sorted((a, b) -> Double.compare(a.distanceToSqr(player), b.distanceToSqr(player)))
-                .limit(max)
-                .toList();
+        List<LivingEntity> candidates = player.level().getEntitiesOfClass(LivingEntity.class, box, e -> {
+            if (!isEnemy(player, first, e)) return false;
+            var to = e.getBoundingBox().getCenter().subtract(start);
+            double along = to.dot(dir);
+            return along > 0 && along <= length && to.subtract(dir.scale(along)).length() <= 1.5 + e.getBbWidth() / 2;
+        });
+        return TargetSelection.nearest(candidates, max, e -> e.distanceToSqr(player));
     }
 
     /** 剑气的表现：沿视线画一串横扫粒子。 */
@@ -934,15 +939,33 @@ public final class EffectKinds {
 
     /** front：只取玩家视线前方（水平夹角 90° 以内）的。 */
     public static List<LivingEntity> nearbyEnemies(ServerPlayer player, LivingEntity center, double radius, int max, boolean front) {
-        net.minecraft.world.phys.Vec3 look = player.getLookAngle().multiply(1, 0, 1);
-        return center.level().getEntitiesOfClass(LivingEntity.class, center.getBoundingBox().inflate(radius),
-                        e -> e != center && e != player && e.isAlive()
-                                && (e instanceof Enemy || (e instanceof Mob mob && mob.getTarget() == player))
-                                && (!front || e.position().subtract(player.position()).multiply(1, 0, 1).dot(look) > 0))
-                .stream()
-                .sorted((a, b) -> Double.compare(a.distanceToSqr(center), b.distanceToSqr(center)))
-                .limit(Math.max(0, max))
-                .toList();
+        return nearbyEnemies(player, center, radius, max, front, List.of());
+    }
+
+    private static List<LivingEntity> nearbyEnemies(ServerPlayer player, LivingEntity center, double radius, int max,
+                                                     boolean front, List<LivingEntity> exclude) {
+        if (max <= 0) return List.of();
+        var look = front ? player.getLookAngle() : null;
+        var candidates = center.level().getEntitiesOfClass(LivingEntity.class, center.getBoundingBox().inflate(radius),
+                e -> isEnemy(player, center, e) && (exclude.isEmpty() || !exclude.contains(e))
+                        && (!front || (e.getX() - player.getX()) * look.x + (e.getZ() - player.getZ()) * look.z > 0));
+        return TargetSelection.nearest(candidates, max, e -> e.distanceToSqr(center));
+    }
+
+    private static boolean isEnemy(ServerPlayer player, LivingEntity center, LivingEntity e) {
+        return e != center && e != player && e.isAlive()
+                && (e instanceof Enemy || (e instanceof Mob mob && mob.getTarget() == player));
+    }
+
+    private static final EntityTypeTest<Entity, LivingEntity> LIVING = EntityTypeTest.forClass(LivingEntity.class);
+
+    /** 仅用于数量条件。到达阈值后 Level 可提前终止区段遍历，无须计算距离及排序。 */
+    static int countEnemies(ServerPlayer player, LivingEntity center, double radius, int limit) {
+        if (limit <= 0) return 0;
+        List<LivingEntity> hits = new java.util.ArrayList<>(Math.min(limit, 16));
+        center.level().getEntities(LIVING, center.getBoundingBox().inflate(radius),
+                e -> isEnemy(player, center, e), hits, limit);
+        return hits.size();
     }
 
     static String str(JsonObject o, String key, String fallback) {

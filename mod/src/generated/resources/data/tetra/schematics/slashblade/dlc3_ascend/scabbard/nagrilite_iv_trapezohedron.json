@@ -9,9 +9,20 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "scabbard/nagrilite"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "scabbard/nagrilite"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_ascend/3_2_3/nagrilite",
+        "level": 3
+      }
+    ]
   },
   "outcomes": [
     {

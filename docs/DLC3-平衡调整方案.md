@@ -153,7 +153,7 @@
 ### 1.6 连段判定与结算规则（作者 2026-12-09 已批准）
 
 - **现状。** 模组在拔刀剑的命中事件 `SlashBladeEvent.HitEvent` 与护甲前的 `LivingHurtEvent` 里取这次命中所属的招式（见下一条），经 `EntryResolver` 把招式 id 映射到入口（`_end` 子状态归到所属招式）。连段族用同一份数据：招式 id → 族（A：`combo_a1`–`combo_a5`、`combo_a4_ex`；B：`combo_b1`–`combo_b7`、`combo_b_end*`；C：`combo_c`；空中：`upperslash*`、`aerial_rave_*`、`aerial_cleave*`；迅冲：`rapid_slash*`、`rising_star*`），与 `entries.json` 同源，加一列即可。SA 招式（`judgement_cut`、`void_slash` 等）不属于任何族，SA、幻影剑与派生伤害看玩家最近一次连段招式的族。
-- **精度。** 斩击由 `AttackManager.doSlash` 生成斩击实体 `EntitySlashEffect`，实体在之后的刻里结算命中再发 `HitEvent`。招式最后一两刻发出的斩击可能在玩家已进入下一招后才命中，这时主手拔刀剑能力的 `ISlashBladeState#getComboSeq()` 已是下一招，多出在两系衔接处（例如 A4 接 B1）。SenDims 1.1.10 起在斩击实体加入世界时记下发出者当时的招式，命中结算期间由 `ComboHitContext.current(attacker)` 查询（需求与实现见 [SenDims 连段命中需求](DLC3-SenDims连段命中需求.md)），只在服务端记录，不影响刀光显示与光影兼容。`EventRouter` 在 `HitEvent` 与 `LivingHurtEvent` 里先查它判入口与连段族，贯虹认 SA 的命中也先查它；不是斩击实体造成的命中（幻影剑、直接伤害等）退回 `getComboSeq()`。用斩击实体出招的 SA 记的是 SA 自己的招式，查不到入口，也不改连段族。
+- **精度。** 斩击由 `AttackManager.doSlash` 生成斩击实体 `EntitySlashEffect`，实体在之后的刻里结算命中再发 `HitEvent`。招式最后一两刻发出的斩击可能在玩家已进入下一招后才命中，这时主手拔刀剑能力的 `ISlashBladeState#getComboSeq()` 已是下一招，多出在两系衔接处（例如 A4 接 B1）。SenDims 1.1.10 起在斩击实体加入世界时记下发出者当时的招式，命中结算期间由 `ComboHitContext.current(attacker)` 查询（需求与实现见 [SenDims 连段命中需求](DLC3-SenDims连段命中需求.md)），只在服务端记录，不影响刀光显示与光影兼容。`EventRouter` 在 `HitEvent` 与 `LivingHurtEvent` 里先查它判入口与连段族，贯虹用这项记录识别斩击，用生成时的招式识别 SA 投射物，直接伤害可查当前招式。用斩击实体出招的 SA 记的是 SA 自己的招式，查不到入口，也不改连段族。
 - **条件 `combo_family`（单一手法用，新条件，已批准）。** 参数 `family`：A、B、C、aerial、rush。A、B、C、aerial：本次命中来自该系招式即成立；rush：迅冲斩、升龙斩之后 3 秒内成立（迅冲是起手招）。闪避手法沿用已有的 `recent_dodge`（3 秒）。
 - **轮换中（不需要新原语）。** 写成已有条件的组合：各段关键入口的 `recent_entry`（秒数 = 一轮循环 + 2 秒）全部成立，且 `combo_family` 属于轮换里的连段。
 - **两种数值。** 两类增强效果与轮换中的专属入口带「连段内」「连段外」两个数值，导出写成 `values` 与 `values_out`。常驻属性（暴击、每击元素、刀剑伤害系数等）若属于这几类，改由 DLC 在命中时按条件取值，不再用常驻属性修饰。
@@ -950,7 +950,7 @@
 - **小凝风刃。** 条件改为 `recent_effect wind_blade 10`，风之力体系文档已同步；改造的玩家描述改为「凝风刃触发后不久，B 系中段的首个命中放出小凝风刃，造成风伤。」（英文同步，作者 2026-12-09 批准），FTB 章节「Tetra 拓展」的风之力说明同步改。
 - **内容包。** 怪物生命倍率换成第 1.8 节的新表（1.x 不再加倍率）。
 - **取整（作者 2026-12-09）。** 导出给模组的数值（连段内、连段外与变体，升格的攻击修饰与刀魂强化）按 export.py 的 `nice` 取整：100、10、5、1、0.5、0.1、0.05、0.01 的倍数里改动不超过 5% 的最粗一级，都超过时保持原值，百分数按百分数取整。效果的 2734 个数值里 2258 个有改动，平均 1.6%、最多 5%。取整前的导出数据按模组规则重现第 2 节的 14076 次验证运行（差别小于 0.001%）；取整后同样的运行有 98% 在 ±3.6% 内。渊海的水柱（9.56 → 10）、潮汐（6.69 → 7）与冰霜的碎冰、凝滞起初让渊海 4.x、冰霜·凝滞 4.x 的主打手法偏离 +13.3%、−6.1%（超上限部分走的溢出随之放大缩小），这四条效果里改动超过 1% 的数值改为再细一级（9.5、6.5 等）。之后主打手法（134 组配装与阶段组）全部在 ±5% 内、131 组在 ±3.4% 内，偏差最大的是暴击·赌徒、猎首·横扫 4.x −4.5%，渊海 4.x +1.5%、冰霜·凝滞 4.x −4.1%；换打法 6160 组里 41 组比取整前高 3% 以上，最多 +11.6%。
-- **命中所属的招式（2026-12-09）。** `EventRouter` 判入口与连段族、`ChargeTracker` 认贯虹的 SA 命中，都先查 SenDims 的 `ComboHitContext`，取不到时退回 `getComboSeq()`；`mods.toml` 的 SenDims 依赖改为 1.1.10 起。
+- **命中所属的招式。** `EventRouter` 判入口与连段族时先查 SenDims 的 `ComboHitContext`，取不到时查 `getComboSeq()`。贯虹从当前 SA 的首次有效命中开启 8 tick 窗口，投射物在生成时记录所属 SA。
 - **待办。** 全部改动未进游戏，等作者统一验收。
 
 ## 6. 重跑

@@ -4,14 +4,20 @@
 
 ## 1. 拔刀剑
 
-主包 SlashBladeTetra 的拔刀剑有刀条、刀柄、刀鞘、刀镡和刀魂五个模块。各模块接受 `tetra:slashblade/<部件>/`、`tetra:slashblade/shared/`、`tetra:shared/` 前缀的改造，同一 `group` 内的改造互斥。DLC3 只新增改造组，不改主包模块。
+主包 SlashBladeTetra 的拔刀剑有刀条、刀柄、刀鞘、刀镡和刀魂五个模块。各模块接受 `tetra:slashblade/<部件>/`、`tetra:slashblade/shared/`、`tetra:shared/` 前缀的改造，同一 `group` 内的改造互斥。
+
+**完整度**　正式刀条（含易碎刀条）、刀柄、刀鞘和刀镡各提供 1 点。初始无名部件提供 0 点，刀魂位不参与这 4 点。凑齐四个正式部件即可承担刃形、血槽、鞘芯合计 4 点的消耗，符合各阶段按这三项同时可用的平衡预算。高档替换低档，完整度按当前改造计算一次。刀魂灌注、厚卷轴等增益另计。
+
+完整度在 Tetra 展开拔刀剑模块变体时设定。原材料的完整度参数保留给护甲和其他工具，换材料无需按材料原有的完整度重新配装。
+
+**逐级施工**　每条改造线在当前部位只开放下一档。没有同项改造时开放实际最低档，满档后不再显示。换路线从新路线的最低档开始，换回时也要重新施工。左右靴、头盔与胸甲等部位分别检查。雷劫刃失败后按退回的实际等级重新判断可做档位。
 
 | 配装位 | Tetra 位置 | 改造组 | 放什么 | 输出／防御份额 | 完整度成本 |
 | --- | --- | --- | --- | --- | --- |
-| 刀条材料 | `slashblade/blade` 模块材料 | — | DLC 刀条材料（metal、wood、bone、gem、stone；易碎刀条另加 fibre、skin、fabric、scale、misc）。材料自带的体系词条 | 10／0 | 材料自带 |
-| 刀柄材料 | `slashblade/handle` 模块材料 | — | DLC 刀柄材料（metal、wood、bone、rod） | 4／0 | 材料自带 |
-| 刀鞘材料 | `slashblade/scabbard` 模块材料 | — | DLC 刀鞘材料（fibre、skin、fabric、metal、wood、scale、misc） | 4／2 | 材料自带 |
-| 刀镡材料 | `slashblade/tsuba` 模块材料 | — | DLC 刀镡材料 | 3／2 | 材料自带 |
+| 刀条材料 | `slashblade/blade` 模块材料 | — | DLC 刀条材料（metal、wood、bone、gem、stone；易碎刀条另加 fibre、skin、fabric、scale、misc）。材料自带的体系词条 | 10／0 | 提供 1 |
+| 刀柄材料 | `slashblade/handle` 模块材料 | — | DLC 刀柄材料（metal、wood、bone、rod） | 4／0 | 提供 1 |
+| 刀鞘材料 | `slashblade/scabbard` 模块材料 | — | DLC 刀鞘材料（fibre、skin、fabric、metal、wood、scale、misc） | 4／2 | 提供 1 |
+| 刀镡材料 | `slashblade/tsuba` 模块材料 | — | DLC 刀镡材料 | 3／2 | 提供 1 |
 | 缠带 | 刀柄改造 | 主包 `wrap` | DLC 缠带材料（skin、fabric、fibre）。主包缠带本身给攻速与攻击 +10%，DLC 缠带在此基础上带体系词条 | 4／2 | 0 |
 | 镶嵌 | 刀镡改造 | 主包 `socket` | DLC 镶嵌材料。新建独立类别 `tetra:dlc3_socket/`，只挂在 `socket` 组，不会变成刀条或刀鞘材料 | 8／4 | 0 |
 | 血槽 | 刀条改造 | `dlc3_fuller` | 各体系的血槽改造，共 16 种（见第 5 节），一把刀一项 | 10／0 | 1 |

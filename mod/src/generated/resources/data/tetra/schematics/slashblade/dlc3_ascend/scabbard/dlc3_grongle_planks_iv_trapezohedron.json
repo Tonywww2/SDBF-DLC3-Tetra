@@ -9,9 +9,20 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "scabbard/dlc3_grongle_planks"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "scabbard/dlc3_grongle_planks"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_ascend/3_2_3/dlc3_grongle_planks",
+        "level": 3
+      }
+    ]
   },
   "outcomes": [
     {

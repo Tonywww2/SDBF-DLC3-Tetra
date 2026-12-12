@@ -25,14 +25,14 @@ public abstract class LivingEntityMixin {
     @Inject(method = "canStandOnFluid", at = @At("HEAD"), cancellable = true)
     private void sdbf_dlc3_tetra$standOnFluid(FluidState fluid, CallbackInfoReturnable<Boolean> cir) {
         LivingEntity self = (LivingEntity) (Object) this;
-        if (!(self instanceof Player)) return;
+        if (!(self instanceof Player) || self.isShiftKeyDown() || fluid.isEmpty()) return;
         // 碰撞检测每刻会问很多次，饰品只在每刻第一次时读
         if (sdbf_dlc3_tetra$walkTick != self.tickCount) {
             sdbf_dlc3_tetra$walkTick = self.tickCount;
             sdbf_dlc3_tetra$walkMask = FluidWalk.mask(self);
         }
         int mask = sdbf_dlc3_tetra$walkMask;
-        if (mask == 0 || self.isShiftKeyDown()) return;
+        if (mask == 0) return;
         if ((mask & FluidWalk.WATER_BIT) != 0 && fluid.is(FluidTags.WATER)
                 || (mask & FluidWalk.LAVA_BIT) != 0 && fluid.is(FluidTags.LAVA)) {
             cir.setReturnValue(true);

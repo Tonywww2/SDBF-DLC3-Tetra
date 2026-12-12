@@ -11,7 +11,6 @@ import net.minecraftforge.event.entity.living.LivingEquipmentChangeEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.server.ServerLifecycleHooks;
 import top.theillusivec4.curios.api.event.CurioChangeEvent;
 
 import java.util.Map;
@@ -29,24 +28,30 @@ public final class ProfileCache {
 
     public static Loadout get(ServerPlayer player) {
         Loadout cached = CACHE.get(player.getUUID());
-        if (cached != null) return cached;
+        return cached != null ? cached : rebuild(player);
+    }
+
+    private static Loadout rebuild(ServerPlayer player) {
         Loadout built = LoadoutParser.parse(player, Dlc3Data.get());
         CACHE.put(player.getUUID(), built);
         // 分连段内外的数值先按玩家当前的连段族取值，属性修饰按这个值写入
-        Families.refresh(player, built, PlayerState.get(player), Scheduler.now());
+        Families.initialize(built, PlayerState.get(player), Scheduler.now());
         AttributeApplier.apply(player, built);
         return built;
     }
 
-    /** 已有档案时直接返回，不触发解析（给只关心「有没有 DLC 配装」的热路径用）。 */
+    /** 热路径读缓存，首次缺失时同步补建。 */
     public static Loadout peek(ServerPlayer player) {
-        Loadout cached = CACHE.get(player.getUUID());
-        return cached != null ? cached : get(player);
+        return get(player);
     }
 
     public static void invalidate(ServerPlayer player) {
-        CACHE.remove(player.getUUID());
-        get(player);
+        rebuild(player);
+    }
+
+    static void clear() {
+        CACHE.clear();
+        rebuildAll = false;
     }
 
     /** 数据重载后：下一个服务端 tick 为所有在线玩家重建。 */
@@ -62,6 +67,8 @@ public final class ProfileCache {
             if (event.getSlot() == EquipmentSlot.MAINHAND && event.getFrom().getItem() != event.getTo().getItem()) {
                 PlayerState.get(player).onBladeChange(player);
             }
+            if (CACHE.containsKey(player.getUUID())
+                    && LoadoutParser.sameEquipmentInput(event.getSlot(), event.getFrom(), event.getTo())) return;
             invalidate(player);
         }
     }
@@ -69,7 +76,7 @@ public final class ProfileCache {
     @SubscribeEvent
     public static void onCurioChange(CurioChangeEvent event) {
         if (event.getEntity() instanceof ServerPlayer player
-                && java.util.Arrays.asList(LoadoutParser.CURIO_SLOTS).contains(event.getIdentifier())) {
+                && LoadoutParser.TRACKED_CURIOS.contains(event.getIdentifier())) {
             invalidate(player);
         }
     }
@@ -111,12 +118,11 @@ public final class ProfileCache {
     @SubscribeEvent
     public static void onServerTick(TickEvent.ServerTickEvent event) {
         if (event.phase != TickEvent.Phase.END) return;
-        MinecraftServer server = ServerLifecycleHooks.getCurrentServer();
-        if (server == null) return;
+        MinecraftServer server = event.getServer();
         int tick = server.getTickCount();
         if (rebuildAll) {
             rebuildAll = false;
-            server.getPlayerList().getPlayers().forEach(ProfileCache::invalidate);
+            server.getPlayerList().getPlayers().forEach(ProfileCache::get);
             return;
         }
         for (ServerPlayer player : server.getPlayerList().getPlayers()) {

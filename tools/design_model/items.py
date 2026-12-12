@@ -16,6 +16,11 @@ ITEMS = {
     '岩浆膏': 'minecraft:magma_cream',
     # 标签
     '钢锭': '#forge:ingots/steel', '霜钢锭': '#forge:ingots/froststeel',
+    # 汇流来世
+    '坚固化石': 'confluence:sturdy_fossil', '组织样本': 'confluence:tissue_sample',
+    '水晶碎块': 'confluence:crystal_shards', '狱石锭': 'confluence:hellstone_ingot',
+    '力量之魂': 'confluence:soul_of_might', '视域之魂': 'confluence:soul_of_sight',
+    '飞翔之魂': 'confluence:soul_of_flight',
     # 其他模组与主包
     '瓶装云': 'quark:bottled_cloud', '冰霜炸弹': 'twilightforest:ice_bomb', '娜迦鳞片': 'twilightforest:naga_scale',
     '极地毛皮': 'twilightforest:arctic_fur', '雪怪首领毛皮': 'twilightforest:alpha_yeti_fur',

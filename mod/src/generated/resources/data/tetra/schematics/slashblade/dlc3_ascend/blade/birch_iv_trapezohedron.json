@@ -9,9 +9,23 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/birch"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/birch"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "slashblade/dlc3_ascend/4_1_4/birch",
+          "level": 4
+        }
+      }
+    ]
   },
   "outcomes": [
     {

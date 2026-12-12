@@ -85,7 +85,7 @@ dependencies {
     }
 }
 
-// Mixin：阻力靴的水上、熔岩行走（LivingEntity#canStandOnFluid）与猪鼻纹样的猪灵中立（PiglinAi#isWearingGold）
+// Mixin：阻力靴、猪鼻纹样、拔刀剑部件完整度与工作台施工前置检查
 mixin {
     add sourceSets.main, "${mod_id}.refmap.json"
     config "${mod_id}.mixins.json"
@@ -128,4 +128,25 @@ tasks.named('jar', Jar).configure {
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
+}
+
+// 复用本机已映射的 Forge 与整合包依赖。测试入口不打进模组，也不需要启动 Minecraft。
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+
+tasks.register('checkDlc3Effects', JavaExec) {
+    group = 'verification'
+    description = '验证 DLC3 配装和效果结算，附加 -Pdlc3Bench=true 可运行离线微基准。'
+    dependsOn testClasses
+    classpath = sourceSets.test.output + sourceSets.main.output + sourceSets.main.compileClasspath
+    mainClass = 'com.tonywww.sdbf_dlc3_tetra.engine.PerfChecks'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(17) }
+    minHeapSize = '256m'
+    maxHeapSize = '512m'
+    systemProperty 'file.encoding', 'UTF-8'
+    args file('src/generated/resources/data/sdbf_dlc3_tetra/dlc3').absolutePath
+    if (project.findProperty('dlc3Bench') == 'true') args '--bench'
+}
+
+tasks.named('check') {
+    dependsOn 'checkDlc3Effects'
 }

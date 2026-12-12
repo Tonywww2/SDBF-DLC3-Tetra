@@ -78,7 +78,7 @@ class Sim:
         # 玩家状态
         self.cd, self.windows, self.res, self.res_last = {}, {}, {}, {}
         self.armed, self.next_hits, self.fired_action, self.fired_sa = [], [], set(), {}
-        self.sa_id, self.sa_tick, self.sa_charge, self.sa_first, self.sa_follow = 0, NEVER, 0.0, False, False
+        self.sa_id, self.sa_tick, self.sa_charge, self.sa_first_tick, self.sa_follow = 0, NEVER, 0.0, NEVER, False
         self.charge_floor, self.charge_floor_until, self.charge_storage, self.charge_storage_until = 0.0, NEVER, 0.0, NEVER
         self.last_kill = self.last_dodge = self.last_hostile = self.last_move = NEVER
         self.last_entry, self.last_attacker = {}, None
@@ -847,19 +847,20 @@ class Sim:
             parts[inst.id] = add
         return 1 + bonus, parts
 
-    def followup(self, kind, spawned_after_sa):
-        if not self.lo or not self.sa_follow or self.now - self.sa_tick > 100:
+    def followup(self, sa_hit_id):
+        if not self.lo or not self.sa_follow or sa_hit_id != self.sa_id:
             return 0.0, None
-        if kind == 'sa' or (kind == 'phantom' and spawned_after_sa):
-            if not self.sa_first:
-                self.sa_first = True
-                return 0.0, None
+        if self.sa_first_tick == NEVER:
+            if self.now - self.sa_tick <= 100:
+                self.sa_first_tick = self.now
+            return 0.0, None
+        if self.now - self.sa_first_tick <= 8:
             inst = next((i for i in self.lo.passives if i.kind == 'sa_followup'), None)
             if inst:
                 return inst.value * self.sa_charge ** 2, inst.id
         return 0.0, None
 
-    def direct_hit(self, target, m, kind, entry=None, spawned_after_sa=False):
+    def direct_hit(self, target, m, kind, entry=None, sa_hit_id=None):
         """玩家的一次直接伤害（普攻、SA、超 SA、幻影剑）。"""
         if target is None or not target.alive:
             return
@@ -894,7 +895,7 @@ class Sim:
             contrib[target.vuln_src] = contrib.get(target.vuln_src, 0) + v
         bonus, wparts = self.damage_bonus()
         cb, cparts = self.cond_bonus(target, False)
-        fb, fid = self.followup(kind, spawned_after_sa)
+        fb, fid = self.followup(sa_hit_id)
         so = target.shred_over[0] if target.shred_over[1] > self.now else 0.0
         for k, x in list(wparts.items()) + list(cparts.items()):
             contrib[k] = contrib.get(k, 0) + x
@@ -1163,7 +1164,7 @@ class Sim:
         self.sa_charge = min(1.0, max(p, floor) + storage)
         self.sa_id += 1
         self.sa_tick = self.now
-        self.sa_first = False
+        self.sa_first_tick = NEVER
         if self.lo:
             for inst in self.lo.by_id.values():
                 cs = inst.params.get('charge_storage')
@@ -1179,13 +1180,13 @@ class Sim:
         self.action, self.action_air = 'sa', False
         self.fire('E13', None)
         for off, m in SA['hits']:
-            def h(m=m):
+            def h(m=m, cast=self.sa_id):
                 t = self.main()
                 if t is None:
                     return
-                self.direct_hit(t, m, 'sa')
+                self.direct_hit(t, m, 'sa', sa_hit_id=cast)
                 for o in self.others(t, 10):
-                    self.direct_hit(o, m, 'sa')
+                    self.direct_hit(o, m, 'sa', sa_hit_id=cast)
             self.at(self.now + extra + off, h)
         return SA['ticks'] + extra
 
@@ -1208,7 +1209,6 @@ class Sim:
     def volley(self):
         spawn = self.now
         self.count_phi('volley')
-        after_sa = self.now - self.sa_tick <= 100
         state = {'first': True}
         for i in range(VOLLEY['swords']):
             def h(state=state):
@@ -1218,7 +1218,7 @@ class Sim:
                 if state['first']:
                     state['first'] = False
                     self.fire('E15', t)
-                self.direct_hit(t, VOLLEY['m'], 'phantom', spawned_after_sa=after_sa)
+                self.direct_hit(t, VOLLEY['m'], 'phantom')
             self.at(spawn + VOLLEY['first'] + i * VOLLEY['spacing'], h)
 
     # ------------------------------------------------------------------ 主循环

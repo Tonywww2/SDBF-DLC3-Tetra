@@ -10,12 +10,22 @@ import net.minecraft.resources.ResourceLocation;
 public final class EntryResolver {
     public static String entry(ResourceLocation combo) {
         if (combo == null) return null;
-        var map = Dlc3Data.get().comboToEntry;
-        String path = combo.getPath();
-        String entry = map.get(path);
-        if (entry != null) return entry;
-        String base = path.replaceAll("_end\\d*$", "");
-        return base.equals(path) ? null : map.get(base);
+        Dlc3Data data = Dlc3Data.get();
+        return resolve(data, data.comboToEntry, combo.getPath());
+    }
+
+    static String resolve(Dlc3Data data, java.util.Map<String, String> map, String path) {
+        String match = map.get(path);
+        if (match != null) return match;
+        int end = baseLength(path);
+        return end == path.length() ? null : map.get(data.comboBase(path, end));
+    }
+
+    // 与原 _end[0-9]*$ 规则一致，未知连段不会在每次命中时编译正则。
+    static int baseLength(String path) {
+        int end = path.length();
+        while (end > 0 && path.charAt(end - 1) >= '0' && path.charAt(end - 1) <= '9') end--;
+        return path.startsWith("_end", end - 4) ? end - 4 : path.length();
     }
 
     private EntryResolver() {

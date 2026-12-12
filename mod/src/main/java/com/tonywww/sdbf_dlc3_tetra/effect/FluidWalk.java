@@ -20,15 +20,19 @@ public final class FluidWalk {
     }
 
     public static int mask(LivingEntity entity) {
-        int[] mask = {0};
-        CuriosApi.getCuriosInventory(entity).ifPresent(inv -> inv.getStacksHandler("feet").ifPresent(handler -> {
-            for (int i = 0; i < handler.getSlots(); i++) {
-                ItemStack stack = handler.getStacks().getStackInSlot(i);
-                if (stack.isEmpty() || !(stack.getItem() instanceof IModularItem item)) continue;
-                if (item.getEffectLevel(stack, WATER) > 0) mask[0] |= WATER_BIT;
-                if (item.getEffectLevel(stack, LAVA) > 0) mask[0] |= LAVA_BIT;
-            }
-        }));
-        return mask[0];
+        var inv = CuriosApi.getCuriosInventory(entity).resolve().orElse(null);
+        if (inv == null) return 0;
+        var handler = inv.getStacksHandler("feet").orElse(null);
+        if (handler == null) return 0;
+        var stacks = handler.getStacks();
+        int mask = 0;
+        for (int i = 0; i < handler.getSlots(); i++) {
+            ItemStack stack = stacks.getStackInSlot(i);
+            if (stack.isEmpty() || !(stack.getItem() instanceof IModularItem item)) continue;
+            if ((mask & WATER_BIT) == 0 && item.getEffectLevel(stack, WATER) > 0) mask |= WATER_BIT;
+            if ((mask & LAVA_BIT) == 0 && item.getEffectLevel(stack, LAVA) > 0) mask |= LAVA_BIT;
+            if (mask == (WATER_BIT | LAVA_BIT)) break;
+        }
+        return mask;
     }
 }

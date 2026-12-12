@@ -2,6 +2,8 @@ package com.tonywww.sdbf_dlc3_tetra.registry;
 
 import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
 import net.minecraft.world.effect.MobEffect;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -39,6 +41,16 @@ public final class DlcMobEffects {
 
     public static RegistryObject<MobEffect> display(String name, MobEffectCategory category, int color) {
         return EFFECTS.register(name, () -> new DisplayEffect(category, color));
+    }
+
+    /** 同一刻多次命中仍逐次结算资源和增伤，只跳过完全相同的 DLC 显示图标。 */
+    public static void show(LivingEntity entity, MobEffect effect, int ticks, int amplifier) {
+        if (effect instanceof DisplayEffect && effect.getCategory() == MobEffectCategory.BENEFICIAL) {
+            MobEffectInstance current = entity.getEffect(effect);
+            if (current != null && current.getDuration() == ticks && current.getAmplifier() == amplifier
+                    && current.isAmbient() && !current.isVisible() && current.showIcon()) return;
+        }
+        entity.addEffect(new MobEffectInstance(effect, ticks, amplifier, true, false, true));
     }
 
     public static final class DisplayEffect extends MobEffect {

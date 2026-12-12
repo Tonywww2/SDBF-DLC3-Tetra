@@ -1,0 +1,1346 @@
+[
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_1_3/mercury_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 50
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_1_3/regalium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 30
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_1_3/rendium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 55
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_1_3/void_core",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 15
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_2/alter_amethyst",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 60
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_2/crystalized_chorus",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_2/crystalized_menril_chunk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_2/mercury_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_2/rendium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/alter_amethyst",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/alter_basalz",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/chorus_glass",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/crystalized_chorus",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/crystalized_menril_chunk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_brute_tusk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    },
+    "effects": {
+      "RefineStrengthening": 11
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_corrupted_crystalotus",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 60
+    },
+    "effects": {
+      "RefineStrengthening": 18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_depthrock",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    },
+    "effects": {
+      "RefineStrengthening": 12
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_dragon_bone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    },
+    "effects": {
+      "RefineStrengthening": 11
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_koboleton_bone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    },
+    "effects": {
+      "RefineStrengthening": 13
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_prismarine_shard",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 65
+    },
+    "effects": {
+      "RefineStrengthening": 20
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/dlc3_shiverstone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    },
+    "effects": {
+      "RefineStrengthening": 12
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/infernal_spire_block",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/mercury_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/myalite_crystal",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 60
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/regalium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/rendium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/venus_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/virilux",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/void_core",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 45
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_2_3/void_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_1/chorus_glass",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_2/alter_basalz",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_2/dlc3_dragon_bone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    },
+    "effects": {
+      "RefineStrengthening": 14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_2/infernal_spire_block",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_2/venus_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_2/virilux",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 90
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/alter_basalz",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/crystalized_chorus",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/dlc3_dragon_bone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 15
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/infernal_spire_block",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/mercury_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/rendium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/venus_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_3/void_core",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_4/dlc3_brute_tusk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 16
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_4/regalium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_4/virilux",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/alter_amethyst",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/alter_basalz",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/crystalized_menril_chunk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/dlc3_dragon_bone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 16
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/infernal_spire_block",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_5/venus_stone",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_6/chorus_glass",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_6/dlc3_brute_tusk",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 16
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_6/regalium",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_7/chorus_glass",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_7/void_core",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/3_3_8/virilux",
+    "level": 3,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/advanced_control_crystal",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/awakened_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/basalz_rod",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/chorus_glass",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/diamond",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/dlc3_orange_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 9
+    },
+    "effects": {
+      "RefineStrengthening": 2.8
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/lacrima",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 65
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/obsidian",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/silica_rich_asteroid_rock",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/unity_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/virilux",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_1/void_core",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 75
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/bio_crystal",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/crystalized_chorus",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/dlc3_blue_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 32
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/dlc3_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 32
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/mercury_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/rendium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_2/royal_jelly",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/alter_basalz",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/basalz_rod",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/bizarre_matter_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 70
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/chaotic_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/chaotic_truth",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/crystalized_chorus",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_blue_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_brute_tusk",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_dragon_bone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 17
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 33
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_red_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 16
+    },
+    "effects": {
+      "RefineStrengthening": 5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/dlc3_violet_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 16
+    },
+    "effects": {
+      "RefineStrengthening": 5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/emerald",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/infernal_spire_block",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/mercury_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/obsidian",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 150
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/regalium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/rendium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/royal_jelly",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/unity_shard",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/venus_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/void_core",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_3/wyvern_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/advanced_control_crystal",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/alter_amethyst",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/alter_basalz",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/alter_chorus",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/amethyst",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/ancient_soul",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 12
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/andesite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/awakened_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/basalz_rod",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 150
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/bio_crystal",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/bizarre_matter_dust",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/blackstone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/bone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/chaotic_core",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/chaotic_truth",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/chorus_glass",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/crystalized_chorus",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/crystalized_menril_chunk",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/diamond",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/diorite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_asteroid_rock",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    },
+    "effects": {
+      "RefineStrengthening": 14
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_black_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_blue_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_bone_block",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    },
+    "effects": {
+      "RefineStrengthening": 20
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_brute_tusk",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_corrupted_crystalotus",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 95
+    },
+    "effects": {
+      "RefineStrengthening": 28
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_depthrock",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 20
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_dragon_bone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 18
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_green_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_heart_of_the_sea",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_ice",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 35
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_koboleton_bone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    },
+    "effects": {
+      "RefineStrengthening": 20
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_nether_brick",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 120
+    },
+    "effects": {
+      "RefineStrengthening": 21
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_orange_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_prismarine_shard",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    },
+    "effects": {
+      "RefineStrengthening": 30
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_red_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_reinforced_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22
+    },
+    "effects": {
+      "RefineStrengthening": 4
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_saturn_cobblestone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 22
+    },
+    "effects": {
+      "RefineStrengthening": 4
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_shiverstone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    },
+    "effects": {
+      "RefineStrengthening": 20
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_violet_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_wasteland_earth",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    },
+    "effects": {
+      "RefineStrengthening": 22
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_white_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/dlc3_yellow_corundum_cluster",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 20
+    },
+    "effects": {
+      "RefineStrengthening": 6.5
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/emerald",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/flint",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 150
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/granite",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/infernal_spire_block",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/lacrima",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 80
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/mercury_stone",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 130
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/myalite_crystal",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/obsidian",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 150
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/regalium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 110
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/rendium",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 140
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/royal_jelly",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 40
+    }
+  },
+  {
+    "key": "slashblade/dlc3_ascend_brittle/4_1_4/silica_rich_asteroid_rock",
+    "level": 4,
+    "group": "dlc3_ascend",
+    "attributes": {
+      "generic.attack_damage": 100
+    }
+  }
+]

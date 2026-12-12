@@ -102,16 +102,19 @@ public class WhetstoneItem extends Item {
         return InteractionResultHolder.consume(stone);
     }
 
-    /** 储能磨刀石的存量与溢出标记：每秒看一次主手、副手与护甲上的 Tetra 物品。 */
+    private static final EquipmentSlot[] STOCK_SLOTS = EquipmentSlot.values();
+
+    /** 每秒检查主手、副手与护甲中带储能或溢出标记的 Tetra 物品。 */
     public static void tickStock(ServerPlayer player) {
-        for (EquipmentSlot slot : EquipmentSlot.values()) {
+        for (EquipmentSlot slot : STOCK_SLOTS) {
             ItemStack stack = player.getItemBySlot(slot);
             if (stack.isEmpty() || stack.getTag() == null || !(stack.getItem() instanceof IModularItem item)) continue;
             CompoundTag tag = stack.getTag();
-            int progress = item.getHoningProgress(stack);
-            int limit = item.getHoningLimit(stack);
-            if (tag.getBoolean(OVERFLOWED) && progress < limit) tag.remove(OVERFLOWED);
             int stock = tag.getInt(STOCK);
+            boolean overflowed = tag.getBoolean(OVERFLOWED);
+            if (!overflowed && stock <= 0) continue;
+            int progress = item.getHoningProgress(stack);
+            if (overflowed && progress < item.getHoningLimit(stack)) tag.remove(OVERFLOWED);
             if (stock > 0 && progress == 0 && item.canGainHoneProgress(stack)) {
                 addProgress(stack, 0.25);
                 if (stock > 1) tag.putInt(STOCK, stock - 1);

@@ -12,13 +12,13 @@ ServerEvents.recipes(event => {
 
     event.shapeless(Item.of('sdbf_dlc3_tetra:scarlet_neodymium_ingot', 4), [
         'nuclearcraft:niobium_titanium_electromagnet',
-        '4x minecraft:copper_ingot',
+        '2x confluence:crimtane_ingot',
         'minecraft:redstone_block'
     ]).id('sdbf_dlc3_tetra:scarlet_neodymium_ingot')
 
     event.shapeless(Item.of('sdbf_dlc3_tetra:azure_neodymium_ingot', 4), [
         'nuclearcraft:niobium_titanium_electromagnet',
-        '4x minecraft:iron_ingot',
+        '2x confluence:demonite_ingot',
         '2x aether:zanite_gemstone'
     ]).id('sdbf_dlc3_tetra:azure_neodymium_ingot')
 })

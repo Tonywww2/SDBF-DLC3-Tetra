@@ -555,9 +555,10 @@ public final class RiftManager {
     @SubscribeEvent
     public static void onEntityJoin(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide()) return;
-        Entity entity = event.getEntity();
-        if (!entity.getPersistentData().hasUUID(RiftSpawner.MOB_TAG)) return;
-        if (!SESSIONS.containsKey(entity.getPersistentData().getUUID(RiftSpawner.MOB_TAG))) event.setCanceled(true);
+        // RiftSpawner 只给 Mob 写会话标记。避免为幻影剑、掉落物等实体创建 Forge 持久化 NBT。
+        if (!(event.getEntity() instanceof Mob mob)) return;
+        var tag = mob.getPersistentData();
+        if (tag.hasUUID(RiftSpawner.MOB_TAG) && !SESSIONS.containsKey(tag.getUUID(RiftSpawner.MOB_TAG))) event.setCanceled(true);
     }
 
     @SubscribeEvent

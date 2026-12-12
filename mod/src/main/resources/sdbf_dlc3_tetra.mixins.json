@@ -7,7 +7,9 @@
   "mixins": [
     "LivingEntityMixin",
     "MobEffectInstanceAccessor",
-    "PiglinAiMixin"
+    "PiglinAiMixin",
+    "ModuleRegistryMixin",
+    "WorkbenchTileMixin"
   ],
   "injectors": {
     "defaultRequire": 1

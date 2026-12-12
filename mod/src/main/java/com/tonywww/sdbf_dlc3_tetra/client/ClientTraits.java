@@ -23,8 +23,9 @@ import java.util.zip.GZIPInputStream;
 public final class ClientTraits {
     private static volatile Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits = Map.of();
     private static volatile Map<String, String> names = Map.of();
-    /** 「t|词条|配装位」「i|改造 key」→ {触发, 冷却秒}。 */
+    /** 词条按「t|词条|配装位」查找，改造按原始 key 查找，值为触发和冷却秒数。 */
     private static volatile Map<String, String[]> info = Map.of();
+    private static volatile Map<String, String[]> improvements = Map.of();
 
     /** 词条在某配装位上的触发与冷却，没有时为 null。 */
     public static String[] traitInfo(String trait, String slot) {
@@ -33,12 +34,14 @@ public final class ClientTraits {
 
     /** 改造（按 key 前缀匹配）的触发与冷却，没有时为 null。 */
     public static String[] improvementInfo(String key) {
-        String[] best = null;
+        var index = improvements;
+        String[] best = index.get(key);
+        if (best != null) return best;
+        // 通配改造沿用最长前缀规则，去除 i| 前缀的工作已在数据同步时完成。
         int bestLength = -1;
-        for (Map.Entry<String, String[]> e : info.entrySet()) {
-            if (!e.getKey().startsWith("i|")) continue;
-            String prefix = e.getKey().substring(2);
-            if (key.startsWith(prefix) && prefix.length() > bestLength) {
+        for (Map.Entry<String, String[]> e : index.entrySet()) {
+            String prefix = e.getKey();
+            if (prefix.length() > bestLength && key.startsWith(prefix)) {
                 best = e.getValue();
                 bestLength = prefix.length();
             }
@@ -76,15 +79,19 @@ public final class ClientTraits {
                 t.put(slot.getKey(), byMaterial);
             }
             Map<String, String[]> i = new HashMap<>();
+            Map<String, String[]> byImprovement = new HashMap<>();
             if (root.has("info")) {
                 for (Map.Entry<String, JsonElement> e : root.getAsJsonObject("info").entrySet()) {
                     var arr = e.getValue().getAsJsonArray();
-                    i.put(e.getKey(), new String[]{arr.get(0).getAsString(), Double.toString(arr.get(1).getAsDouble())});
+                    String[] value = {arr.get(0).getAsString(), Double.toString(arr.get(1).getAsDouble())};
+                    if (e.getKey().startsWith("i|")) byImprovement.put(e.getKey().substring(2), value);
+                    else i.put(e.getKey(), value);
                 }
             }
             names = n;
             traits = t;
             info = i;
+            improvements = byImprovement;
         } catch (IOException | RuntimeException e) {
             SdbfDlc3Tetra.LOGGER.error("DLC3：物品提示数据读取失败", e);
         }

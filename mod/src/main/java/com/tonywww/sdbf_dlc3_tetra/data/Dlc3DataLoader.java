@@ -4,6 +4,7 @@ import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
+import com.google.gson.JsonPrimitive;
 import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
 import com.tonywww.sdbf_dlc3_tetra.engine.ProfileCache;
 import net.minecraft.resources.ResourceLocation;
@@ -272,11 +273,34 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
         }
     }
 
+    /** 只转换可原样写回的普通数值，非标准表示和超出范围的整数仍交给 Gson。 */
+    private static JsonElement prepareNumbers(JsonElement value) {
+        if (value.isJsonObject()) {
+            for (var entry : value.getAsJsonObject().entrySet()) {
+                entry.setValue(prepareNumbers(entry.getValue()));
+            }
+        } else if (value.isJsonArray()) {
+            var array = value.getAsJsonArray();
+            for (int i = 0; i < array.size(); i++) array.set(i, prepareNumbers(array.get(i)));
+        } else if (value.isJsonPrimitive() && value.getAsJsonPrimitive().isNumber()) {
+            String raw = value.getAsString();
+            double d = value.getAsDouble();
+            if (d >= Integer.MIN_VALUE && d <= Integer.MAX_VALUE) {
+                if (Integer.toString((int) d).equals(raw)) return new JsonPrimitive((int) d);
+                if (Double.toString(d).equals(raw)) return new JsonPrimitive(d);
+            }
+        }
+        return value;
+    }
+
     private static void parseEffects(ResourceLocation file, JsonObject json, List<Dlc3Data.EffectDef> out, List<String> errors) {
         String system = json.get("system").getAsString();
         for (JsonElement el : json.getAsJsonArray("effects")) {
             JsonObject e = el.getAsJsonObject();
             try {
+                // Gson 默认保留数字原文，getAsDouble 会在每次命中时重新解析。
+                if (e.has("params")) prepareNumbers(e.get("params"));
+                String merge = str(e, "merge_into", null);
                 JsonObject source = e.getAsJsonObject("source");
                 String sourceType = source.get("type").getAsString();
                 String sourceKey = source.get("key").getAsString();
@@ -302,7 +326,7 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                         sourceKey, List.copyOf(sourceKeys), pieces, List.copyOf(slots), num(e, "share", 0), bool(e, "defensive", false),
                         str(e, "entry", null), num(e, "cooldown", 0), bool(e, "first_hit_only", true),
                         e.get("kind").getAsString(), e.has("params") ? e.getAsJsonObject("params") : new JsonObject(),
-                        values, str(e, "merge_into", null), conditions, bool(e, "active", false), tuning,
+                        values, merge == null ? List.of() : List.of(merge.split(",")), conditions, bool(e, "active", false), tuning,
                         List.copyOf(variants)));
             } catch (RuntimeException ex) {
                 errors.add(file + " / " + e.get("id") + ": " + ex.getMessage());

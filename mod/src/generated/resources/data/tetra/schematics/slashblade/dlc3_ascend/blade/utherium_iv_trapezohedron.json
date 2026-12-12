@@ -9,9 +9,20 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/utherium"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/utherium"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_ascend/3_2_3/utherium",
+        "level": 3
+      }
+    ]
   },
   "outcomes": [
     {

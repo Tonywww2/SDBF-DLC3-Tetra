@@ -91,7 +91,8 @@
 | 铜 | Tetra 与主包 `copper` | 1.1.0 | metal | — | 雷鸣 1 档 | — |
 | 紫水晶 | 主包 `amethyst` | 1.1.3 | gem | 唤雷 1 档 | 雷鸣 1 档（镡） | 雷鸣 1 档（镶嵌） |
 | 紫晶石 | 主包 `zanite_gemstone` | 1.2.1 | gem | 唤雷 1 档 | 雷鸣 1 档（镡） | 雷鸣 1 档（镶嵌） |
-| 震动合金 | 主包 `vibrant_alloy_ingot` | 2.1.0 | metal | 唤雷 2 档 | 雷鸣 2 档 | — |
+| 震动合金 | 主包 `vibrant_alloy_ingot` | 2.1.0 | metal | 唤雷 2 档 | 雷鸣 2 档（柄、鞘） | — |
+| 钴 | 主包 `cobalt` | 2.1.0 | metal | — | 雷鸣 2 档（镡） | — |
 | 门瑞欧结晶 | 主包 `crystalized_menril_chunk` | 2.1.0 | gem | 唤雷 2 档 | 雷鸣 2 档（镡） | 雷鸣 2 档（镶嵌） |
 | 双层电容 `enderio:double_layer_capacitor` | DLC 镶嵌材料 | 2.3 | dlc3_socket | — | — | 雷鸣 2 档（镶嵌） |
 | 星空循环组件 | 主包 `galatic_cycle_component` | 3.2.2 | metal | 唤雷 3 档 | 雷鸣 3 档 | — |
@@ -159,7 +160,7 @@
 | 548 | `socket/guardian_cube` | 2.3 | DLC 镶嵌材料：双层电容 |
 | 594 | `socket/immortal_embryo` | 2.2.4 | 雷灵 II（原永恒胚胎，蕴灵并入） |
 
-雷霆体系的配装选项：1.x 13 项、2.x 13 项、3.x 16 项、4.x 24 项。雷系在 1.x 最容易入门（铜、紫水晶、避雷针），4.x 主要靠升格和改造 IV 档延续。
+雷霆体系的配装选项：1.x 13 项、2.x 14 项、3.x 17 项、4.x 25 项。雷系在 1.x 最容易入门（铜、紫水晶、避雷针），4.x 主要靠升格和改造 IV 档延续。
 
 ## 7. 验收
 

@@ -534,6 +534,61 @@ def read_tetra_material_stats(main):
             stats[k] = (d['primary'], d.get('secondary') or 0)
     return stats
 
+def write_ascend_improvements(folder, improvements):
+    # mutil 把每个 JSON 作为字符串同步，Minecraft 的上限是 32,767 个 UTF-16 代码单元。
+    # mutil 载入时会给每条改造附加 sources 字段，当前模组显示名使每条增加 33 个字符。
+    # 为该字段预留 48 个字符。同一部件目录下的各文件由 Tetra 一起加载。
+    limit = 30_000
+    source_overhead = 48
+    parts = [[]]
+    size = 2  # 数组的方括号
+    for improvement in sorted(improvements, key=lambda i: i['key']):
+        entry_size = len(json.dumps(improvement, ensure_ascii=True, separators=(',', ':'))) + source_overhead
+        if entry_size + 2 > limit:
+            raise ValueError(f'升格改造超出 Tetra 同步长度预算：{folder}/{improvement["key"]}')
+        part = parts[-1]
+        if part and size + 1 + entry_size > limit:
+            part = []
+            parts.append(part)
+            size = 2
+        size += entry_size + (1 if part else 0)
+        part.append(improvement)
+    for index, part in enumerate(parts, start=1):
+        suffix = '' if index == 1 else f'_{index:02d}'
+        write(f'data/tetra/improvements/slashblade/{folder}/dlc3_ascend{suffix}.json', part)
+
+
+def any_requirement(options):
+    if not options:
+        raise ValueError('原理图的候选前置不能为空')
+    return options[0] if len(options) == 1 else {'type': 'tetra:or', 'requirements': options}
+
+
+def step_requirement(key, level, first):
+    """首档只在本部位未装同项时出现。后续档按同一改造的精确等级匹配。"""
+    has = {'type': 'tetra:improvement', 'improvement': key}
+    if level == first:
+        return {'type': 'tetra:not', 'requirement': has}
+    return {**has, 'level': level - 1}
+
+
+def ascend_requirement(by_group, group):
+    """同一材料、同一部位的各催化配方。不同子阶段生成不同的改造 key。"""
+    by_tier = {}
+    for recipes in by_group.values():
+        for outcome in recipes:
+            for key, tier in outcome['improvements'].items():
+                by_tier.setdefault(tier, set()).add(key)
+    tier, = {level for outcome in by_group[group] for level in outcome['improvements'].values()}
+    first = tier == min(by_tier)
+    # 首档排除已经做过的所有档（含更高档），避免降级。IV 接受本材料的任一 III 催化。
+    choices = [{'type': 'tetra:improvement', 'improvement': key, 'level': level}
+               for level, keys in sorted(by_tier.items()) if first or level == tier - 1
+               for key in sorted(keys)]
+    has = any_requirement(choices)
+    return {'type': 'tetra:not', 'requirement': has} if first else has
+
+
 def export_ascend(entries, dlc_stats):
     ref = json.load(open(os.path.join(HERE, 'main_tetra_reference.json'), encoding='utf-8'))
     by_name = {r['name'].replace(' ', ''): r for r in ref['materials']}
@@ -621,7 +676,8 @@ def export_ascend(entries, dlc_stats):
             for grp, outs in by_group.items():
                 medium, count = ASCEND_GROUPS[grp][:2]
                 if prefix:
-                    req = {'type': 'tetra:module', 'material': f'{prefix}/{re.escape(e["key"])}'}
+                    # Tetra 6.9 的 material 会补斜线并当正则用，完整变体键应使用 variant。
+                    req = {'type': 'tetra:module', 'variant': f'{prefix}/{e["key"]}'}
                 elif slot == 'socket':
                     base = 'slashblade/dlc3_socket/' if e['category'] == 'dlc3_socket' else 'slashblade/socket/'
                     req = {'type': 'tetra:improvement', 'improvement': base + e['key']}
@@ -630,12 +686,12 @@ def export_ascend(entries, dlc_stats):
                 write(f'data/tetra/schematics/slashblade/dlc3_ascend/{slot}/{e["key"]}_{grp}.json',
                       {'localizationKey': f'{NS}/ascend_{grp}', 'slots': [schematic_slot], 'materialSlotCount': 2,
                        'displayType': 'improvement', 'glyph': {'textureX': 112, 'textureY': 240},
-                       'requirement': req,
+                       'preview': 'applicable',
+                       'requirement': {'type': 'tetra:and', 'requirements': [req, ascend_requirement(by_group, grp)]},
                        'outcomes': outs + [{'materialSlot': 1, 'material': {'items': [medium], 'count': count}}]})
                 schematics += 1
     for folder, imps in improvements.items():
-        write(f'data/tetra/improvements/slashblade/{folder}/dlc3_ascend.json',
-              sorted(imps, key=lambda i: i['key']))
+        write_ascend_improvements(folder, imps)
     lang = {'zh_cn': {}, 'en_us': {}}
     kind_name = {'slashblade/dlc3_ascend': ('部件', 'part'), 'slashblade/dlc3_ascend_brittle': ('部件', 'part'),
                  'slashblade/dlc3_ascend_socket': ('镶嵌', 'socket'), 'slashblade/dlc3_ascend_wrap': ('缠带', 'wrap')}
@@ -1004,6 +1060,7 @@ def export_systems(entries):
             if hone:
                 obj.update({'hone': True, 'rarity': 'hone'})
             if requirement:
+                obj['preview'] = 'applicable'
                 obj['requirement'] = requirement
             obj['outcomes'] = outcomes
             write(path, obj)
@@ -1024,6 +1081,8 @@ def export_systems(entries):
                 tiers = {t: [[c['template']], [col]] for t, col in c['coloring'].items()}
             else:
                 tiers = c['tiers']
+            if sorted(tiers) != list(range(min(tiers), max(tiers) + 1)):
+                raise ValueError(f'{key} 的改造等级不连续：{sorted(tiers)}')
             for tier, cells in sorted(tiers.items()):
                 if len(cells) > 3:
                     warn(f'{name}：{c["name"]} {ROMAN[tier]} 有 {len(cells)} 个材料格，Tetra 工作台最多 3 格')
@@ -1035,7 +1094,8 @@ def export_systems(entries):
                     labels = [('主料', 'Main Material'), ('辅料', 'Secondary Material'), ('辅料', 'Secondary Material')]
                 used = [item_of(n) for cell in cells for n, _ in cell]
                 loc = f'{group}/{short}_{tier}'
-                desc, desc_en, requirement = c['desc'], e_desc, None
+                desc, desc_en = c['desc'], e_desc
+                requirement = step_requirement(key, tier, min(tiers))
                 if c.get('tribulation'):
                     # 渡劫：数据原理图不单独出现，由模组的 TribulationSchematic 包装并按成功率判定
                     rate = c['tribulation'][tier]
@@ -1057,10 +1117,7 @@ def export_systems(entries):
             for level, material in sorted(mod.HONE_LEVELS.items()):
                 tier = min(level, 4)
                 cells = [[(material[0], material[1])]] if isinstance(material, tuple) else material
-                if level == first:
-                    req = {'type': 'tetra:not', 'requirement': {'type': 'tetra:improvement', 'improvement': key}}
-                else:
-                    req = {'type': 'tetra:improvement', 'improvement': key, 'level': level - 1}
+                req = step_requirement(key, level, first)
                 if h.get('requires'):
                     # 打磨线要求刀上已有某项改造（例如神怒打磨要求刃形装神怒长槊）
                     req = {'type': 'tetra:and', 'requirements': [req, {'type': 'tetra:improvement', 'improvement': h['requires']}]}
@@ -1076,8 +1133,7 @@ def export_systems(entries):
             # 刀式（猎首的凶器）：刀条上的一组改造，四选一，不分档；只在刀条材料带 FORM_TRAIT 词条时出现
             keys = sorted({(t['slot'], e['key']) for e in entries for t in e['traits']
                            if t['trait'] == mod.FORM_TRAIT and t['slot'] in ('blade', 'brittle_blade')})
-            regex = '|'.join(f'{slot}/{re.escape(k)}' for slot, k in keys)
-            req = {'type': 'tetra:module', 'material': f'({regex})'}
+            req = any_requirement([{'type': 'tetra:module', 'variant': f'{slot}/{k}'} for slot, k in keys])
             for f in forms:
                 key = f['key']
                 short = key.split('/')[-1]
@@ -1278,6 +1334,7 @@ def export_rift(R, item_of, en, subs, lang, counts):
         obj = {'localizationKey': f'{NS}/{loc}', 'slots': slots, 'materialSlotCount': cells, 'displayType': display,
                'glyph': GLYPH['improvement']}
         if requirement:
+            obj['preview'] = 'applicable'
             obj['requirement'] = requirement
         obj['outcomes'] = outcomes
         write(f'data/tetra/schematics/{rel}.json', obj)
@@ -1321,8 +1378,7 @@ def export_rift(R, item_of, en, subs, lang, counts):
     imps = []
     for level, o in sorted(R['overclock'].items()):
         imps.append({'key': 'rift_pearl/overclock', 'level': level, 'group': 'rift_overclock'})
-        req = ({'type': 'tetra:not', 'requirement': {'type': 'tetra:improvement', 'improvement': 'rift_pearl/overclock'}}
-               if level == 1 else {'type': 'tetra:improvement', 'improvement': 'rift_pearl/overclock', 'level': level - 1})
+        req = step_requirement('rift_pearl/overclock', level, 1)
         outcomes = []
         for i, (n, count) in enumerate(o['items']):
             oc = {'materialSlot': i, 'material': material_json(item_of(n), count)}

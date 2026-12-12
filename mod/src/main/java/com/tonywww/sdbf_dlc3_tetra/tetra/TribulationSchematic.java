@@ -36,8 +36,10 @@ public final class TribulationSchematic implements UpgradeSchematic {
 
     private final String key;
     private final ResourceLocation delegateKey;
+    private final int tier;
 
     private TribulationSchematic(int tier) {
+        this.tier = tier;
         this.key = SdbfDlc3Tetra.MOD_ID + "/tribulation_" + tier;
         this.delegateKey = new ResourceLocation("tetra", DATA_PREFIX + tier);
     }
@@ -54,10 +56,17 @@ public final class TribulationSchematic implements UpgradeSchematic {
         return s == this ? null : s;
     }
 
+    private boolean canAdvance(ItemStack stack, String slot) {
+        return "slashblade/blade".equals(slot) && stack.getItem() instanceof IModularItem item
+                && item.getModuleFromSlot(stack, slot) instanceof ItemModuleMajor major
+                && major.acceptsImprovementLevel(IMPROVEMENT, tier)
+                && WorkbenchRules.canAdvanceTribulation(major.getImprovementLevel(stack, IMPROVEMENT), tier);
+    }
+
     @Override
     public ItemStack applyUpgrade(ItemStack itemStack, ItemStack[] materials, boolean consumeMaterials, String slot, Player player) {
         UpgradeSchematic d = delegate();
-        if (d == null) return itemStack;
+        if (d == null || !canAdvance(itemStack, slot)) return itemStack;
         if (!consumeMaterials || player == null || player.level().isClientSide) {
             return d.applyUpgrade(itemStack, materials, consumeMaterials, slot, player);
         }
@@ -87,12 +96,12 @@ public final class TribulationSchematic implements UpgradeSchematic {
 
     @Override
     public boolean matchesRequirements(CraftingContext context) {
-        return delegate() != null;
+        return delegate() != null && canAdvance(context.targetStack, context.slot);
     }
 
     @Override
     public boolean canPreview(CraftingContext context, boolean isCreative) {
-        return delegate() != null;
+        return matchesRequirements(context);
     }
 
     @Override
@@ -187,7 +196,8 @@ public final class TribulationSchematic implements UpgradeSchematic {
     public boolean canApplyUpgrade(Player player, ItemStack itemStack, ItemStack[] materials, String slot,
                                    Map<ToolAction, Integer> availableTools) {
         UpgradeSchematic d = delegate();
-        return d != null && d.canApplyUpgrade(player, itemStack, materials, slot, availableTools);
+        return d != null && canAdvance(itemStack, slot)
+                && d.canApplyUpgrade(player, itemStack, materials, slot, availableTools);
     }
 
     @Override

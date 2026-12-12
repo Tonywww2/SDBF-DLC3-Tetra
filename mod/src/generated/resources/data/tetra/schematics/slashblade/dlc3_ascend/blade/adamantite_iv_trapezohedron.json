@@ -1,5 +1,5 @@
 {
-  "localizationKey": "sdbf_dlc3_tetra/ascend_iv_cryo",
+  "localizationKey": "sdbf_dlc3_tetra/ascend_iv_trapezohedron",
   "slots": [
     "slashblade/blade"
   ],
@@ -9,16 +9,27 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/logic_director"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/adamantite"
+      },
+      {
+        "type": "tetra:improvement",
+        "improvement": "slashblade/dlc3_ascend/3_2_3/adamantite",
+        "level": 3
+      }
+    ]
   },
   "outcomes": [
     {
       "materialSlot": 0,
       "material": {
         "items": [
-          "titan_moon:tough_neural_gland"
+          "elder_bosses:gate_fragment"
         ],
         "count": 1
       },
@@ -26,14 +37,14 @@
         "hammer_dig": 7
       },
       "improvements": {
-        "slashblade/dlc3_ascend/4_1_1/logic_director": 4
+        "slashblade/dlc3_ascend/4_1_4/adamantite": 4
       }
     },
     {
       "materialSlot": 1,
       "material": {
         "items": [
-          "titan_moon:cryo_alloy_ingot"
+          "slashblade:proudsoul_trapezohedron"
         ],
         "count": 1
       }

@@ -9,9 +9,23 @@
     "textureX": 112,
     "textureY": 240
   },
+  "preview": "applicable",
   "requirement": {
-    "type": "tetra:module",
-    "material": "blade/dlc3_scarlet_neodymium_ingot"
+    "type": "tetra:and",
+    "requirements": [
+      {
+        "type": "tetra:module",
+        "variant": "blade/dlc3_scarlet_neodymium_ingot"
+      },
+      {
+        "type": "tetra:not",
+        "requirement": {
+          "type": "tetra:improvement",
+          "improvement": "slashblade/dlc3_ascend/4_1_4/dlc3_scarlet_neodymium_ingot",
+          "level": 4
+        }
+      }
+    ]
   },
   "outcomes": [
     {

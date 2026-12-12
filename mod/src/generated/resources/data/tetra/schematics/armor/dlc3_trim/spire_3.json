@@ -13,6 +13,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "armor/dlc3_trim/spire",
+    "level": 2
+  },
   "outcomes": [
     {
       "materialSlot": 0,

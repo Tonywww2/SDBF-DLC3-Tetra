@@ -9,6 +9,14 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:not",
+    "requirement": {
+      "type": "tetra:improvement",
+      "improvement": "slashblade/dlc3_charm/parchment"
+    }
+  },
   "outcomes": [
     {
       "materialSlot": 0,

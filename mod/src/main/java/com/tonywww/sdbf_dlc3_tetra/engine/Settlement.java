@@ -4,7 +4,6 @@ import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.registry.DlcMobEffects;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
 import net.minecraft.server.level.ServerPlayer;
-import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 
 /**
@@ -64,13 +63,12 @@ public final class Settlement {
         double base = inst.tuning == null ? Double.NaN : inst.tuning.overflowBase(inst.tier);
         if (!Double.isNaN(base) && base > 0) {
             double bonus = overflow / (g.baselineOutput() * base * seconds);
-            state.addWindow("overflow:" + inst.id() + "#" + (++state.overflowSeq), bonus, ticks, Scheduler.now(),
-                    inst.tuning.windowFamily(), 0, true);
+            state.addOverflow(inst.id(), bonus, ticks, Scheduler.now(), inst.tuning.windowFamily());
         } else {
             double bonus = overflow / (g.baselineOutput() * seconds);
             state.addWindow("overflow:" + inst.id(), bonus, ticks, Scheduler.now());
         }
-        player.addEffect(new MobEffectInstance(DlcMobEffects.OVERFLOW_WINDOW.get(), ticks, 0, true, false, true));
+        DlcMobEffects.show(player, DlcMobEffects.OVERFLOW_WINDOW.get(), ticks, 0);
     }
 
     private Settlement() {

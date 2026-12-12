@@ -1,5 +1,6 @@
 package com.tonywww.sdbf_dlc3_tetra.state;
 
+import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import net.minecraft.world.entity.LivingEntity;
 
 import java.util.HashMap;
@@ -11,18 +12,27 @@ import java.util.UUID;
  * 标记记录施加者，效果只认本玩家施加的标记。
  */
 public final class TargetStates {
-    private static final Map<Integer, Target> BY_ENTITY = new HashMap<>();
+    private static final Int2ObjectOpenHashMap<Target> BY_ENTITY = new Int2ObjectOpenHashMap<>();
 
     public static Target get(LivingEntity entity) {
-        return BY_ENTITY.computeIfAbsent(entity.getId(), k -> new Target());
+        return get(entity.getId());
+    }
+
+    static Target get(int id) {
+        Target target = BY_ENTITY.get(id);
+        if (target == null) {
+            target = new Target();
+            BY_ENTITY.put(id, target);
+        }
+        return target;
     }
 
     public static Target peek(LivingEntity entity) {
-        return BY_ENTITY.get(entity.getId());
+        return BY_ENTITY.isEmpty() ? null : BY_ENTITY.get(entity.getId());
     }
 
     public static void remove(LivingEntity entity) {
-        BY_ENTITY.remove(entity.getId());
+        if (!BY_ENTITY.isEmpty()) BY_ENTITY.remove(entity.getId());
     }
 
     // ------------------------------------------------------------------ 独占标记：施加者 → 带这个标记的目标
@@ -33,25 +43,35 @@ public final class TargetStates {
     private static final Map<OwnerKey, java.util.Deque<Integer>> EXCLUSIVE = new HashMap<>();
     /** 标记 id → 清除时机（PlayerState.CLEAR_ON_*），由 apply_mark 的 clear 参数登记。 */
     private static final Map<String, Integer> CLEAR_FLAGS = new HashMap<>();
+    private static int registeredFlags;
 
     /** 独占标记：一名玩家同一标记最多挂在 limit 个目标上，超出时去掉最早的。 */
     public static void claimExclusive(String id, UUID owner, LivingEntity target, int limit) {
+        claimExclusive(id, owner, target.getId(), limit);
+    }
+
+    static void claimExclusive(String id, UUID owner, int targetId, int limit) {
         java.util.Deque<Integer> list = EXCLUSIVE.computeIfAbsent(new OwnerKey(id, owner), k -> new java.util.ArrayDeque<>());
-        list.remove(target.getId());
-        list.addLast(target.getId());
+        if (!list.isEmpty() && list.peekLast() == targetId && list.size() <= Math.max(1, limit)) return;
+        list.remove(targetId);
+        list.addLast(targetId);
         while (list.size() > Math.max(1, limit)) {
-            Target old = BY_ENTITY.get(list.removeFirst());
+            Target old = BY_ENTITY.get(list.removeFirst().intValue());
             if (old != null) old.marks.remove(new Target.Key(id, owner));
         }
     }
 
     public static void registerClear(String id, int flags) {
-        if (flags != 0) CLEAR_FLAGS.merge(id, flags, (a, b) -> a | b);
+        if (flags == 0) return;
+        registeredFlags |= flags;
+        CLEAR_FLAGS.merge(id, flags, (a, b) -> a | b);
     }
 
     /** 换刀、死亡、跨维度时：清掉这名玩家施加的、登记了对应时机的标记。 */
     public static void clearOwner(UUID owner, int flag) {
+        if ((registeredFlags & flag) == 0) return;
         for (Target t : BY_ENTITY.values()) {
+            if (t.marks.isEmpty()) continue;
             t.marks.keySet().removeIf(k -> k.owner().equals(owner) && (CLEAR_FLAGS.getOrDefault(k.id(), 0) & flag) != 0);
         }
         EXCLUSIVE.keySet().removeIf(k -> k.owner().equals(owner) && (CLEAR_FLAGS.getOrDefault(k.id(), 0) & flag) != 0);
@@ -59,8 +79,27 @@ public final class TargetStates {
 
     /** 每 100 tick 由调度器调用：去掉全部到期的条目。 */
     public static void sweep(long now) {
-        BY_ENTITY.values().forEach(t -> t.expire(now));
-        BY_ENTITY.values().removeIf(t -> t.isEmpty(now));
+        if (!BY_ENTITY.isEmpty()) BY_ENTITY.values().removeIf(t -> {
+            t.expire(now);
+            return t.isEmpty(now);
+        });
+        // 死亡、消耗、自然到期都可能让独占队列持有旧实体 id，避免长期保留离线玩家。
+        if (!EXCLUSIVE.isEmpty()) EXCLUSIVE.entrySet().removeIf(entry -> {
+            OwnerKey owner = entry.getKey();
+            Target.Key key = new Target.Key(owner.id(), owner.owner());
+            entry.getValue().removeIf(id -> {
+                Target target = BY_ENTITY.get(id.intValue());
+                return target == null || !target.marks.containsKey(key);
+            });
+            return entry.getValue().isEmpty();
+        });
+    }
+
+    public static void clearAll() {
+        BY_ENTITY.clear();
+        EXCLUSIVE.clear();
+        CLEAR_FLAGS.clear();
+        registeredFlags = 0;
     }
 
     public static int size() {
@@ -85,7 +124,8 @@ public final class TargetStates {
         public double vulnerable;
         public long vulnerableUntil;
         /** 正在进行的持续掉血（效果 id:施加者）。 */
-        public final java.util.Set<String> dots = new java.util.HashSet<>();
+        public record DotKey(String effectId, UUID owner) {}
+        public final java.util.Set<DotKey> dots = new java.util.HashSet<>();
         /** 裂甲超过上限的部分折成的直击增伤：施加者 → {增伤, 到期}。 */
         private final Map<UUID, double[]> shredOverflow = new HashMap<>();
 
@@ -182,12 +222,12 @@ public final class TargetStates {
         }
 
         void expire(long now) {
-            marks.values().removeIf(m -> m.until <= now);
+            if (!marks.isEmpty()) marks.values().removeIf(m -> m.until <= now);
         }
 
         boolean isEmpty(long now) {
-            controlReady.values().removeIf(t -> t <= now);
-            shredOverflow.values().removeIf(v -> v[1] <= now);
+            if (!controlReady.isEmpty()) controlReady.values().removeIf(t -> t <= now);
+            if (!shredOverflow.isEmpty()) shredOverflow.values().removeIf(v -> v[1] <= now);
             return marks.isEmpty() && vulnerableUntil <= now && armorShredUntil <= now && controlReady.isEmpty()
                     && dots.isEmpty() && shredOverflow.isEmpty();
         }

@@ -32,8 +32,8 @@ import java.util.List;
  */
 public final class Conditions {
     public static boolean all(List<Dlc3Data.Condition> conditions, EffectContext ctx) {
-        for (Dlc3Data.Condition c : conditions) {
-            if (!test(c, ctx)) return false;
+        for (int i = 0; i < conditions.size(); i++) {
+            if (!test(conditions.get(i), ctx)) return false;
         }
         return true;
     }
@@ -56,9 +56,8 @@ public final class Conditions {
             case "on_cooldown" -> !ctx.state().ready(p.get("id").getAsString(), ctx.now());
             case "any" -> {
                 boolean any = false;
-                for (com.google.gson.JsonElement e : p.getAsJsonArray("conditions")) {
-                    JsonObject co = e.getAsJsonObject();
-                    if (test(new Dlc3Data.Condition(co.get("type").getAsString(), co), ctx)) {
+                for (Dlc3Data.Condition option : c.alternatives()) {
+                    if (test(option, ctx)) {
                         any = true;
                         break;
                     }
@@ -68,22 +67,25 @@ public final class Conditions {
             case "source_melee" -> ctx.source() != null && ctx.source().getDirectEntity() != null
                     && ctx.source().getDirectEntity() == ctx.source().getEntity()
                     && !ctx.source().is(net.minecraft.tags.DamageTypeTags.IS_PROJECTILE);
-            case "sa_recent" -> ctx.now() - ctx.state().saTick <= Math.round(p.get("seconds").getAsDouble() * 20);
+            case "sa_recent" -> ctx.now() - ctx.state().saTick <= c.ticks();
             case "target_effects" -> target != null && EffectKinds.countEffects(target, p.getAsJsonArray("effects")) >= min(p);
             case "health_above" -> player.getHealth() >= player.getMaxHealth() * p.get("min").getAsDouble();
             case "chance_attribute" -> {
-                var attr = net.minecraftforge.registries.ForgeRegistries.ATTRIBUTES.getValue(new ResourceLocation(p.get("attribute").getAsString()));
+                var attr = net.minecraftforge.registries.ForgeRegistries.ATTRIBUTES.getValue(Dlc3Data.get().location(p.get("attribute").getAsString()));
                 double chance = attr == null || player.getAttribute(attr) == null ? 0 : player.getAttributeValue(attr);
                 yield player.getRandom().nextDouble() < chance * (p.has("scale") ? p.get("scale").getAsDouble() : 1);
             }
-            case "recent_kill" -> ctx.now() - ctx.state().lastKill <= ticks(p);
-            case "recent_dodge" -> ctx.now() - ctx.state().lastDodge <= ticks(p);
-            case "recent_entry" -> ctx.now() - ctx.state().lastEntryHit.getOrDefault(p.get("entry").getAsString(), Long.MIN_VALUE / 2) <= ticks(p);
+            case "recent_kill" -> ctx.now() - ctx.state().lastKill <= c.ticks();
+            case "recent_dodge" -> ctx.now() - ctx.state().lastDodge <= c.ticks();
+            case "recent_entry" -> ctx.now() - ctx.state().lastEntryHit.getOrDefault(p.get("entry").getAsString(), Long.MIN_VALUE / 2) <= c.ticks();
             case "combo_family" -> com.tonywww.sdbf_dlc3_tetra.engine.Families.test(c, ctx.state(), ctx.now());
-            case "recent_effect" -> ctx.now() - ctx.state().effectFired.getOrDefault(p.get("id").getAsString(), Long.MIN_VALUE / 2) <= ticks(p);
+            case "recent_effect" -> ctx.now() - ctx.state().effectFired.getOrDefault(p.get("id").getAsString(), Long.MIN_VALUE / 2) <= c.ticks();
             case "food_level" -> player.getFoodData().getFoodLevel() >= min(p);
-            case "nearby_enemies" -> target != null && 1 + EffectKinds.nearbyEnemies(player, target, p.get("radius").getAsDouble(),
-                    min(p)).size() >= min(p);
+            case "nearby_enemies" -> {
+                int others = min(p) - 1; // 当前目标本身算一个
+                yield target != null && (others <= 0 || EffectKinds.countEnemies(player, target,
+                        p.get("radius").getAsDouble(), others) >= others);
+            }
             case "target_far" -> {
                 if (target == null) yield false;
                 var reach = player.getAttribute(net.minecraftforge.common.ForgeMod.ENTITY_REACH.get());
@@ -107,15 +109,15 @@ public final class Conditions {
                 yield dist >= p.get("blocks").getAsDouble();
             }
             case "target_last_attacker" -> target != null && target.getUUID().equals(ctx.state().lastHostileAttacker)
-                    && ctx.now() - ctx.state().lastHostileHit <= ticks(p);
-            case "recent_hostile_hit" -> ctx.now() - ctx.state().lastHostileHit <= ticks(p);
+                    && ctx.now() - ctx.state().lastHostileHit <= c.ticks();
+            case "recent_hostile_hit" -> ctx.now() - ctx.state().lastHostileHit <= c.ticks();
             case "has_shield" -> ctx.state().hasShield(player, ctx.now());
             case "target_within" -> target != null && player.distanceTo(target) <= p.get("radius").getAsDouble();
             case "solo_enemy" -> {
                 // 独木难支：玩家 radius 格内恰好只有一个敌人；每秒判一次，结果缓存（2026-12-03 作者定）
                 if (ctx.now() - ctx.state().soloCheckTick >= 20) {
                     ctx.state().soloCheckTick = ctx.now();
-                    ctx.state().soloResult = EffectKinds.nearbyEnemies(player, player, p.get("radius").getAsDouble(), 2).size() == 1;
+                    ctx.state().soloResult = EffectKinds.countEnemies(player, player, p.get("radius").getAsDouble(), 2) == 1;
                 }
                 yield ctx.state().soloResult;
             }
@@ -128,10 +130,6 @@ public final class Conditions {
         };
     }
 
-    private static long ticks(JsonObject p) {
-        return Math.round(p.get("seconds").getAsDouble() * 20);
-    }
-
     private static int min(JsonObject p) {
         return p.has("min") ? p.get("min").getAsInt() : 1;
     }
@@ -141,14 +139,16 @@ public final class Conditions {
         return t == null ? 0 : t.stacks(id, ctx.player().getUUID(), ctx.now());
     }
 
-    /** 主包的首领标签（由怪物模板的 isBoss 生成）。 */
-    public static final TagKey<EntityType<?>> SDBF_BOSSES = TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation("sdbf", "bosses"));
+    /** 主包由怪物模板生成的首领标签。首次判定首领时才需要世界注册表。 */
+    private static final class BossTags {
+        static final TagKey<EntityType<?>> SDBF_BOSSES = TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath("sdbf", "bosses"));
+    }
     /** 神化（Apotheosis）首领写在实体持久数据里的标记。 */
     public static final String APOTH_BOSS = "apoth.boss";
 
     /** 首领：实体类型在主包 sdbf:bosses 标签里，或是神化首领（2026-12-02 作者定）。 */
     public static boolean isBoss(LivingEntity entity) {
-        return entity.getType().is(SDBF_BOSSES) || entity.getPersistentData().getBoolean(APOTH_BOSS);
+        return entity.getType().is(BossTags.SDBF_BOSSES) || entity.getPersistentData().getBoolean(APOTH_BOSS);
     }
 
     /** SlashBlade 评分（ConcentrationRanks）的 level；拿不到评分时为 0。 */

@@ -56,8 +56,8 @@ w()
 w('## 3. 材料词条表'); w()
 w('磁极部件按材料固定一极。主包材料不改属性和配方，只在装了 DLC 后多出词条。'); w()
 M=[
-('绯赤磁钕锭 `sdbf_dlc3_tetra:scarlet_neodymium_ingot`','DLC 注册物品：铌钛合金电磁铁 ＋ 铜锭 ×4 ＋ 红石块 → 4','3.1','metal','磁吸 3 档（北极）','磁吸 3 档（北极）','—',3,1),
-('蔚蓝磁钕锭 `sdbf_dlc3_tetra:azure_neodymium_ingot`','DLC 注册物品：铌钛合金电磁铁 ＋ 铁锭 ×4 ＋ 紫晶石 ×2 → 4','3.1','metal','放电 3 档（南极）','放电 3 档（南极）','—',3,1),
+('绯赤磁钕锭 `sdbf_dlc3_tetra:scarlet_neodymium_ingot`','DLC 注册物品：铌钛合金电磁铁 ＋ 猩红矿锭 ×2 ＋ 红石块 → 4','3.1','metal','磁吸 3 档（北极）','磁吸 3 档（北极）','—',3,1),
+('蔚蓝磁钕锭 `sdbf_dlc3_tetra:azure_neodymium_ingot`','DLC 注册物品：铌钛合金电磁铁 ＋ 魔矿锭 ×2 ＋ 紫晶石 ×2 → 4','3.1','metal','放电 3 档（南极）','放电 3 档（南极）','—',3,1),
 ('铌钛合金电磁铁 `nuclearcraft:niobium_titanium_electromagnet`','DLC 镶嵌材料','3.1','dlc3_socket','—','—','磁流核 3 档',3,1),
 ('压缩铁锭','主包 `ingot_iron_compressed`','3.1.3','metal','—','放电 3 档（南极）','—',3,0),
 ('陨铁锭','主包 `meteoric_iron_ingot`','4.1.1','metal','磁吸 4 档（北极）','磁吸 4 档（北极）','—',4,0),

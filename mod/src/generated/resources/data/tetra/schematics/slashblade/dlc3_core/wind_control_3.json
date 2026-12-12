@@ -9,6 +9,12 @@
     "textureX": 95,
     "textureY": 32
   },
+  "preview": "applicable",
+  "requirement": {
+    "type": "tetra:improvement",
+    "improvement": "slashblade/dlc3_core/wind_control",
+    "level": 2
+  },
   "outcomes": [
     {
       "materialSlot": 0,
@@ -29,7 +35,7 @@
       "materialSlot": 1,
       "material": {
         "items": [
-          "deep_aether:squall_plate"
+          "confluence:soul_of_flight"
         ],
         "count": 2
       }

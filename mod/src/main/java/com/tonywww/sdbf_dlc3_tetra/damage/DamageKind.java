@@ -24,10 +24,16 @@ public enum DamageKind {
     CRYSTAL(SdbfDlc3Tetra.id("crystal")),
     MAGIC(SdbfDlc3Tetra.id("magic")),
     PHYSICAL(SdbfDlc3Tetra.id("physical")),
-    TRUE(new ResourceLocation("slashblade_sendims", "true_damage")),
-    HOLY(new ResourceLocation("elder_bosses", "curio_holy"));
+    TRUE(ResourceLocation.fromNamespaceAndPath("slashblade_sendims", "true_damage")),
+    HOLY(ResourceLocation.fromNamespaceAndPath("elder_bosses", "curio_holy"));
+
+    private static final java.util.Map<String, DamageKind> BY_ID = new java.util.HashMap<>();
+    static {
+        for (DamageKind kind : values()) BY_ID.put(kind.id(), kind);
+    }
 
     private final ResourceKey<DamageType> key;
+    private final String id = name().toLowerCase(Locale.ROOT);
 
     DamageKind(ResourceLocation id) {
         this.key = ResourceKey.create(Registries.DAMAGE_TYPE, id);
@@ -38,10 +44,11 @@ public enum DamageKind {
     }
 
     public String id() {
-        return name().toLowerCase(Locale.ROOT);
+        return id;
     }
 
     public static DamageKind byId(String id) {
-        return valueOf(id.toUpperCase(Locale.ROOT));
+        DamageKind kind = BY_ID.get(id);
+        return kind == null ? valueOf(id.toUpperCase(Locale.ROOT)) : kind;
     }
 }

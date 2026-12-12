@@ -53,6 +53,25 @@ if (!(Test-Path -LiteralPath $modJar -PathType Leaf)) {
 }
 
 Add-Type -AssemblyName System.IO.Compression.FileSystem
+$modArchive = [System.IO.Compression.ZipFile]::OpenRead($modJar)
+try {
+    $refmap = $modArchive.GetEntry("$modId.refmap.json")
+    if ($null -eq $refmap -or $refmap.Length -eq 0) {
+        throw "The DLC mod JAR is missing $modId.refmap.json. Rebuild the mod with gradlew.bat build --rerun-tasks before packaging."
+    }
+    $refmapReader = [System.IO.StreamReader]::new($refmap.Open())
+    try {
+        $mappings = (ConvertFrom-Json -InputObject ($refmapReader.ReadToEnd()) -ErrorAction Stop).mappings
+        if ($null -eq $mappings -or @($mappings.PSObject.Properties).Count -eq 0) {
+            throw "The DLC mod JAR has an empty Mixin reference map. Rebuild the mod with gradlew.bat build --rerun-tasks before packaging."
+        }
+    } finally {
+        $refmapReader.Dispose()
+    }
+} finally {
+    $modArchive.Dispose()
+}
+
 New-Item -ItemType Directory -Path $outputDirectory -Force | Out-Null
 $archivePath = Join-Path $outputDirectory $archiveName
 $temporaryPath = Join-Path $outputDirectory ".$archiveName.$([guid]::NewGuid()).tmp"

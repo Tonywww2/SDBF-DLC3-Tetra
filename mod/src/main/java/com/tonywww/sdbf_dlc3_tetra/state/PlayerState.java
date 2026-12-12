@@ -1,6 +1,8 @@
 package com.tonywww.sdbf_dlc3_tetra.state;
 
+import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.engine.EffectInstance;
+import it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffect;
@@ -10,7 +12,6 @@ import net.minecraft.server.level.ServerPlayer;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
-import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -38,18 +39,20 @@ public final class PlayerState {
         STATES.remove(player.getUUID());
     }
 
+    public static void clearAll() {
+        STATES.clear();
+    }
+
     // ------------------------------------------------------------------ 冷却
 
-    private final Map<String, Long> cooldowns = new HashMap<>();
+    private final Object2LongOpenHashMap<String> cooldowns = new Object2LongOpenHashMap<>(8);
 
     public boolean ready(String id, long now) {
-        Long until = cooldowns.get(id);
-        return until == null || until <= now;
+        return cooldowns.getOrDefault(id, NEVER) <= now;
     }
 
     public long cooldownLeft(String id, long now) {
-        Long until = cooldowns.get(id);
-        return until == null ? 0 : Math.max(0, until - now);
+        return Math.max(0, cooldowns.getOrDefault(id, NEVER) - now);
     }
 
     public void startCooldown(String id, long now, double seconds) {
@@ -118,11 +121,12 @@ public final class PlayerState {
     /**
      * 增益窗口。family 不为空时（平衡调整方案）只在这个连段族里全额生效，族外 × out；directOnly 只加成直击（溢出窗口）。
      */
-    public record Window(String source, double bonus, long until, List<com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.Condition> family,
+    public record Window(String source, double bonus, long until, List<Dlc3Data.Condition> family,
                          double out, boolean directOnly) {
     }
 
     private final List<Window> windows = new ArrayList<>();
+    private long nextExpiry = Long.MAX_VALUE;
 
     /** 同一来源的窗口不叠加，取新值并刷新时间。 */
     public void addWindow(String source, double bonus, int durationTicks, long now) {
@@ -130,13 +134,32 @@ public final class PlayerState {
     }
 
     public void addWindow(String source, double bonus, int durationTicks, long now,
-                          List<com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data.Condition> family, double out, boolean directOnly) {
+                          List<Dlc3Data.Condition> family, double out, boolean directOnly) {
         windows.removeIf(w -> w.source.equals(source) || w.until <= now);
-        windows.add(new Window(source, bonus, now + durationTicks, family, out, directOnly));
+        appendWindow(new Window(source, bonus, now + durationTicks, family, out, directOnly));
     }
 
     /** 溢出窗口的编号：每次溢出单独计时、可以叠加（平衡调整方案）。 */
-    public int overflowSeq;
+    private int overflowSeq;
+
+    public void addOverflow(String effectId, double bonus, int durationTicks, long now,
+                            List<Dlc3Data.Condition> family) {
+        // 每次溢出都有唯一编号，不用逐个查找并替换同名窗口。
+        expireWindows(now);
+        appendWindow(new Window("overflow:" + effectId + "#" + (++overflowSeq), bonus, now + durationTicks, family, 0, true));
+    }
+
+    private void appendWindow(Window w) {
+        windows.add(w);
+        nextExpiry = Math.min(nextExpiry, w.until);
+    }
+
+    private void expireWindows(long now) {
+        if (now < nextExpiry) return;
+        windows.removeIf(w -> w.until <= now);
+        nextExpiry = Long.MAX_VALUE;
+        for (Window w : windows) nextExpiry = Math.min(nextExpiry, w.until);
+    }
 
     /** 该来源的窗口仍是 until 时刻结束的那一个（没有被替换或提前结束）。 */
     public boolean hasWindow(String source, long until, long now) {
@@ -152,13 +175,11 @@ public final class PlayerState {
 
     /** 当前全部窗口的全伤害加成之和。direct：这次是玩家的直击（不是派生伤害）；只加成直击的窗口只在直击时算。 */
     public double damageBonus(long now, boolean direct) {
+        if (windows.isEmpty()) return 0;
+        expireWindows(now);
         double sum = 0;
-        for (Iterator<Window> it = windows.iterator(); it.hasNext(); ) {
-            Window w = it.next();
-            if (w.until <= now) {
-                it.remove();
-                continue;
-            }
+        for (int i = 0; i < windows.size(); i++) {
+            Window w = windows.get(i);
             if (w.directOnly && !direct) continue;
             double b = w.bonus;
             if (!w.family.isEmpty() && !com.tonywww.sdbf_dlc3_tetra.engine.Families.test(w.family, this, now)) b *= w.out;
@@ -172,9 +193,9 @@ public final class PlayerState {
     /** 当前连段族：最近一次出招的招式所属的族（A、B、C、AIR、RUSH）；SA 等不在表里的招式不改。 */
     public String comboFamily;
     /** 各连段族最近一次出招的时刻。 */
-    public final Map<String, Long> familyLast = new HashMap<>();
+    public final Object2LongOpenHashMap<String> familyLast = new Object2LongOpenHashMap<>(8);
     /** 效果最近一次生效的时刻（条件 recent_effect）。 */
-    public final Map<String, Long> effectFired = new HashMap<>();
+    public final Object2LongOpenHashMap<String> effectFired = new Object2LongOpenHashMap<>(8);
 
     public List<Window> windows() {
         return windows;
@@ -234,9 +255,11 @@ public final class PlayerState {
     /** 当前这次 SA：编号、释放 tick、招式状态与蓄力 c；首个命中之后的命中才吃贯虹。 */
     public int saId;
     public long saTick = NEVER;
-    public net.minecraft.resources.ResourceLocation saCombo;
+    public ResourceLocation saCombo;
     public double saCharge;
-    public boolean saFirstHitDone;
+    public long saFirstHitTick = NEVER;
+    /** 本次 SA 招式生成的拔刀剑投射物。 */
+    public final Set<UUID> saProjectiles = new HashSet<>();
     /** 这次 SA 是否吃贯虹（贯虹冷却中的 SA 照常出招、不加）。 */
     public boolean saFollowupActive;
     /** 回蓄的储量与到期；稳蓄给下一次 SA 的蓄力下限与到期。 */
@@ -272,7 +295,7 @@ public final class PlayerState {
     /** 上一次击杀、闪避成功的 tick；入口 → 上一次本玩家在该入口命中的 tick。 */
     public long lastKill = NEVER;
     public long lastDodge = NEVER;
-    public final Map<String, Long> lastEntryHit = new HashMap<>();
+    public final Object2LongOpenHashMap<String> lastEntryHit = new Object2LongOpenHashMap<>(8);
     /** 资源 → 上一次加层的 tick（加层间隔）。 */
     public final Map<String, Long> lastResourceGain = new HashMap<>();
     /** 定时效果 → 下一次检查的 tick。 */
@@ -305,6 +328,7 @@ public final class PlayerState {
     public void onDeathOrRespawn(ServerPlayer player) {
         clear(CLEAR_ON_DEATH);
         windows.clear();
+        nextExpiry = Long.MAX_VALUE;
         armed.clear();
         nextHits.clear();
         guards.clear();
@@ -321,6 +345,8 @@ public final class PlayerState {
         chargeStorage = 0;
         chargeFloor = 0;
         saTick = NEVER;
+        saFirstHitTick = NEVER;
+        saProjectiles.clear();
         saFollowupActive = false;
     }
 
@@ -345,7 +371,7 @@ public final class PlayerState {
         resources.values().removeIf(r -> {
             if ((r.clearFlags & flag) == 0) return false;
             if (r.display != null) {
-                MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(new ResourceLocation(r.display));
+                MobEffect effect = ForgeRegistries.MOB_EFFECTS.getValue(Dlc3Data.get().location(r.display));
                 if (effect != null) player.removeEffect(effect);
             }
             return true;
