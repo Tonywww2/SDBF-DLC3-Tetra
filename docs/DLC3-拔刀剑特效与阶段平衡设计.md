@@ -246,7 +246,7 @@
 
 | 接口 | 用途 | 所在 |
 | --- | --- | --- |
-| `additionalStageScale`（主包已有） | 逐阶段怪物生命倍率 | 主包 `kubejs/server_scripts/enemy/enemy_attributes_patterns.js`；DLC 内容包用 KubeLoader 的 KLM 改写生命一列，不新增主包接口，见[实装计划](DLC3-实装计划.md) |
+| `additionalStageScale`（主包已有） | 逐阶段怪物生命倍率 | 主包 `kubejs/server_scripts/enemy/enemy_attributes_patterns.js`；DLC 用装进主包脚本目录的 `mob_health.js` 改写生命一列，不新增主包接口，见[实装计划](DLC3-实装计划.md) |
 | 闪避成功事件 | 入口 E16 | SenDims 1.1.6 的 `SprintDodgeSuccessEvent`（已实现），说明见[SenDims 闪避成功事件需求](DLC3-SenDims闪避成功事件需求.md) |
 | 两个新饰品位 `锻核`、`咒戒` | 锻核与咒戒 | DLC 数据包即可，无需改主包 |
 | DLC 派生伤害类型（火、冰、雷、风、水、毒、癫火、魔法） | 第 5 节的元素与魔法结算 | DLC 数据包注册伤害类型，带 `bypasses_armor` 标签；魔法类加入 `witch_resistant_to` 以接入魔抗 |

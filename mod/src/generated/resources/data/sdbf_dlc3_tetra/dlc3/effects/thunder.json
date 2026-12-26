@@ -155,7 +155,7 @@
     },
     {
       "id": "thunder_spread",
-      "name": "扩散",
+      "name": "散雷",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_core/spread"
@@ -180,7 +180,7 @@
     },
     {
       "id": "thunder_trim_4",
-      "name": "雷纹 4 件",
+      "name": "雷霆纹样 4 件",
       "source": {
         "type": "set",
         "key": "thunder",
@@ -209,7 +209,7 @@
     },
     {
       "id": "thunder_trim_2",
-      "name": "雷纹 2 件：雷抗",
+      "name": "雷霆纹样：雷抗",
       "source": {
         "type": "set",
         "key": "thunder",

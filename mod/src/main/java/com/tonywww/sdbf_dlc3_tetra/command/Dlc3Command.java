@@ -152,7 +152,7 @@ public final class Dlc3Command {
                     inst.def.name(), inst.id(), inst.def.entry() == null ? "常驻" : inst.def.entry(), inst.tier,
                     inst.shares, inst.value, state.cooldownLeft(inst.id(), now) / 20.0, String.join("、", inst.sources)));
         }
-        if (loadout.byId.isEmpty()) lines.add("没有生效的效果（效果数据随各体系实装）");
+        if (loadout.byId.isEmpty()) lines.add("没有生效的效果");
         loadout.modifiers.forEach((k, v) -> lines.add(String.format(Locale.ROOT, "修正 %s %+.2f", k, v)));
         state.resources().forEach((id, r) -> lines.add("资源 " + id + " = " + state.resource(id, now) + " / " + r.max));
         double bonus = state.damageBonus(now, true);

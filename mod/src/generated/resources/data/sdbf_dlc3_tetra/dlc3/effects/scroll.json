@@ -3,7 +3,7 @@
   "effects": [
     {
       "id": "scroll_hunter_mark",
-      "name": "猎手卷轴：挂标",
+      "name": "猎手卷轴：标记",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_charm/hunter_scroll"

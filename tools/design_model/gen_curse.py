@@ -126,7 +126,7 @@ for _n, _target, _ids, _vals in SOULS:
     _k = SOUL_ITEMS[_n][0]
     EFFECTS.append(dict(id=f'curse_soul_{_k}', name=f'咒魂：{_n}', source=('item', _soul_keys(_k)), share=7, kind='derived_damage',
                         merge_into=_ids, params={'curse_scale': SCALE}, values=_vals))
-    SOUL_DESC[_n] = f'把诅咒戒指的输出并入{_target.split("：")[1]}；配装里没有{_target.split("：")[1]}时不生效。'
+    SOUL_DESC[_n] = f'将诅咒戒指的输出并入{_target.split("：")[1]}；配装中未包含{_target.split("：")[1]}时不生效。'
 EFFECTS += [
  dict(id='curse_core', name='咒魂重芯：独木难支', source=('improvement', 'slashblade/dlc3_core/curse_core'), share=10,
       kind='conditional_bonus', conditions=[{'type': 'solo_enemy', 'radius': 4}], values=R['重芯']),
@@ -144,8 +144,8 @@ for _n, (_k, _first, _tiers) in SOUL_ITEMS.items():
         _SOULS.append(dict(key=f'{_k}_{_t}', name=f'{_n}咒魂 {ROMAN4[_t - 1]}', items=catalyst_items(_first, _t), tier=_t,
                            desc=SOUL_DESC[_n]))
 _CURSES = [dict(key='endure', name='承伤之咒', items=[('发酵蛛眼', 1), ('骨头', 1)], stage=1, desc='受到的敌对伤害提高；咒魂的输出提高。'),
-           dict(key='erode', name='蚀甲之咒', items=[('发酵蛛眼', 1), ('腐肉', 1)], stage=1, desc='最大生命降低；咒魂的输出提高。')]
-ACCESSORY = dict(item=CRING, name='诅咒戒指', curios_slot='hex_ring', desc='咒戒饰品。咒魂决定输出的去向，诅咒层以代价换更多输出。', modules=[
+           dict(key='erode', name='蚀甲之咒', items=[('发酵蛛眼', 1), ('腐肉', 1)], stage=1, desc='最大生命值降低；咒魂的输出提高。')]
+ACCESSORY = dict(item=CRING, name='诅咒戒指', curios_slot='hex_ring', desc='咒戒饰品。咒魂决定输出去向，诅咒层以代价换取更多输出。', modules=[
  dict(slot='cursed_ring/band', name='戒坯', x=3, y=-1,
       variants=[dict(key='copper', name='铜戒坯', items=[('铜锭', 1), ('紫水晶碎片', 1)], stage=1)]),
  dict(slot='cursed_ring/soul', name='咒魂', x=3, y=19, per_variant=True, variants=_SOULS),
@@ -153,9 +153,9 @@ ACCESSORY = dict(item=CRING, name='诅咒戒指', curios_slot='hex_ring', desc='
  dict(slot='cursed_ring/curse_b', name='诅咒', x=-13, y=19, per_variant=True, variants=_CURSES),
 ])
 CONS = {
- '咒魂重芯': dict(key='slashblade/dlc3_core/curse_core', desc='身边只有一个敌人时，伤害提高、受到的伤害降低。'),
- '诅咒纸符': dict(key='slashblade/dlc3_charm/curse_charm', desc='按主手刀上的诅咒附魔种数提高近战直击伤害。'),
- '咒魂纹样': dict(key='armor/dlc3_trim/cursium', desc='咒魂纹样的纹饰。4 件时，戴着诅咒戒指则近战直击伤害提高。'),
+ '咒魂重芯': dict(key='slashblade/dlc3_core/curse_core', desc='周围仅有一个敌人时，伤害提高且受到的伤害降低。'),
+ '诅咒纸符': dict(key='slashblade/dlc3_charm/curse_charm', desc='按主手拔刀剑上的诅咒附魔种数提高近战直击伤害。'),
+ '咒魂纹样': dict(key='armor/dlc3_trim/cursium', desc='咒魂纹样的纹饰。4 件时，佩戴诅咒戒指可提高近战直击伤害。'),
 }
 ITEMS = {'咒魂锻造模板': 'cataclysm:cursium_upgrade_smithing_template', '咒魂锭': 'cataclysm:cursium_ingot', '南瓜灯': 'minecraft:jack_o_lantern',
          '木炭': 'minecraft:charcoal', '骨头': 'minecraft:bone', '皮革': 'minecraft:leather', '发酵蛛眼': 'minecraft:fermented_spider_eye',
@@ -169,11 +169,14 @@ EN = {
  'slashblade/dlc3_charm/curse_charm': ('Curse Charm', 'Raises melee hit damage by the number of curses on the held blade.'),
  'armor/dlc3_trim/cursium': ('Cursium Trim', 'Cursium trim. Four pieces raise melee hit damage while wearing a Cursed Ring.'),
 }
+SOUL_TARGET_EN = {'blaze': 'Molten cash-outs', 'frost': 'Shatter', 'thunder': 'Call Lightning', 'nature': 'Plague Burst',
+                  'crimson': 'Bite', 'mechanic': 'Chainsaw', 'ender': 'Sword Qi', 'source': 'Tide',
+                  'evoker': 'Hex Corrosion', 'ancient': 'Soul Call', 'holy': 'Dodge Thrust'}
 for _n, (_k, _first, _tiers) in SOUL_ITEMS.items():
     for _t in _tiers:
         EN[f'cursed_soul/{_k}_{_t}'] = (f'{SOUL_EN[_k]} Soul {ROMAN4[_t - 1]}',
                                         'Raises damage; more with each curse layer.' if _k == 'all'
-                                        else 'Adds the ring\'s output to its system\'s main effect.')
+                                        else f'Adds the Cursed Ring\'s output to {SOUL_TARGET_EN[_k]}; inactive without {SOUL_TARGET_EN[_k]} in your loadout.')
 for _p in ('a', 'b'):
     EN[f'cursed_curse_{_p}/endure'] = ('Curse of Endurance', 'Raises hostile damage taken; raises the soul\'s output.')
     EN[f'cursed_curse_{_p}/erode'] = ('Curse of Erosion', 'Lowers max health; raises the soul\'s output.')

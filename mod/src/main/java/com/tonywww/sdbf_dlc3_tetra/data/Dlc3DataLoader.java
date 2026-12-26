@@ -2,10 +2,12 @@ package com.tonywww.sdbf_dlc3_tetra.data;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
+import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonPrimitive;
 import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
+import com.tonywww.sdbf_dlc3_tetra.engine.LoadoutParser;
 import com.tonywww.sdbf_dlc3_tetra.engine.ProfileCache;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
@@ -124,7 +126,8 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
         }
 
         Dlc3Data.set(new Dlc3Data(balance, entries, comboToEntry, Map.copyOf(comboToFamily), traits, traitNames, materials, byId,
-                byTrait, byImprovement, byItem, bySet, clientPayload(traits, traitNames, byId, byTrait, byImprovement, entries),
+                byTrait, byImprovement, byItem, bySet,
+                clientPayload(traits, traitNames, byId, byTrait, byImprovement, bySet, entries, balance, tribulation),
                 Map.copyOf(tribulation)));
         ProfileCache.invalidateAll();
         SdbfDlc3Tetra.LOGGER.info("DLC3 数据：入口 {}，材料 {}，效果 {}", entries.size(), materials.size(), byId.size());
@@ -162,14 +165,122 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
         return arr;
     }
 
+    // 每项存储 [部位折算值, 连段外值, 冷却]。保留所有子效果，材料页不能只取代表项。
+    private static JsonObject materialEffects(Dlc3Data.TraitRef ref, Dlc3Data.Balance balance,
+            Map<String, List<Dlc3Data.EffectDef>> byTrait, Map<String, Dlc3Data.EffectDef> byId) {
+        JsonObject result = new JsonObject();
+        String slot = LoadoutParser.balanceSlot(ref.slot());
+        int shares = LoadoutParser.materialShares(balance, ref);
+        for (var def : byTrait.getOrDefault(ref.trait(), List.of())) {
+            if (!def.slots().isEmpty() && !def.slots().contains(slot)) continue;
+            if (!Double.isFinite(def.value(ref.tier()))) continue;
+            double factor = def.share() > 0 ? shares / def.share() : 1;
+            double cooldown = def.cooldownSeconds();
+            if (def.flag("host_if_absent") && !def.mergeTargets().isEmpty()) {
+                var host = byId.get(def.mergeTargets().get(0));
+                if (host != null) cooldown = host.cooldownSeconds();
+            }
+            JsonArray stats = new JsonArray();
+            stats.add(def.value(ref.tier()) * factor);
+            stats.add(def.tuning().valueOut(ref.tier()) * factor);
+            stats.add(cooldown);
+            result.add(def.id(), stats);
+        }
+        return result;
+    }
+
+    private static boolean hasDisplayableValue(String kind) {
+        return switch (kind) {
+            case "defense", "guard", "attribute", "attribute_window", "buff_window", "conditional_bonus",
+                    "merge_hit", "next_hit", "sa_followup", "shield", "periodic_shield", "heal",
+                    "periodic_heal", "retaliate_heal", "vulnerable", "armor_shred", "periodic_block",
+                    "heal_penalty", "active" -> true;
+            default -> false;
+        };
+    }
+
+    private static JsonObject modEffectJson(Dlc3Data.EffectDef def, Map<String, Dlc3Data.EffectDef> byId,
+                                            Map<String, Dlc3Data.EntryDef> entries) {
+        JsonObject o = new JsonObject();
+        o.addProperty("id", def.id());
+        o.addProperty("kind", def.kind());
+        if (def.setPieces() > 0) o.addProperty("pieces", def.setPieces());
+        String trigger = describe(def, byId, entries).get(0).getAsString();
+        if ("passive".equals(trigger) && def.params().has("after")) {
+            JsonArray after = def.params().getAsJsonArray("after");
+            if (after.size() > 0) {
+                Dlc3Data.EffectDef host = byId.get(after.get(0).getAsString());
+                trigger = "after:" + (host == null ? after.get(0).getAsString() : host.name());
+            }
+        }
+        o.addProperty("trigger", trigger);
+        if (def.cooldownSeconds() > 0) o.addProperty("cd", def.cooldownSeconds());
+        if (def.defensive()) o.addProperty("def", true);
+        if (def.flag("per_level")) o.addProperty("perLvl", true);
+        if (def.flag("single_per_body")) o.addProperty("single", true);
+        if (def.flag("capped")) o.addProperty("capped", true);
+        if (hasDisplayableValue(def.kind())) {
+            JsonArray vals = new JsonArray();
+            JsonArray valsOut = new JsonArray();
+            boolean anyDiff = false;
+            boolean anyVal = false;
+            for (int tier = 1; tier <= 4; tier++) {
+                double v = def.value(tier);
+                double vo = def.tuning().valueOut(tier);
+                if (Double.isFinite(v)) {
+                    vals.add(v);
+                    anyVal = true;
+                } else {
+                    vals.add((Number) null);
+                }
+                if (Double.isFinite(vo)) {
+                    valsOut.add(vo);
+                    if (Double.isFinite(v) && Math.abs(v - vo) > 1e-9) anyDiff = true;
+                } else {
+                    valsOut.add((Number) null);
+                }
+            }
+            if (anyVal) {
+                o.add("v", vals);
+                if (anyDiff) o.add("vOut", valsOut);
+            }
+        }
+        JsonObject p = def.params();
+        if (p.has("attribute")) o.addProperty("attr", p.get("attribute").getAsString());
+        if (p.has("operation")) o.addProperty("op", p.get("operation").getAsString());
+        if (p.has("duration") && p.get("duration").isJsonPrimitive()) o.addProperty("dur", p.get("duration").getAsDouble());
+        else if (p.has("window") && p.get("window").isJsonPrimitive()) o.addProperty("dur", p.get("window").getAsDouble());
+        if (p.has("interval") && p.get("interval").isJsonPrimitive()) o.addProperty("interval", p.get("interval").getAsDouble());
+        if (p.has("categories") && p.get("categories").isJsonArray()) o.add("cats", p.get("categories").deepCopy());
+        if (p.has("cost") && p.get("cost").isJsonObject()) {
+            JsonObject c = p.getAsJsonObject("cost");
+            if (c.has("id") && c.has("amount")) {
+                o.addProperty("cost", c.get("id").getAsString() + ":" + c.get("amount").getAsInt());
+            }
+        }
+        if (p.has("food_cost") && p.get("food_cost").isJsonPrimitive()) o.addProperty("food", p.get("food_cost").getAsInt());
+        if (p.has("requires_traits") && p.get("requires_traits").isJsonArray()) o.add("reqT", p.get("requires_traits").deepCopy());
+        if (p.has("requires_items") && p.get("requires_items").isJsonArray()) o.add("reqI", p.get("requires_items").deepCopy());
+        if (p.has("requires_improvements") && p.get("requires_improvements").isJsonArray()) {
+            o.add("reqImp", p.get("requires_improvements").deepCopy());
+        }
+        if (!def.conditions().isEmpty()) {
+            JsonArray conds = new JsonArray();
+            for (Dlc3Data.Condition c : def.conditions()) conds.add(c.type());
+            o.add("conds", conds);
+        }
+        return o;
+    }
+
     /**
-     * 物品提示用：部件位 → 材料 key → [[词条, 档]]、词条名，以及各词条（按配装位）与改造的触发与冷却
-     * （info：「t|词条|配装位」「i|改造 key」→ [触发, 冷却秒]；触发为入口名、「merge:并入的效果名」或「passive」）。
+     * 物品提示与 JEI 用：部件位 → 材料 key → [[词条, 档, JEI 子效果]]、词条名、触发与冷却、渡劫成功率与改造元数据。
      * gzip 压缩后随登录与重载发给客户端。
      */
     private static byte[] clientPayload(Map<String, Map<String, List<Dlc3Data.TraitRef>>> traits, Map<String, String> names,
                                         Map<String, Dlc3Data.EffectDef> byId, Map<String, List<Dlc3Data.EffectDef>> byTrait,
-                                        Map<String, List<Dlc3Data.EffectDef>> byImprovement, Map<String, Dlc3Data.EntryDef> entries) {
+                                        Map<String, List<Dlc3Data.EffectDef>> byImprovement, Map<String, List<Dlc3Data.EffectDef>> bySet,
+                                        Map<String, Dlc3Data.EntryDef> entries, Dlc3Data.Balance balance,
+                                        Map<String, Double> tribulation) {
         JsonObject root = new JsonObject();
         JsonObject info = new JsonObject();
         for (Map.Entry<String, List<Dlc3Data.EffectDef>> e : byTrait.entrySet()) {
@@ -195,6 +306,7 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
                     com.google.gson.JsonArray t = new com.google.gson.JsonArray();
                     t.add(ref.trait());
                     t.add(ref.tier());
+                    t.add(materialEffects(ref, balance, byTrait, byId));
                     arr.add(t);
                 }
                 m.add(material, arr);
@@ -202,6 +314,24 @@ public final class Dlc3DataLoader extends SimpleJsonResourceReloadListener {
             slots.add(slot, m);
         });
         root.add("slots", slots);
+        JsonObject trib = new JsonObject();
+        tribulation.forEach(trib::addProperty);
+        root.add("tribulation", trib);
+        JsonObject modEffects = new JsonObject();
+        Map<String, List<Dlc3Data.EffectDef>> allModDefs = new LinkedHashMap<>();
+        byImprovement.forEach((k, list) -> allModDefs.computeIfAbsent(k, ignored -> new ArrayList<>()).addAll(list));
+        bySet.forEach((k, list) -> allModDefs.computeIfAbsent("armor/dlc3_trim/" + k, ignored -> new ArrayList<>()).addAll(list));
+        for (Map.Entry<String, List<Dlc3Data.EffectDef>> e : allModDefs.entrySet()) {
+            List<Dlc3Data.EffectDef> defs = e.getValue();
+            if (defs.isEmpty()) continue;
+            JsonObject meta = new JsonObject();
+            meta.addProperty("sys", defs.get(0).system());
+            JsonArray arr = new JsonArray();
+            for (Dlc3Data.EffectDef def : defs) arr.add(modEffectJson(def, byId, entries));
+            meta.add("effects", arr);
+            modEffects.add(e.getKey(), meta);
+        }
+        root.add("modEffects", modEffects);
         try (java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
              java.util.zip.GZIPOutputStream gzip = new java.util.zip.GZIPOutputStream(bytes)) {
             gzip.write(GSON.toJson(root).getBytes(java.nio.charset.StandardCharsets.UTF_8));

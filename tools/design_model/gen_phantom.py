@@ -143,7 +143,7 @@ CONS = {
  '大地之刃': dict(key='slashblade/dlc3_edge/earth_blade', desc='加强剑气。'),
  '裂隙刃': dict(key='slashblade/dlc3_edge/rift_blade', desc='加强剑气；剑气两侧各多一道平行刃。'),
  '剑匣': dict(key='slashblade/dlc3_core/sword_case', desc='一轮幻影剑的首个命中后，从刀鞘再发一记剑气。'),
- '反刃': dict(key='armor/dlc3_armor_socket/counter_blade', desc='受到敌对直接伤害后，向攻击者发出一记剑气。全身只有一枚生效。'),
+ '反刃': dict(key='armor/dlc3_armor_socket/counter_blade', desc='受到敌对直接伤害后，向攻击者发出一记剑气。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/sword_qi', name='剑气打磨', desc='剑气的伤害提高。'),
@@ -155,7 +155,7 @@ EN = {
  'slashblade/dlc3_edge/earth_blade': ('Earth Blade', 'Strengthens Sword Qi.'),
  'slashblade/dlc3_edge/rift_blade': ('Rift Blade', 'Strengthens Sword Qi; adds a parallel blade on each side.'),
  'slashblade/dlc3_core/sword_case': ('Sword Case', 'After the first hit of a phantom sword volley, the scabbard sends another sword qi.'),
- 'armor/dlc3_armor_socket/counter_blade': ('Counter Blade', 'Sends a sword qi at attackers after taking hostile direct damage. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/counter_blade': ('Counter Blade', 'Sends a sword qi at attackers after taking hostile direct damage. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_hone/sword_qi': ('Sword Qi Honing', 'Raises Sword Qi damage.'),
  'slashblade/dlc3_hone/aerial_qi': ('Aerial Honing', 'Raises Aerial Sword Qi damage.'),
 }

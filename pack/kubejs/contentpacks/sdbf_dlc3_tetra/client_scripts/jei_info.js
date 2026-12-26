@@ -37,6 +37,7 @@ JEIEvents.information(event => {
         for (let i = 1; i <= SDBF_DLC3_JEI_INFO[path]; i++) {
             lines.push(Text.translate(`jei.sdbf_dlc3_tetra.info.${path}.${i}`))
         }
-        event.addItem(`sdbf_dlc3_tetra:${path}`, lines)
+        // 模块化物品要展示带默认模块的成品；strongNBT 让 JEI 保留 NBT，直接写 ID 会得到没有名称和贴图的空物品
+        event.addItem(Item.getItem(`sdbf_dlc3_tetra:${path}`).getDefaultInstance().strongNBT(), lines)
     })
 })

@@ -113,7 +113,7 @@ EFFECTS = [
       params={'attribute': 'slashblade_sendims:magic_penetration', 'operation': 'addition'}, values=R['咒刻4']),
  dict(id='hex_rage', name='暴怒', source=('trait', 'rage'), slots=['socket'], share=8, entry='E03', cooldown=5,
       kind='merge_hit', conditions=[{'type': 'target_last_attacker', 'seconds': 3}], params={'capped': True}, values=R['暴怒']),
- dict(id='hex_shadow_mark', name='咒影：挂标', source=('improvement', 'slashblade/dlc3_edge/hex_shadow'), share=0, entry='E05',
+ dict(id='hex_shadow_mark', name='咒影：标记', source=('improvement', 'slashblade/dlc3_edge/hex_shadow'), share=0, entry='E05',
       kind='mark', params={'apply_mark': SHADOW}, values=ONE),
  dict(id='hex_shadow', name='咒影', source=('improvement', 'slashblade/dlc3_edge/hex_shadow'), share=10, entry='E07',
       cooldown=5, kind='derived_damage', params={'damage_type': 'magic', 'consume_mark': 'hex_shadow', 'mark_max': 1},
@@ -124,7 +124,7 @@ EFFECTS = [
       conditions=[{'type': 'has_shield'}], values=R['玉璋']),
 ]
 CONS = {
- '咒影': dict(key='slashblade/dlc3_edge/hex_shadow', desc='C 系命中给目标挂咒影，B 系收尾命中带咒影的目标时造成魔法伤害。'),
+ '咒影': dict(key='slashblade/dlc3_edge/hex_shadow', desc='C 系命中为目标施加咒影标记，B 系收尾命中带咒影的目标时造成魔法伤害。'),
  '玉璋': dict(key='slashblade/dlc3_core/jade_seal', desc='A 系起手命中时获得吸收护盾；护盾存在期间伤害提高。'),
  '咒纹纹样': dict(key='armor/dlc3_trim/hex', desc='咒纹纹样的纹饰。4 件时加强咒蚀。'),
 }

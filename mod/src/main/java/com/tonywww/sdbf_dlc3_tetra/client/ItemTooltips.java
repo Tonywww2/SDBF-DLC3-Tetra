@@ -7,6 +7,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.resources.language.I18n;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.entity.player.ItemTooltipEvent;
@@ -28,6 +29,7 @@ import java.util.Set;
 /**
  * 物品提示里的 DLC 词条：平时一行「DLC 词条：按住 Shift 查看」，按住 Shift 时按列表列出
  * 各部件的材料词条与档、DLC 改造与等级，以及各自的触发时机与冷却。升格已计入档，不单列。
+ * 拔刀剑原料直接列词条名与档，按住 Shift 时另写部位与效果。词条名平时就在提示里，JEI 按提示搜索时能找到原料。
  */
 @Mod.EventBusSubscriber(modid = SdbfDlc3Tetra.MOD_ID, value = Dist.CLIENT)
 public final class ItemTooltips {
@@ -36,7 +38,10 @@ public final class ItemTooltips {
     @SubscribeEvent
     public static void onTooltip(ItemTooltipEvent event) {
         ItemStack stack = event.getItemStack();
-        if (!(stack.getItem() instanceof IModularItem item)) return;
+        if (!(stack.getItem() instanceof IModularItem item)) {
+            describeMaterial(stack, event.getToolTip());
+            return;
+        }
         boolean expanded = Screen.hasShiftDown();
         List<LoadoutParser.RawTrait> raw = new ArrayList<>();
         List<Loadout.ImprovementRef> improvements = new ArrayList<>();
@@ -66,6 +71,29 @@ public final class ItemTooltips {
         lines.add(Component.translatable("tooltip.sdbf_dlc3_tetra.traits").withStyle(ChatFormatting.GOLD));
         lines.add(Component.translatable("tooltip.sdbf_dlc3_tetra.columns").withStyle(ChatFormatting.DARK_GRAY));
         describe(raw, improvements, lines);
+    }
+
+    private static void describeMaterial(ItemStack stack, List<Component> lines) {
+        Map<MaterialIndex.Trait, Set<String>> traits = MaterialIndex.find(stack);
+        if (traits.isEmpty()) return;
+        if (Screen.hasShiftDown()) {
+            traits.forEach((trait, parts) -> {
+                lines.add(trait.name().withStyle(ChatFormatting.AQUA)
+                        .append(Component.literal("｜").append(MaterialIndex.parts(MaterialIndex.ordered(parts)))
+                                .withStyle(ChatFormatting.DARK_GRAY)));
+                lines.add(Component.literal("  ").append(trait.summary()).withStyle(ChatFormatting.GRAY));
+            });
+            return;
+        }
+        // 同名同档、作用不同的部位平时合成一行，展开后分开写
+        Set<String> seen = new HashSet<>();
+        MutableComponent last = null;
+        for (var trait : traits.keySet()) {
+            if (!seen.add(trait.id() + trait.tier())) continue;
+            last = trait.name().withStyle(ChatFormatting.AQUA);
+            lines.add(last);
+        }
+        last.append(Component.literal(" [Shift]").withStyle(ChatFormatting.DARK_GRAY));
     }
 
     private static boolean visible(String group) {

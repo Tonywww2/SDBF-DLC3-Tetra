@@ -101,10 +101,10 @@ EFFECTS = [
               'self_damage': {'percent': 0.03, 'of': 'current', 'floor': 0}}, values=R['嗜血']),
  dict(id='shop_fallen', name='堕落胸针', source=('improvement', 'armor/dlc3_armor_socket/fallen_brooch'), share=3,
       kind='conditional_bonus', params={'direct_only': True, 'single_per_body': True}, values=R['堕落']),
- dict(id='shop_fallen_cost', name='堕落胸针：最大生命', source=('improvement', 'armor/dlc3_armor_socket/fallen_brooch'), share=0,
+ dict(id='shop_fallen_cost', name='堕落胸针：最大生命值', source=('improvement', 'armor/dlc3_armor_socket/fallen_brooch'), share=0,
       kind='attribute', params={'attribute': 'minecraft:generic.max_health', 'operation': 'multiply_base', 'single_per_body': True},
       values=only({g: -0.05 for g in ONE}, '234')),
- dict(id='shop_chalk_mark', name='白垩胸针：挂标', source=('improvement', 'armor/dlc3_armor_socket/chalk_brooch'), share=0,
+ dict(id='shop_chalk_mark', name='白垩胸针：标记', source=('improvement', 'armor/dlc3_armor_socket/chalk_brooch'), share=0,
       entry='E02', kind='mark', params={'apply_mark': CHALK, 'single_per_body': True}, values=only(ONE, '234')),
  dict(id='shop_chalk', name='白垩胸针', source=('improvement', 'armor/dlc3_armor_socket/chalk_brooch'), share=3, entry='E03',
       kind='merge_hit', conditions=[{'type': 'target_mark', 'id': 'shop_chalk'}],
@@ -113,14 +113,14 @@ EFFECTS = [
       kind='heal_penalty', params={'single_per_body': True}, values=only({g: 0.1 for g in ONE}, '234')),
 ]
 CONS = {
- '回响衬': dict(key='slashblade/dlc3_charm/echo_lining', desc='A 系 EX 收尾消耗 2 点经验，追加一段物理伤害。'),
+ '回响衬': dict(key='slashblade/dlc3_charm/echo_lining', desc='A 系 EX 收尾消耗 2 点经验值，追加一段物理伤害。'),
  '末影衬': dict(key='slashblade/dlc3_charm/ender_lining', desc='刀剑行动力恢复提高。'),
  '祛魔衬': dict(key='slashblade/dlc3_charm/exorcise_lining', desc='受到的持续伤害降低；按主动技能键清除自身一个有害状态。'),
  '翼衬': dict(key='slashblade/dlc3_charm/wing_lining', desc='摔落伤害降低。'),
  '护心镜': dict(key='armor/dlc3_plate/heart_mirror', desc='受到的近战伤害降低。只能装在胸甲上。', schematic_slots=['chest/base']),
- '嗜血胸针': dict(key='armor/dlc3_armor_socket/bloodthirst_brooch', desc='A 系 EX 收尾扣除少量当前生命，追加一段物理伤害。全身只有一枚生效。'),
- '堕落胸针': dict(key='armor/dlc3_armor_socket/fallen_brooch', desc='最大生命降低，近战直击伤害提高。全身只有一枚生效。'),
- '白垩胸针': dict(key='armor/dlc3_armor_socket/chalk_brooch', desc='A 系起手后不久的 A 系收尾伤害提高；受到的治疗降低。全身只有一枚生效。'),
+ '嗜血胸针': dict(key='armor/dlc3_armor_socket/bloodthirst_brooch', desc='A 系 EX 收尾消耗少量当前生命值，追加一段物理伤害。护甲镶嵌的输出效果全身仅一枚生效。'),
+ '堕落胸针': dict(key='armor/dlc3_armor_socket/fallen_brooch', desc='最大生命值降低，近战直击伤害提高。护甲镶嵌的输出效果全身仅一枚生效。'),
+ '白垩胸针': dict(key='armor/dlc3_armor_socket/chalk_brooch', desc='A 系起手后不久的 A 系收尾伤害提高；受到的治疗降低。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 ITEMS = {'书': 'minecraft:book', '玻璃': 'minecraft:glass', '羽毛': 'minecraft:feather', '方解石': 'minecraft:calcite',
          '黑曜石': 'minecraft:obsidian'}
@@ -130,7 +130,7 @@ EN = {
  'slashblade/dlc3_charm/exorcise_lining': ('Exorcism Lining', 'Reduces damage over time taken; the active skill key removes one harmful effect.'),
  'slashblade/dlc3_charm/wing_lining': ('Wing Lining', 'Reduces fall damage.'),
  'armor/dlc3_plate/heart_mirror': ('Heart Mirror', 'Reduces melee damage taken. Chestplate only.'),
- 'armor/dlc3_armor_socket/bloodthirst_brooch': ('Bloodthirst Brooch', 'A-combo EX finishers cost a little current health to add a physical hit. Only one takes effect per body.'),
- 'armor/dlc3_armor_socket/fallen_brooch': ('Fallen Brooch', 'Lowers max health; raises melee hit damage. Only one takes effect per body.'),
- 'armor/dlc3_armor_socket/chalk_brooch': ('Chalk Brooch', 'A-combo finishers shortly after an opener deal more damage; healing received is reduced. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/bloodthirst_brooch': ('Bloodthirst Brooch', 'A-combo EX finishers cost a little current health to add a physical hit. Only one armor socket offense effect takes effect at a time.'),
+ 'armor/dlc3_armor_socket/fallen_brooch': ('Fallen Brooch', 'Lowers max health; raises melee hit damage. Only one armor socket offense effect takes effect at a time.'),
+ 'armor/dlc3_armor_socket/chalk_brooch': ('Chalk Brooch', 'A-combo finishers shortly after an opener deal more damage; healing received is reduced. Only one armor socket offense effect takes effect at a time.'),
 }

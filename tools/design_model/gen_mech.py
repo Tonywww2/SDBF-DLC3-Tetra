@@ -120,7 +120,7 @@ SAW = 'mech_chainsaw'
 EFFECTS = [
  dict(id='mech_power_hit', name='动力', source=('trait', ['serration', 'drive_train', 'mech_star']), share=0, entry='E01',
       first_hit_only=False, kind='resource', params={'gain_resource': POWER}, values=ONE),
- dict(id='mech_power_hit_core', name='动力（动力核心）', source=('item', CORE), share=0, entry='E01', first_hit_only=False,
+ dict(id='mech_power_hit_core', name='动力', source=('item', CORE), share=0, entry='E01', first_hit_only=False,
       kind='resource', params={'gain_resource': POWER}, values=ONE),
  dict(id=SAW, name='锯齿：链锯', source=('trait', 'serration'), slots=['blade_material'], share=10, entry='E05', cooldown=3,
       kind='derived_damage', params={'damage_type': 'physical', 'ticks': 3, 'interval': 5, 'cost': COST},
@@ -158,10 +158,10 @@ EFFECTS = [
 ]
 CONS = {
  '链锯刃': dict(key='slashblade/dlc3_edge/chain_edge', desc='加强链锯。'),
- '推进器': dict(key='slashblade/dlc3_core/thruster', desc='闪避成功后不久的下一次近战直击消耗 1 格动力，伤害提高；空中闪避时向上推进。'),
- '电驱': dict(key='slashblade/dlc3_fuller/electric_drive', desc='SA 命中时消耗 1 格动力，追加一段物理伤害。'),
+ '推进器': dict(key='slashblade/dlc3_core/thruster', desc='闪避成功后不久的下一次近战直击消耗 1 点动力，伤害提高；空中闪避时向上推进。'),
+ '电驱': dict(key='slashblade/dlc3_fuller/electric_drive', desc='SA 命中时消耗 1 点动力，追加一段物理伤害。'),
  '机械支架': dict(key='armor/dlc3_plate/mech_frame', desc='有动力时受到的敌对伤害降低。'),
- '透析器': dict(key='armor/dlc3_armor_socket/dialyzer', desc='受到伤害时消耗 1 格动力，清除一种有害状态。'),
+ '透析器': dict(key='armor/dlc3_armor_socket/dialyzer', desc='受到伤害时消耗 1 点动力，清除一种有害状态。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/rpm', name='转速', desc='链锯的伤害提高。'),
@@ -172,7 +172,7 @@ ITEMS = {'青铜锭': '#forge:ingots/bronze', '熔炉': 'minecraft:furnace', '�
          '马达': 'nuclearcraft:motor', '裂变反应堆燃料单元': 'nuclearcraft:fission_reactor_solid_fuel_cell'}
 # 动力核心（锻核位的模块化饰品）：外壳定档，动力源只改外观；电机另扣 FE
 ACCESSORY = dict(item=CORE, name='动力核心', curios_slot='forge_heart',
- desc='锻核饰品。动力上限 +1，加强链锯；每格剩余动力降低受到的物理伤害。',
+ desc='锻核饰品。动力上限 +1 并加强链锯；每点剩余动力降低受到的物理伤害。',
  modules=[
   dict(slot='power_core/shell', name='外壳', x=3, y=-1, variants=[
       dict(key='copper', name='铜', items=[('铜锭', 2)], tier=1),

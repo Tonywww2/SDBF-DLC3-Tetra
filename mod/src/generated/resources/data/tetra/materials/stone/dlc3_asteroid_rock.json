@@ -15,14 +15,14 @@
     "hammer_dig": 1
   },
   "replace": true,
-  "primary": 31,
-  "secondary": 17,
+  "primary": 30,
+  "secondary": 18,
   "tertiary": 14,
   "durability": 370,
   "integrityCost": 6,
   "integrityGain": 8,
   "magicCapacity": 100,
-  "toolLevel": 3,
+  "toolLevel": 4,
   "toolEfficiency": 5.5,
   "textures": [
     "grainy",

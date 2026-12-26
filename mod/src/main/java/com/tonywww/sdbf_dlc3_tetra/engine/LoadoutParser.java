@@ -194,13 +194,18 @@ public final class LoadoutParser {
 
     private static Loadout.PartTrait withShares(Dlc3Data data, RawTrait r) {
         String balanceSlot = balanceSlot(r.part());
-        Dlc3Data.SlotShare slot = data.balance.slot(balanceSlot);
-        int shares = switch (r.ref().share()) {
+        int shares = materialShares(data.balance, r.ref());
+        return new Loadout.PartTrait(r.part(), balanceSlot, r.materialKey(), r.ref(), r.tier(), shares);
+    }
+
+    /** JEI 单件基础值和实际配装共用部位份额。 */
+    public static int materialShares(Dlc3Data.Balance balance, Dlc3Data.TraitRef ref) {
+        Dlc3Data.SlotShare slot = balance.slot(balanceSlot(ref.slot()));
+        return switch (ref.share()) {
             case "offense" -> slot.offense();
             case "defense" -> slot.defense();
             default -> 0;
         };
-        return new Loadout.PartTrait(r.part(), balanceSlot, r.materialKey(), r.ref(), r.tier(), shares);
     }
 
     private static Loadout build(Dlc3Data data, List<Loadout.PartTrait> traits, List<Loadout.ImprovementRef> improvements,
@@ -476,7 +481,7 @@ public final class LoadoutParser {
         };
     }
 
-    static String balanceSlot(String part) {
+    public static String balanceSlot(String part) {
         return switch (part) {
             case "blade", "brittle_blade" -> "blade_material";
             case "handle" -> "handle_material";

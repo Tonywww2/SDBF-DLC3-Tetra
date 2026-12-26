@@ -1237,7 +1237,7 @@
       "category": "dlc3_socket",
       "origin": "dlc",
       "item": "the_bumblezone:pollen_puff",
-      "name": "花粉球",
+      "name": "花粉团",
       "stage": "3.2",
       "group": "3",
       "systems": [
@@ -2659,7 +2659,7 @@
       "category": "gem",
       "origin": "main",
       "item": null,
-      "name": "紫菘玻璃",
+      "name": "紫颂玻璃",
       "stage": "2.2.1",
       "group": "2",
       "systems": [
@@ -3289,7 +3289,7 @@
       "category": "gem",
       "origin": "dlc",
       "item": "quark:violet_corundum_cluster",
-      "name": "紫刚玉簇",
+      "name": "蓝紫色刚玉簇",
       "stage": "3.3",
       "group": "3",
       "systems": [
@@ -5182,7 +5182,7 @@
       "category": "metal",
       "origin": "dlc",
       "item": "draconicevolution:draconium_core",
-      "name": "龙芯",
+      "name": "龙核心",
       "stage": "3.3",
       "group": "3",
       "systems": [
@@ -9016,7 +9016,7 @@
       ]
     },
     {
-      "key": "ender_pearl",
+      "key": "socket_ender_pearl",
       "category": "socket",
       "origin": "tetra",
       "item": null,
@@ -9874,7 +9874,7 @@
       "category": "wood",
       "origin": "dlc",
       "item": "quark:ancient_planks",
-      "name": "苍白木板",
+      "name": "远古木板",
       "stage": "3.3",
       "group": "3",
       "systems": [

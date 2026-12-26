@@ -36,6 +36,12 @@ def check():
     counts = Counter()
     materials = read(TETRA.parent / 'sdbf_dlc3_tetra/dlc3/material_traits.json')['materials']
     sockets = {m['key'] for m in materials if m['category'] == 'dlc3_socket'}
+    assert not (recipes / 'slashblade/tsuba/dlc3_socket.json').exists(), '刀镡镶嵌应共用主包入口'
+    socket, = read(TETRA / 'improvements/slashblade/tsuba/dlc3_socket.json')
+    assert socket == dict(materials=['tetra:dlc3_socket/'], key='slashblade/dlc3_socket/', level=0, group='socket')
+    assert sockets == {read(f)['key'] for f in (TETRA / 'materials/dlc3_socket').glob('*.json')}
+    for f in recipes.rglob('*.json'):
+        assert read(f).get('localizationKey', '').startswith('sdbf_dlc3_tetra/'), f'缺少 DLC 工作台颜色标识 {f}'
     for parent in ['slashblade', 'armor', 'rift_pearl']:
         for f in sorted((recipes / parent).rglob('*.json')):
             name = f.relative_to(recipes / parent).parts[0]

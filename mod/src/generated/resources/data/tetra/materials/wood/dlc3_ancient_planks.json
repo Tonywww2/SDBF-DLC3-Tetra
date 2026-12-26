@@ -22,7 +22,7 @@
   "integrityCost": 8,
   "integrityGain": 14,
   "magicCapacity": 155,
-  "toolLevel": 4,
+  "toolLevel": 1,
   "toolEfficiency": 8.0,
   "textures": [
     "crude",

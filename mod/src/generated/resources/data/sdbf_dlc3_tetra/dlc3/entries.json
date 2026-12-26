@@ -66,7 +66,7 @@
     },
     {
       "id": "E08",
-      "name": "上挑",
+      "name": "上斩",
       "combos": [
         "upperslash",
         "upperslash_jump"
@@ -86,7 +86,7 @@
     },
     {
       "id": "E10",
-      "name": "下劈落地",
+      "name": "空坠斩落地",
       "combos": [
         "aerial_cleave_landing"
       ],

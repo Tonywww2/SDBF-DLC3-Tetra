@@ -157,7 +157,7 @@ CONSTRUCTIONS = [
  _seal('dragon', '龙首证印', [('飞龙头颅', 1), ('熔核炽铁', 1)], 2, '加强熔火兑现；受到的火焰伤害降低。'),
  _seal('wind_forge', '风锻证印', [('风锻板', 2), ('水星石', 1)], 2, '加强凝风刃；受到的敌对伤害降低。'),
  _seal('nature', '自然证印', [('腐化晶莲', 1), ('晶核莲', 1)], 2, '加强疫爆；受到的敌对伤害降低。'),
- _seal('contagion', '传染证印', [('腐化晶莲', 1), ('毒性腺体', 2)], 4, '加强疫爆，疫爆时把疫痕传给附近两个敌人；受到的敌对伤害降低。'),
+ _seal('contagion', '传染证印', [('腐化晶莲', 1), ('毒性腺体', 2)], 4, '加强疫爆，疫爆时将疫痕扩散至附近两个敌人；受到的敌对伤害降低。'),
  _seal('wind_runner', '风行证印', [('鞘翅', 1), ('星空循环组件', 1)], 3, '加强唤雷；受到的敌对伤害降低。'),
  _seal('knight', '骑士证印', [('骑士金属块', 1), ('黑色刚玉簇', 1)], 3, '加强剑气，剑气不受受击无敌时间限制；受到的敌对伤害降低。'),
  _seal('rift', '裂隙证印', [('卢恩残片', 1), ('混沌紫颂', 1)], 4, 'SS 评分时加强剑气；受到的敌对伤害降低。'),
@@ -165,8 +165,8 @@ CONSTRUCTIONS = [
  _seal('hag', '鬼婆证印', [('幽光紫水晶', 2), ('发光墨囊', 1)], 2, '受到的敌对伤害降低；获得夜视。'),
  _seal('scale', '恶鳞证印', [('霜钢娜迦鳞', 1), ('娜迦鳞片', 1)], 2, '受到的投射物伤害降低。'),
  _seal('banner', '旗影证印', [('不死图腾', 1), ('绿宝石块', 1)], 3, '受到的魔法伤害降低。'),
- _seal('bright', '明路证印', [('御腐锭', 1), ('铼霜雪鬃', 1)], 2, '每秒回复少量生命。'),
- _seal('robe', '袍服证印', [('远古金属锭', 2), ('皮革', 1)], 2, '生命低于一半时受到的伤害降低。'),
+ _seal('bright', '明路证印', [('御腐锭', 1), ('铼霜雪鬃', 1)], 2, '每秒回复少量生命值。'),
+ _seal('robe', '袍服证印', [('远古金属锭', 2), ('皮革', 1)], 2, '生命值低于一半时受到的伤害降低。'),
  _seal('bloom', '繁花证印', [('盖亚之魂', 1), ('#minecraft:flowers', 4)], 4, '每 30 秒获得一次吸收护盾。'),
  _seal('medal', '勋章证印', [('虚空核心', 1), ('金锭', 2)], 2, '每隔一段时间完全格挡一次敌对伤害。'),
 ]
@@ -175,7 +175,7 @@ ITEMS = {'阿撒泻勒面具': 'netherman:azazel_trophy', '飞龙头颅': 'block
 EN = {SK + k: (n, d) for k, n, d in [
  ('fire', 'Fire Seal', 'Raises fire damage; reduces fire damage taken.'),
  ('dragon', 'Dragon Head Seal', 'Strengthens Molten cash-outs; reduces fire damage taken.'),
- ('wind_forge', 'Windforge Seal', 'Strengthens Wind Blade; reduces hostile damage taken.'),
+ ('wind_forge', 'Windforge Seal', 'Strengthens Gale Blade; reduces hostile damage taken.'),
  ('nature', 'Nature Seal', 'Strengthens Plague Burst; reduces hostile damage taken.'),
  ('contagion', 'Contagion Seal', 'Strengthens Plague Burst and spreads Blight to two nearby enemies; reduces hostile damage taken.'),
  ('wind_runner', 'Windrunner Seal', 'Strengthens Call Lightning; reduces hostile damage taken.'),

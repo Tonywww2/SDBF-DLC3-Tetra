@@ -145,7 +145,7 @@ EFFECTS = [
  dict(id='armor_light_lining', name='轻甲衬', source=('improvement', 'armor/dlc3_plate/light_lining'), share=6.25,
       defensive=True, kind='defense', conditions=[{'type': 'recent_dodge', 'seconds': 3}], params={'categories': ['all']},
       values=R['轻甲']),
- dict(id='armor_light_lining_speed', name='轻甲衬：闪避后移速', source=('improvement', 'armor/dlc3_plate/light_lining'),
+ dict(id='armor_light_lining_speed', name='轻甲衬：移速', source=('improvement', 'armor/dlc3_plate/light_lining'),
       share=0, entry='E16', kind='attribute_window',
       params={'attribute': 'minecraft:generic.movement_speed', 'operation': 'multiply_base', 'duration': 3,
               'cap_group': 'move_speed', 'group_cap': 0.15}, values={g: 0.05 for g in ONE}),
@@ -154,10 +154,10 @@ EFFECTS = [
       values=R['结晶']),
 ]
 CONS = {
- '重甲片': dict(key='armor/dlc3_plate/heavy_plate', desc='受到的敌对伤害降低；地面移速略微降低。'),
- '轻甲衬': dict(key='armor/dlc3_plate/light_lining', desc='闪避成功后短时间内受到的伤害降低，移速提高。'),
- '生命结晶': dict(key='armor/dlc3_armor_socket/life_crystal', desc='最大生命提高。'),
- '反震镶件': dict(key='armor/dlc3_armor_socket/recoil_stud', desc='加强反震；IV 档时反震另波及附近两个敌人。全身只有一枚生效。'),
+ '重甲片': dict(key='armor/dlc3_plate/heavy_plate', desc='受到的敌对伤害降低；地面移动速度略微降低。'),
+ '轻甲衬': dict(key='armor/dlc3_plate/light_lining', desc='闪避成功后短时间内受到的伤害降低，移动速度提高。'),
+ '生命结晶': dict(key='armor/dlc3_armor_socket/life_crystal', desc='最大生命值提高。'),
+ '反震镶件': dict(key='armor/dlc3_armor_socket/recoil_stud', desc='加强反震；IV 档时反震另波及附近两个敌人。护甲镶嵌的输出效果全身仅一枚生效。'),
  '骸骨纹样': dict(key='armor/dlc3_trim/rib', desc='骸骨纹样的纹饰。4 件时加强反震。'),
 }
 HONES = [dict(key='slashblade/dlc3_hone/recoil', name='反震打磨', desc='反震的伤害提高。')]
@@ -167,7 +167,7 @@ EN = {
  'armor/dlc3_plate/heavy_plate': ('Heavy Plate', 'Reduces hostile damage taken; slightly lowers ground speed.'),
  'armor/dlc3_plate/light_lining': ('Light Lining', 'Briefly reduces damage taken and raises speed after a successful dodge.'),
  'armor/dlc3_armor_socket/life_crystal': ('Life Crystal', 'Raises max health.'),
- 'armor/dlc3_armor_socket/recoil_stud': ('Recoil Stud', 'Strengthens Recoil; at tier IV Recoil also hits two nearby enemies. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/recoil_stud': ('Recoil Stud', 'Strengthens Recoil; at tier IV Recoil also hits two nearby enemies. Only one armor socket offense effect takes effect at a time.'),
  'armor/dlc3_trim/rib': ('Rib Trim', 'Rib trim. Four pieces strengthen Recoil.'),
  'slashblade/dlc3_hone/recoil': ('Recoil Honing', 'Raises Recoil damage.'),
 }

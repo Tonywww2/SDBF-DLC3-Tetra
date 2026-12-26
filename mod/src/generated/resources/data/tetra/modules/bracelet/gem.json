@@ -271,6 +271,22 @@
       }
     },
     {
+      "key": "bracelet_gem/amber",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "minecraft:generic.knockback_resistance": 0.025
+      }
+    },
+    {
       "key": "bracelet_gem/ambrosium_shard",
       "glyph": {
         "textureX": 0,
@@ -439,6 +455,22 @@
       }
     },
     {
+      "key": "bracelet_gem/crystal_shards",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "slashblade_sendims:magic_penetration": 0.5
+      }
+    },
+    {
       "key": "bracelet_gem/crystalized_chorus",
       "glyph": {
         "textureX": 0,
@@ -601,6 +633,22 @@
       ],
       "attributes": {
         "attributeslib:fire_damage": 1.0
+      }
+    },
+    {
+      "key": "bracelet_gem/jade",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:experience_gained": 0.05
       }
     },
     {
@@ -773,6 +821,54 @@
       }
     },
     {
+      "key": "bracelet_gem/ruby",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:fire_damage": 0.25
+      }
+    },
+    {
+      "key": "bracelet_gem/sapphire",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:cold_damage": 0.25
+      }
+    },
+    {
+      "key": "bracelet_gem/shadow_scale",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "**minecraft:generic.movement_speed": 0.015
+      }
+    },
+    {
       "key": "bracelet_gem/silica_rich_asteroid_rock",
       "glyph": {
         "textureX": 0,
@@ -787,6 +883,86 @@
       "attributes": {
         "slashblade_sendims:ap_reduce_amount": 10.0,
         "slashblade_sendims:ap_gain_percentage": 0.05
+      }
+    },
+    {
+      "key": "bracelet_gem/soul_of_flight",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "**minecraft:generic.movement_speed": 0.025
+      }
+    },
+    {
+      "key": "bracelet_gem/soul_of_light",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "slashblade_sendims:magic_resistance": 1.0
+      }
+    },
+    {
+      "key": "bracelet_gem/soul_of_might",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "minecraft:generic.attack_damage": 0.25
+      }
+    },
+    {
+      "key": "bracelet_gem/soul_of_night",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:armor_shred": 0.005
+      }
+    },
+    {
+      "key": "bracelet_gem/soul_of_sight",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:crit_chance": 0.01
       }
     },
     {
@@ -823,6 +999,39 @@
         "slashblade_sendims:sprint_cd": 0.0075,
         "attributeslib:crit_damage": 0.03,
         "slashblade_sendims:magic_penetration": 1.0
+      }
+    },
+    {
+      "key": "bracelet_gem/sturdy_fossil",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "minecraft:generic.armor": 0.25,
+        "minecraft:generic.armor_toughness": 0.25
+      }
+    },
+    {
+      "key": "bracelet_gem/tissue_sample",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:healing_received": 0.01
       }
     },
     {
@@ -887,6 +1096,22 @@
       ],
       "attributes": {
         "minecraft:generic.attack_damage": 0.075
+      }
+    },
+    {
+      "key": "bracelet_gem/topaz",
+      "glyph": {
+        "textureX": 0,
+        "textureY": 0,
+        "tint": "ffffff"
+      },
+      "models": [
+        {
+          "location": "sdbf_dlc3_tetra:item/bracelet/gem"
+        }
+      ],
+      "attributes": {
+        "attributeslib:crit_damage": 0.0125
       }
     },
     {

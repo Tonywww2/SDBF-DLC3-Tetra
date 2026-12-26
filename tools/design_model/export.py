@@ -129,6 +129,8 @@ PART_NAMES = {'柄': 'handle', '鞘': 'scabbard', '镡': 'tsuba'}
 
 # 来源一栏写不出 key 的材料
 SOURCE_OVERRIDES = {
+    # Tetra uses the material key in generated socket improvements, not the file stem.
+    '末影珍珠': ['socket_ender_pearl'],
     '金星石、炎狱尖塔块': ['venus_stone', 'infernal_spire_block'],
     '硅岩锭、武器级硅岩': ['naquadah_ingot', 'naquadah'],
     '龙锭、涅槃凤凰锭': ['draconium_ingot', 'alter_phoenix'],
@@ -406,14 +408,9 @@ def export_dlc_materials(entries):
         write(f'data/tetra/materials/{cat}/{key}.json', mat)
         lang[f'tetra.material.{key}'] = e['name']
         lang[f'tetra.material.{key}.prefix'] = e['name']
-    # DLC 镶嵌：新类别 dlc3_socket，与主包镶嵌同属 socket 组
+    # 保留改造键和互斥组。WorkbenchRules.mergeSocket 在主包覆盖原理图后将材料接入普通镶嵌。
     write('data/tetra/improvements/slashblade/tsuba/dlc3_socket.json',
           [{'materials': ['tetra:dlc3_socket/'], 'key': 'slashblade/dlc3_socket/', 'level': 0, 'group': 'socket'}])
-    write('data/tetra/schematics/slashblade/tsuba/dlc3_socket.json',
-          {'replace': True, 'slots': ['slashblade/tsuba'], 'materialSlotCount': 1, 'displayType': 'improvement',
-           'glyph': {'textureX': 95, 'textureY': 32},
-           'outcomes': [{'materials': ['tetra:dlc3_socket/'], 'experienceFactor': 1,
-                         'improvements': {'slashblade/dlc3_socket/': 0}}]})
     return rows, lang, stats
 
 # ---------------------------------------------------------------- 施工门槛（P2-06）
@@ -683,7 +680,9 @@ def export_ascend(entries, dlc_stats):
                     req = {'type': 'tetra:improvement', 'improvement': base + e['key']}
                 else:
                     req = {'type': 'tetra:improvement', 'improvement': 'handle/wrap/' + e['key']}
-                write(f'data/tetra/schematics/slashblade/dlc3_ascend/{slot}/{e["key"]}_{grp}.json',
+                # Keep existing schematic IDs stable when a Tetra material key differs from its file name.
+                file_key = 'ender_pearl' if slot == 'socket' and e['key'] == 'socket_ender_pearl' else e['key']
+                write(f'data/tetra/schematics/slashblade/dlc3_ascend/{slot}/{file_key}_{grp}.json',
                       {'localizationKey': f'{NS}/ascend_{grp}', 'slots': [schematic_slot], 'materialSlotCount': 2,
                        'displayType': 'improvement', 'glyph': {'textureX': 112, 'textureY': 240},
                        'preview': 'applicable',
@@ -694,7 +693,7 @@ def export_ascend(entries, dlc_stats):
         write_ascend_improvements(folder, imps)
     lang = {'zh_cn': {}, 'en_us': {}}
     kind_name = {'slashblade/dlc3_ascend': ('部件', 'part'), 'slashblade/dlc3_ascend_brittle': ('部件', 'part'),
-                 'slashblade/dlc3_ascend_socket': ('镶嵌', 'socket'), 'slashblade/dlc3_ascend_wrap': ('缠带', 'wrap')}
+                 'slashblade/dlc3_ascend_socket': ('镶嵌', 'socket'), 'slashblade/dlc3_ascend_wrap': ('裹柄', 'wrap')}
     for key_prefix, sub in sorted(lang_targets):
         base = f'tetra.improvement.{key_prefix}/{sub.replace(".", "_")}'
         zh, en = kind_name[key_prefix]
@@ -706,10 +705,10 @@ def export_ascend(entries, dlc_stats):
     for grp, (medium, count, zh, en) in ASCEND_GROUPS.items():
         base = f'tetra/schematic/{NS}/ascend_{grp}'
         lang['zh_cn'].update({base + '.name': zh, base + '.slot1': '催化材料', base + '.slot2': '耀魂媒介',
-                              base + '.description': '用同主题的主包材料作催化、加耀魂媒介，把部件上的材料升格到催化材料所在的子档。'
-                                                     '同一部件只能有一档升格，新的升格替换旧的。'})
+                              base + '.description': '使用同主题的高阶材料作催化，搭配耀魂媒介，将部件材料升格至催化材料对应的子档。'
+                                                     '同一部件仅保留一档升格，新升格会替换旧升格。'})
         lang['en_us'].update({base + '.name': en, base + '.slot1': 'Catalyst', base + '.slot2': 'Proudsoul Medium',
-                              base + '.description': 'Ascends the material of this part to the stage of the catalyst, '
+                              base + '.description': 'Ascends this part\'s material to the catalyst\'s stage, '
                                                      'using a themed catalyst and proudsoul medium. A part holds one '
                                                      'ascension; a new one replaces the old.'})
     n_imp = sum(len(v) for v in improvements.values())
@@ -1101,8 +1100,8 @@ def export_systems(entries):
                     rate = c['tribulation'][tier]
                     tribulation[f'{file.split("/")[0]}/{group}/{short}_{tier}'] = rate
                     requirement = {'type': 'tetra:never'}
-                    desc = f'{desc}渡劫施工：成功率 {rate:.0%}，失败时{c["name"]}退一档，材料照扣。'
-                    desc_en = f'{desc_en} Tribulation: {rate:.0%} success; on failure it drops one tier and materials are used.'
+                    desc = f'{desc}渡劫施工：成功率 {rate:.0%}，失败时{c["name"]}退一档，材料仍会消耗。'
+                    desc_en = f'{desc_en} Tribulation: {rate:.0%} success; on failure, {e_name} drops one tier and materials are consumed.'
                 schematic(f'data/tetra/schematics/{file.split("/")[0]}/{group}/{short}_{tier}.json', loc,
                           schematic_slots, cells, key, tier, construction_hammer(used, tier, subs),
                           f'{c["name"]} {ROMAN[tier]}', f'{e_name} {ROMAN[tier]}', desc, desc_en, labels,
@@ -1158,11 +1157,64 @@ def export_systems(entries):
     return counts, lang
 
 SOCKET_CATEGORIES = ('bone', 'gem', 'misc', 'scale', 'skin', 'stone')      # 主包刀镡镶嵌接受的材料类别
+SOCKET_ZH_FIXES = {'紫菘玻璃': '紫颂玻璃', 'ε尘': 'ε 尘'}
+_INSTANCE_LANG = None
+
+def read_instance_lang():
+    """读取主实例 mods、resourcepacks、kubejs 的语言文件（tetra.material.* 与物品/方块名），优先级依次递增。"""
+    global _INSTANCE_LANG
+    if _INSTANCE_LANG is not None:
+        return _INSTANCE_LANG
+    import zipfile, glob
+    data = {code: ({}, {}) for code in ('zh_cn', 'en_us')}
+    def ingest(code, mapping):
+        tm, it = data[code]
+        for k, v in mapping.items():
+            if not isinstance(v, str) or not v:
+                continue
+            if k.startswith('tetra.material.') and not k.endswith('.prefix'):
+                tm[k.removeprefix('tetra.material.')] = v
+            elif k.startswith('item.') or k.startswith('block.'):
+                it[k] = v
+    def scan_archive(path):
+        try:
+            with zipfile.ZipFile(path) as z:
+                for n in z.namelist():
+                    if not n.startswith('assets/'):
+                        continue
+                    for code in ('zh_cn', 'en_us'):
+                        if n.endswith(f'/lang/{code}.json'):
+                            try:
+                                ingest(code, json.loads(z.read(n).decode('utf-8-sig')))
+                            except ValueError:
+                                pass
+        except (OSError, zipfile.BadZipFile):
+            pass
+    for folder, pattern in (('mods', '*.jar'), ('resourcepacks', '*.zip')):
+        for p in sorted(glob.glob(os.path.join(ARGS.instance, folder, pattern))):
+            scan_archive(p)
+    for code in ('zh_cn', 'en_us'):
+        for p in sorted(glob.glob(os.path.join(ARGS.instance, 'kubejs', 'assets', '*', 'lang', f'{code}.json'))):
+            try:
+                ingest(code, json.load(open(p, encoding='utf-8-sig')))
+            except (OSError, ValueError):
+                pass
+    _INSTANCE_LANG = data
+    return data
 
 def main_socket_variants(ratio):
     """手镯的镶嵌：主包刀镡镶嵌材料（主包 Tetra 脚本里这几类、带属性的材料）各一个变体，属性 × ratio，不带附魔与 DLC 词条。"""
     ref = json.load(open(os.path.join(HERE, 'main_tetra_reference.json'), encoding='utf-8'))
-    names = {str(r['id']).lstrip('#'): r['name'] for r in ref['materials']}
+    ref_names = {str(r['id']).lstrip('#'): r['name'] for r in ref['materials']}
+    zh_tm, zh_it = read_instance_lang()['zh_cn']
+    en_tm, en_it = read_instance_lang()['en_us']
+    def item_lang(mapping, item_ids):
+        for i in item_ids:
+            k = i.replace(':', '.')
+            v = mapping.get('item.' + k) or mapping.get('block.' + k)
+            if v:
+                return v
+        return None
     out = []
     for key, d in sorted(read_main_materials().items()):
         if d['category'] not in SOCKET_CATEGORIES or not d['attributes']:
@@ -1173,8 +1225,17 @@ def main_socket_variants(ratio):
         attrs = {}
         for a, x in d['attributes']:
             attrs[a] = round(attrs.get(a, 0) + x * ratio, 6)
-        name = next((names[i] for i in d['items'] + ([d['tag']] if d['tag'] else []) if i in names), key)
-        out.append(dict(key=key, name=name, items=[(item, 1)], attributes=attrs, stage=1))
+        name = (zh_tm.get(key)
+                or item_lang(zh_it, d['items'])
+                or next((ref_names[i] for i in d['items'] + ([d['tag']] if d['tag'] else []) if i in ref_names), None))
+        if not name:
+            warn(f'手镯镶嵌材料 {key}（{item}）缺少中文名，回退使用材料键')
+            name = key
+        name = SOCKET_ZH_FIXES.get(name, name)
+        en_name = (en_tm.get(key)
+                   or item_lang(en_it, d['items'])
+                   or ' '.join(w.capitalize() for w in key.split('_')))
+        out.append(dict(key=key, name=name, en_name=en_name, items=[(item, 1)], attributes=attrs, stage=1))
     return out
 
 def export_accessory(acc, item_of, en, subs, lang, counts):
@@ -1185,6 +1246,9 @@ def export_accessory(acc, item_of, en, subs, lang, counts):
     zh_item, en_item = acc['name'], en.get(acc['item'], (acc['name'], ''))[0]
     lang['zh_cn'][f'item.{item_ns}.{item_path}'] = zh_item
     lang['en_us'][f'item.{item_ns}.{item_path}'] = en_item
+    # Tetra 物品显示的名称取自模块的 item_name，不读 item.*；写在必装的底座（第一个模块）上，换任何变体都是这个名称
+    lang['zh_cn'][f'tetra.module.{acc["modules"][0]["slot"]}.item_name'] = zh_item
+    lang['en_us'][f'tetra.module.{acc["modules"][0]["slot"]}.item_name'] = en_item
     for m in acc['modules']:
         slot = m['slot']
         part = slot.split('/')[-1]
@@ -1216,7 +1280,8 @@ def export_accessory(acc, item_of, en, subs, lang, counts):
                               'moduleKey': slot, 'moduleVariant': vk})
                 v_outcomes.append(o)
             lang['zh_cn'][f'tetra.variant.{vk}'] = v['name']
-            lang['en_us'][f'tetra.variant.{vk}'] = en.get(vk, (' '.join(w.capitalize() for w in v['key'].split('_')), ''))[0]
+            lang['en_us'][f'tetra.variant.{vk}'] = en.get(
+                vk, (v.get('en_name') or ' '.join(w.capitalize() for w in v['key'].split('_')), ''))[0]
             if m.get('per_variant'):
                 loc = f'{item_path}_{part}_{v["key"]}'
                 e_v = en.get(vk, (v['key'], ''))[0]
@@ -1311,8 +1376,9 @@ def export_rift(R, item_of, en, subs, lang, counts):
     超频改造，以及模组读取的 data/sdbf_dlc3_tetra/dlc3/rift.json。"""
     zh, en_lang = lang['zh_cn'], lang['en_us']
     ns, path = R['pearl'].split(':')
-    zh[f'item.{ns}.{path}'] = '裂隙珍珠'
-    en_lang[f'item.{ns}.{path}'] = en.get(R['pearl'], ('Rift Pearl', ''))[0]
+    # 核心必装，物品显示的名称取自它的 item_name（见 export_accessory）
+    zh[f'item.{ns}.{path}'] = zh['tetra.module.rift_pearl/core.item_name'] = '裂隙珍珠'
+    en_lang[f'item.{ns}.{path}'] = en_lang['tetra.module.rift_pearl/core.item_name'] = en.get(R['pearl'], ('Rift Pearl', ''))[0]
     glyph = {'textureX': 0, 'textureY': 0, 'tint': 'ffffff'}
     model = lambda part: [{'location': f'{NS}:item/rift_pearl/{part}'}]
 
@@ -1369,10 +1435,10 @@ def export_rift(R, item_of, en, subs, lang, counts):
         en_lang[f'tetra.variant.{vk}'] = e_name
         schematic(f'rift_pearl/core/{c["key"]}', f'rift_core_{c["tier"]}', ['rift_pearl/core'], len(c['items']),
                   fixed_outcomes(c['items'], 'rift_pearl/core', vk, construction_hammer(used, c['tier'], subs)),
-                  f'裂隙珍珠：{c["name"]}', f'Rift Pearl: {e_name}', '换上这一档的核心；各档核心的次数分开记。',
-                  'Installs this core tier; each tier keeps its own charges.', labels)
+                  f'裂隙珍珠：{c["name"]}', f'Rift Pearl: {e_name}', '安装此档核心；各档核心的充能次数分别记录。',
+                  'Installs this core tier; each tier tracks its own charges.', labels)
     module('rift_pearl/core', core_variants, ['tetra:rift_pearl/core/'])
-    names('rift_pearl/core', '核心', 'Rift Core', '决定裂隙的波数与每波怪数。', 'Sets the waves and mobs per wave.')
+    names('rift_pearl/core', '核心', 'Rift Core', '决定裂隙的波数与每波怪物数量。', 'Sets the wave count and mobs per wave.')
 
     # 超频 I–V：核心上的改造，逐级施工
     imps = []
@@ -1387,16 +1453,16 @@ def export_rift(R, item_of, en, subs, lang, counts):
                            'improvements': {'rift_pearl/overclock': level}})
             outcomes.append(oc)
         schematic(f'rift_pearl/overclock_{level}', f'rift_overclock_{level}', ['rift_pearl/core'], len(o['items']),
-                  outcomes, f'超频 {ROMAN[level]}', f'Overclock {ROMAN[level]}', '裂隙更难，完成时多给裂隙残片。',
-                  'Harder rifts with more rift shards on completion.',
+                  outcomes, f'超频 {ROMAN[level]}', f'Overclock {ROMAN[level]}', '提高裂隙难度，完成时获得更多裂隙残片。',
+                  'Increases rift difficulty for more rift shards on completion.',
                   [('主料', 'Main Material'), ('辅料', 'Secondary Material'), ('裂隙残片', 'Rift Shards')],
                   display='improvement', requirement=req)
     write('data/tetra/improvements/rift_pearl/core/overclock.json', imps)
     counts['improvements'] += len(imps)
     zh.update({'tetra.improvement.rift_pearl/overclock.name': '超频',
-               'tetra.improvement.rift_pearl/overclock.description': '裂隙更难，完成时多给裂隙残片。'})
+               'tetra.improvement.rift_pearl/overclock.description': '提高裂隙难度，完成时获得更多裂隙残片。'})
     en_lang.update({'tetra.improvement.rift_pearl/overclock.name': 'Overclock',
-                    'tetra.improvement.rift_pearl/overclock.description': 'Harder rifts with more rift shards on completion.'})
+                    'tetra.improvement.rift_pearl/overclock.description': 'Increases rift difficulty for more rift shards on completion.'})
 
     # 稳定器：三类各一张原理图，用料组决定数值（按用料的平均硬度换算）
     fit = R['stab_fit']
@@ -1423,17 +1489,18 @@ def export_rift(R, item_of, en, subs, lang, counts):
             zh[f'tetra.variant.{vk}'] = f'{t_zh}稳定器（{g["name"]}）'
             en_lang[f'tetra.variant.{vk}'] = f'{t.capitalize()} Stabilizer ({g["key"].replace("_", " ").title()})'
             outcomes += fixed_outcomes(g['items'], 'rift_pearl/stabilizer', vk, construction_hammer(used, 1, subs))
-        desc_zh = {'health': '降低裂隙怪的生命。', 'attack': '降低裂隙怪的直接攻击。', 'time': '延长每波的时限。'}[t]
+        desc_zh = {'health': '降低裂隙怪物的生命值。', 'attack': '降低裂隙怪物的直接攻击。', 'time': '延长每波的战斗时限。'}[t]
         desc_en = {'health': 'Lowers rift mob health.', 'attack': 'Lowers rift mob direct attack.',
                    'time': 'Extends each wave time limit.'}[t]
         schematic(f'rift_pearl/stabilizer_{t}', f'rift_stabilizer_{t}', ['rift_pearl/stabilizer'],
                   max(len(g['items']) for g in R['stab_groups']), outcomes, f'裂隙珍珠：{t_zh}稳定器',
                   f'Rift Pearl: {t.capitalize()} Stabilizer', desc_zh, desc_en, labels)
     module('rift_pearl/stabilizer', stab_variants)
-    names('rift_pearl/stabilizer', '稳定器', 'Stabilizer', '降低裂隙的压力，三类任选其一。',
-          'Eases the rift; pick one of three kinds.')
+    names('rift_pearl/stabilizer', '稳定器', 'Stabilizer', '降低裂隙战斗压力，三类任选其一。',
+          'Eases rift difficulty; choose one of three types.')
 
     # 深度探针：材料类别定类型
+    probe_en = {'wave': 'Extra Wave', 'count': 'Extra Mob', 'swap': 'Mob Swap'}
     probe_variants, probe_outcomes = [], []
     for i, p in enumerate(R['probes']):
         vk = f'rift_probe_{p["type"]}/'
@@ -1443,13 +1510,13 @@ def export_rift(R, item_of, en, subs, lang, counts):
         probe_outcomes.append({'materials': [f'tetra:{p["category"]}/'], 'countFactor': 1,
                                'moduleKey': 'rift_pearl/probe', 'moduleVariant': vk})
         zh[f'tetra.variant.{vk}'] = f'深度探针（{p["name"]}）'
-        en_lang[f'tetra.variant.{vk}'] = f'Depth Probe ({p["type"]})'
+        en_lang[f'tetra.variant.{vk}'] = f'Depth Probe ({probe_en[p["type"]]})'
     module('rift_pearl/probe', probe_variants)
-    names('rift_pearl/probe', '探针', 'Depth Probe', '加一项压力，完成时多给 1 份裂隙残片：金属为多一波，石材为每波多一名，宝石为每波换一名别类的怪。',
-          'Adds pressure for +1 rift shard: metal adds a wave, stone adds a mob per wave, gem swaps in another kind.')
+    names('rift_pearl/probe', '探针', 'Depth Probe', '增加一项战斗压力，完成时额外获得 1 个裂隙残片：金属为多一波，石材为每波多一名，宝石为每波替换一名别类怪物。',
+          'Adds pressure for +1 rift shard: metal adds a wave, stone adds a mob per wave, gem swaps in another kind of mob.')
     schematic('rift_pearl/probe', 'rift_probe', ['rift_pearl/probe'], 1, probe_outcomes, '裂隙珍珠：深度探针',
-              'Rift Pearl: Depth Probe', '金属多一波，石材每波多一名，宝石每波换一名别类的怪；完成时多给 1 份裂隙残片。',
-              'Metal adds a wave, stone adds a mob per wave, gem swaps in another kind; +1 rift shard on completion.',
+              'Rift Pearl: Depth Probe', '金属多一波，石材每波多一名，宝石每波替换一名别类怪物；完成时额外获得 1 个裂隙残片。',
+              'Metal adds a wave, stone adds a mob per wave, gem swaps in another kind of mob; +1 rift shard on completion.',
               [('探针材料', 'Probe Material')])
 
     # 坚冰之炬：占探针位
@@ -1458,14 +1525,14 @@ def export_rift(R, item_of, en, subs, lang, counts):
     zh['tetra.variant.rift_torch/frost'] = '坚冰之炬'
     en_lang['tetra.variant.rift_torch/frost'] = 'Frost Torch'
     zh.update({'tetra.module.rift_pearl/torch.name': '坚冰之炬',
-               'tetra.module.rift_pearl/torch.description': 'II 阶及以上核心生效：开复战，两波后迎战该地区的一名神话首领。'})
+               'tetra.module.rift_pearl/torch.description': 'II 阶及以上核心生效：开启神话首领复战，两波后迎战该地区的一名神话首领。'})
     en_lang.update({'tetra.module.rift_pearl/torch.name': 'Frost Torch',
-                    'tetra.module.rift_pearl/torch.description': 'Core II or higher: opens a rematch against a mythic boss of the region.'})
+                    'tetra.module.rift_pearl/torch.description': 'Requires a tier II or higher core: opens a two-wave rematch culminating in a regional mythic boss.'})
     schematic('rift_pearl/torch', 'rift_torch', ['rift_pearl/probe'], 1,
               fixed_outcomes([('坚冰之炬', 1)], 'rift_pearl/torch', 'rift_torch/frost',
                              construction_hammer([item_of('坚冰之炬')], 2, subs)),
-              '裂隙珍珠：坚冰之炬', 'Rift Pearl: Frost Torch', '占探针位；装上后珍珠改开复战。',
-              'Takes the probe slot; the pearl opens rematches instead.', [('坚冰之炬', 'Frost Torch')])
+              '裂隙珍珠：坚冰之炬', 'Rift Pearl: Frost Torch', '占用探针位；安装后裂隙珍珠改为开启神话首领复战。',
+              'Takes the probe slot; the Rift Pearl opens mythic boss rematches instead.', [('坚冰之炬', 'Frost Torch')])
 
     # 模组读取的配置
     regions = []

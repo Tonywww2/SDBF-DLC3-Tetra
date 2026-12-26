@@ -132,17 +132,17 @@ EFFECTS = [
 CONS = {
  '直刺': dict(key='slashblade/dlc3_fuller/thrust', desc='迅冲斩首个命中的伤害提高。'),
  '重甲杀手': dict(key='slashblade/dlc3_edge/armor_killer', desc='升龙斩命中时追加一段真实伤害。'),
- '裂甲': dict(key='slashblade/dlc3_core/armor_crack', desc='B 系中段命中时降低目标护甲。'),
+ '裂甲': dict(key='slashblade/dlc3_core/armor_crack', desc='B 系中段命中时降低目标护甲值。'),
  '重甲纹样': dict(key='armor/dlc3_trim/heavy', desc='重甲纹样的纹饰。4 件时加强猛刺。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/lunge', name='猛刺打磨', desc='猛刺的增伤提高。'),
- dict(key='slashblade/dlc3_hone/armor_crack', name='裂甲打磨', desc='裂甲降低的护甲提高。'),
+ dict(key='slashblade/dlc3_hone/armor_crack', name='裂甲打磨', desc='裂甲降低的护甲值提高。'),
 ]
 HONE_LEVELS = {1: ('铁木锭', 1), 2: ('扼塞锭', 1), 3: ('算力锭', 1), 4: ('陨铁锭', 1), 5: ('固相星浆', 1)}
 EN = {
  'slashblade/dlc3_fuller/thrust': ('Thrust', 'Raises the damage of the first hit of a Rapid Slash.'),
- 'slashblade/dlc3_edge/armor_killer': ('Armor Killer', 'Rising Slash hits add a segment of true damage.'),
+ 'slashblade/dlc3_edge/armor_killer': ('Armor Killer', 'Rising Star hits add a segment of true damage.'),
  'slashblade/dlc3_core/armor_crack': ('Armor Crack', 'B-combo middle hits lower the target\'s armor.'),
  'armor/dlc3_trim/heavy': ('Heavy Trim', 'Heavy trim. Four pieces strengthen Lunge.'),
  'slashblade/dlc3_hone/lunge': ('Lunge Honing', 'Raises the Lunge bonus.'),

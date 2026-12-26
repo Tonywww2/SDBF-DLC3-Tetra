@@ -24,7 +24,7 @@ effects(d,[
 ('轻锋','刀镡材料','3','E20 常驻','同上','0.85',v(R['轻锋3'],'pct')),
 ])
 w()
-w('**打磨**（轻锋 I–V，每级 2 份）：每级行动力恢复 +'+v(R['轻锋级'],'pct').replace(' | ','／')+'。用料 I 橡木木板、II 烟梗木板、III 苍白木板、IV 托林纤维、V 托林纤维 ×2（2026-12-03 实装时拟定）。'); w()
+w('**打磨**（轻锋 I–V，每级 2 份）：每级行动力恢复 +'+v(R['轻锋级'],'pct').replace(' | ','／')+'。用料 I 橡木木板、II 烟梗木板、III 远古木板、IV 托林纤维、V 托林纤维 ×2（2026-12-03 实装时拟定）。'); w()
 w('**防御**：护绒（刀鞘材料，防御 2 份）受到的敌对直接伤害 −'+v(R['护绒'],'pct').replace(' | ','／')+'。'); w()
 w('## 3. 材料词条表'); w()
 M=[
@@ -35,7 +35,7 @@ M=[
 ('烟梗木板 `undergarden:smogstem_planks`','DLC 刀柄、刀鞘材料（地下花园）','2.2','wood','—','轻锋 2 档（柄、鞘）；护绒 2 档（鞘）','—',2,1),
 ('龙筋','Tetra `fibre/dragon_sinew`','2.3','fibre','—','轻锋 2 档（鞘）','轻锋 2 档（缠带）',2,0),
 ('古蜡砖','主包 `full_blocks`（远古蜂蜡）','3.2.1','wood','轻锋 3 档','轻锋 3 档；护绒 3 档（鞘）','—',3,0),
-('苍白木板 `quark:ancient_planks`','DLC 刀柄、刀鞘材料（主世界 3.3）','3.3','wood','—','轻锋 3 档（柄、鞘）；进身（功能）','—',3,1),
+('远古木板 `quark:ancient_planks`','DLC 刀柄、刀鞘材料（主世界 3.3）','3.3','wood','—','轻锋 3 档（柄、鞘）；进身（功能）','—',3,1),
 ('托林纤维','主包 `tholin_fibre`','4.1.1','fibre','—','轻锋 4 档（鞘、镡）；护绒 4 档（鞘）','轻锋 4 档（缠带）',4,0),
 ]
 mats_table(d,M)
@@ -57,12 +57,12 @@ X=[(43,'fabric/dark_tatters','3.2.1','归并轻锋（原幻影剑落空返还行
 (378,'rod/blackstick','—','改为功能类：横扫半径（见金属体系）'),(383,'rod/propelplant_cane','1.3','归并冲刺省力（功能类）'),
 (385,'rod/botanize_rod','3.2.1','归并冲刺省力（功能类）'),(388,'rod/ender_rod','—','取消：闪避后减伤见轻重护甲'),
 (745,'wood/oak（隐藏）','—','原包隐藏定义'),(746,'minecraft:acacia_planks','1.1','归并 Tetra 金合欢木'),
-(747,'quark:ancient_planks','3.3','DLC 刀柄、刀鞘材料：苍白木板'),(749,'minecraft:birch_planks','1.1','归并 Tetra 白桦木'),
+(747,'quark:ancient_planks','3.3','DLC 刀柄、刀鞘材料：远古木板'),(749,'minecraft:birch_planks','1.1','归并 Tetra 白桦木'),
 (751,'minecraft:cherry_planks','1.1','归并 Tetra 樱花木'),(752,'minecraft:dark_oak_planks','1.1','归并 Tetra 深色橡木'),
 (754,'minecraft:jungle_planks','1.1','归并 Tetra 丛林木'),(756,'minecraft:spruce_planks','1.1','归并 Tetra 云杉木'),
-(757,'undergarden:smogstem_planks','2.2','DLC 刀柄、刀鞘材料：烟梗木板'),(760,'wood/claret_planks','3.3','归并苍白木板（进身）'),
+(757,'undergarden:smogstem_planks','2.2','DLC 刀柄、刀鞘材料：烟梗木板'),(760,'wood/claret_planks','3.3','归并远古木板（进身）'),
 (763,'wood/shadowwood','1.3','归并诡异木板（牵步）'),(767,'minecraft:warped_planks','1.3','归并 Tetra 诡异木板（牵步）'),
-(769,'wood/bitter_cold_planks','3.3','归并苍白木板（进身）'),(770,'wood/black_yellow_planks','—','改为功能类：横扫半径'),
+(769,'wood/bitter_cold_planks','3.3','归并远古木板（进身）'),(770,'wood/black_yellow_planks','—','改为功能类：横扫半径'),
 (771,'wood/chorus_nest_planks','1.3','归并诡异木板（牵步）'),(776,'wood/pewen_planks','1.1','归并 Tetra 云杉木（侧向替换）'),
 (778,'wood/rambler_leather_planks','1.1','归并轻身（功能类）'),(779,'wood/wonderland_planks','1.3','归并诡异木板（牵步）'),
 (780,'wood/anemony_stalk','—','转给渊海体系的功能类（游速）')]
@@ -95,6 +95,6 @@ EFFECTS = [
                                 'per_level': True}, values=R['轻锋级']),
 ]
 HONES = [dict(key='slashblade/dlc3_hone/light_edge', name='轻锋打磨', desc='刀剑行动力恢复提高。')]
-HONE_LEVELS = {1: ('橡木木板', 1), 2: ('烟梗木板', 1), 3: ('苍白木板', 1), 4: ('托林纤维', 1), 5: ('托林纤维', 2)}
+HONE_LEVELS = {1: ('橡木木板', 1), 2: ('烟梗木板', 1), 3: ('远古木板', 1), 4: ('托林纤维', 1), 5: ('托林纤维', 2)}
 ITEMS = {'橡木木板': 'minecraft:oak_planks'}
 EN = {'slashblade/dlc3_hone/light_edge': ('Light Edge Honing', 'Raises sword action point recovery.')}

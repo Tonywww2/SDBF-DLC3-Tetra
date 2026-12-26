@@ -148,7 +148,7 @@ EFFECTS = [
       entry='E13', cooldown=60, kind='buff_window', conditions=[{'type': 'crouching'}],
       params={'duration': 12, 'display': 'sdbf_dlc3_tetra:vitalize', 'cost': {'id': 'bio_nutrient', 'amount': 24}},
       values=R['活化']),
- dict(id='bio_activation_health', name='活化：最大生命', source=('improvement', 'slashblade/dlc3_core/primal_cradle'), share=6,
+ dict(id='bio_activation_health', name='活化：最大生命值', source=('improvement', 'slashblade/dlc3_core/primal_cradle'), share=6,
       defensive=True, kind='attribute_window',
       params={'after': ['bio_activation'], 'attribute': 'minecraft:generic.max_health', 'operation': 'multiply_base',
               'duration': 12}, values=R['活化生命']),
@@ -179,13 +179,13 @@ EFFECTS = [
       kind='buff_window', merge_into='bio_activation', params={'per_level': True}, values=R['祭炼级']),
 ]
 CONS = {
- '活体刃': dict(key='slashblade/dlc3_edge/living_blade', desc='A 系 EX 收尾付 8 营养撕咬目标；营养不足时不触发。'),
- '恶性刃': dict(key='slashblade/dlc3_edge/malignant_blade', desc='A 系 EX 收尾付 8 营养并扣 1 点饥饿值撕咬目标；饥饿值低于 6 时不触发。'),
- '孔腔': dict(key='slashblade/dlc3_fuller/orifice', desc='撕咬时另付 4 营养，目标短时间内受到的伤害提高。'),
+ '活体刃': dict(key='slashblade/dlc3_edge/living_blade', desc='A 系 EX 收尾消耗 8 点营养撕咬目标；营养不足时不触发。'),
+ '恶性刃': dict(key='slashblade/dlc3_edge/malignant_blade', desc='A 系 EX 收尾消耗 8 点营养与 1 点饱食度撕咬目标；饱食度低于 6 时不触发。'),
+ '孔腔': dict(key='slashblade/dlc3_fuller/orifice', desc='撕咬时额外消耗 4 点营养，使目标短时间内受到的伤害提高。'),
  '原初温床（活化）': dict(key='slashblade/dlc3_core/primal_cradle', name='原初温床',
-                    desc='蹲下释放 SA 时付 24 营养进入活化：伤害与最大生命提高。'),
- '活体支架': dict(key='armor/dlc3_plate/living_frame', desc='营养充足时每 5 秒消耗 1 营养回复生命。'),
- '以太防护': dict(key='armor/dlc3_armor_socket/ether_guard', desc='生命较低时，每次受到近战伤害付 2 营养降低伤害。全身只有一枚生效。'),
+                    desc='潜行释放 SA 时消耗 24 点营养进入活化：伤害与最大生命值提高。'),
+ '活体支架': dict(key='armor/dlc3_plate/living_frame', desc='营养充足时每 5 秒消耗 1 点营养回复生命值。'),
+ '以太防护': dict(key='armor/dlc3_armor_socket/ether_guard', desc='生命值较低时，每次受到近战伤害消耗 2 点营养降低所受伤害。同名护甲镶嵌全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/living', name='活体打磨', desc='撕咬的伤害提高。'),
@@ -196,7 +196,7 @@ ITEMS = {'金苹果': 'minecraft:golden_apple', '闪烁的西瓜片': 'minecraft
          '发酵蛛眼': 'minecraft:fermented_spider_eye'}
 # 活体核心（锻核位的模块化饰品）：外壳定档，血清槽四选一，消化器加进食营养
 ACCESSORY = dict(item=CORE, name='活体核心', curios_slot='forge_heart',
- desc='锻核饰品。撕咬时按血清给增益、护盾、回复或净化；进食回营养更多。',
+ desc='锻核饰品。撕咬时按血清提供增益、护盾、回复或净化；进食回复更多营养。',
  modules=[
   dict(slot='living_core/shell', name='外壳', x=3, y=-1, variants=[
       dict(key='crab_meat', name='受祝福的紫水晶蟹肉', items=[('受祝福的紫水晶蟹肉', 1)], tier=2),
@@ -214,9 +214,9 @@ EN = {
  'slashblade/dlc3_edge/living_blade': ('Living Blade', 'A-combo EX finishers spend 8 Nutrients to bite the target; does nothing without enough Nutrients.'),
  'slashblade/dlc3_edge/malignant_blade': ('Malignant Blade', 'A-combo EX finishers spend 8 Nutrients and 1 hunger to bite the target; does nothing below 6 hunger.'),
  'slashblade/dlc3_fuller/orifice': ('Orifice', 'Bites spend 4 more Nutrients to make the target take more damage for a short time.'),
- 'slashblade/dlc3_core/primal_cradle': ('Primal Cradle', 'Crouch and use a Slash Art to spend 24 Nutrients and become Vitalized: more damage and max health.'),
+ 'slashblade/dlc3_core/primal_cradle': ('Primal Cradle', 'Sneak and use a Slash Art to spend 24 Nutrients and become Vitalized: raises damage and max health.'),
  'armor/dlc3_plate/living_frame': ('Living Frame', 'With enough Nutrients, spends 1 every 5 seconds to heal.'),
- 'armor/dlc3_armor_socket/ether_guard': ('Ether Guard', 'At low health, each melee hit taken spends 2 Nutrients to reduce damage. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/ether_guard': ('Ether Guard', 'At low health, each melee hit taken spends 2 Nutrients to reduce damage. Only one Ether Guard takes effect at a time.'),
  'slashblade/dlc3_hone/living': ('Living Honing', 'Raises bite damage.'),
  'slashblade/dlc3_hone/sacrifice': ('Sacrifice', 'Raises the Vitalized bonus.'),
  CORE: ('Living Core', 'Forge-heart accessory. Bites trigger the installed serum; eating restores more Nutrients.'),

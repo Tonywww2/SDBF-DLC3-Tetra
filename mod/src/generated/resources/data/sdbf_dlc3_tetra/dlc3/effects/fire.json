@@ -203,7 +203,7 @@
     },
     {
       "id": "fire_inferno_4",
-      "name": "炼狱 4 件",
+      "name": "炼狱纹样 4 件",
       "source": {
         "type": "set",
         "key": "inferno",
@@ -219,7 +219,7 @@
     },
     {
       "id": "fire_inferno_2",
-      "name": "炼狱 2 件",
+      "name": "炼狱纹样 2 件",
       "source": {
         "type": "set",
         "key": "inferno",

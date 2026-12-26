@@ -142,12 +142,12 @@ EFFECTS = [
       kind='derived_damage', merge_into='ocean_tide', params={'per_level': True}, values=R['潮汐级']),
 ]
 CONS = {
- '潮汐': dict(key='slashblade/dlc3_fuller/tide', desc='下劈落地命中湿身的目标时掀起潮汐，造成水伤。'),
- '深海仪式': dict(key='slashblade/dlc3_core/deep_rite', desc='SA 命中湿身的目标时引爆，波及附近两个敌人。'),
- '蔚蓝回流': dict(key='slashblade/dlc3_core/azure_backflow', desc='受到近战伤害后不久，A 系收尾命中那个攻击者时回复生命。'),
+ '潮汐': dict(key='slashblade/dlc3_fuller/tide', desc='空坠斩落地命中湿润目标时掀起潮汐，造成水流伤害。'),
+ '深海仪式': dict(key='slashblade/dlc3_core/deep_rite', desc='SA 命中湿润目标时引爆，波及附近两个敌人。'),
+ '蔚蓝回流': dict(key='slashblade/dlc3_core/azure_backflow', desc='受到近战伤害后不久，A 系收尾命中该攻击者时回复生命值。'),
  '水刃': dict(key='slashblade/dlc3_edge/water_blade', desc='加强水柱。'),
- '渊海纹样': dict(key='armor/dlc3_trim/abyss', desc='渊海纹样的纹饰。2 件时水下呼吸、水中夜视并提高游速，4 件时加强潮汐。'),
- '水息': dict(key='armor/dlc3_armor_socket/water_breath', desc='在水中时可以呼吸、看清，游速提高。'),
+ '渊海纹样': dict(key='armor/dlc3_trim/abyss', desc='渊海纹样的纹饰。2 件时获得水下呼吸、水中夜视并提高游泳速度，4 件时加强潮汐。'),
+ '水息': dict(key='armor/dlc3_armor_socket/water_breath', desc='在水中时获得水下呼吸与水中夜视，并提高游泳速度。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/ocean_heart', name='海洋之心打磨', desc='水柱的伤害提高。'),
@@ -155,7 +155,7 @@ HONES = [
 ]
 HONE_LEVELS = {2: ('海晶碎片', 1), 3: ('海洋之心', 1), 4: ('拟态星浆', 1), 5: ('怒涛海皇锭', 1)}
 EN = {
- 'slashblade/dlc3_fuller/tide': ('Tide', 'Plunging landings on Soaked targets raise a tide of water damage.'),
+ 'slashblade/dlc3_fuller/tide': ('Tide', 'Aerial Cleave landings on Soaked targets raise a tide of water damage.'),
  'slashblade/dlc3_core/deep_rite': ('Deep Rite', 'Slash Art hits on Soaked targets detonate, hitting two nearby enemies.'),
  'slashblade/dlc3_core/azure_backflow': ('Azure Backflow', 'Shortly after taking melee damage, A-combo finishers on that attacker heal you.'),
  'slashblade/dlc3_edge/water_blade': ('Water Blade', 'Strengthens Water Column.'),

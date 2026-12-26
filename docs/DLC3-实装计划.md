@@ -13,7 +13,7 @@
 | SlashBlade SenDims | 1.1.6 | 行动力、魔抗等属性；`SuperSlashArtsReleaseEvent`、`SprintDodgeSuccessEvent`、招架事件；斩击命中的招式 `ComboHitContext`（1.1.10 起） |
 | Curios、Apothic Attributes（含 Placebo） | 5.14.1、1.3.7（8.6.3） | 新饰品位；护甲穿透、撕裂、元素伤害属性 |
 | 随 DLC 附带 | Tetra JS 1.0.2、GeoTetraItem 1.0.0、AE Tetra | 模块化饰品与外观 |
-| 内容包脚本 | KubeJS 2001.6.5、KubeLoader 0.1.0-Alpha | 配方、怪物生命倍率（KLM） |
+| 脚本 | KubeJS 2001.6.5、KubeLoader 0.1.0-Alpha | 配方、怪物生命倍率 |
 | 主包接口 | `SDBF` apiVersion 2（`kubejs/server_scripts/api/api.js`） | 配方、SA 消耗、难度子修正 |
 
 ## 2. 模组工程
@@ -85,24 +85,26 @@
 - **属性类词条。** 坚锋、轻锋、咒刻、精锻、调质、暴击等直接加属性的词条，用固定 UUID 的属性修饰，随配装解析增删。
 - **状态。** 标记、增益窗口、护盾、营养、动力放在实体能力里，记录施加者和所持刀；首领规则照常。首领判定：实体类型在主包的 `sdbf:bosses` 标签里，或带神化首领的 `apoth.boss` 持久数据。
 - **词条显示。** 物品提示平时只显示一行「DLC 词条：按住 Shift 查看」，按住 Shift 时按部件列出词条与档；改造只写机制，不写数值。
-- **主动技能键。** 客户端注册一个按键（默认 `I`），按下时服务端释放当前可用的全部主动技能（祛魔衬、石像之心、时之沙）；不可用的不进入冷却。
+- **主动技能键。** 客户端注册一个按键（默认 `J`），按下时服务端释放当前可用的全部主动技能（祛魔衬、石像之心、时之沙）；不可用的不进入冷却。
 - **调试命令。** 管理员权限，随 DLC 发布：`/dlc3 inspect`（手持物品的模块、材料、改造、Tetra 效果与拔刀剑状态）、`/dlc3 trace`（逐击记录招式与入口）、`/dlc3 profile`（词条、份额、档和数值）、`/dlc3 meter`（按来源统计伤害）、`/dlc3 check`（材料词条表的 key 与 DLC 改造文件是否都已被 Tetra 加载；服务端启动时也查一次并写日志）。不另写测试。
 
 ### 4.4 物品与饰品
 
 - 4 种部件材料在模组里注册，贴图先用纯色占位。
 - 锻核、咒戒两个槽位用 Curios 5 的数据文件 `data/sdbf_dlc3_tetra/curios/slots/` 与 `curios/entities/` 新增。
-- 12 件模块化饰品沿用 Tetra JS（熔火之心已按此做出，见第 5 节 P3 记录）：内容包的 `startup_scripts` 用 `TetraJS:CuriosModularItem` 注册物品与模块槽，模块、原理图写在模组的 Tetra 数据里。合成表直接产出带默认模块的成品（NBT 写模块与材料），不另做底座物品。GeoTetraItem 的物品配置放 `pack/config/GeoTetraItem/`。
+- 12 件模块化饰品沿用 Tetra JS（熔火之心已按此做出，见第 5 节 P3 记录）：内容包的 `startup_scripts` 用 `TetraJS:CuriosModularItem` 注册物品与模块槽，模块、原理图写在模组的 Tetra 数据里。默认模块在注册时写进物品的默认实例（[新增物品规则](DLC3-新增物品规则.md)第 4 节），创造栏、JEI 与合成产物都是它，不另做底座物品。GeoTetraItem 的物品配置放 `pack/config/GeoTetraItem/`。
 
 ### 4.5 内容包脚本
 
-`pack/kubejs/contentpacks/sdbf_dlc3_tetra/` 只放三类内容：配方（按[新增物品规则](DLC3-新增物品规则.md)写在对应阶段的配方脚本里，需要时用 `SDBF.removeRecipes`），对主包脚本的修改，以及覆盖随附模组数据的 `data/`。KubeLoader 把内容包的 `data/` 作为置顶数据包加载（`Pack.Position.TOP`，排在所有模组数据之上），Tetra 的模块数据按数据包叠放合并、`replace` 为真的一份整份替换下层；目前只有 AE Tetra 的磁盘模块 `data/tetra/modules/cell/`（第 7 节第 43 条），手写，改动后 `/reload` 生效。KubeLoader 也能读模组 jar 里的 `contentpacks/`，但放在 DLC 包目录里便于 `/reload` 调整，先不移进 jar。
+`pack/kubejs/contentpacks/sdbf_dlc3_tetra/` 只放两类内容：配方（按[新增物品规则](DLC3-新增物品规则.md)写在对应阶段的配方脚本里，需要时用 `SDBF.removeRecipes`），以及覆盖随附模组数据的 `data/`。要读写主包脚本变量的代码放在 `pack/kubejs/server_scripts/sdbf_dlc3_tetra/`，目前只有怪物生命倍率（第 4.6 节）。KubeLoader 把内容包的 `data/` 作为置顶数据包加载（`Pack.Position.TOP`，排在所有模组数据之上），Tetra 的模块数据按数据包叠放合并、`replace` 为真的一份整份替换下层；目前只有 AE Tetra 的磁盘模块 `data/tetra/modules/cell/`（第 7 节第 43 条），手写，改动后 `/reload` 生效。KubeLoader 也能读模组 jar 里的 `contentpacks/`，但放在 DLC 包目录里便于 `/reload` 调整，先不移进 jar。
 
 ### 4.6 怪物生命倍率
 
-主包已有逐阶段倍率表：`kubejs/server_scripts/enemy/enemy_attributes_patterns.js` 的 `additionalStageScale`，按阶段键给怪物的攻击、生命、护甲、魔抗乘倍率（例如 `4_2` 为 `[0.9, 1.4, 1, 1]`），`applyMobDifficulty` 每次都从模板重新计算。DLC 把[平衡模型](DLC3-拔刀剑特效与阶段平衡设计.md)第 1 节的生命倍率乘到生命一列，不新增主包接口。
+主包已有逐阶段倍率表：`kubejs/server_scripts/enemy/enemy_attributes_patterns.js` 的 `additionalStageScale`，按阶段键给怪物的攻击、生命、护甲、魔抗乘倍率（例如 `4_2` 为 `[0.9, 1.4, 1, 1]`），SenDims 的 `MobScaling` 在怪物生成时按模板和这张表计算。DLC 把[平衡模型](DLC3-拔刀剑特效与阶段平衡设计.md)第 1 节的生命倍率乘到生命一列，不新增主包接口。
 
-做法：主包 DLC 说明推荐用 KubeLoader 的 KLM 修改主包脚本。内容包的 `mixin_scripts` 里放一个 KLM 脚本，目标为 `server_scripts:enemy/enemy_attributes.js`，在 `applyMobDifficulty` 开头注入：表上没有 DLC 标记时把生命一列乘上倍率并打标记。脚本重载时表随主包脚本重建，标记也随之清空，不会重复相乘。KLM 的 `FunctionDeclaration` 是否认 `let` 加箭头函数的写法，在 P0 确认；不认时改为注入调用它的事件订阅，仍不行再与作者商定主包侧的接口。
+做法：`pack/kubejs/server_scripts/sdbf_dlc3_tetra/mob_health.js`。DLC Manager 把它装进主包的 `server_scripts`，与主包脚本同一作用域，`// priority: -100` 让它在主包脚本之后执行。主包 `enemy_attributes.js` 加载时已把表交给 Java，所以乘完生命一列后要执行 `mobScaling = buildMobScaling()` 重建。表随每次脚本加载重建，不会重复相乘。主包改了 `additionalStageScale`、`buildMobScaling` 或 `mobScaling` 的名称时，这里会在日志里报错，要同步修改。
+
+2026-12-25 之前这段逻辑放在内容包里，从未生效：内容包看不到主包脚本的变量，KLM 匹配不到箭头函数，`EventSubscription` 注入在 KubeLoader 0.1.0-Alpha 里不起作用。
 
 ### 4.7 资源
 
@@ -114,7 +116,7 @@
 
 | 阶段 | 内容 | 完成标志 |
 | --- | --- | --- |
-| P0 技术验证 | 编译期部分已完成（见下）。进游戏确认：模块化拔刀剑的 NBT（模块材料 key、改造的存储格式）；`HitEvent` 时能从刀状态读出当前招式；模组 jar 里的改造出现在工作台，`dlc3_socket` 与主包镶嵌同组互斥；Curios 新槽位生效；DLC 伤害类型的护甲与魔抗处理正确；KLM 能注入 `applyMobDifficulty`；模块化饰品两种注册方式的比较 | 每项结果记入本文 |
+| P0 技术验证 | 编译期部分已完成（见下）。进游戏确认：模块化拔刀剑的 NBT（模块材料 key、改造的存储格式）；`HitEvent` 时能从刀状态读出当前招式；模组 jar 里的改造出现在工作台，`dlc3_socket` 与主包镶嵌同组互斥；Curios 新槽位生效；DLC 伤害类型的护甲与魔抗处理正确；怪物生命倍率生效（第 4.6 节）；模块化饰品两种注册方式的比较 | 每项结果记入本文 |
 | P1 框架 | 数值导出、公式、配装解析、事件路由、派生伤害、窗口与护盾、调试命令 | `/dlc3 profile` 对一把主包材料刀列出的词条、份额、档与材料词条表一致 |
 | P2 材料 | DLC 单品与注册材料的 Tetra 定义、材料词条表、升格 | 每阶段各取几种材料，工作台可用，词条档正确 |
 | P3 样板体系 | 火焰体系全套（材料词条、刃形、鞘芯、镶嵌、打磨、纹样、法术石、熔火之心） | 按火焰文档的验收条目通过，作者确认后作为模板 |
@@ -163,7 +165,7 @@
 
 **P8（2026-12-03）。** 语言：生成部分随导出写入，手写部分在 `tools/design_model/lang/`；物品提示改为列表，先一行列标「词条｜部件｜触发｜冷却」，再每个词条或改造一行，触发时机与冷却由服务端随词条表发给客户端；占位贴图清单见[占位贴图清单](DLC3-占位贴图清单.md)；JEI 信息页由内容包 `client_scripts/jei_info.js` 注册，21 件物品，列表风格；玩家说明为 FTB 任务章节「Tetra 拓展」（`pack/config/ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt`，额外内容组，35 个任务）。作者确认的取法见第 7 节第 40 条；自定的取法见第 8 节第 9 条。
 
-**P7（2026-12-03）。** 怪物生命倍率：内容包 `server_scripts/mob_health.js` 把平衡模型第 1 节的倍率乘到主包 `additionalStageScale` 的生命一列，每次加载只乘一次；内容包与主包脚本不在同一作用域时，由 `mixin_scripts/enemy_health.js`（KLM，注入主包两处生成事件的开头）调用同一函数。可换采集工具与磨刀石已注册并有配方，能编译，未进游戏。裂隙按作者决定暂缓（同日设计定稿，见第 7 节第 41 条，实装等作者安排）；工坊用品的分类显示并入 P8 的 JEI，法术石收纳立方取消。作者确认的取法见第 7 节第 39 条；自定的取法见第 8 节第 8 条。
+**P7（2026-12-03）。** 怪物生命倍率：把平衡模型第 1 节的倍率乘到主包 `additionalStageScale` 的生命一列，每次加载只乘一次（2026-12-25 改放主包脚本目录后才生效，见第 4.6 节）。可换采集工具与磨刀石已注册并有配方，能编译，未进游戏。裂隙按作者决定暂缓（同日设计定稿，见第 7 节第 41 条，实装等作者安排）；工坊用品的分类显示并入 P8 的 JEI，法术石收纳立方取消。作者确认的取法见第 7 节第 39 条；自定的取法见第 8 节第 8 条。
 
 **P6 饰品（2026-12-03）。** 灾变之心（锻核位）、炼金戒指与诅咒戒指（咒戒位）、咒魂重芯、诅咒纸符、咒魂纹样，以及五件独立饰品（项链的生命、烈火、绿宝石、十字吊坠，手镯，模块化手套，阻力靴，皇冠）已导出并注册，能编译，未进游戏。插件、试剂、咒魂每档一张原理图，各自定档；独立饰品的属性由 Tetra JS 直接给，烈火与十字吊坠、阻力靴的功能由模组读取主包饰品位。模组加入 Mixin。作者确认的取法见第 7 节第 37 条，新增的引擎机制见第 38 条；自定的取法见第 8 节第 7 条。
 
@@ -192,7 +194,7 @@
 ## 7. 已定事项（2026-12-02）
 
 1. 运行时一开始就写成 Java 模组，源码放在 `mod/`。
-2. 怪物生命倍率用主包已有的逐阶段倍率表 `additionalStageScale`，由内容包的 KLM 脚本修改（第 4.6 节）。
+2. 怪物生命倍率用主包已有的逐阶段倍率表 `additionalStageScale`，由 DLC 装进主包脚本目录的脚本修改（第 4.6 节）。
 3. 贴图先用纯色占位。
 4. 先做 P0–P3 交作者验收，再铺开其余体系。
 5. 主动技能用一个按键释放，按下时释放当前可用的全部主动技能（原「技能菜单」的写法都改为主动技能键）。
@@ -242,7 +244,7 @@
 
 ## 8. 待定
 
-1. KLM 不能注入时，主包侧接口的形式。
+1. KLM 不能注入时，主包侧接口的形式：已定（2026-12-25），不需要主包接口，脚本直接装进主包脚本目录（第 4.6 节）。
 2. 附带模组的源码提供方式：已定（2026-12-08 作者定），Tetra JS、GeoTetraItem、AE Tetra 都在发布页附各自的 CurseForge 页面（[新增物品规则](DLC3-新增物品规则.md)第 4 节）。
 3. 批 2 实装中按文档未写明处自定的取法，验收时确认：
    - 永恒疯狂三跳、毒雾三跳各间隔 1 秒（与疫爆两跳的间隔一致）；永恒疯狂与超载一样在 SA 后 2 秒内等满足条件的直击。
@@ -283,7 +285,7 @@
    - 独立饰品的结构、用料与数值见灾变之心文档第 2 节；十字吊坠可选八种原版有害状态，缩短 40%；第二枚章片用虚空核心（2.2.4），只在吊坠是十字吊坠时生效。
    - 手镯的镶嵌只取主包脚本里带属性的 bone、gem、misc、scale、skin、stone 材料（60 种，含异格材料），属性取一半，附魔不带。
 8. P7 实装中按文档未写明处自定的取法，验收时确认：
-   - 怪物生命倍率用两条路：内容包脚本加载时直接改 `additionalStageScale`（与主包同一作用域时生效），另由 KLM 在主包 `EntityEvents.spawned` 开头调用同一函数作后备；表上记标记，只乘一次。内容包的 `mixin_scripts` 目录能否被 KubeLoader 读取、KLM 是否认带过滤参数的事件订阅，进游戏确认。
+   - 怪物生命倍率在主包脚本之后执行一次，改 `additionalStageScale` 再重建 `mobScaling`（第 4.6 节）。只影响之后生成的怪，已经生成的保持原来的生命。
    - 可换头工具与磨刀石的做法见可换采集工具文档「实装取法」：三种载件并为一件工具的升级；切换用潜行右键而不是菜单；储能磨刀石的用料为磨刀石 II ＋ 魔力钢锭。
 9. P8 实装中自定的取法，验收时确认：
    - 物品提示的触发与冷却取该词条（按配装位）或改造份额最大的效果；并入项显示「并入某效果」，常驻效果显示「常驻」，冷却为 0 时显示「—」。并入目标的名称取效果表的中文名，英文客户端也显示中文。

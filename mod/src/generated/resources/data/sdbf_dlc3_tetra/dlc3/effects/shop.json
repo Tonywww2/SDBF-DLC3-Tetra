@@ -214,7 +214,7 @@
     },
     {
       "id": "shop_fallen_cost",
-      "name": "堕落胸针：最大生命",
+      "name": "堕落胸针：最大生命值",
       "source": {
         "type": "improvement",
         "key": "armor/dlc3_armor_socket/fallen_brooch"
@@ -234,7 +234,7 @@
     },
     {
       "id": "shop_chalk_mark",
-      "name": "白垩胸针：挂标",
+      "name": "白垩胸针：标记",
       "source": {
         "type": "improvement",
         "key": "armor/dlc3_armor_socket/chalk_brooch"

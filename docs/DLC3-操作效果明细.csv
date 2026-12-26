@@ -1,0 +1,465 @@
+﻿入口,操作,如何触发,动作 ID,关系,效果名,效果 ID,来源示例,来源键,结算类型,附加条件与冷却,基础连段加成条件,窗口加成条件,体系
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,会心,crit_insight,会心,slashblade/dlc3_edge/insight,追加物理伤害,按暴击率 × 1 判定，冷却 1 秒,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,狂痕,frenzy_mark_hit,癫狂 · 材料,frenzy,施加标记,施加狂痕，持续 4 秒,,,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,接在狂痕成功后,癫狂：癫火爆发,frenzy_burst,癫狂 · 刀条,frenzy,追加癫火伤害,目标有狂痕至少 6 层，兑现狂痕，冷却 3 秒,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,并入癫狂：癫火爆发，缺主效果时可独立提供,狂热,frenzy_fervor,狂热 · 刀柄、刀鞘、刀镡、裹柄,fervor,追加火焰伤害,跟随并入目标的条件与冷却,,,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,并入癫狂：癫火爆发，缺主效果时可独立提供,蔓延,frenzy_spread,蔓延 · 镶嵌,spread,追加火焰伤害,跟随并入目标的条件与冷却,,,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,接在癫狂：癫火爆发成功后,燃心,frenzy_burning_heart,燃心,slashblade/dlc3_edge/burning_heart,追加真实伤害,生命值至少 30%，自伤当前生命值的 3%，生命值下限 30%,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,并入癫狂：癫火爆发,狂热打磨,frenzy_hone_fervor,狂热打磨,slashblade/dlc3_hone/fervor,追加火焰伤害,跟随并入目标的条件与冷却,,,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,并入燃心,燃心打磨,frenzy_hone_heart,燃心打磨,slashblade/dlc3_hone/burning_heart,追加火焰伤害,跟随并入目标的条件与冷却,,,frenzy
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,寒意（普攻）,frost_chill_hit,凝霜 · 材料,rime,施加标记,施加寒意，持续 5 秒,,,frost
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,动力,mech_power_hit,锯齿 · 材料,serration,积累资源,满足通用条件即可,,,mech
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,动力,mech_power_hit_core,动力核心,sdbf_dlc3_tetra:power_core,积累资源,满足通用条件即可,,,mech
+E01,任意有效普攻,主手持刀，地面松开 Shift，短按右键命中。其他能产生拔刀剑命中事件的招式也可判定。,,直接,护持,metal_ward,护持 · 材料,ward,一次性减伤,2 秒内下一次敌对直接伤害，冷却 5 秒,,,metal
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,并入刺击,咒魂：神圣,curse_soul_holy,诅咒戒指 · 神圣咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/holy_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,刺击,head_thrust,刺击,slashblade/dlc3_core/dodge_thrust,追加物理伤害,成功闪避后 1.5 秒内，冷却 4 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,玉璋：护盾,hex_jade_shield,玉璋,slashblade/dlc3_core/jade_seal,吸收护盾,冷却 20 秒,,,hex
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,砺护,paper_hone,砺护,slashblade/dlc3_charm/sandpaper,一次性减伤,1.5 秒内下一次敌对直接伤害，冷却 5 秒,,,paper
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,羊皮纸,paper_parchment,羊皮纸,slashblade/dlc3_charm/parchment,施加标记,冷却 4 秒,,,paper
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,疫痕,plague_blight_hit,疫伤 · 材料,plague_wound,施加标记,施加疫痕，持续 6 秒,,,plague
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,白垩胸针：标记,shop_chalk_mark,白垩胸针,armor/dlc3_armor_socket/chalk_brooch,施加标记,施加白垩标记，持续 2 秒,,,shop
+E02,A 系起手,地面快速点右键两次，让第一或第二刀命中。,combo_a1 / combo_a2,直接,援击储备,summon_reserve,追击核心,slashblade/dlc3_core/pursuit_core,积累资源,满足通用条件即可,,,summon
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,狂暴血槽,alch_berserk,狂暴血槽,slashblade/dlc3_fuller/berserk,本击增伤,2 秒内打中B 系中段,,当前A 系,alchemy
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,风暴插件,cata_storm,灾变之心 · 风暴插件 III,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/storm_3,追加火焰伤害,跟随并入目标的条件与冷却,,,cataclysm
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,横扫,crit_sweep,横扫,slashblade/dlc3_fuller/sweep,追加物理伤害,冷却 2.75 秒,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入横扫,薄荷纹样 4 件,crit_trim_mint,薄荷纹样 4 件,mint,追加火焰伤害,跟随并入目标的条件与冷却,,,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,赌徒,crit_gambler,赌徒,slashblade/dlc3_core/gambler,本击增伤,评分至少 S，按暴击率 × 0.8 判定,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入赌徒,珠光纹样 4 件,crit_trim_pearl,珠光纹样 4 件,pearl,本击增伤,跟随并入目标的条件与冷却,,,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入赌徒,赌徒打磨,crit_hone_gambler,赌徒打磨,slashblade/dlc3_hone/gambler,本击增伤,跟随并入目标的条件与冷却,,,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入横扫,横扫打磨,crit_hone_sweep,横扫打磨,slashblade/dlc3_hone/sweep,追加火焰伤害,跟随并入目标的条件与冷却,,,crit
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,咒魂：雷霆,curse_soul_thunder,诅咒戒指 · 雷霆咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/thunder_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,咒魂：末影,curse_soul_ender,诅咒戒指 · 末影咒魂 II,sdbf_dlc3_tetra:cursed_ring#cursed_soul/ender_2,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入招魂,咒魂：远古,curse_soul_ancient,诅咒戒指 · 远古咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/ancient_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,狂击,frenzy_strike,狂击,slashblade/dlc3_fuller/frenzy_strike,追加癫火伤害,目标有狂痕，冷却 5 秒,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,frenzy
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,凶器刀式：强斩,head_form_strike,凶器 · 刀条,weapon_form,追加物理伤害,选用强斩（默认）刀式，冷却 3 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入凶器刀式：强斩,凶势（强斩）,head_ferocity_strike,凶势 · 刀柄、刀鞘、刀镡、裹柄,ferocity,追加火焰伤害,选用强斩（默认）刀式，跟随并入目标的条件与冷却,,,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入凶器刀式：强斩,战斗姿态纹样 4 件（强斩）,head_trim_strike,战斗姿态纹样 4 件,stance,追加火焰伤害,选用强斩（默认）刀式，跟随并入目标的条件与冷却,,,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入凶器刀式：强斩,凶器打磨（强斩）,head_hone_strike,凶器打磨,slashblade/dlc3_hone/weapon,追加火焰伤害,选用强斩（默认）刀式，跟随并入目标的条件与冷却,,,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,猎首,head_hunt,猎首,slashblade/dlc3_fuller/headhunt,本击增伤,击杀后 3 秒内，冷却 2 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入猎首,猎首打磨,head_hone_hunt,猎首打磨,slashblade/dlc3_hone/headhunt,本击增伤,跟随并入目标的条件与冷却,,,headhunt
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,暴怒,hex_rage,暴怒 · 镶嵌,rage,本击增伤,命中 3 秒内最后伤害你的敌人，冷却 5 秒,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,hex
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,游侠,metal_ranger,游侠 · 刀条,ranger,本击增伤,4 格内至少 2 个敌人，冷却 4 秒,当前B 系、A 系，14.0 秒内打中A 系收尾,当前B 系、A 系，14.0 秒内打中A 系收尾,metal
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,蔚蓝回流,ocean_backflow,蔚蓝回流,slashblade/dlc3_core/azure_backflow,反击回血,3 秒内反击上次近战攻击者,,,ocean
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,剑气,phantom_sword_qi,剑气 · 刀条,sword_qi,追加物理伤害,冷却 2.75 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气，缺主效果时可独立提供,剑势,phantom_sword_force,剑势 · 刀柄、刀鞘、刀镡、裹柄,sword_force,追加火焰伤害,跟随并入目标的条件与冷却,,,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气，缺主效果时可独立提供,多重,phantom_multi,多重 · 镶嵌,multi,追加火焰伤害,评分至少 SS，跟随并入目标的条件与冷却,,,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,大地之刃,phantom_earth_blade,大地之刃,slashblade/dlc3_edge/earth_blade,追加火焰伤害,跟随并入目标的条件与冷却,,,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,裂隙刃,phantom_rift_blade,裂隙刃,slashblade/dlc3_edge/rift_blade,追加火焰伤害,跟随并入目标的条件与冷却,,,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,剑气打磨,phantom_hone_qi,剑气打磨,slashblade/dlc3_hone/sword_qi,追加火焰伤害,跟随并入目标的条件与冷却,,,phantom
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,猎手卷轴：标记,scroll_hunter_mark,猎手卷轴,slashblade/dlc3_charm/hunter_scroll,施加标记,施加猎手标记，持续 10 秒,,,scroll
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,步骤卷轴,scroll_step,步骤卷轴,slashblade/dlc3_charm/step_scroll,本击增伤,1 秒内累计移动至少 3 格，冷却 4.5 秒,,当前A 系,scroll
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,万钧卷轴,scroll_thunder,万钧卷轴,slashblade/dlc3_charm/thunder_scroll,追加火焰伤害,跟随并入目标的条件与冷却,,,scroll
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,风行证印,seal_wind_runner,风行证印,armor/dlc3_seal/wind_runner,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,骑士证印,seal_knight,骑士证印,armor/dlc3_seal/knight,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入剑气,裂隙证印,seal_rift,裂隙证印,armor/dlc3_seal/rift,追加火焰伤害,评分至少 SS，跟随并入目标的条件与冷却,,,seal
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,白垩胸针,shop_chalk,白垩胸针,armor/dlc3_armor_socket/chalk_brooch,本击增伤,目标有白垩标记，兑现白垩标记,,当前A 系,shop
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,刃缘,socket_edge_rim,刃缘 · 镶嵌,edge_rim,本击增伤,命中距离至少为触及的 2/3，冷却 4 秒,,当前A 系,socket
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,混沌,socket_chaos,混沌 · 镶嵌,chaos,本击增伤,冷却 4 秒,,当前A 系,socket
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,汲养,socket_nourish,汲养 · 镶嵌,nourish_draw,回复生命,生命值未满，冷却 20 秒,,,socket
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,碎岩,stone_shatter,碎岩 · 刀条,rock_shatter,追加物理伤害,冷却 4 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,stone
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入碎岩,碎岩（骨柄、晶石刀镡）,stone_shatter_part,碎岩 · 刀柄、刀镡,rock_shatter,追加火焰伤害,跟随并入目标的条件与冷却,,,stone
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入碎岩,碎岩打磨,stone_hone_shatter,碎岩打磨,slashblade/dlc3_hone/rock_shatter,追加火焰伤害,跟随并入目标的条件与冷却,,,stone
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,接在追击核心、掠空核心、突袭核心、咒术核心、招魂、翼龙灵魂成功后,驱役,summon_command,驱役 · 刀柄、刀鞘、刀镡,command,临时增益,满足通用条件即可,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入驱役，缺主效果时可独立提供,王魂,summon_king_soul,王魂,armor/dlc3_armor_socket/king_soul,临时增益,跟随并入目标的条件与冷却,,,summon
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,招魂,summon_soul_call,招魂 · 刀条,soul_call,追加物理伤害,消耗 1 点招魂凭证，冷却 5 秒,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,唤雷,thunder_call,唤雷 · 刀条,call_lightning,追加雷霆伤害,冷却 2.5 秒,,当前A 系,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷，缺主效果时可独立提供,雷鸣,thunder_roll,雷鸣 · 刀柄、刀鞘、刀镡、裹柄、镶嵌,thunder,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,雷劫刃,thunder_tribulation,雷劫刃,slashblade/dlc3_edge/tribulation,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,聚雷,thunder_focus,聚雷,slashblade/dlc3_core/focus,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,散雷,thunder_spread,散雷,slashblade/dlc3_core/spread,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,雷霆纹样 4 件,thunder_trim_4,雷霆纹样 4 件,thunder,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,并入唤雷,唤雷打磨,thunder_hone_call,唤雷打磨,slashblade/dlc3_hone/call_lightning,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E03,A 系收尾,地面连点右键 4 次，第 2、3 刀后都不停顿。普通第 4 刀命中。,combo_a4,直接,尖塔纹样 4 件,trim_spire_4,尖塔纹样 4 件,spire,本击增伤,目标有尖塔标记，兑现尖塔标记,,当前A 系,trim
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,活体刃：撕咬,bio_bite,活体刃,slashblade/dlc3_edge/living_blade,追加物理伤害,消耗 8 点营养,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,恶性刃,bio_malignant,恶性刃,slashblade/dlc3_edge/malignant_blade,追加物理伤害,饱食度至少 6，消耗 8 点营养，消耗 1 点饱食度,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入活体刃：撕咬、恶性刃,血肉,bio_flesh,血肉 · 刀鞘、刀镡、裹柄,flesh,追加火焰伤害,跟随并入目标的条件与冷却,,,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,接在活体刃：撕咬、恶性刃成功后,孔腔,bio_orifice,孔腔,slashblade/dlc3_fuller/orifice,施加易伤,消耗 4 点营养,,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,接在活体刃：撕咬、恶性刃成功后,狂乱血清,bio_serum_frenzy,活体核心 · 狂乱血清,sdbf_dlc3_tetra:living_core#living_serum/frenzy,临时增益,满足通用条件即可,,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,接在活体刃：撕咬、恶性刃成功后,吸收血清,bio_serum_absorption,活体核心 · 吸收血清,sdbf_dlc3_tetra:living_core#living_serum/absorption,吸收护盾,冷却 30 秒,,,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,接在活体刃：撕咬、恶性刃成功后,治愈血清,bio_serum_healing,活体核心 · 治愈血清,sdbf_dlc3_tetra:living_core#living_serum/healing,回复生命,生命值未满，冷却 30 秒,,,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,接在活体刃：撕咬、恶性刃成功后,净化血清,bio_serum_cleansing,活体核心 · 净化血清,sdbf_dlc3_tetra:living_core#living_serum/cleansing,净化,身上有可清除的负面状态,,,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入活体刃：撕咬、恶性刃,活体打磨,bio_hone_living,活体打磨,slashblade/dlc3_hone/living,追加火焰伤害,跟随并入目标的条件与冷却,,,bio
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入碎冰,咒魂：冰霜,curse_soul_frost,诅咒戒指 · 冰霜咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/frost_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入活体刃：撕咬,咒魂：猩红,curse_soul_crimson,诅咒戒指 · 猩红咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/crimson_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,碎冰,frost_shatter,碎冰,slashblade/dlc3_edge/shatter,追加冰霜伤害,兑现冻态，冷却 4 秒,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入碎冰,寒核,frost_core,寒核 · 镶嵌,frost_core,追加火焰伤害,跟随并入目标的条件与冷却,,,frost
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入碎冰,霜冻纹样 4 件,frost_trim_4,霜冻纹样 4 件,frost,追加火焰伤害,跟随并入目标的条件与冷却,,,frost
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入碎冰,碎冰打磨,frost_hone_shatter,碎冰打磨,slashblade/dlc3_hone/shatter,追加火焰伤害,跟随并入目标的条件与冷却,,,frost
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,凶器刀式：扩散,head_form_spread,凶器 · 刀条,weapon_form,追加物理伤害,选用扩散刀式,当前A 系、空中系，10.0 秒内打中A 系 EX 收尾，10.0 秒内打中A 系收尾，10.0 秒内打中空中连段收尾,当前A 系、空中系，10.0 秒内打中A 系 EX 收尾，10.0 秒内打中A 系收尾，10.0 秒内打中空中连段收尾,headhunt
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入凶器刀式：扩散,凶势（扩散）,head_ferocity_spread,凶势 · 刀柄、刀鞘、刀镡、裹柄,ferocity,追加火焰伤害,选用扩散刀式，跟随并入目标的条件与冷却,,,headhunt
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入凶器刀式：扩散,战斗姿态纹样 4 件（扩散）,head_trim_spread,战斗姿态纹样 4 件,stance,追加火焰伤害,选用扩散刀式，跟随并入目标的条件与冷却,,,headhunt
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入凶器刀式：扩散,凶器打磨（扩散）,head_hone_spread,凶器打磨,slashblade/dlc3_hone/weapon,追加火焰伤害,选用扩散刀式，跟随并入目标的条件与冷却,,,headhunt
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,奢侈打击,metal_lavish,奢侈打击 · 刀条,lavish_strike,追加物理伤害,消耗 1 个金粒，冷却 5 秒,,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,metal
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入奢侈打击，缺主效果时可独立提供,奢侈打击（书页）,paper_lavish,奢侈打击,slashblade/dlc3_charm/piglin_map,追加火焰伤害,跟随并入目标的条件与冷却,,,paper
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,回响衬,shop_echo,回响衬,slashblade/dlc3_charm/echo_lining,追加物理伤害,消耗 2 点经验值，冷却 5 秒,,当前A 系,shop
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,直接,嗜血胸针,shop_bloodthirst,嗜血胸针,armor/dlc3_armor_socket/bloodthirst_brooch,追加物理伤害,自伤当前生命值的 3%，生命值下限 0%，冷却 5 秒,,当前A 系,shop
+E04,A 系 EX 收尾,进入刀的强化状态后连点右键 4 次，再接第 5 次。强化第 4、5 刀命中均可，普通 A4 不算。,combo_a4_ex / combo_a5ex,并入奢侈打击,猪鼻纹样 4 件,trim_snout_4,猪鼻纹样 4 件,snout,追加火焰伤害,跟随并入目标的条件与冷却,,,trim
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯,咒魂：机械,curse_soul_mechanic,诅咒戒指 · 机械咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/mechanic_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入咒蚀,咒魂：唤魔,curse_soul_evoker,诅咒戒指 · 唤魔咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/evoker_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,直接,凶器刀式：破势,head_form_break,凶器 · 刀条,weapon_form,追加物理伤害,选用破势刀式,当前C 系、A 系、空中系，13.0 秒内打中C 系，13.0 秒内打中A 系收尾，13.0 秒内打中空中连段收尾,当前C 系、A 系、空中系，13.0 秒内打中C 系，13.0 秒内打中A 系收尾，13.0 秒内打中空中连段收尾,headhunt
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入凶器刀式：破势,凶势（破势）,head_ferocity_break,凶势 · 刀柄、刀鞘、刀镡、裹柄,ferocity,追加火焰伤害,选用破势刀式，跟随并入目标的条件与冷却,,,headhunt
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入凶器刀式：破势,战斗姿态纹样 4 件（破势）,head_trim_break,战斗姿态纹样 4 件,stance,追加火焰伤害,选用破势刀式，跟随并入目标的条件与冷却,,,headhunt
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入凶器刀式：破势,凶器打磨（破势）,head_hone_break,凶器打磨,slashblade/dlc3_hone/weapon,追加火焰伤害,选用破势刀式，跟随并入目标的条件与冷却,,,headhunt
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,直接,咒蚀,hex_corrode,咒蚀 · 刀条,hex_corrode,追加魔法伤害,冷却 4 秒,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,hex
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入咒蚀,咒纹纹样 4 件,hex_trim_4,咒纹纹样 4 件,hex,追加火焰伤害,跟随并入目标的条件与冷却,,,hex
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入咒蚀,咒蚀打磨,hex_hone_corrode,咒蚀打磨,slashblade/dlc3_hone/hex_corrode,追加火焰伤害,跟随并入目标的条件与冷却,,,hex
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,直接,咒影：标记,hex_shadow_mark,咒影,slashblade/dlc3_edge/hex_shadow,施加标记,施加咒影，持续 6 秒,,,hex
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,直接,北极标记,magnet_north_mark,磁吸 · 材料,magnetism,施加标记,施加北极标记，持续 6 秒,,,magnet
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,直接,锯齿：链锯,mech_chainsaw,锯齿 · 刀条,serration,追加物理伤害,消耗 1 点动力，冷却 3 秒,当前C 系、A 系，8.0 秒内打中C 系，成功闪避后 8.0 秒内,当前C 系、A 系，8.0 秒内打中C 系，成功闪避后 8.0 秒内,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯，缺主效果时可独立提供,传动,mech_drive_train,传动 · 刀柄、刀鞘、刀镡、裹柄,drive_train,追加火焰伤害,跟随并入目标的条件与冷却,,,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯，缺主效果时可独立提供,机械之星,mech_star,机械之星 · 镶嵌,mech_star,追加火焰伤害,跟随并入目标的条件与冷却,,,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯，缺主效果时可独立提供,链锯刃,mech_chain_edge,链锯刃,slashblade/dlc3_edge/chain_edge,追加火焰伤害,跟随并入目标的条件与冷却,,,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯，缺主效果时可独立提供,动力核心：链锯,mech_core_saw,动力核心,sdbf_dlc3_tetra:power_core,追加火焰伤害,跟随并入目标的条件与冷却,,,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入锯齿：链锯,转速,mech_hone_saw,转速,slashblade/dlc3_hone/rpm,追加火焰伤害,跟随并入目标的条件与冷却,,,mech
+E05,C 系,地面右键两下，稍停，再按右键。第三次输入打出两段重斩。,combo_c,并入咒蚀,虚空珍珠,stone_void_pearl,虚空珍珠,armor/dlc3_armor_socket/void_pearl,追加火焰伤害,跟随并入目标的条件与冷却,,,scroll
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,灵蚀：标记,alch_spirit_mark,灵蚀血槽,slashblade/dlc3_fuller/spirit_etch,施加标记,施加灵蚀，持续 6 秒,,,alchemy
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,炙烤,fire_scorch,炙烤 · 刀条,scorch,追加火焰伤害,冷却 3 秒,,当前B 系,fire
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,熔核重芯,fire_molten_core,熔核重芯,slashblade/dlc3_core/molten_core,追加火焰伤害,冷却 1 秒,,当前B 系,fire
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,裂甲,phys_armor_crack,裂甲,slashblade/dlc3_core/armor_crack,削甲,满足通用条件即可,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,phys
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,并入裂甲,裂甲打磨,phys_hone_crack,裂甲打磨,slashblade/dlc3_hone/armor_crack,削甲,跟随并入目标的条件与冷却,,,phys
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,撒毒（箭毒花瓣）,plague_spray_aechor,撒毒（箭毒花瓣）,slashblade/dlc3_edge/spray_aechor,追加瘟疫伤害,冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,撒毒（疫纤孢子）,plague_spray_blight,撒毒（疫纤孢子）,slashblade/dlc3_edge/spray_blight,追加瘟疫伤害,冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,撒毒（凋零玫瑰）,plague_spray_wither,撒毒（凋零玫瑰）,slashblade/dlc3_edge/spray_wither,追加瘟疫伤害,冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,撒毒（毒刺）,plague_spray_stinger,撒毒（毒刺）,slashblade/dlc3_edge/spray_stinger,追加瘟疫伤害,冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,直接,小凝风刃,wind_breeze,凝风,slashblade/dlc3_fuller/breeze,追加风属性伤害,10 秒内触发凝风刃，冷却 4 秒,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E06,B 系中段,地面右键三下，稍停再按，按节奏继续点右键。让连斩中段 B3 或 B4 命中。,combo_b3 / combo_b4,并入小凝风刃,凝风打磨,wind_hone_breeze,凝风打磨,slashblade/dlc3_hone/breeze,追加火焰伤害,跟随并入目标的条件与冷却,,,wind
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,灵蚀血槽,alch_spirit,灵蚀血槽,slashblade/dlc3_fuller/spirit_etch,追加魔法伤害,兑现灵蚀，冷却 5 秒,,当前B 系,alchemy
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入焰形刃：熔火兑现、融骸刃：熔火兑现,咒魂：炽焰,curse_soul_blaze,诅咒戒指 · 炽焰咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/blaze_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,焰形刃：熔火兑现,fire_flame_edge,焰形刃,slashblade/dlc3_edge/flame_edge,追加火焰伤害,消耗已有熔火，冷却 4 秒,,当前B 系,fire
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,融骸刃：熔火兑现,fire_bone_melt,融骸刃,slashblade/dlc3_edge/bone_melt,追加火焰伤害,消耗已有熔火，冷却 4 秒,,当前B 系,fire
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入焰形刃：熔火兑现、融骸刃：熔火兑现,灼核,fire_blaze_core,灼核 · 镶嵌,blaze_core,追加火焰伤害,跟随并入目标的条件与冷却,,,fire
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入焰形刃：熔火兑现、融骸刃：熔火兑现,炼狱纹样 4 件,fire_inferno_4,炼狱纹样 4 件,inferno,追加火焰伤害,跟随并入目标的条件与冷却,,,fire
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,接在焰形刃：熔火兑现、融骸刃：熔火兑现成功后,余烬,fire_ember,熔火之心,sdbf_dlc3_tetra:molten_heart,追加火焰伤害,满足通用条件即可,,当前B 系,fire
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,凶器刀式：连斩,head_form_chain,凶器 · 刀条,weapon_form,追加物理伤害,选用连斩刀式,当前B 系、A 系、空中系，17.0 秒内打中B 系收尾，17.0 秒内打中A 系收尾，17.0 秒内打中空中连段收尾,当前B 系、A 系、空中系，17.0 秒内打中B 系收尾，17.0 秒内打中A 系收尾，17.0 秒内打中空中连段收尾,headhunt
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入凶器刀式：连斩,凶势（连斩）,head_ferocity_chain,凶势 · 刀柄、刀鞘、刀镡、裹柄,ferocity,追加火焰伤害,选用连斩刀式，跟随并入目标的条件与冷却,,,headhunt
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入凶器刀式：连斩,战斗姿态纹样 4 件（连斩）,head_trim_chain,战斗姿态纹样 4 件,stance,追加火焰伤害,选用连斩刀式，跟随并入目标的条件与冷却,,,headhunt
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入凶器刀式：连斩,凶器打磨（连斩）,head_hone_chain,凶器打磨,slashblade/dlc3_hone/weapon,追加火焰伤害,选用连斩刀式，跟随并入目标的条件与冷却,,,headhunt
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,咒影,hex_shadow,咒影,slashblade/dlc3_edge/hex_shadow,追加魔法伤害,兑现咒影，冷却 5 秒,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,hex
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入焰形刃：熔火兑现、融骸刃：熔火兑现,龙首证印,seal_dragon,龙首证印,armor/dlc3_seal/dragon,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,直接,追击核心,summon_pursuit,追击核心,slashblade/dlc3_core/pursuit_core,追加物理伤害,消耗已有援击储备，冷却 5 秒,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入追击核心,增幅（追击）,summon_amplify_pursuit,增幅 · 镶嵌,amplify,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入追击核心,统御纹样 4 件（追击）,summon_trim_pursuit,统御纹样 4 件,dominion,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入追击核心,援击打磨（追击）,summon_hone_pursuit,援击打磨,slashblade/dlc3_hone/assist,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,接在追击核心、掠空核心、突袭核心、咒术核心、招魂、翼龙灵魂成功后,驱役,summon_command,驱役 · 刀柄、刀鞘、刀镡,command,临时增益,满足通用条件即可,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E07,B 系收尾,接上一步继续连斩，保持目标在范围内，让 B7 收尾命中。B7 是动作名，无需数七次按键。,combo_b7,并入驱役，缺主效果时可独立提供,王魂,summon_king_soul,王魂,armor/dlc3_armor_socket/king_soul,临时增益,跟随并入目标的条件与冷却,,,summon
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,直接,海洋之心：水柱,ocean_column,海洋之心 · 刀条,heart_of_sea,追加水流伤害,施加湿润，持续 4 秒，冷却 4 秒,当前B 系、空中系，10.0 秒内打中上斩,当前B 系、空中系，10.0 秒内打中上斩,ocean
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,并入海洋之心：水柱，缺主效果时可独立提供,潮涌,ocean_surge,潮涌 · 刀柄、刀鞘、刀镡、裹柄,surge,追加火焰伤害,跟随并入目标的条件与冷却,,,ocean
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,并入海洋之心：水柱，缺主效果时可独立提供,水刃,ocean_water_blade,水刃,slashblade/dlc3_edge/water_blade,追加火焰伤害,跟随并入目标的条件与冷却,,,ocean
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,并入海洋之心：水柱,海洋之心打磨,ocean_hone_column,海洋之心打磨,slashblade/dlc3_hone/ocean_heart,追加火焰伤害,跟随并入目标的条件与冷却,,,ocean
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,直接,风压：标记,paper_wind_mark,风压,slashblade/dlc3_charm/wind_note,施加标记,施加风压标记，持续 2 秒,,,paper
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,直接,风标,wind_mark,风之力 · 刀条,wind_force,施加标记,施加风标，持续 4 秒,,,wind
+E08,上斩,地面按住 Shift + S，再按右键上斩。保持右键可随刀跃起，两种上斩命中均可。,upperslash / upperslash_jump,直接,风眼：额外风标,wind_eye_mark,风眼,slashblade/dlc3_core/wind_eye,施加标记,评分至少 SSS，施加风眼标记，持续 4 秒,,,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,沙暴瓶,cata_sandstorm,灾变之心 · 沙暴瓶 II,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/sandstorm_bottle_2,追加风属性伤害,冷却 6 秒,,当前空中系,cataclysm
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,龙血旋斩,head_dragon_spin,龙血旋斩,slashblade/dlc3_edge/dragon_spin,追加物理伤害,满足通用条件即可,,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,风压,paper_wind,风压,slashblade/dlc3_charm/wind_note,追加风属性伤害,兑现风压标记，冷却 6 秒,,当前空中系,paper
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,暮影刻痕：标记,paper_dusk_mark,暮影刻痕,slashblade/dlc3_charm/dusk_note,施加标记,施加暮影刻痕，持续 2 秒,,,paper
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,空中剑气,phantom_aerial_qi,空中剑气,slashblade/dlc3_fuller/aerial_qi,追加物理伤害,冷却 2.75 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,phantom
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入空中剑气,空中打磨,phantom_hone_aerial,空中打磨,slashblade/dlc3_hone/aerial_qi,追加火焰伤害,跟随并入目标的条件与冷却,,,phantom
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入凝风刃,风锻证印,seal_wind_forge,风锻证印,armor/dlc3_seal/wind_forge,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,晶柱,stone_pillar,晶柱,slashblade/dlc3_core/crystal_pillar,追加晶体伤害,冷却 6 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,stone
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,掠空核心,summon_skim,掠空核心,slashblade/dlc3_core/skim_core,追加风属性伤害,消耗已有援击储备，冷却 5 秒,当前A 系、空中系、B 系，12.0 秒内打中A 系收尾，12.0 秒内打中空中连段收尾,当前A 系、空中系、B 系，12.0 秒内打中A 系收尾，12.0 秒内打中空中连段收尾,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入掠空核心,增幅（掠空）,summon_amplify_skim,增幅 · 镶嵌,amplify,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入掠空核心,统御纹样 4 件（掠空）,summon_trim_skim,统御纹样 4 件,dominion,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入掠空核心,援击打磨（掠空）,summon_hone_skim,援击打磨,slashblade/dlc3_hone/assist,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,接在追击核心、掠空核心、突袭核心、咒术核心、招魂、翼龙灵魂成功后,驱役,summon_command,驱役 · 刀柄、刀鞘、刀镡,command,临时增益,满足通用条件即可,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入驱役，缺主效果时可独立提供,王魂,summon_king_soul,王魂,armor/dlc3_armor_socket/king_soul,临时增益,跟随并入目标的条件与冷却,,,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,翼龙灵魂,summon_wyvern,翼龙灵魂,slashblade/dlc3_fuller/wyvern_soul,追加物理伤害,消耗已有援击储备,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入翼龙灵魂,翼龙打磨,summon_hone_wyvern,翼龙打磨,slashblade/dlc3_hone/wyvern,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,凝风刃,wind_blade,风之力 · 刀条,wind_force,追加风属性伤害,目标有风标，兑现风标，冷却 6 秒,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入凝风刃,风控,wind_control,风控,slashblade/dlc3_core/wind_control,追加火焰伤害,跟随并入目标的条件与冷却,,,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,直接,风眼：凝风刃,wind_eye_blade,风眼,slashblade/dlc3_core/wind_eye,追加风属性伤害,目标有风眼标记，兑现风眼标记,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,接在凝风刃、风眼：凝风刃成功后,回风,wind_return,回风 · 镶嵌,return_wind,临时增益,满足通用条件即可,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入凝风刃,风之力打磨,wind_hone_force,风之力打磨,slashblade/dlc3_hone/wind_force,追加火焰伤害,跟随并入目标的条件与冷却,,,wind
+E09,空中连段收尾,空格起跳或上斩起跳。空中连点右键三下打 A3，或前两下后稍停，再接两下打 B4。需末段命中。,aerial_rave_a3 / aerial_rave_b4,并入回风,回风打磨,wind_hone_return,回风打磨,slashblade/dlc3_hone/return_wind,临时增益,跟随并入目标的条件与冷却,,,wind
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入潮汐,深渊之卵,cata_abyssal_egg,灾变之心 · 深渊之卵 II,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/abyssal_egg_2,追加火焰伤害,跟随并入目标的条件与冷却,,,cataclysm
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,咒魂：自然,curse_soul_nature,诅咒戒指 · 自然咒魂 II,sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_2,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入潮汐,咒魂：源流,curse_soul_source,诅咒戒指 · 源流咒魂 I,sdbf_dlc3_tetra:cursed_ring#cursed_soul/source_1,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,直接,潮汐,ocean_tide,潮汐,slashblade/dlc3_fuller/tide,追加水流伤害,目标有湿润，冷却 5 秒,当前B 系、空中系，10.0 秒内打中上斩,当前B 系、空中系，10.0 秒内打中上斩,ocean
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入潮汐,渊海纹样 4 件,ocean_trim_4,渊海纹样 4 件,abyss,追加火焰伤害,跟随并入目标的条件与冷却,,,ocean
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入潮汐,潮汐打磨,ocean_hone_tide,潮汐打磨,slashblade/dlc3_hone/tide,追加火焰伤害,跟随并入目标的条件与冷却,,,ocean
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,直接,暮影刻痕,paper_dusk,暮影刻痕,slashblade/dlc3_charm/dusk_note,追加魔法伤害,兑现暮影刻痕，冷却 6 秒,,当前空中系,paper
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,直接,疫伤：疫爆,plague_burst,疫伤 · 刀条,plague_wound,追加瘟疫伤害,兑现疫痕，冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆，缺主效果时可独立提供,疫强,plague_power,疫强 · 刀柄、刀鞘、刀镡、裹柄,plague_power,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,疫核,plague_core,疫核,slashblade/dlc3_core/plague_core,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,传染,plague_contagion,传染,slashblade/dlc3_core/contagion,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,瘟疫纹样 4 件,plague_trim_4,瘟疫纹样 4 件,plague,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,接在疫伤：疫爆成功后,毒雾,plague_mist,毒素瓶,sdbf_dlc3_tetra:toxin_vial,追加瘟疫伤害,满足通用条件即可,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,混合毒素,plague_hone_toxin,混合毒素,slashblade/dlc3_hone/mixed_toxin,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,自然证印,seal_nature,自然证印,armor/dlc3_seal/nature,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E10,空坠斩落地,人在空中时按住 Shift + S，点右键空坠斩。落地那一段必须打中。,aerial_cleave_landing,并入疫伤：疫爆,传染证印,seal_contagion,传染证印,armor/dlc3_seal/contagion,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,直接,猛刺,phys_lunge,猛刺 · 刀条,lunge,本击增伤,满足通用条件即可,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,phys
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入猛刺,直刺,phys_thrust,直刺,slashblade/dlc3_fuller/thrust,本击增伤,跟随并入目标的条件与冷却,,,phys
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入猛刺,重甲纹样 4 件,phys_trim_4,重甲纹样 4 件,heavy,本击增伤,跟随并入目标的条件与冷却,,,phys
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入猛刺,猛刺打磨,phys_hone_lunge,猛刺打磨,slashblade/dlc3_hone/lunge,本击增伤,跟随并入目标的条件与冷却,,,phys
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,直接,突袭核心,summon_raid,突袭核心,slashblade/dlc3_core/raid_core,追加物理伤害,消耗已有援击储备，冷却 5 秒,当前突进系、A 系、空中系、B 系，14.0 秒内打中迅冲斩，14.0 秒内打中空中连段收尾，14.0 秒内打中A 系收尾,当前突进系、A 系、空中系、B 系，14.0 秒内打中迅冲斩，14.0 秒内打中空中连段收尾，14.0 秒内打中A 系收尾,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入突袭核心,增幅（突袭）,summon_amplify_raid,增幅 · 镶嵌,amplify,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入突袭核心,统御纹样 4 件（突袭）,summon_trim_raid,统御纹样 4 件,dominion,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入突袭核心,援击打磨（突袭）,summon_hone_raid,援击打磨,slashblade/dlc3_hone/assist,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,接在追击核心、掠空核心、突袭核心、咒术核心、招魂、翼龙灵魂成功后,驱役,summon_command,驱役 · 刀柄、刀鞘、刀镡,command,临时增益,满足通用条件即可,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入驱役，缺主效果时可独立提供,王魂,summon_king_soul,王魂,armor/dlc3_armor_socket/king_soul,临时增益,跟随并入目标的条件与冷却,,,summon
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,直接,神怒长槊,thunder_wrath,神怒长槊,slashblade/dlc3_edge/wrath_spear,追加雷霆伤害,冷却 4 秒,,当前A 系,thunder
+E11,迅冲斩,地面按住 Shift + W，点右键向目标突进。普通或快速迅冲斩命中均可。,rapid_slash / rapid_slash_quick,并入神怒长槊,神怒打磨,thunder_hone_wrath,神怒打磨,slashblade/dlc3_hone/wrath,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E12,升龙斩,Shift + W 发动迅冲斩，保持右键冲进目标，近身挑起后让升龙斩命中。单独上斩走 E08。,rising_star,直接,凋灵合金块,cata_witherite,灾变之心 · 凋灵合金块 I,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_offense/witherite_1,追加魔法伤害,冷却 6 秒,,3.0 秒内用过突进系,cataclysm
+E12,升龙斩,Shift + W 发动迅冲斩，保持右键冲进目标，近身挑起后让升龙斩命中。单独上斩走 E08。,rising_star,直接,重甲杀手,phys_armor_killer,重甲杀手,slashblade/dlc3_edge/armor_killer,追加真实伤害,冷却 2 秒,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,phys
+E12,升龙斩,Shift + W 发动迅冲斩，保持右键冲进目标，近身挑起后让升龙斩命中。单独上斩走 E08。,rising_star,直接,晶态,socket_crystal_state,晶态 · 镶嵌,crystal_state,本击增伤,剩余耐久至少 70%，冷却 6 秒,,3.0 秒内用过突进系,socket
+E12,升龙斩,Shift + W 发动迅冲斩，保持右键冲进目标，近身挑起后让升龙斩命中。单独上斩走 E08。,rising_star,并入晶态,晶态打磨,socket_hone_crystal,晶态打磨,slashblade/dlc3_hone/crystal_state,本击增伤,跟随并入目标的条件与冷却,,,socket
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,原初温床：活化,bio_activation,原初温床,slashblade/dlc3_core/primal_cradle,临时增益,保持潜行，消耗 24 点营养，冷却 60 秒,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,bio
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,接在原初温床：活化成功后,活化：最大生命值,bio_activation_health,原初温床,slashblade/dlc3_core/primal_cradle,限时属性,满足通用条件即可,,,bio
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入原初温床：活化,原初核心,bio_primal_core,原初核心 · 镶嵌,primal_core,临时增益,跟随并入目标的条件与冷却,,,bio
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入原初温床：活化,祭炼,bio_hone_sacrifice,祭炼,slashblade/dlc3_hone/sacrifice,临时增益,跟随并入目标的条件与冷却,,,bio
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,同次 SA 追击,贯虹,charge_pierce,贯虹 · 刀条,rainbow_pierce,同次 SA 追击,冷却 2 秒，同次 SA 首击后 8 刻内，仅后续命中增伤,当前B 系,当前B 系,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入贯虹,贯虹鞘,charge_sheath,贯虹鞘,slashblade/dlc3_core/rainbow_sheath,同次 SA 追击,跟随并入目标的条件与冷却,,,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入贯虹,回蓄,charge_recharge,回蓄 · 裹柄,recharge,同次 SA 追击,额外把本次部分蓄力保留给 8 秒内下一次 SA，跟随并入目标的条件与冷却,,,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入贯虹,天顶纹样 4 件,charge_trim_4,天顶纹样 4 件,zenith,同次 SA 追击,跟随并入目标的条件与冷却,,,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,虹刃：贯虹斩,charge_edge,虹刃,slashblade/dlc3_edge/rainbow_edge,追加物理伤害,释放后 2 秒内首次满足条件的直击，随蓄力提高，冷却 4 秒,当前B 系,当前B 系,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入贯虹,贯虹打磨,charge_hone_pierce,贯虹打磨,slashblade/dlc3_hone/rainbow_pierce,同次 SA 追击,跟随并入目标的条件与冷却,,,charge
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,超载,fire_overload,超载,slashblade/dlc3_core/overload,追加火焰伤害,释放后 2 秒内首次满足条件的直击，目标正在燃烧，自伤最大生命值的 5%，生命值下限 30%，冷却 1 秒,当前B 系,当前B 系,fire
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入超载,超载打磨,fire_hone_overload,超载打磨,slashblade/dlc3_hone/overload,追加火焰伤害,跟随并入目标的条件与冷却,,,fire
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,烈阳引爆,fire_sun_burst,烈阳引爆,slashblade/dlc3_core/sun_burst,追加火焰伤害,释放后 2 秒内首次满足条件的直击，目标正在燃烧，冷却 1 秒,当前B 系,当前B 系,fire
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,魂焰,fire_soul_flame,魂焰,slashblade/dlc3_edge/soul_flame,临时增益,保持潜行，熔火至少 4 层，消耗已有熔火，冷却 60 秒,当前B 系,当前B 系,fire
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,狂焰,frenzy_flame,狂焰,slashblade/dlc3_core/frenzy_flame,追加癫火伤害,释放后 2 秒内首次满足条件的直击，施加狂痕，持续 4 秒,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,frenzy
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,放电,magnet_discharge,放电 · 刀条,discharge,追加物理伤害,释放后 2 秒内首次满足条件的直击，目标有北极标记，兑现北极标记，冷却 3 秒,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入放电，缺主效果时可独立提供,放电（部件）,magnet_discharge_part,放电 · 刀柄、刀鞘、刀镡,discharge,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入放电,磁流核,magnet_flux,磁流核 · 镶嵌,flux_core,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入放电,南极重芯,magnet_south_core,南极重芯,slashblade/dlc3_core/south_core,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入放电,极性纹样 4 件,magnet_trim_4,极性纹样 4 件,polarity,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,接在放电成功后,磁力激活器,magnet_activator,磁力激活器,slashblade/dlc3_fuller/activator,临时增益,满足通用条件即可,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入放电,磁化,magnet_hone,磁化,slashblade/dlc3_hone/magnetize,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,电驱,mech_electric_drive,电驱,slashblade/dlc3_fuller/electric_drive,追加物理伤害,释放后 2 秒内首次满足条件的直击，消耗 1 点动力,当前C 系、A 系，8.0 秒内打中C 系，成功闪避后 8.0 秒内,当前C 系、A 系，8.0 秒内打中C 系，成功闪避后 8.0 秒内,mech
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,深海仪式,ocean_rite,深海仪式,slashblade/dlc3_core/deep_rite,追加水流伤害,释放后 2 秒内首次满足条件的直击，目标有湿润,当前B 系、空中系，10.0 秒内打中上斩,当前B 系、空中系，10.0 秒内打中上斩,ocean
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,入梦,paper_dream,入梦,slashblade/dlc3_charm/dream_note,施加易伤,释放后 2 秒内首次满足条件的直击,,,paper
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,永恒疯狂,plague_madness,永恒疯狂,slashblade/dlc3_edge/eternal_madness,追加瘟疫伤害,释放后 2 秒内首次满足条件的直击，中毒、虚弱、凋零、重伤至少有 2 种,当前A 系、空中系，7.0 秒内打中空坠斩落地，7.0 秒内打中A 系起手,当前A 系、空中系，7.0 秒内打中空坠斩落地，7.0 秒内打中A 系起手,plague
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,咒术核心,summon_hex,咒术核心,slashblade/dlc3_core/hex_core,追加魔法伤害,释放后 2 秒内首次满足条件的直击，消耗已有援击储备，冷却 5 秒,当前B 系、空中系、A 系，12.0 秒内打中空中连段收尾，12.0 秒内打中A 系收尾,当前B 系、空中系、A 系，12.0 秒内打中空中连段收尾，12.0 秒内打中A 系收尾,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入咒术核心,增幅（咒术）,summon_amplify_hex,增幅 · 镶嵌,amplify,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入咒术核心,统御纹样 4 件（咒术）,summon_trim_hex,统御纹样 4 件,dominion,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入咒术核心,援击打磨（咒术）,summon_hone_hex,援击打磨,slashblade/dlc3_hone/assist,追加火焰伤害,跟随并入目标的条件与冷却,,,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,接在追击核心、掠空核心、突袭核心、咒术核心、招魂、翼龙灵魂成功后,驱役,summon_command,驱役 · 刀柄、刀鞘、刀镡,command,临时增益,满足通用条件即可,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,当前B 系、空中系、A 系，17.0 秒内打中B 系收尾，17.0 秒内打中空中连段收尾，17.0 秒内打中A 系收尾,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,并入驱役，缺主效果时可独立提供,王魂,summon_king_soul,王魂,armor/dlc3_armor_socket/king_soul,临时增益,跟随并入目标的条件与冷却,,,summon
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,充能核心,thunder_charge_core,充能核心,armor/dlc3_armor_socket/charge_core,追加雷霆伤害,释放后 2 秒内首次满足条件的直击，冷却 5 秒,当前A 系,当前A 系,thunder
+E13,SA,多数刀长按右键蓄力，刀鞘亮起后松开。特殊 SA 按刀的说明释放。需要命中的效果请在 2 秒内补直击。,,直接,幽静纹样 4 件,trim_silence_4,幽静纹样 4 件,silence,追加物理伤害,释放后 2 秒内首次满足条件的直击，玩家所在处光照低于 8，冷却 5 秒,,,trim
+E14,超 SA,站稳，松开方向键和 Shift，长按鼠标侧键 5 约 1 秒。原生超 SA 需妖刀、击杀至少 1000、满耐久且未封印，预留行动力。,,直接,稳蓄,charge_steady,稳蓄 · 镶嵌,steady_charge,临时增益,满足通用条件即可,当前B 系,当前B 系,charge
+E14,超 SA,站稳，松开方向键和 Shift，长按鼠标侧键 5 约 1 秒。原生超 SA 需妖刀、击杀至少 1000、满耐久且未封印，预留行动力。,,并入稳蓄,回蓄打磨,charge_hone_recharge,回蓄打磨,slashblade/dlc3_hone/recharge,临时增益,跟随并入目标的条件与冷却,,,charge
+E14,超 SA,站稳，松开方向键和 Shift，长按鼠标侧键 5 约 1 秒。原生超 SA 需妖刀、击杀至少 1000、满耐久且未封印，预留行动力。,,直接,超载,fire_overload,超载,slashblade/dlc3_core/overload,追加火焰伤害,释放后 2 秒内首次满足条件的直击，目标正在燃烧，自伤最大生命值的 5%，生命值下限 30%，冷却 1 秒,当前B 系,当前B 系,fire
+E14,超 SA,站稳，松开方向键和 Shift，长按鼠标侧键 5 约 1 秒。原生超 SA 需妖刀、击杀至少 1000、满耐久且未封印，预留行动力。,,并入超载,超载打磨,fire_hone_overload,超载打磨,slashblade/dlc3_hone/overload,追加火焰伤害,跟随并入目标的条件与冷却,,,fire
+E14,超 SA,站稳，松开方向键和 Shift，长按鼠标侧键 5 约 1 秒。原生超 SA 需妖刀、击杀至少 1000、满耐久且未封印，预留行动力。,,直接,烈阳引爆,fire_sun_burst,烈阳引爆,slashblade/dlc3_core/sun_burst,追加火焰伤害,释放后 2 秒内首次满足条件的直击，目标正在燃烧，冷却 1 秒,当前B 系,当前B 系,fire
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,第三视线试剂,alch_third_eye,炼金戒指 · 第三视线试剂,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/third_eye_1,施加标记,满足通用条件即可,,,alchemy
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,忆念,charge_memory,忆念,slashblade/dlc3_core/memory,追加魔法伤害,SA 后 5 秒内，每次 SA 最多一次，随蓄力提高,当前B 系,当前B 系,charge
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,咒魂：自然,curse_soul_nature,诅咒戒指 · 自然咒魂 II,sdbf_dlc3_tetra:cursed_ring#cursed_soul/nature_2,追加火焰伤害,跟随并入目标的条件与冷却,,,curse
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,寒意（幻影剑）,frost_chill_volley,凝霜 · 材料,rime,施加标记,施加寒意，持续 5 秒,,,frost
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,凝霜,frost_rime,凝霜 · 刀条,rime,追加冰霜伤害,冷却 4 秒,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,冰棱,frost_spike,冰棱,slashblade/dlc3_core/ice_spike,追加冰霜伤害,目标有冻态，兑现冻态,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,放电,magnet_discharge,放电 · 刀条,discharge,追加物理伤害,目标有北极标记，兑现北极标记，冷却 3 秒,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入放电，缺主效果时可独立提供,放电（部件）,magnet_discharge_part,放电 · 刀柄、刀鞘、刀镡,discharge,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入放电,磁流核,magnet_flux,磁流核 · 镶嵌,flux_core,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入放电,南极重芯,magnet_south_core,南极重芯,slashblade/dlc3_core/south_core,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入放电,极性纹样 4 件,magnet_trim_4,极性纹样 4 件,polarity,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,接在放电成功后,磁力激活器,magnet_activator,磁力激活器,slashblade/dlc3_fuller/activator,临时增益,满足通用条件即可,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入放电,磁化,magnet_hone,磁化,slashblade/dlc3_hone/magnetize,追加火焰伤害,跟随并入目标的条件与冷却,,,magnet
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,放逐,paper_warp,放逐,slashblade/dlc3_charm/warp_scroll,追加魔法伤害,成功闪避后 1.75 秒内，冷却 5.5 秒,,,paper
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,剑匣,phantom_sword_case,剑匣,slashblade/dlc3_core/sword_case,追加物理伤害,冷却 4 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,phantom
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,疫伤：疫爆,plague_burst,疫伤 · 刀条,plague_wound,追加瘟疫伤害,兑现疫痕，冷却 4 秒,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆，缺主效果时可独立提供,疫强,plague_power,疫强 · 刀柄、刀鞘、刀镡、裹柄,plague_power,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,疫核,plague_core,疫核,slashblade/dlc3_core/plague_core,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,传染,plague_contagion,传染,slashblade/dlc3_core/contagion,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,瘟疫纹样 4 件,plague_trim_4,瘟疫纹样 4 件,plague,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,接在疫伤：疫爆成功后,毒雾,plague_mist,毒素瓶,sdbf_dlc3_tetra:toxin_vial,追加瘟疫伤害,满足通用条件即可,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,混合毒素,plague_hone_toxin,混合毒素,slashblade/dlc3_hone/mixed_toxin,追加火焰伤害,跟随并入目标的条件与冷却,,,plague
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,幻术迷灯,stone_lantern,幻术迷灯,armor/dlc3_armor_socket/illusion_lantern,追加魔法伤害,成功闪避后 3 秒内，冷却 5 秒,,,scroll
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,天使祝福,stone_angel,天使祝福,armor/dlc3_armor_socket/angel_blessing,追加神圣伤害,冷却 5 秒,,,scroll
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,自然证印,seal_nature,自然证印,armor/dlc3_seal/nature,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入疫伤：疫爆,传染证印,seal_contagion,传染证印,armor/dlc3_seal/contagion,追加火焰伤害,跟随并入目标的条件与冷却,,,seal
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,导雷,thunder_conduct,导雷,slashblade/dlc3_fuller/conduction,追加雷霆伤害,冷却 4 秒,当前A 系,当前A 系,thunder
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,并入导雷,导雷打磨,thunder_hone_conduct,导雷打磨,slashblade/dlc3_hone/conduction,追加火焰伤害,跟随并入目标的条件与冷却,,,thunder
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,荒野纹样 4 件,trim_wild_4,荒野纹样 4 件,wild,追加物理伤害,冷却 5 秒,,,trim
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,尖塔纹样：标记,trim_spire_mark,尖塔纹样 4 件,spire,施加标记,施加尖塔标记，持续 3 秒,,,trim
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,恼鬼纹样 4 件,trim_vex_4,恼鬼纹样 4 件,vex,追加魔法伤害,冷却 5 秒,,,trim
+E15,一轮幻影剑,持有力量附魔且有耀魂的刀，点鼠标侧键 4 发剑，或用下文剑阵。第一把命中活体的幻影剑开启一轮。,,直接,牵步,wood_tether_step,牵步 · 材料,tether_step,施加标记,满足通用条件即可,,,wood
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,轻甲衬：移速,armor_light_lining_speed,轻甲衬,armor/dlc3_plate/light_lining,限时属性,满足通用条件即可,,,armor
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,推进器,mech_thruster,推进器,slashblade/dlc3_core/thruster,下一击增伤,命中时消耗 1 点动力，1.5 秒内由本人下一次直接近战命中兑现，冷却 4 秒,,当前C 系、A 系，8.0 秒内打中C 系，成功闪避后 8.0 秒内,mech
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,并入推进器,推进打磨,mech_hone_thrust,推进打磨,slashblade/dlc3_hone/thrust,下一击增伤,跟随并入目标的条件与冷却,,,mech
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,生存者卷轴,scroll_survivor,生存者卷轴,slashblade/dlc3_charm/survivor_scroll,回复生命,上次受敌对伤害后 1.5 秒内，生命值未满，冷却 90 秒,,,scroll
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,守护核心,summon_guard_core,守护核心,slashblade/dlc3_core/guard_core,一次性减伤,2.5 秒内下一次敌对直接伤害,,,summon
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,哨兵纹样 4 件,trim_sentry_4,哨兵纹样 4 件,sentry,下一击增伤,3 秒内由本人下一次直接近战命中兑现,,成功闪避后 3.0 秒内,trim
+E16,闪避成功,朝任意方向移动时点鼠标侧键 5，用无敌帧躲过来袭伤害。只位移、没有躲到攻击时不算。,,直接,哨兵纹样：移速,trim_sentry_2,哨兵纹样 2 件,sentry,限时属性,满足通用条件即可,,,trim
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,灼球试剂,alch_fireball,炼金戒指 · 灼球试剂 II,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/fireball_2,追加火焰伤害,冷却 5 秒,,,alchemy
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,反震,armor_recoil,反震 · 刀条,recoil,追加物理伤害,目标距离不超过 6 格，冷却 3 秒,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,反震（柄、鞘）,armor_recoil_part,反震 · 刀柄、刀鞘,recoil,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,反震（镡）,armor_recoil_tsuba,反震 · 刀镡,recoil,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,反震镶件,armor_recoil_stud,反震镶件,armor/dlc3_armor_socket/recoil_stud,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,反震镶件 IV：波及,armor_recoil_stud_iv,反震镶件,armor/dlc3_armor_socket/recoil_stud,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,骸骨纹样 4 件,armor_rib_4,骸骨纹样 4 件,rib,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,反震打磨,armor_hone_recoil,反震打磨,slashblade/dlc3_hone/recoil,追加火焰伤害,跟随并入目标的条件与冷却,,,armor
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,火焰法术石,fire_spellstone,火焰法术石,armor/dlc3_armor_socket/fire_spellstone,追加火焰伤害,冷却 5 秒,当前B 系,当前B 系,fire
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,冰系法术石,frost_spellstone,冰系法术石,armor/dlc3_armor_socket/frost_spellstone,追加冰霜伤害,施加寒意，持续 5 秒，冷却 5 秒,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,阻尼,magnet_damper,阻尼,armor/dlc3_armor_socket/damper,追加物理伤害,冷却 3 秒,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,透析器,mech_dialyzer,透析器,armor/dlc3_armor_socket/dialyzer,净化,消耗 1 点动力，身上有可清除的负面状态，冷却 6 秒,,,mech
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,归途,paper_return,归途,slashblade/dlc3_charm/return_scroll,吸收护盾,本击后生命值低于 30%，冷却 120 秒,,,paper
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,反刃,phantom_counter,反刃,armor/dlc3_armor_socket/counter_blade,追加物理伤害,冷却 2 秒,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,phantom
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,雷灵,thunder_spirit,雷灵,slashblade/dlc3_core/thunder_spirit,追加雷霆伤害,冷却 6 秒,当前A 系,当前A 系,thunder
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,并入反震,监守纹样 4 件,trim_ward_4,监守纹样 4 件,ward,追加火焰伤害,跟随并入目标的条件与冷却,,,trim
+E17,受到敌对伤害,让非玩家生物实际打掉血。护甲、免伤与格挡结算后仍须有正伤害，自身派生伤害不计。,,直接,凝风反推,wind_push,凝风反推,armor/dlc3_armor_socket/wind_push,追加风属性伤害,近战受击，冷却 2 秒,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E18,招架破防,首领出现可招架的红光时，用 Shift + S + 右键上斩，或 Shift + W + 右键迅冲斩。以首领进入破防判定为准。,,直接,嚣张,frost_arrogance,嚣张 · 裹柄,arrogance,临时增益,满足通用条件即可,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,营养（击杀）,bio_nutrient_kill_0,血肉 · 材料,flesh,积累资源,满足通用条件即可,,,bio
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,营养（击杀）,bio_nutrient_kill_1,活体刃,slashblade/dlc3_edge/living_blade,积累资源,满足通用条件即可,,,bio
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,营养（击杀）,bio_nutrient_kill_2,活体核心,sdbf_dlc3_tetra:living_core,积累资源,满足通用条件即可,,,bio
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,直觉,crit_intuition,直觉 · 材料,intuition,增加打磨进度,冷却 3 秒,,,crit
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,战意,head_battle_will,战意 · 镶嵌,battle_will,临时增益,满足通用条件即可,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,狩猎指引,paper_hunt,狩猎指引,slashblade/dlc3_charm/hunter_map,临时增益,满足通用条件即可,,,paper
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,猎手卷轴,scroll_hunter,猎手卷轴,slashblade/dlc3_charm/hunter_scroll,临时增益,目标有猎手标记,,,scroll
+E19,击杀,击杀非玩家生物，归属必须是你。DLC 派生伤害收尾也计入此项。,,直接,招魂凭证,summon_soul_token,招魂 · 刀条,soul_call,积累资源,近战受击,,,summon
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,力量试剂,alch_strength,炼金戒指 · 力量试剂 I,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/strength_1,条件增伤,仅本人直击,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,狂热试剂,alch_frenzy,炼金戒指 · 狂热试剂 I,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/frenzy_1,条件增伤,生命值低于 40%,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,抗性试剂,alch_resist,炼金戒指 · 抗性试剂 I,sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/resist_1,减伤,敌对伤害,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,生命试剂,alch_life,炼金戒指 · 生命试剂 I,sdbf_dlc3_tetra:alchemy_ring#alchemy_defense/life_1,常驻属性,装备时生效，数值可能随连段切换,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,迅捷试剂,alch_swift,炼金戒指 · 迅捷试剂,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/swift_1,常驻属性,装备时生效，数值可能随连段切换,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,绿宝石试剂,alch_emerald,炼金戒指 · 绿宝石试剂,sdbf_dlc3_tetra:alchemy_ring#alchemy_offense/emerald_1,常驻属性,装备时生效，数值可能随连段切换,,,alchemy
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,坚壁,armor_bulwark,坚壁 · 刀鞘、刀镡,bulwark,减伤,敌对伤害,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,坚壁（镶嵌）,armor_bulwark_socket,坚壁 · 镶嵌,bulwark,减伤,敌对伤害,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,重甲片,armor_heavy_plate,重甲片,armor/dlc3_plate/heavy_plate,减伤,敌对伤害,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,重甲片：移速代价,armor_heavy_plate_speed,重甲片,armor/dlc3_plate/heavy_plate,常驻属性,装备时生效，数值可能随连段切换,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,轻甲衬,armor_light_lining,轻甲衬,armor/dlc3_plate/light_lining,减伤,成功闪避后 3 秒内，所有伤害,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,生命结晶,armor_life_crystal,生命结晶,armor/dlc3_armor_socket/life_crystal,常驻属性,装备时生效，数值可能随连段切换,,,armor
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,营养（进食）,bio_nutrient_eat_0,血肉 · 材料,flesh,进食获得资源,实际进食，按食物营养值结算,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,营养（进食）,bio_nutrient_eat_1,活体刃,slashblade/dlc3_edge/living_blade,进食获得资源,实际进食，按食物营养值结算,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,营养（进食）,bio_nutrient_eat_2,活体核心,sdbf_dlc3_tetra:living_core,进食获得资源,实际进食，按食物营养值结算,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,原初核心：营养上限,bio_primal_core_capacity,原初核心 · 镶嵌,primal_core,调整数值,修正对应效果或资源，不单独触发,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,活体支架,bio_frame,活体支架,armor/dlc3_plate/living_frame,定时回复,消耗 1 点营养，营养至少 20 点，每 5 秒一次，生命值未满,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,以太防护,bio_ether_guard,以太防护,armor/dlc3_armor_socket/ether_guard,减伤,生命值低于 30%，消耗 2 点营养，近战伤害,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,消化器,bio_digester,活体核心,sdbf_dlc3_tetra:living_core,调整数值,修正对应效果或资源，不单独触发,,,bio
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,恶兽犄角,cata_horn,灾变之心 · 恶兽犄角 I,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/monstrous_horn_1,定时护盾,每 20 秒一次,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,守护插件,cata_guardian,灾变之心 · 守护插件 II,sdbf_dlc3_tetra:cataclysm_heart#cataclysm_defense/guardian_2,减伤,敌对伤害,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,烈火吊坠,acc_fire_pendant,项链 · 烈火吊坠 I,sdbf_dlc3_tetra:necklace#necklace_pendant/fire_1,减伤,火伤害,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：中毒,acc_cross_poison,项链 · 十字吊坠（中毒）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_poison,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：中毒,acc_cross_plate_poison,项链 · 章片（中毒）,sdbf_dlc3_tetra:necklace#necklace_plate/poison,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：凋零,acc_cross_wither,项链 · 十字吊坠（凋零）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_wither,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：凋零,acc_cross_plate_wither,项链 · 章片（凋零）,sdbf_dlc3_tetra:necklace#necklace_plate/wither,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：缓慢,acc_cross_slowness,项链 · 十字吊坠（缓慢）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_slowness,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：缓慢,acc_cross_plate_slowness,项链 · 章片（缓慢）,sdbf_dlc3_tetra:necklace#necklace_plate/slowness,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：虚弱,acc_cross_weakness,项链 · 十字吊坠（虚弱）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_weakness,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：虚弱,acc_cross_plate_weakness,项链 · 章片（虚弱）,sdbf_dlc3_tetra:necklace#necklace_plate/weakness,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：挖掘疲劳,acc_cross_mining_fatigue,项链 · 十字吊坠（挖掘疲劳）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_mining_fatigue,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：挖掘疲劳,acc_cross_plate_mining_fatigue,项链 · 章片（挖掘疲劳）,sdbf_dlc3_tetra:necklace#necklace_plate/mining_fatigue,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：失明,acc_cross_blindness,项链 · 十字吊坠（失明）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_blindness,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：失明,acc_cross_plate_blindness,项链 · 章片（失明）,sdbf_dlc3_tetra:necklace#necklace_plate/blindness,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：饥饿,acc_cross_hunger,项链 · 十字吊坠（饥饿）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_hunger,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：饥饿,acc_cross_plate_hunger,项链 · 章片（饥饿）,sdbf_dlc3_tetra:necklace#necklace_plate/hunger,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字吊坠：黑暗,acc_cross_darkness,项链 · 十字吊坠（黑暗）,sdbf_dlc3_tetra:necklace#necklace_pendant/cross_darkness,缩短负面状态,受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,十字章片：黑暗,acc_cross_plate_darkness,项链 · 章片（黑暗）,sdbf_dlc3_tetra:necklace#necklace_plate/darkness,缩短负面状态,还需装备 sdbf_dlc3_tetra:necklace#necklace_pendant/cross_*，受到对应的有限时长负面状态，仅取最大缩短量,,,cataclysm
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,天顶纹样 2 件,charge_trim_2,天顶纹样 2 件,zenith,常驻属性,装备时生效，数值可能随连段切换,,,charge
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,蓄势,charge_momentum,蓄势 · 刀柄、刀鞘、刀镡,momentum,常驻属性,装备时生效，数值可能随连段切换,当前B 系,当前B 系,charge
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,暴伤,crit_damage,暴伤 · 刀条、裹柄,crit_damage,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,精准,crit_precision,精准 · 刀柄、刀鞘、刀镡,precision,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,幸运暴击,crit_lucky,幸运暴击 · 镶嵌,lucky_crit,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,幸运暴击：幸运,crit_lucky_luck,幸运暴击 · 镶嵌,lucky_crit,常驻属性,装备时生效，数值可能随连段切换,,,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,暴击纸符,crit_paper,暴击纸符,slashblade/dlc3_charm/crit_paper,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,幸运护符,crit_lucky_charm,幸运护符,armor/dlc3_armor_socket/lucky_charm,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,暴击打磨,crit_hone_damage,暴击打磨,slashblade/dlc3_hone/crit,常驻属性,装备时生效，数值可能随连段切换,当前B 系、A 系，9.0 秒内打中A 系收尾,当前B 系、A 系，9.0 秒内打中A 系收尾,crit
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,承伤之咒,curse_endure,诅咒戒指 · 承伤之咒,sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/endure,减伤,敌对伤害,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,蚀甲之咒,curse_erode,诅咒戒指 · 蚀甲之咒,sdbf_dlc3_tetra:cursed_ring#cursed_curse_a/erode,常驻属性,装备时生效，数值可能随连段切换,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,咒魂：各类,curse_soul_all,诅咒戒指 · 各类咒魂 II,sdbf_dlc3_tetra:cursed_ring#cursed_soul/all_2,条件增伤,满足通用条件即可,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,咒魂重芯：独木难支,curse_core,咒魂重芯,slashblade/dlc3_core/curse_core,条件增伤,4 格内只有一个敌人,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,咒魂重芯：防御,curse_core_guard,咒魂重芯,slashblade/dlc3_core/curse_core,减伤,4 格内只有一个敌人，敌对伤害,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,诅咒纸符：千咒,curse_charm,诅咒纸符,slashblade/dlc3_charm/curse_charm,条件增伤,仅本人直击,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,咒魂纹样 4 件,curse_trim_4,咒魂纹样 4 件,cursium,条件增伤,仅本人直击，还需装备 sdbf_dlc3_tetra:cursed_ring,,,curse
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,焰势,fire_blaze,焰势 · 刀柄、刀鞘、刀镡、裹柄,blaze,常驻属性,装备时生效，数值可能随连段切换,当前B 系,当前B 系,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,炼狱纹样 2 件,fire_inferno_2,炼狱纹样 2 件,inferno,调整数值,修正对应效果或资源，不单独触发,,,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,熔火之心：熔火持续,fire_molten_heart_duration,熔火之心,sdbf_dlc3_tetra:molten_heart,调整数值,修正对应效果或资源，不单独触发,,,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,火焰增幅,fire_hone_blaze,火焰增幅,slashblade/dlc3_hone/blaze_amp,常驻属性,装备时生效，数值可能随连段切换,当前B 系,当前B 系,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,熔岩吸收,fire_hone_lava,熔岩吸收,slashblade/dlc3_hone/lava_absorb,条件增伤,熔火至少 1 层,当前B 系,当前B 系,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,熔岩吸收：熔火持续,fire_hone_lava_duration,熔岩吸收,slashblade/dlc3_hone/lava_absorb,调整数值,修正对应效果或资源，不单独触发,,,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,火焰法术石：防御,fire_spellstone_guard,火焰法术石,armor/dlc3_armor_socket/fire_spellstone,减伤,火伤害,,,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,耐热内衬,fire_heat_lining,耐热内衬,armor/dlc3_plate/heat_lining,减伤,火伤害,,,fire
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,精锻,forge_refined,精锻,slashblade/dlc3_edge/refined_forging,常驻属性,装备时生效，数值可能随连段切换,,,forge
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,调质,forge_tempered,调质,slashblade/dlc3_edge/tempering,常驻属性,装备时生效，数值可能随连段切换,,,forge
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,外层板,forge_outer_plate,外层板,armor/dlc3_plate/outer_plate,常驻属性,装备时生效，数值可能随连段切换,,,forge
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,霜势,frost_edge,霜势 · 刀柄、刀鞘、刀镡、裹柄,frost_edge,常驻属性,装备时生效，数值可能随连段切换,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,凝滞,frost_stasis,凝滞,slashblade/dlc3_core/stasis,条件增伤,目标有冻态,,当前B 系、A 系，9.0 秒内打中A 系 EX 收尾,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,凝滞：冻态延长,frost_stasis_duration,凝滞,slashblade/dlc3_core/stasis,调整数值,修正对应效果或资源，不单独触发,,,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,凝滞：冻态保留,frost_stasis_keep,凝滞,slashblade/dlc3_core/stasis,调整数值,修正对应效果或资源，不单独触发,,,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,冰系法术石：防御,frost_spellstone_guard,冰系法术石,armor/dlc3_armor_socket/frost_spellstone,减伤,冰伤害,,,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,耐寒内衬,frost_lining,耐寒内衬,armor/dlc3_plate/cold_lining,减伤,冰伤害,,,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,冰霜打磨,frost_hone_cold,冰霜打磨,slashblade/dlc3_hone/frost_amp,常驻属性,装备时生效，数值可能随连段切换,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,冰霜证印,frost_seal,冰霜证印,armor/dlc3_seal/frost,常驻属性,装备时生效，数值可能随连段切换,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,当前A 系、B 系，9.0 秒内打中A 系 EX 收尾,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,冰霜证印：防御,frost_seal_guard,冰霜证印,armor/dlc3_seal/frost,减伤,冰伤害,,,frost
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,狂战符,head_berserk,狂战符,armor/dlc3_armor_socket/berserk,条件增伤,生命值低于 50%,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,当前A 系、空中系，7.0 秒内打中A 系收尾，7.0 秒内打中空中连段收尾,headhunt
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,战斗姿态纹样 2 件：架势,head_stance_2,战斗姿态纹样 2 件,stance,减伤,2 秒内打中B 系中段，近战伤害,,,headhunt
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,咒刻,hex_carve,咒刻 · 材料,hex_carve,常驻属性,装备时生效，数值可能随连段切换,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,hex
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,玉璋,hex_jade,玉璋,slashblade/dlc3_core/jade_seal,条件增伤,持有 DLC 护盾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,当前C 系、A 系、B 系，12.0 秒内打中C 系，12.0 秒内打中B 系收尾，12.0 秒内打中A 系收尾,hex
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,磁吸,magnet_attract,磁吸 · 刀条、刀柄、刀鞘、刀镡,magnetism,条件增伤,目标有北极标记，仅本人直击,当前C 系、B 系、A 系，9.0 秒内打中C 系,当前C 系、B 系、A 系，9.0 秒内打中C 系,magnet
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,并入磁吸,北极重芯,magnet_north_core,北极重芯,slashblade/dlc3_core/north_core,条件增伤,跟随并入目标的条件与冷却,,,magnet
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,极性纹样 2 件,magnet_trim_2,极性纹样 2 件,polarity,减伤,敌对伤害,,,magnet
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,阻尼：防御,magnet_damper_guard,阻尼,armor/dlc3_armor_socket/damper,减伤,敌对伤害，上次受敌对伤害后 2 秒内,,,magnet
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,动力核心：动力上限,mech_core_capacity,动力核心,sdbf_dlc3_tetra:power_core,调整数值,修正对应效果或资源，不单独触发,,,mech
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,动力核心：电机耗 FE,mech_core_motor,动力核心 · 电机,sdbf_dlc3_tetra:power_core#power_source/motor,调整数值,修正对应效果或资源，不单独触发,,,mech
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,宙斯盾,mech_aegis,动力核心,sdbf_dlc3_tetra:power_core,减伤,physical伤害,,,mech
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,机械支架,mech_frame,机械支架,armor/dlc3_plate/mech_frame,减伤,动力至少 1 层，敌对伤害,,,mech
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,坚锋,metal_hard_edge,坚锋 · 刀柄、刀鞘、刀镡,hard_edge,条件增伤,仅本人直击,当前B 系、A 系，14.0 秒内打中A 系收尾,当前B 系、A 系，14.0 秒内打中A 系收尾,metal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,沉锋,metal_sunk_edge,沉锋,slashblade/dlc3_core/sunk_edge,条件增伤,仅本人直击,当前B 系、A 系，14.0 秒内打中A 系收尾,当前B 系、A 系，14.0 秒内打中A 系收尾,metal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,重护,metal_heavy_guard,重护,slashblade/dlc3_core/heavy_guard,减伤,敌对伤害,,,metal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,红石护心,metal_redstone_heart,红石护心,slashblade/dlc3_core/redstone_heart,定时护盾,每 30 秒一次,,,metal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,坚锋打磨,metal_hone_edge,坚锋打磨,slashblade/dlc3_hone/hard_edge,条件增伤,仅本人直击,当前B 系、A 系，14.0 秒内打中A 系收尾,当前B 系、A 系，14.0 秒内打中A 系收尾,metal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,海之子,ocean_child,海之子 · 镶嵌,child_of_sea,条件增伤,在水中、气泡柱或雨中,当前B 系、空中系，10.0 秒内打中上斩,当前B 系、空中系，10.0 秒内打中上斩,ocean
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,水息,ocean_breath,水息,armor/dlc3_armor_socket/water_breath,水下呼吸与夜视,玩家在水中,,,ocean
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,并入水息，缺主效果时可独立提供,渊海纹样 2 件：水息,ocean_trim_2,渊海纹样 2 件,abyss,水下呼吸与夜视,跟随并入目标的条件与冷却,,,ocean
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,水息：游速,ocean_swim,水息,armor/dlc3_armor_socket/water_breath,常驻属性,装备时生效，数值可能随连段切换,,,ocean
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,并入水息：游速，缺主效果时可独立提供,渊海纹样 2 件：游速,ocean_trim_2_swim,渊海纹样 2 件,abyss,常驻属性,跟随并入目标的条件与冷却,,,ocean
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,锐势,phys_keen,锐势 · 刀柄、刀鞘、刀镡、裹柄,keen,常驻属性,装备时生效，数值可能随连段切换,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,phys
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,重击,phys_heavy_blow,重击 · 镶嵌,heavy_blow,常驻属性,装备时生效，数值可能随连段切换,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,当前B 系、突进系、A 系，10.0 秒内打中B 系中段，10.0 秒内打中迅冲斩,phys
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,瘟疫纹样 2 件,plague_trim_2,瘟疫纹样 2 件,plague,减伤,敌对伤害,,,plague
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,毒液,plague_venom,毒液,slashblade/dlc3_fuller/venom,标记持续伤害,每 1 秒一次，本人施加的疫痕仍在,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,迷失,plague_lost,迷失 · 镶嵌,lost,条件增伤,仅本人直击,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,当前B 系、空中系、A 系，12.0 秒内打中B 系中段，12.0 秒内打中空坠斩落地，12.0 秒内打中A 系起手,plague
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,毒素瓶：防御,plague_vial_guard,毒素瓶,sdbf_dlc3_tetra:toxin_vial,减伤,poison伤害,,,plague
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,并入迷失,迷失打磨,plague_hone_lost,迷失打磨,slashblade/dlc3_hone/lost,条件增伤,跟随并入目标的条件与冷却,,,plague
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,贪婪卷轴,scroll_greed,贪婪卷轴,slashblade/dlc3_charm/greed_scroll,条件增伤,仅本人直击,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,宇宙卷轴,scroll_cosmos,宇宙卷轴,slashblade/dlc3_charm/cosmos_scroll,条件增伤,仅本人直击,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,经验修复卷轴,scroll_xp_repair,经验修复卷轴,slashblade/dlc3_charm/xp_repair_scroll,用击杀经验修刀,刀有磨损且击杀掉落经验，冷却 5 秒,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,幻术迷灯：防御,stone_lantern_guard,幻术迷灯,armor/dlc3_armor_socket/illusion_lantern,减伤,敌对伤害,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,虚空珍珠：防御,stone_void_pearl_guard,虚空珍珠,armor/dlc3_armor_socket/void_pearl,减伤,魔法伤害,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,天使祝福：防御,stone_angel_guard,天使祝福,armor/dlc3_armor_socket/angel_blessing,减伤,敌对伤害,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,复苏叶,stone_revival_leaf,复苏叶,armor/dlc3_armor_socket/revival_leaf,定时回复,5 秒未受伤，每 1 秒一次，生命值未满,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,以太核心,stone_ether_core,以太核心,armor/dlc3_armor_socket/ether_core,减伤,成功闪避后 3 秒内，投射物伤害,,,scroll
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,火焰证印,seal_fire,火焰证印,armor/dlc3_seal/fire,常驻属性,装备时生效，数值可能随连段切换,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,火焰证印：防御,seal_fire_guard,火焰证印,armor/dlc3_seal/fire,减伤,火伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,龙首证印：防御,seal_dragon_guard,龙首证印,armor/dlc3_seal/dragon,减伤,火伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,风锻证印：防御,seal_wind_forge_guard,风锻证印,armor/dlc3_seal/wind_forge,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,自然证印：防御,seal_nature_guard,自然证印,armor/dlc3_seal/nature,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,传染证印：防御,seal_contagion_guard,传染证印,armor/dlc3_seal/contagion,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,风行证印：防御,seal_wind_runner_guard,风行证印,armor/dlc3_seal/wind_runner,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,骑士证印：防御,seal_knight_guard,骑士证印,armor/dlc3_seal/knight,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,裂隙证印：防御,seal_rift_guard,裂隙证印,armor/dlc3_seal/rift,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,断角证印：防御,seal_horn_guard,断角证印,armor/dlc3_seal/horn,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,鬼婆证印：防御,seal_hag_guard,鬼婆证印,armor/dlc3_seal/hag,减伤,敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,鬼婆证印：夜视,seal_hag_vision,鬼婆证印,armor/dlc3_seal/hag,夜视,满足通用条件即可,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,恶鳞证印：防御,seal_scale_guard,恶鳞证印,armor/dlc3_seal/scale,减伤,投射物伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,旗影证印：防御,seal_banner_guard,旗影证印,armor/dlc3_seal/banner,减伤,魔法伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,明路证印,seal_bright,明路证印,armor/dlc3_seal/bright,定时回复,每 1 秒一次，生命值未满,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,袍服证印,seal_robe,袍服证印,armor/dlc3_seal/robe,减伤,生命值低于 50%，所有伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,繁花证印,seal_bloom,繁花证印,armor/dlc3_seal/bloom,定时护盾,每 30 秒一次,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,勋章证印,seal_medal,勋章证印,armor/dlc3_seal/medal,格挡,格挡已就绪且仍有敌对伤害,,,seal
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,末影衬,shop_ender,末影衬,slashblade/dlc3_charm/ender_lining,常驻属性,装备时生效，数值可能随连段切换,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,祛魔衬,shop_exorcise,祛魔衬,slashblade/dlc3_charm/exorcise_lining,减伤,持续伤害,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,翼衬,shop_wing,翼衬,slashblade/dlc3_charm/wing_lining,减伤,fall伤害,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,护心镜,shop_heart_mirror,护心镜,armor/dlc3_plate/heart_mirror,减伤,近战伤害,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,堕落胸针,shop_fallen,堕落胸针,armor/dlc3_armor_socket/fallen_brooch,条件增伤,仅本人直击,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,堕落胸针：最大生命值,shop_fallen_cost,堕落胸针,armor/dlc3_armor_socket/fallen_brooch,常驻属性,装备时生效，数值可能随连段切换,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,白垩胸针：治疗降低,shop_chalk_cost,白垩胸针,armor/dlc3_armor_socket/chalk_brooch,治疗削弱,玩家受到治疗时,,,shop
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,拾遗,socket_scavenge,拾遗 · 材料,scavenge,近战直杀拾取,本人直接击杀非首领，背包有空位,,,socket
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,掠夺,stone_plunder,掠夺 · 材料,plunder,概率增加抢夺等级,击杀时判定抢夺等级,,,stone
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,延锋,stone_far_edge,延锋 · 材料,far_edge,常驻属性,装备时生效，数值可能随连段切换,,,stone
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,雷霆纹样：雷抗,thunder_trim_2,雷霆纹样 2 件,thunder,减伤,雷伤害,,,thunder
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,纹饰通用防御（2 件）,trim_general_2,同一纹样 2 件,*,减伤,敌对伤害,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,纹饰通用防御（4 件）,trim_general_4,同一纹样 4 件,*,减伤,敌对伤害,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,荒野纹样 2 件：触及,trim_wild_2,荒野纹样 2 件,wild,常驻属性,装备时生效，数值可能随连段切换,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,幽静纹样 2 件：夜视,trim_silence_2,幽静纹样 2 件,silence,夜视,玩家所在处光照低于 8,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,猪鼻纹样 2 件：猪灵中立,trim_snout_2,猪鼻纹样 2 件,snout,猪灵中立,佩戴期间对猪灵生效,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,锻甲,trim_forged_plate,锻甲,armor/dlc3_plate/forged_plate,定时护盾,每 30 秒一次,,,trim
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,浮空,wind_float,浮空 · 刀柄、刀鞘、刀镡、裹柄,airborne,条件增伤,目标离地或目标有风标,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,当前空中系、B 系，10.0 秒内打中空中连段收尾，10.0 秒内打中B 系中段,wind
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,疾风,wind_gale,疾风 · 裹柄,gale,常驻属性,装备时生效，数值可能随连段切换,,,wind
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,凝风反推：防御,wind_push_guard,凝风反推,armor/dlc3_armor_socket/wind_push,减伤,敌对伤害，上次受敌对伤害后 2 秒内,,,wind
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,轻锋,wood_light_edge,轻锋 · 材料,light_edge,常驻属性,装备时生效，数值可能随连段切换,,,wood
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,护绒,wood_padding,护绒 · 刀鞘,padding,减伤,敌对伤害,,,wood
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,进身,wood_close_in,进身 · 材料,close_in,常驻属性,装备时生效，数值可能随连段切换,,,wood
+E20,常驻与环境条件,按装备、环境和状态持续判定。没有统一按键，逐条条件在完整表中。,,被动或其他事件,轻锋打磨,wood_hone_light,轻锋打磨,slashblade/dlc3_hone/light_edge,常驻属性,装备时生效，数值可能随连段切换,,,wood
+J,DLC 主动技能,按默认 J，同时释放当前已装备、满足条件且冷却结束的主动技能。,,主动,石像之心,stone_golem_heart,石像之心,armor/dlc3_armor_socket/golem_heart,主动技能,冷却 120 秒，石化减伤 4 秒，移速降低 25%,,,scroll
+J,DLC 主动技能,按默认 J，同时释放当前已装备、满足条件且冷却结束的主动技能。,,主动,祛魔衬：清除,shop_exorcise_active,祛魔衬,slashblade/dlc3_charm/exorcise_lining,主动技能,冷却 20 秒，清除一个负面状态,,,shop
+J,DLC 主动技能,按默认 J，同时释放当前已装备、满足条件且冷却结束的主动技能。,,主动,时之沙,socket_sands,时之沙 · 镶嵌,sands_of_time,主动技能,冷却 60 秒，记录接下来 4 秒的受击，结束时按伤害回复,,,socket

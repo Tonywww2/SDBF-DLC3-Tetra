@@ -40,7 +40,7 @@
     },
     {
       "id": "mech_power_hit_core",
-      "name": "动力（动力核心）",
+      "name": "动力",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:power_core"

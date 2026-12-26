@@ -556,7 +556,9 @@ public final class EffectKinds {
             if (!done.add(id)) continue;
             int amount = (int) Math.round(nutrition * inst.value * (1 + loadout.modifier(id, "eat_bonus")));
             int max = integer(r, "max", 1) + (int) Math.round(loadout.modifier(id, "resource_max"));
-            state.addResource(id, amount, max, seconds(r, "duration", 0), now, clearFlags(r), bool(r, "persistent", false));
+            int before = state.resource(id, now);
+            int after = state.addResource(id, amount, max, seconds(r, "duration", 0), now, clearFlags(r), bool(r, "persistent", false));
+            if (after > before) state.notices.add(inst.def.name(), now);
         }
     }
 
@@ -580,7 +582,9 @@ public final class EffectKinds {
                 // no_damage_seconds：这么多秒内没受过伤才回复（复苏叶）
                 if (p.has("no_damage_seconds") && now - state.lastHurtTick < seconds(p, "no_damage_seconds", 5)) continue;
                 if (!Costs.canPay(player, state, loadout, p, now)) continue;
+                float previousHealth = player.getHealth();
                 player.heal((float) (player.getMaxHealth() * inst.value));
+                if (player.getHealth() > previousHealth) state.notices.add(inst.def.name(), now);
                 Costs.pay(player, state, loadout, p, now);
             } else if ("periodic_shield".equals(kind)) {
                 // 每 interval 秒一次吸收护盾（红石护心），持续到下一次
@@ -590,13 +594,18 @@ public final class EffectKinds {
                 int interval = seconds(p, "interval", 30);
                 state.periodicNext.put(inst.id(), now + interval);
                 state.grantShield(player, (float) (player.getMaxHealth() * inst.value), interval, now);
+                if (inst.value > 0) state.notices.add(inst.def.name(), now);
             } else if ("night_vision".equals(kind)) {
                 // 夜视（鬼婆证印；幽静纹样 2 件只在光照低于 light_below 时）
                 JsonObject p = inst.params();
                 if (p.has("light_below") && player.level().getMaxLocalRawBrightness(player.blockPosition()) >= integer(p, "light_below", 8)) continue;
-                player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 300, 0, true, false, true));
+                boolean fresh = !player.hasEffect(MobEffects.NIGHT_VISION);
+                if (player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 300, 0, true, false, true)) && fresh)
+                    state.notices.add(inst.def.name(), now);
             } else if ("water_affinity".equals(kind) && player.isInWater()) {
-                player.addEffect(new MobEffectInstance(MobEffects.WATER_BREATHING, 60, 0, true, false, true));
+                boolean fresh = !player.hasEffect(MobEffects.WATER_BREATHING);
+                if (player.addEffect(new MobEffectInstance(MobEffects.WATER_BREATHING, 60, 0, true, false, true)) && fresh)
+                    state.notices.add(inst.def.name(), now);
                 player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 300, 0, true, false, true));
             }
         }
@@ -634,6 +643,7 @@ public final class EffectKinds {
                     return;
                 }
                 DerivedDamage.deal(player, target, kind, Settlement.derived(player, target, inst, inst.value, str(p, "settle", "elem")));
+                if (first[0]) PlayerState.get(player).notices.add(inst.def.name(), now);
                 if (first[0] && p.has("first_effects")) {
                     applyEffects(target, p.getAsJsonArray("first_effects"), now);
                 }
@@ -686,7 +696,9 @@ public final class EffectKinds {
             int gain = integer(r, "amount", 1);
             if (interval > 0 && last != null && ctx.now() - last < interval) gain = 0;
             else ctx.state().lastResourceGain.put(id, ctx.now());
+            int before = ctx.state().resource(id, ctx.now());
             int amount = ctx.state().addResource(id, gain, max, duration, ctx.now(), flags, bool(r, "persistent", false));
+            if (amount > before && "resource".equals(inst.def.kind())) ctx.state().notices.add(inst.def.name(), ctx.now());
             PlayerState.Resource entry = ctx.state().resourceEntry(id);
             if (entry != null) entry.display = str(r, "display", null);
             display(ctx.player(), r, duration > 0 ? duration : 20 * 60, amount - 1);

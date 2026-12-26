@@ -904,7 +904,7 @@
     },
     {
       "id": "frost_hone_cold",
-      "name": "冰伤打磨",
+      "name": "冰霜打磨",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_hone/frost_amp"

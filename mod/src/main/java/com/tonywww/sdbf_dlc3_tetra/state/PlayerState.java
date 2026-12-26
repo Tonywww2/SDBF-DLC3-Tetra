@@ -30,6 +30,11 @@ public final class PlayerState {
     /** 「上一次发生在」的初值：取 Long.MIN_VALUE / 2，now − NEVER 不会溢出成负数（原先用 MIN_VALUE 时「最近几秒内」的判断一开始就成立）。 */
     public static final long NEVER = Long.MIN_VALUE / 2;
     private static final Map<UUID, PlayerState> STATES = new ConcurrentHashMap<>();
+    public final EffectNotices notices = new EffectNotices();
+
+    public static PlayerState peek(ServerPlayer player) {
+        return STATES.get(player.getUUID());
+    }
 
     public static PlayerState get(ServerPlayer player) {
         return STATES.computeIfAbsent(player.getUUID(), k -> new PlayerState());
@@ -326,6 +331,7 @@ public final class PlayerState {
     // ------------------------------------------------------------------ 清空规则与存取
 
     public void onDeathOrRespawn(ServerPlayer player) {
+        notices.clear();
         clear(CLEAR_ON_DEATH);
         windows.clear();
         nextExpiry = Long.MAX_VALUE;
@@ -351,6 +357,7 @@ public final class PlayerState {
     }
 
     public void onDimensionChange(ServerPlayer player) {
+        notices.clear();
         clear(player, CLEAR_ON_DIMENSION);
         clearCharge();
         TargetStates.clearOwner(player.getUUID(), CLEAR_ON_DIMENSION);

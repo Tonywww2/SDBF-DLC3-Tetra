@@ -176,13 +176,22 @@ public final class CombatProbe {
 
     private static void verifyCombat(Loadout loadout) {
         PlayerState state = new PlayerState();
+        EffectInstance silence = instance("trim_silence_4");
+        Loadout dark = new Loadout(List.of(), List.of(), Map.of("E13", List.of(silence)),
+                Map.of(silence.id(), silence), List.of(), Map.of(), Map.of(), 0L);
+        EffectRuntime.fire(null, null, "E13", dark, state);
+        check(state.armed.size() == 1 && state.armed.get(0).until() == Scheduler.now() + 40, "silence SA window");
+        check(state.notices.drain().isEmpty() && state.ready(silence.id(), Scheduler.now()), "arming is not a hit");
+        state.armed.clear();
         check("E02".equals(EntryResolver.entry(ResourceLocation.fromNamespaceAndPath("test", "combo_a1_end23"))), "combo end");
         check(EntryResolver.entry(ResourceLocation.fromNamespaceAndPath("test", "combo_a1_end23x")) == null, "not a suffix");
         for (var c : data.comboToEntry.entrySet()) {
             check(c.getValue().equals(EntryResolver.entry(ResourceLocation.fromNamespaceAndPath("test", c.getKey()))), c.getKey());
         }
         EffectRuntime.fire(null, null, "E01", loadout, state);
+        check(state.notices.drain().equals(List.of(loadout.byId.get("mech_power_hit").def.name())), "log actual gain");
         EffectRuntime.fire(null, null, "E01", loadout, state);
+        check(state.notices.drain().isEmpty(), "no log for refresh only");
         check(state.resource("mech_power", 0) == 1 && state.resource("mech_power", 100) == 0, "resource interval/expiry");
         state.comboFamily = "A";
         state.lastEntryHit.put("E06", 0L);
@@ -191,8 +200,10 @@ public final class CombatProbe {
         var lunge = loadout.byId.get("phys_lunge");
         check(lunge.value == lunge.valueIn, "family in");
         check(EffectRuntime.mergeMultiplier(null, null, "E11", loadout, state, 10) == 1 + lunge.value, "first hit");
+        check(state.notices.drain().equals(List.of(lunge.def.name())), "log merge hit");
         check(EffectRuntime.mergeMultiplier(null, null, "E11", loadout, state, 10) == 1, "duplicate hit");
         check(EffectRuntime.mergeMultiplier(null, null, "E01", loadout, state, 10) == 1, "wrong entry");
+        check(state.notices.drain().isEmpty(), "no log for rejected hit");
         Families.refresh(null, loadout, state, 201);
         check(lunge.value == lunge.valueOut, "family out");
         check(EffectRuntime.conditionalBonus(null, null, loadout, state, 0, true) == 0, "direct only");

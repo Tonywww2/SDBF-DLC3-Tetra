@@ -57,6 +57,13 @@
 
 实装模块化饰品时沿用原包的模块与改造数据，只按本 DLC 的平衡模型改数值和施工料；锻核、咒戒两个新饰品位由 DLC 的 Curios 配置提供。2026-12-02 决定：模块化饰品沿用 Tetra JS 的 KubeJS 写法，物品与模块槽在内容包的 `startup_scripts` 里注册，模块、原理图写在模组的 Tetra 数据里；合成表直接产出带默认模块的成品，不另做底座物品（见[实装计划](DLC3-实装计划.md)第 4.4 节）。进游戏后先确认两个模组与主包的 GeoTetraArmor 1.0.5、GeckoLib 4.8.4 同时加载没有冲突。
 
+**默认模块与显示名（2026-12-22）。** Tetra 物品的名称和贴图都取自模块，不带模块的实例在创造栏与 JEI 里显示为空。每件模块化物品按 GeoTetraArmor、AE Tetra 的做法写好两处：
+
+- **默认实例。** 附属模组重写 `getDefaultInstance`，返回装好默认模块的成品。Tetra JS 没有对应的设置，注册时用 KubeLoader 的 `setDefaultNbt` 写默认模块，效果相同。创造栏与 JEI 列表显示默认实例，成品配方和 JEI 信息页也取 `Item.getItem(id).getDefaultInstance()`，默认模块只在注册脚本里写一份。JEI 信息页另接 `.strongNBT()`，否则 NBT 会丢。
+- **显示名。** Tetra 不读 `item.*`，名称写在必装底座的 `tetra.module.<底座模块>.item_name`。`export.py` 按 `ACCESSORY` 的 `name` 与 `EN` 生成，`modules` 的第一项须是必装的底座。
+
+`/give` 与 `Item.of('id')` 得到的仍是不带模块的空物品，和 Tetra 自带的剑、镐相同，需要成品时带上 NBT。
+
 ## 5. 不覆盖主包数据
 
 DLC 的数据文件放在模组 jar 的 `data/` 下。DLC 一律用新文件，不覆盖主包文件，这样模组数据与主包 `kubejs/data` 的加载先后不影响结果：

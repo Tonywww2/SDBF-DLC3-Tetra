@@ -8,7 +8,7 @@ ITEMS = {
     '铜块': 'minecraft:copper_block', '紫水晶块': 'minecraft:amethyst_block', '末影珍珠': 'minecraft:ender_pearl',
     '铜锭': 'minecraft:copper_ingot', '铁锭': 'minecraft:iron_ingot', '红石块': 'minecraft:redstone_block',
     '感应砖': 'aether_redux:refined_sentrite', '魔力钢锭': 'botania:manasteel_ingot',
-    '震动合金锭': 'enderio:vibrant_alloy_ingot', '末地钢锭': 'enderio:end_steel_ingot', '泪宝石': 'cataclysm:lacrima',
+    '振动合金锭': 'enderio:vibrant_alloy_ingot', '末地钢锭': 'enderio:end_steel_ingot', '泪宝石': 'cataclysm:lacrima',
     '云母钢锭': 'deep_aether:stratus_ingot', '扼塞锭': 'undergarden:cloggrum_ingot', '幽光紫水晶': 'kubejs:alter_amethyst',
     '极光方块': 'twilightforest:aurora_block', '钻石': 'minecraft:diamond',
     '坚冰之炬': 'sdbf_dlc3_tetra:frost_torch', '裂隙残片': 'sdbf_dlc3_tetra:rift_shard',
@@ -19,7 +19,7 @@ PEARL = 'sdbf_dlc3_tetra:rift_pearl'
 # 核心：施工料定档（文档第 2 节）；IV 核心用料草拟。cap 为该档的次数上限
 CORES = [
     dict(key='core_1', tier=1, cap=2, name='裂隙核心 I', items=[('铜块', 1), ('紫水晶块', 1), ('末影珍珠', 1)]),
-    dict(key='core_2', tier=2, cap=3, name='裂隙核心 II', items=[('感应砖', 1), ('魔力钢锭', 1), ('震动合金锭', 1)]),
+    dict(key='core_2', tier=2, cap=3, name='裂隙核心 II', items=[('感应砖', 1), ('魔力钢锭', 1), ('振动合金锭', 1)]),
     dict(key='core_3', tier=3, cap=4, name='裂隙核心 III', items=[('虚空核心', 1), ('末地钢锭', 1), ('泪宝石', 1)]),
     dict(key='core_4', tier=4, cap=5, name='裂隙核心 IV', items=[('冰晶合金锭', 1), ('陨铁锭', 1), ('生物电池', 1)]),
 ]
@@ -38,8 +38,8 @@ STAB_FIT = dict(v_first=0.05, v_last=0.08, cap=0.15, seconds_per_unit=200)
 
 # 深度探针：按材料类别定类型（2026-12-08 作者定）。金属 +1 普通波，石材每波 +1 普通怪，宝石每波换 1 名别类怪
 PROBES = [
-    dict(type='wave', category='metal', name='额外一波'),
-    dict(type='count', category='stone', name='每波加一名'),
+    dict(type='wave', category='metal', name='多一波'),
+    dict(type='count', category='stone', name='每波多一名'),
     dict(type='swap', category='gem', name='每波换一名'),
 ]
 

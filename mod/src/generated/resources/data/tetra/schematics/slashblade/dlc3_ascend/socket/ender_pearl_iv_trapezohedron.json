@@ -15,13 +15,13 @@
     "requirements": [
       {
         "type": "tetra:improvement",
-        "improvement": "slashblade/socket/ender_pearl"
+        "improvement": "slashblade/socket/socket_ender_pearl"
       },
       {
         "type": "tetra:not",
         "requirement": {
           "type": "tetra:improvement",
-          "improvement": "slashblade/dlc3_ascend_socket/4_1_4/ender_pearl",
+          "improvement": "slashblade/dlc3_ascend_socket/4_1_4/socket_ender_pearl",
           "level": 4
         }
       }
@@ -40,7 +40,7 @@
         "hammer_dig": 7
       },
       "improvements": {
-        "slashblade/dlc3_ascend_socket/4_1_4/ender_pearl": 4
+        "slashblade/dlc3_ascend_socket/4_1_4/socket_ender_pearl": 4
       }
     },
     {

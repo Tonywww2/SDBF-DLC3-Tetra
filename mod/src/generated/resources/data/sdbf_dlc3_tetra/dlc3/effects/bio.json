@@ -484,7 +484,7 @@
     },
     {
       "id": "bio_activation_health",
-      "name": "活化：最大生命",
+      "name": "活化：最大生命值",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_core/primal_cradle"

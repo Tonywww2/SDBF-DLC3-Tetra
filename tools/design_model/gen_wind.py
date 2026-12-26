@@ -160,10 +160,10 @@ EFFECTS = [
       kind='buff_window', merge_into='wind_return', params={'per_level': True}, values=R['回风级']),
 ]
 CONS = {
- '凝风': dict(key='slashblade/dlc3_fuller/breeze', desc='凝风刃触发后不久，B 系中段的首个命中放出小凝风刃，造成风伤。'),
- '风控': dict(key='slashblade/dlc3_core/wind_control', desc='加强凝风刃，命中时把普通敌人浮空。'),
- '风眼': dict(key='slashblade/dlc3_core/wind_eye', desc='评分达到 SSS 时，上挑可再挂一个风标，由它放出的凝风刃不受冷却限制。'),
- '凝风反推': dict(key='armor/dlc3_armor_socket/wind_push', desc='受到近战伤害时造成风伤并推开周围敌人；受击后短时间内受到的伤害降低。全身只有一枚生效。'),
+ '凝风': dict(key='slashblade/dlc3_fuller/breeze', desc='凝风刃触发后不久，B 系中段的首个命中放出小凝风刃，造成风属性伤害。'),
+ '风控': dict(key='slashblade/dlc3_core/wind_control', desc='加强凝风刃，命中时使普通敌人浮空。'),
+ '风眼': dict(key='slashblade/dlc3_core/wind_eye', desc='评分达到 SSS 时，上斩可额外施加一个风标，由它放出的凝风刃不受冷却限制。'),
+ '凝风反推': dict(key='armor/dlc3_armor_socket/wind_push', desc='受到近战伤害时造成风属性伤害并推开周围敌人；受击后短时间内受到的伤害降低。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/wind_force', name='风之力打磨', desc='凝风刃的伤害提高。'),
@@ -176,7 +176,7 @@ EN = {
  'slashblade/dlc3_fuller/breeze': ('Breeze', 'Shortly after Gale Blade triggers, the first hit of the B-combo middle releases a small gale blade for wind damage.'),
  'slashblade/dlc3_core/wind_control': ('Wind Control', 'Strengthens Gale Blade; hits lift normal enemies into the air.'),
  'slashblade/dlc3_core/wind_eye': ('Wind Eye', 'At SSS rank, Upper Slash can place one more Wind Mark, whose Gale Blade ignores the cooldown.'),
- 'armor/dlc3_armor_socket/wind_push': ('Gale Repulse', 'Deals wind damage and pushes nearby enemies away when hit in melee; briefly reduces damage taken after being hit. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/wind_push': ('Gale Repulse', 'Deals wind damage and pushes nearby enemies away when hit in melee; briefly reduces damage taken after being hit. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_hone/wind_force': ('Wind Force Honing', 'Raises Gale Blade damage.'),
  'slashblade/dlc3_hone/breeze': ('Breeze Honing', 'Raises small gale blade damage.'),
  'slashblade/dlc3_hone/return_wind': ('Return Wind Honing', 'Raises the Return Wind bonus.'),

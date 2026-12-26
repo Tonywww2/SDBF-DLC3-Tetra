@@ -173,7 +173,7 @@ CONS = {
  '龙血旋斩': dict(key='slashblade/dlc3_edge/dragon_spin', desc='空中连段收尾命中时分出一轮扫刃，波及附近两个敌人。'),
  '刺击': dict(key='slashblade/dlc3_core/dodge_thrust', desc='闪避成功后不久，A 系起手命中时追加一段物理伤害。'),
  '战斗姿态纹样': dict(key='armor/dlc3_trim/stance', desc='战斗姿态纹样的纹饰。2 件时 B 系中段命中后受到的近战伤害降低，4 件时加强刀式。'),
- '狂战符': dict(key='armor/dlc3_armor_socket/berserk', desc='生命低于一半时伤害提高。全身只有一枚生效。'),
+ '狂战符': dict(key='armor/dlc3_armor_socket/berserk', desc='生命值低于一半时伤害提高。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/weapon', name='凶器打磨', desc='凶器刀式的伤害提高。'),
@@ -189,7 +189,7 @@ EN = {
  'slashblade/dlc3_edge/dragon_spin': ('Dragonblood Spin', 'Aerial combo finishers release a sweeping slash that also strikes two nearby enemies.'),
  'slashblade/dlc3_core/dodge_thrust': ('Dodge Thrust', 'Shortly after a successful dodge, A-combo openers add a physical hit.'),
  'armor/dlc3_trim/stance': ('Stance Trim', 'Stance trim. Two pieces reduce melee damage taken after B-combo middle hits; four pieces strengthen weapon forms.'),
- 'armor/dlc3_armor_socket/berserk': ('Berserker Charm', 'Deals more damage below half health. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/berserk': ('Berserker Charm', 'Deals more damage below half health. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_hone/weapon': ('Weapon Honing', 'Raises weapon form damage.'),
  'slashblade/dlc3_hone/headhunt': ('Headhunt Honing', 'Raises the Headhunt bonus.'),
 }

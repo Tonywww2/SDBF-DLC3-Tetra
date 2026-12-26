@@ -1,6 +1,7 @@
 [basic]
 identifier = "sdbf_dlc3_tetra"
-version = "0.1.0"
+version = "0.1.1"
+author = ["Tonywww", "hp12138"]
 platform = "universal"
 gameVersion = "1.20.1"
 modLoader = "forge"
@@ -9,9 +10,9 @@ modLoader = "forge"
 modpack = ["sdbf"]
 
 [DisplayName]
-zh_cn = "千界万锻 DLC 3 · Tetra"
-en_us = "SDBF DLC 3 · Tetra"
+zh_cn = "千界万锻：千机重构"
+en_us = "Myriad Dimensional Forge: Thousandfold Reforging"
 
 [description]
-zh_cn = "《千界万锻》的 Tetra 内容扩展。"
-en_us = "A Tetra content expansion for Myriad Dimensional Forge."
+zh_cn = "在 Tetra 加工台为拔刀剑、护甲和饰品挑选材料与改造，让连段、闪避和 SA 触发各异的词条效果，再以裂隙珍珠开启挑战，检验你的新配装。"
+en_us = "Customize your blade, armor and accessories at the Tetra workbench. Trigger distinct trait effects with combos, dodges and Slash Arts, then test your build in a rift."

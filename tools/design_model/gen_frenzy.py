@@ -125,7 +125,7 @@ EFFECTS = [
       kind='derived_damage', merge_into='frenzy_burning_heart', params={'per_level': True}, values=R['燃心级']),
 ]
 CONS = {
- '燃心': dict(key='slashblade/dlc3_edge/burning_heart', desc='癫火爆发时扣除少量当前生命，对同一目标追加真实伤害；生命过低时不触发。'),
+ '燃心': dict(key='slashblade/dlc3_edge/burning_heart', desc='癫火爆发时消耗少量当前生命值，对同一目标追加真实伤害；生命值过低时不触发。'),
  '狂击': dict(key='slashblade/dlc3_fuller/frenzy_strike', desc='A 系收尾命中带狂痕的目标时，按狂痕层数追加癫火伤害。'),
  '狂焰': dict(key='slashblade/dlc3_core/frenzy_flame', desc='SA 命中的目标受到癫火伤害，狂痕立即叠满。'),
 }

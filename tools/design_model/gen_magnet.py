@@ -144,8 +144,8 @@ EFFECTS = [
 ]
 CONS = {
  '磁力激活器': dict(key='slashblade/dlc3_fuller/activator', desc='放电成功后短时间内伤害提高。'),
- '极性纹样': dict(key='armor/dlc3_trim/polarity', desc='极性纹样的纹饰。北极、南极部件都有时，2 件降低受到的敌对伤害；4 件加强放电。'),
- '阻尼': dict(key='armor/dlc3_armor_socket/damper', desc='受到敌对伤害时对攻击者造成物理伤害；受击后短时间内受到的伤害降低。全身只有一枚生效。'),
+ '极性纹样': dict(key='armor/dlc3_trim/polarity', desc='极性纹样的纹饰。同时装备北极与南极部件时，2 件降低受到的敌对伤害；4 件加强放电。'),
+ '阻尼': dict(key='armor/dlc3_armor_socket/damper', desc='受到敌对伤害时对攻击者造成物理伤害；受击后短时间内受到的伤害降低。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 # 「北极重芯、南极重芯」一行写了两种改造，单独列出
 CONSTRUCTIONS = [
@@ -159,7 +159,7 @@ HONE_LEVELS = {1: ('钢锭', 1), 2: ('dustandash:magnet', 1), 3: ('铌钛合金�
 EN = {
  'slashblade/dlc3_fuller/activator': ('Magnetic Activator', 'Raises damage briefly after a successful Discharge.'),
  'armor/dlc3_trim/polarity': ('Polarity Trim', 'Polarity trim. With both north and south parts, two pieces reduce hostile damage taken; four pieces strengthen Discharge.'),
- 'armor/dlc3_armor_socket/damper': ('Damper', 'Deals physical damage to attackers when hit; briefly reduces damage taken after being hit. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/damper': ('Damper', 'Deals physical damage to attackers when hit; briefly reduces damage taken after being hit. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_core/north_core': ('North Core', 'Strengthens Attraction.'),
  'slashblade/dlc3_core/south_core': ('South Core', 'Strengthens Discharge.'),
  'slashblade/dlc3_hone/magnetize': ('Magnetize', 'Raises Discharge damage.'),

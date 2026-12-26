@@ -3,7 +3,7 @@
   "effects": [
     {
       "id": "alch_spirit_mark",
-      "name": "灵蚀：挂标",
+      "name": "灵蚀：标记",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_fuller/spirit_etch"

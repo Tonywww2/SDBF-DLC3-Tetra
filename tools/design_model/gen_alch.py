@@ -80,7 +80,7 @@ for k in R: print(k, {g:round(x,4) for g,x in R[k].items()})
 ONE = {'1': 1, '2': 1, '3': 1, '4': 1}
 SPIRIT = {'id': 'alch_spirit', 'max': 1, 'duration': 6, 'clear': ['death', 'dimension', 'blade']}
 EFFECTS = [
- dict(id='alch_spirit_mark', name='灵蚀：挂标', source=('improvement', 'slashblade/dlc3_fuller/spirit_etch'), share=0,
+ dict(id='alch_spirit_mark', name='灵蚀：标记', source=('improvement', 'slashblade/dlc3_fuller/spirit_etch'), share=0,
       entry='E06', kind='mark', params={'apply_mark': SPIRIT}, values=ONE),
  dict(id='alch_spirit', name='灵蚀血槽', source=('improvement', 'slashblade/dlc3_fuller/spirit_etch'), share=10, entry='E07',
       cooldown=5, kind='derived_damage', params={'damage_type': 'magic', 'consume_mark': 'alch_spirit', 'mark_max': 1},
@@ -90,7 +90,7 @@ EFFECTS = [
       params={'capped': True, 'self_vulnerable': {'value': 0.1, 'seconds': 3}}, values=R['狂暴']),
 ]
 CONS = {
- '灵蚀血槽': dict(key='slashblade/dlc3_fuller/spirit_etch', desc='B 系中段命中挂灵蚀，B 系收尾命中带灵蚀的目标时造成魔法伤害。'),
+ '灵蚀血槽': dict(key='slashblade/dlc3_fuller/spirit_etch', desc='B 系中段命中施加灵蚀标记，B 系收尾命中带灵蚀的目标时造成魔法伤害。'),
  '狂暴血槽': dict(key='slashblade/dlc3_fuller/berserk', desc='B 系中段命中后不久的 A 系收尾伤害提高，之后短时间内受到的伤害提高。'),
 }
 EN = {
@@ -107,7 +107,7 @@ def _reagent(key, name, first, tiers, desc):
 def _rkeys(parts, key, tiers):
     return [f'{RING}#alchemy_{part}/{key}_{t}' for part in parts for t in tiers]
 FUNC = (_reagent('swift', '迅捷试剂', [('红石块', 1), ('玻璃瓶', 1)], [1], '特殊行动冷却缩短。')
-        + _reagent('third_eye', '第三视线试剂', [('荧石粉', 1), ('蜘蛛眼', 1)], [1], '一轮幻影剑的首个目标发光几秒。')
+        + _reagent('third_eye', '第三视线试剂', [('荧石粉', 1), ('蜘蛛眼', 1)], [1], '一轮幻影剑的首个目标发光数秒。')
         + _reagent('emerald', '绿宝石试剂', [('绿宝石', 2), ('玻璃瓶', 1)], [1], '幸运提高。'))
 EFFECTS += [
  dict(id='alch_strength', name='力量试剂', source=('item', _rkeys(['offense'], 'strength', [1, 2, 3, 4])), share=2,
@@ -128,17 +128,17 @@ EFFECTS += [
  dict(id='alch_emerald', name='绿宝石试剂', source=('item', _rkeys(['offense', 'defense'], 'emerald', [1])), share=0,
       kind='attribute', params={'attribute': 'minecraft:generic.luck', 'operation': 'addition'}, values=ONE),
 ]
-ACCESSORY = dict(item=RING, name='炼金戒指', curios_slot='hex_ring', desc='咒戒饰品。一个输出试剂位、一个防御试剂位。', modules=[
+ACCESSORY = dict(item=RING, name='炼金戒指', curios_slot='hex_ring', desc='咒戒饰品。配备一个输出试剂位与一个防御试剂位。', modules=[
  dict(slot='alchemy_ring/band', name='戒坯', x=3, y=-1,
       variants=[dict(key='gold', name='金戒坯', items=[('金粒', 4), ('铜锭', 1), ('玻璃瓶', 1)], stage=1)]),
  dict(slot='alchemy_ring/offense', name='输出试剂', x=-13, y=-1, per_variant=True, variants=(
       _reagent('strength', '力量试剂', [('烈焰粉', 2), ('玻璃瓶', 1)], [1, 2, 3, 4], '近战直击伤害提高。')
-      + _reagent('frenzy', '狂热试剂', [('骑士金属锭', 1), ('金苹果', 1), ('蜘蛛眼', 1)], [1, 2, 3, 4], '生命低于四成时伤害提高。')
+      + _reagent('frenzy', '狂热试剂', [('骑士金属锭', 1), ('金苹果', 1), ('蜘蛛眼', 1)], [1, 2, 3, 4], '生命值低于四成时伤害提高。')
       + _reagent('fireball', '灼球试剂', [('熔核炽铁', 1), ('烈焰粉', 1)], [2, 3, 4], '受到伤害时对攻击者造成火焰伤害。')
       + FUNC)),
  dict(slot='alchemy_ring/defense', name='防御试剂', x=3, y=19, per_variant=True, variants=(
       _reagent('resist', '抗性试剂', [('感应砖', 1), ('金苹果', 1)], [1, 2, 3, 4], '受到的敌对伤害降低。')
-      + _reagent('life', '生命试剂', [('金苹果', 2), ('玻璃瓶', 1)], [1, 2, 3, 4], '最大生命提高。')
+      + _reagent('life', '生命试剂', [('金苹果', 2), ('玻璃瓶', 1)], [1, 2, 3, 4], '最大生命值提高。')
       + FUNC)),
 ])
 ITEMS = {'金粒': 'minecraft:gold_nugget', '铜锭': 'minecraft:copper_ingot', '玻璃瓶': 'minecraft:glass_bottle',

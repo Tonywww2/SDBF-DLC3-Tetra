@@ -63,7 +63,7 @@ d.table(['饰品','模块','首档用料','1 档','2 档','3 档','4 档'],[
  ['皇冠','冠饰（生命）','金苹果 ＋ 紫晶石','最大生命 +3%','+5%','+7%','+9%'],
  ['皇冠','冠饰（护甲）','铁块 ＋ 紫晶石','护甲 +1','+5','+11','+17']])
 w()
-w('十字吊坠可选的状态与状态料：中毒（蜘蛛眼）、凋零（凋灵玫瑰）、缓慢（蛛网）、虚弱（发酵蛛眼）、挖掘疲劳（海晶碎片）、失明（墨囊）、饥饿（腐肉）、黑暗（幽匿块）。换状态在工作台重新施工。阻力靴站在水源或熔岩源的表面上，潜行时沉入。'); w()
+w('十字吊坠可选的状态与状态料：中毒（蜘蛛眼）、凋零（凋零玫瑰）、缓慢（蛛网）、虚弱（发酵蛛眼）、挖掘疲劳（海晶碎片）、失明（墨囊）、饥饿（腐肉）、黑暗（幽匿块）。换状态在 Tetra 加工台重新施工。阻力靴站在水源或熔岩源的表面上，潜行时沉入。'); w()
 w('## 3. 规则与上限'); w()
 bullets(d,['**锻核位**只有一格，灾变之心、熔火之心、活体核心、动力核心、毒素瓶五选一。',
  '**单次上限。** 沙暴瓶按元素伤害、凋灵合金块按扣魔抗后的有效伤害判断（1.x 0.6 B、2.x 1.0 B、3.x 1.6 B、4.x 2.4 B）。',
@@ -112,13 +112,13 @@ EFFECTS = [
       kind='defense', params={'categories': ['hostile']}, values=R['守护']),
 ]
 _OFF = (_plugin('sandstorm_bottle', '沙暴瓶', [('瓶中沙暴', 1), ('风锻板', 1)], [2, 3, 4], '空中连段收尾时向前方放出风刃，穿透两个敌人。')
-        + _plugin('witherite', '凋灵合金块', [('凋灵合金块', 1), ('铁块', 1)], [1, 2, 3, 4], '升龙斩命中时造成两跳魔法伤害并施加凋零。')
+        + _plugin('witherite', '凋灵合金块', [('凋灵合金块', 1), ('铁块', 1)], [1, 2, 3, 4], '升龙斩命中时造成两段魔法伤害并施加凋零。')
         + _plugin('abyssal_egg', '深渊之卵', [('深渊之卵', 1), ('海神织网', 1)], [2, 3, 4], '加强潮汐。')
         + _plugin('storm', '风暴插件', [('风暴精华', 1), ('铜块', 1)], [3, 4], '加强唤雷。'))
 _DEF = (_plugin('monstrous_horn', '恶兽犄角', [('恶兽犄角', 1), ('铁块', 1)], [1, 2, 3, 4], '每 20 秒获得一次吸收护盾。')
         + _plugin('guardian', '守护插件', [('远古金属锭', 2), ('铁块', 1)], [2, 3, 4], '受到的敌对伤害降低。'))
 ACCESSORY = [dict(item=HEART, name='灾变之心', curios_slot='forge_heart',
- desc='锻核饰品。一个输出插件位、一个防御插件位。',
+ desc='锻核饰品。配备一个输出插件位与一个防御插件位。',
  modules=[
   dict(slot='cataclysm_heart/base', name='基座', x=3, y=-1,
        variants=[dict(key='ironwood', name='铁木基座', items=[('铁木锭', 2), ('感应砖', 1), ('紫晶石', 1)], stage=1)]),
@@ -132,7 +132,7 @@ EN = {
  'cataclysm_heart/base': ('Base', ''), 'cataclysm_heart/offense': ('Offense Plugin', ''), 'cataclysm_heart/defense': ('Defense Plugin', ''),
 }
 for _v, _en in [('sandstorm_bottle', ('Sandstorm Bottle', 'Aerial combo finishers release a forward wind blade that pierces two enemies.')),
-                ('witherite', ('Witherite Block', 'Rising Slash hits deal two ticks of magic damage and inflict Wither.')),
+                ('witherite', ('Witherite Block', 'Rising Star hits deal two ticks of magic damage and inflict Wither.')),
                 ('abyssal_egg', ('Abyssal Egg', 'Strengthens Tide.')), ('storm', ('Storm Plugin', 'Strengthens Call Lightning.'))]:
     for _t in range(1, 5):
         EN[f'cataclysm_offense/{_v}_{_t}'] = (f'{_en[0]} {ROMAN4[_t - 1]}', _en[1])
@@ -144,7 +144,7 @@ for _v, _en in [('monstrous_horn', ('Monstrous Horn', 'Grants an absorption shie
 # 独立饰品（P6 第二部分）：五件 Tetra JS 模块化饰品，属性由 Tetra 直接给（Tetra JS 的 providerAttribute），
 # 烈火吊坠的火焰减伤与十字吊坠的缩短由模组引擎读主包饰品位（只认本模组物品）。数值是实装时拟定的，见第 2 节。
 NECK = 'sdbf_dlc3_tetra:necklace'
-CROSS = [('poison', '中毒', '蜘蛛眼'), ('wither', '凋零', '凋灵玫瑰'), ('slowness', '缓慢', '蛛网'), ('weakness', '虚弱', '发酵蛛眼'),
+CROSS = [('poison', '中毒', '蜘蛛眼'), ('wither', '凋零', '凋零玫瑰'), ('slowness', '缓慢', '蛛网'), ('weakness', '虚弱', '发酵蛛眼'),
          ('mining_fatigue', '挖掘疲劳', '海晶碎片'), ('blindness', '失明', '墨囊'), ('hunger', '饥饿', '腐肉'), ('darkness', '黑暗', '幽匿块')]
 CROSS_EN = {'poison': 'Poison', 'wither': 'Wither', 'slowness': 'Slowness', 'weakness': 'Weakness', 'mining_fatigue': 'Mining Fatigue',
             'blindness': 'Blindness', 'hunger': 'Hunger', 'darkness': 'Darkness'}
@@ -159,7 +159,7 @@ EFFECTS += [
 for _k, _n, _m in CROSS:
     EFFECTS.append(dict(id=f'acc_cross_{_k}', name=f'十字吊坠：{_n}', source=('item', f'{NECK}#necklace_pendant/cross_{_k}'), share=0,
                         kind='effect_shorten', params={'effect': f'minecraft:{_k}'}, values={g: 0.4 for g in ONE}))
-    EFFECTS.append(dict(id=f'acc_cross_plate_{_k}', name=f'十字吊坠第二枚章片：{_n}', source=('item', f'{NECK}#necklace_plate/{_k}'),
+    EFFECTS.append(dict(id=f'acc_cross_plate_{_k}', name=f'十字章片：{_n}', source=('item', f'{NECK}#necklace_plate/{_k}'),
                         share=0, kind='effect_shorten',
                         params={'effect': f'minecraft:{_k}', 'requires_items': [f'{NECK}#necklace_pendant/cross_*']},
                         values={g: 0.4 for g in ONE}))
@@ -167,7 +167,7 @@ ACCESSORY += [
  dict(item=NECK, name='项链', curios_slot='necklace', desc='独立饰品。吊坠决定效果：生命、烈火、绿宝石或十字。', modules=[
   dict(slot='necklace/cord', name='绳', x=3, y=-1, variants=[dict(key='string', name='丝绳', items=[('线', 3)], stage=1)]),
   dict(slot='necklace/pendant', name='吊坠', x=3, y=19, per_variant=True, variants=(
-       _tiered('life', '生命吊坠', [('紫水晶碎片', 2), ('金苹果', 1)], '最大生命提高。',
+       _tiered('life', '生命吊坠', [('紫水晶碎片', 2), ('金苹果', 1)], '最大生命值提高。',
                lambda t: {'*minecraft:generic.max_health': LIFE[t]})
        + _tiered('fire', '烈火吊坠', [('岩浆膏', 2), ('戴斯锭', 1)], '受到的火焰伤害降低。')
        + _tiered('emerald', '绿宝石吊坠', [('绿宝石', 2), ('紫晶石', 1)], '幸运提高。', lambda t: {'minecraft:generic.luck': t})
@@ -177,39 +177,39 @@ ACCESSORY += [
        dict(key=k, name=f'章片（{n}）', items=[(m, 1), ('虚空核心', 1)], stage=2, desc=f'吊坠是十字吊坠时，{n}的持续时间也缩短。')
        for k, n, m in CROSS]),
  ]),
- dict(item='sdbf_dlc3_tetra:bracelet', name='手镯', curios_slot='hands', desc='独立饰品。镶一颗刀镡镶嵌材料，给它一半的主包属性。', modules=[
+ dict(item='sdbf_dlc3_tetra:bracelet', name='手镯', curios_slot='hands', desc='独立饰品。镶嵌一颗刀镡镶嵌材料，获得其一半的基础属性。', modules=[
   dict(slot='bracelet/band', name='镯身', x=3, y=-1, variants=[dict(key='copper', name='铜镯身', items=[('铜锭', 2), ('皮革', 1)], stage=1)]),
   dict(slot='bracelet/gem', name='镶嵌', x=3, y=19, from_main_sockets=0.5, variants=[]),
  ]),
- dict(item='sdbf_dlc3_tetra:glove', name='模块化手套', curios_slot='hands', desc='独立饰品。指节提高盔甲韧性与攻速。', modules=[
+ dict(item='sdbf_dlc3_tetra:glove', name='模块化手套', curios_slot='hands', desc='独立饰品。指节提高盔甲韧性与攻击速度。', modules=[
   dict(slot='glove/palm', name='手掌', x=3, y=-1, variants=[dict(key='leather', name='皮手掌', items=[('皮革', 2), ('线', 1)], stage=1)]),
   dict(slot='glove/knuckle', name='指节', x=3, y=19, per_variant=True, variants=_tiered(
-       'iron', '铁指节', [('铁锭', 2), ('皮革', 1)], '盔甲韧性与攻速提高。',
+       'iron', '铁指节', [('铁锭', 2), ('皮革', 1)], '盔甲韧性与攻击速度提高。',
        lambda t: {'minecraft:generic.armor_toughness': [0.5, 1.5, 3, 5][t - 1], 'minecraft:generic.attack_speed': 0.1})),
  ]),
- dict(item='sdbf_dlc3_tetra:wader_boots', name='阻力靴', curios_slot='feet', desc='独立饰品。能站在水面或熔岩面上，潜行时沉入。', modules=[
+ dict(item='sdbf_dlc3_tetra:wader_boots', name='阻力靴', curios_slot='feet', desc='独立饰品。可站在水面或熔岩表面，潜行时沉入。', modules=[
   dict(slot='wader_boots/shell', name='靴身', x=3, y=-1, variants=[dict(key='leather', name='皮靴身', items=[('皮革', 3), ('线', 2)], stage=1)]),
   dict(slot='wader_boots/sole', name='靴底', x=3, y=19, per_variant=True, variants=[
        dict(key='water', name='水上靴底', items=[('天蓝境云', 2), ('皮革', 1)], stage=1, effects={'dlc3_water_walk': 1},
-            desc='能站在水源表面上，潜行时沉入。'),
+            desc='可站在水源表面，潜行时沉入。'),
        dict(key='lava', name='熔岩靴底', items=[('岩浆膏', 2), ('天蓝境云', 1)], stage=1,
-            effects={'dlc3_water_walk': 1, 'dlc3_lava_walk': 1}, desc='能站在水源或熔岩源表面上，潜行时沉入。')]),
+            effects={'dlc3_water_walk': 1, 'dlc3_lava_walk': 1}, desc='可站在水源或熔岩源表面，潜行时沉入。')]),
  ]),
- dict(item='sdbf_dlc3_tetra:crown', name='皇冠', curios_slot='head', desc='独立饰品。冠饰提高最大生命或护甲。', modules=[
+ dict(item='sdbf_dlc3_tetra:crown', name='皇冠', curios_slot='head', desc='独立饰品。冠饰提高最大生命值或护甲值。', modules=[
   dict(slot='crown/band', name='冠圈', x=3, y=-1, variants=[dict(key='gold', name='金冠圈', items=[('金锭', 3), ('紫晶石', 1)], stage=1)]),
   dict(slot='crown/jewel', name='冠饰', x=3, y=19, per_variant=True, variants=(
-       _tiered('life', '生命冠饰', [('金苹果', 1), ('紫晶石', 1)], '最大生命提高。', lambda t: {'*minecraft:generic.max_health': LIFE[t]})
-       + _tiered('armor', '护甲冠饰', [('铁块', 1), ('紫晶石', 1)], '护甲提高。',
+       _tiered('life', '生命冠饰', [('金苹果', 1), ('紫晶石', 1)], '最大生命值提高。', lambda t: {'*minecraft:generic.max_health': LIFE[t]})
+       + _tiered('armor', '护甲冠饰', [('铁块', 1), ('紫晶石', 1)], '护甲值提高。',
                  lambda t: {'minecraft:generic.armor': [1, 5, 11, 17][t - 1]}))),
  ]),
 ]
-ITEMS.update({'凋灵玫瑰': 'minecraft:wither_rose', '蛛网': 'minecraft:cobweb', '海晶碎片': 'minecraft:prismarine_shard',
+ITEMS.update({'凋零玫瑰': 'minecraft:wither_rose', '蛛网': 'minecraft:cobweb', '海晶碎片': 'minecraft:prismarine_shard',
               '墨囊': 'minecraft:ink_sac', '幽匿块': 'minecraft:sculk', '岩浆膏': 'minecraft:magma_cream', '戴斯锭': 'ad_astra:desh_ingot',
               '天蓝境云': 'aether:blue_aercloud'})
 EN.update({
  NECK: ('Necklace', 'Standalone accessory. The pendant decides the effect: life, flame, emerald or cross.'),
  'necklace/cord': ('Cord', ''), 'necklace/pendant': ('Pendant', ''), 'necklace/plate': ('Plate', ''),
- 'sdbf_dlc3_tetra:bracelet': ('Bracelet', 'Standalone accessory. Holds one tsuba socket material and gives half of its stats.'),
+ 'sdbf_dlc3_tetra:bracelet': ('Bracelet', 'Standalone accessory. Holds one tsuba socket material and grants half of its base stats.'),
  'bracelet/band': ('Band', ''), 'bracelet/gem': ('Socket', ''),
  'sdbf_dlc3_tetra:glove': ('Modular Glove', 'Standalone accessory. The knuckles raise armor toughness and attack speed.'),
  'glove/palm': ('Palm', ''), 'glove/knuckle': ('Knuckles', ''),

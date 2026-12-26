@@ -1,6 +1,8 @@
-# SDBF DLC 3 · Tetra
+# 千界万锻：千机重构
 
-《千界万锻》的 Tetra 内容扩展，面向 Minecraft 1.20.1 Forge。开发包使用整合包当前的 DLC Manager 4.0.3 和 KubeLoader。运行时引擎、DLC 物品和 Tetra 数据是 Forge 模组 `sdbf_dlc3_tetra`，源码在 `mod/`；设计文档在 `docs/`，实装路线见 [实装计划](docs/DLC3-实装计划.md)。
+[材料词条与 JEI](docs/DLC3-材料词条展示方案.md) · [拔刀剑操作与效果](docs/DLC3-拔刀剑操作与效果.md) · [逐条效果明细](docs/DLC3-操作效果明细.csv) · [文案表](docs/DLC3-文案表.csv) · [文案交接说明](docs/DLC3-文案交接.md)
+
+《千界万锻》的 Tetra 内容扩展，面向 Minecraft 1.20.1 Forge，作者 Tonywww、hp12138。开发包使用整合包当前的 DLC Manager 4.0.3 和 KubeLoader。运行时引擎、DLC 物品和 Tetra 数据是 Forge 模组 `sdbf_dlc3_tetra`，源码在 `mod/`；设计文档在 `docs/`，实装路线见 [实装计划](docs/DLC3-实装计划.md)。
 
 ## 内容目录
 
@@ -9,7 +11,8 @@
 | `pack/metadata/pack.dc` | DLC Manager 的包 ID、版本、语言和整合包兼容性 |
 | `pack/mods/` | 随 DLC 发布的模组 JAR |
 | `pack/config/` | DLC 需要安装的配置文件；`ftbquests/quests/chapters/sdbf_dlc3_tetra.snbt` 是玩家说明的任务章节「Tetra 拓展」 |
-| `pack/kubejs/contentpacks/sdbf_dlc3_tetra/` | KubeLoader 内容包：Tetra JS 注册的模块化饰品（`startup_scripts`）、配方与怪物生命倍率（`server_scripts`）、JEI 信息页（`client_scripts`），用 KLM 对主包脚本的修改（`mixin_scripts`），以及覆盖随附模组数据的数据包（`data/`，目前是 AE Tetra 的磁盘模块） |
+| `pack/kubejs/contentpacks/sdbf_dlc3_tetra/` | KubeLoader 内容包：Tetra JS 注册的模块化饰品（`startup_scripts`）、配方（`server_scripts`）、JEI 信息页（`client_scripts`），以及覆盖随附模组数据的数据包（`data/`，目前是 AE Tetra 的磁盘模块） |
+| `pack/kubejs/server_scripts/sdbf_dlc3_tetra/` | 与主包脚本同一作用域的服务端脚本，目前是怪物生命倍率 |
 | `mod/` | DLC 模组 `sdbf_dlc3_tetra` 的 Gradle 工程（Forge 47.4.0、Java 17）。代码在 `src/main/java`，Tetra、Curios、伤害类型等数据在 `src/main/resources/data` |
 | `tools/design_model/` | 设计模型脚本，生成设计文档的数值表 |
 | `tools/balance_sim/` | 理论平衡验证：按引擎规则模拟配装输出与承伤，生成 `docs/DLC3-理论平衡验证.md`；平衡调整方案的校准与验证，生成 `docs/DLC3-平衡调整方案.md` |
@@ -32,7 +35,9 @@ DLC 模组 `sdbf_dlc3_tetra` 与本仓库的原创内容（代码、数据、设
 
 ## 打包和本地验证
 
-从仓库根目录用 PowerShell 运行 `./Build-Dlc.ps1`，输出为 `dist/SDBF-DLC3-Tetra.zip`。脚本打包工作区中 `pack/` 下已跟踪或未被 Git 忽略的文件，因此可以测试尚未提交的改动。脚本先在 `mod/` 里运行 `gradlew.bat build` 构建 DLC 模组，再把 `mod/build/libs/sdbf_dlc3_tetra-<版本>.jar` 放进 ZIP 的 `mods/`；加 `-SkipModBuild` 时使用上次构建的 jar。
+材料用途页需要带 `api.MaterialTraitPages` 的 `slashblade_sendims`。先构建主包工程并更新实例 `mods/` 里的主包 JAR，再构建 DLC3。两边的改动需要一起分发。进入世界后在钻石上按 JEI 的查看用途键（默认 U），选择「千机重构 · 材料词条」，指向青色词条或简述查看详情。
+
+从仓库根目录用 PowerShell 运行 `./Build-Dlc.ps1`，输出为 `dist/SDBF-DLC3-Tetra-<版本>.zip`。版本号取自 `pack/metadata/pack.dc`，升版本时连同 `mod/gradle.properties` 的 `mod_version` 和内容包的 `contentpack.json` 一起改，三处不一致时脚本会报错停下。脚本打包工作区中 `pack/` 下已跟踪或未被 Git 忽略的文件，因此可以测试尚未提交的改动。脚本先在 `mod/` 里运行 `gradlew.bat build` 构建 DLC 模组，再把 `mod/build/libs/sdbf_dlc3_tetra-<版本>.jar` 放进 ZIP 的 `mods/`；加 `-SkipModBuild` 时使用上次构建的 jar。
 
 模组的依赖直接取整合包实例 `mods/` 与 `pack/mods/` 里的 jar，仓库放在实例根目录下即可构建；放在别处时在 `~/.gradle/gradle.properties` 里设置 `sdbf_instance_dir` 为实例的 `minecraft` 目录。首次构建要下载 Minecraft 与 Forge，约需数分钟。
 

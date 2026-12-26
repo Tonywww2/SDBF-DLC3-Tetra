@@ -179,7 +179,7 @@ EFFECTS = [
       share=2, defensive=True, kind='defense', params={'categories': ['cold'], 'single_per_body': True}, values=R['法术石防']),
  dict(id='frost_lining', name='耐寒内衬', source=('improvement', 'armor/dlc3_plate/cold_lining'), share=6.25, defensive=True,
       kind='defense', params={'categories': ['cold']}, values=R['内衬']),
- dict(id='frost_hone_cold', name='冰伤打磨', source=('improvement', 'slashblade/dlc3_hone/frost_amp'), share=2, kind='attribute',
+ dict(id='frost_hone_cold', name='冰霜打磨', source=('improvement', 'slashblade/dlc3_hone/frost_amp'), share=2, kind='attribute',
       params={'attribute': 'attributeslib:cold_damage', 'operation': 'addition', 'per_level': True}, values=R['霜势2']),
  dict(id='frost_hone_shatter', name='碎冰打磨', source=('improvement', 'slashblade/dlc3_hone/shatter'), share=2,
       kind='derived_damage', merge_into='frost_shatter', params={'per_level': True}, values=R['碎冰级']),
@@ -190,22 +190,22 @@ CONS = {
  '冰棱': dict(key='slashblade/dlc3_core/ice_spike', desc='一轮幻影剑的首个命中打在冻态目标上时引爆，波及周围敌人。'),
  '凝滞（霜钢重芯）': dict(key='slashblade/dlc3_core/stasis', name='凝滞', desc='冻态延长；冻态期间目标受到持刀者的伤害提高，碎冰兑现后冻态保留到期。'),
  '霜冻纹样': dict(key='armor/dlc3_trim/frost', desc='霜冻纹样的纹饰。4 件时加强碎冰。'),
- '冰系法术石': dict(key='armor/dlc3_armor_socket/frost_spellstone', desc='受到伤害时对攻击者造成冰霜伤害并叠加寒意；受到的冰霜伤害降低。全身只有一枚生效。'),
+ '冰系法术石': dict(key='armor/dlc3_armor_socket/frost_spellstone', desc='受到伤害时对攻击者造成冰霜伤害并叠加寒意；受到的冰霜伤害降低。护甲镶嵌的输出效果全身仅一枚生效。'),
  '耐寒内衬': dict(key='armor/dlc3_plate/cold_lining', desc='受到的冰霜伤害降低。'),
 }
 HONES = [
- dict(key='slashblade/dlc3_hone/frost_amp', name='冰伤打磨', desc='霜势的冰霜伤害提高。'),
+ dict(key='slashblade/dlc3_hone/frost_amp', name='冰霜打磨', desc='霜势的冰霜伤害提高。'),
  dict(key='slashblade/dlc3_hone/shatter', name='碎冰打磨', desc='碎冰的伤害提高。'),
 ]
 HONE_LEVELS = {1: ('海神织网', 1), 2: ('铼碎片', 1), 3: ('风暴精华', 1), 4: ('冰晶合金锭', 1), 5: ('不融冰', 1)}
 EN = {
- 'slashblade/dlc3_edge/shatter': ('Shatter', 'A-combo EX finishers consume the target\'s Frozen state to deal cold damage.'),
+ 'slashblade/dlc3_edge/shatter': ('Shatter', 'A-combo EX finishers consume the target\'s Frozen state to deal frost damage.'),
  'slashblade/dlc3_core/ice_spike': ('Ice Spike', 'The first hit of a phantom sword volley detonates Frozen targets, hitting nearby enemies.'),
  'slashblade/dlc3_core/stasis': ('Stasis', 'Frozen lasts longer; frozen targets take more damage from the wielder, and Frozen remains after Shatter.'),
  'armor/dlc3_trim/frost': ('Frost Trim', 'Frost trim. Four pieces strengthen Shatter.'),
- 'armor/dlc3_armor_socket/frost_spellstone': ('Frost Spellstone', 'Deals cold damage to attackers and adds Chill when hit; reduces cold damage taken. Only one takes effect per body.'),
- 'armor/dlc3_plate/cold_lining': ('Coldproof Lining', 'Reduces cold damage taken.'),
- 'slashblade/dlc3_hone/frost_amp': ('Frost Honing', 'Raises the cold damage of Frost Edge.'),
+ 'armor/dlc3_armor_socket/frost_spellstone': ('Frost Spellstone', 'Deals frost damage to attackers and adds Chill when hit; reduces frost damage taken. Only one armor socket offense effect takes effect at a time.'),
+ 'armor/dlc3_plate/cold_lining': ('Coldproof Lining', 'Reduces frost damage taken.'),
+ 'slashblade/dlc3_hone/frost_amp': ('Frost Honing', 'Raises the frost damage of Frost Edge.'),
  'slashblade/dlc3_hone/shatter': ('Shatter Honing', 'Raises Shatter damage.'),
 }
 # 冰霜证印（P5）：头盔证印位，独占输出 6 份、防御 20 份；规则见荣耀之证头盔（gen_seal）
@@ -218,4 +218,4 @@ EFFECTS += [
 _FS = [[('极光方块', 1)], [('水星石', 1)]]
 CONSTRUCTIONS = [dict(key='armor/dlc3_seal/frost', name='冰霜证印', slot='seal', desc='冰霜伤害提高；受到的冰霜伤害降低。',
                       tiers={2: _FS, 3: _FS + [[('泪宝石', 1)]], 4: _FS + [[('陨铁锭', 1)]]})]
-EN['armor/dlc3_seal/frost'] = ('Frost Seal', 'Raises cold damage; reduces cold damage taken.')
+EN['armor/dlc3_seal/frost'] = ('Frost Seal', 'Raises frost damage; reduces frost damage taken.')

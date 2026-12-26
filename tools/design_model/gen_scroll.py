@@ -92,7 +92,7 @@ def _tiers(first, tiers):
     return {t: cells if t == 1 else cells + [[CAT[t]]] for t in tiers}
 HUNTER = {'id': 'scroll_hunter', 'max': 1, 'duration': 10, 'clear': ['death', 'dimension']}
 EFFECTS = [
- dict(id='scroll_hunter_mark', name='猎手卷轴：挂标', source=('improvement', 'slashblade/dlc3_charm/hunter_scroll'), share=0,
+ dict(id='scroll_hunter_mark', name='猎手卷轴：标记', source=('improvement', 'slashblade/dlc3_charm/hunter_scroll'), share=0,
       entry='E03', kind='mark', params={'apply_mark': HUNTER}, values=ONE),
  dict(id='scroll_hunter', name='猎手卷轴', source=('improvement', 'slashblade/dlc3_charm/hunter_scroll'), share=5, entry='E19',
       kind='buff_window', conditions=[{'type': 'target_mark', 'id': 'scroll_hunter'}], params={'duration': 3},
@@ -125,9 +125,9 @@ CONSTRUCTIONS = [
  dict(key='slashblade/dlc3_charm/thunder_scroll', name='万钧卷轴', slot='charm',
       desc='加强唤雷。', tiers=_tiers([('避雷针', 1), ('紫晶石', 1)], [1, 2, 3, 4])),
  dict(key='slashblade/dlc3_charm/survivor_scroll', name='生存者卷轴', slot='charm',
-      desc='受击后不久闪避成功时，在几秒内回复生命。', tiers=_tiers([('面包', 1), ('兔皮', 1)], [1, 2, 3, 4])),
+      desc='受击后不久闪避成功时，在数秒内持续回复生命值。', tiers=_tiers([('面包', 1), ('兔皮', 1)], [1, 2, 3, 4])),
  dict(key='slashblade/dlc3_charm/xp_repair_scroll', name='经验修复卷轴', slot='charm',
-      desc='击杀掉落经验时，用少量经验修复主手的刀。', tiers=_tiers([('线', 1), ('青金石', 1)], [1])),
+      desc='击杀掉落经验时，消耗少量经验值修复主手拔刀剑。', tiers=_tiers([('线', 1), ('青金石', 1)], [1])),
 ]
 EN = {
  'slashblade/dlc3_charm/hunter_scroll': ('Hunter Scroll', 'A-combo finishers mark targets; killing a marked target briefly raises damage.'),
@@ -163,26 +163,26 @@ EFFECTS += [
       conditions=[{'type': 'recent_dodge', 'seconds': 3}], params={'categories': ['projectile']}, values=R['以太']),
 ]
 CONSTRUCTIONS += [
- dict(key=SK + 'golem_heart', name='石像之心', slot='armor_socket', desc='按主动技能键石化几秒，期间受到的伤害大幅降低、移速降低。',
+ dict(key=SK + 'golem_heart', name='石像之心', slot='armor_socket', desc='按主动技能键石化数秒，期间受到的伤害大幅降低、移动速度降低。',
       tiers=_tiers([('感应砖', 1), ('铜块', 1)], [1, 2, 3, 4])),
  dict(key=SK + 'illusion_lantern', name='幻术迷灯', slot='armor_socket',
-      desc='闪避后的下一轮幻影剑首个命中追加魔法伤害；受到的敌对伤害降低。输出全身只有一枚生效。',
+      desc='闪避后的下一轮幻影剑首个命中追加魔法伤害；受到的敌对伤害降低。护甲镶嵌的输出效果全身仅一枚生效。',
       tiers=_tiers([('紫晶石', 1), ('灵魂灯笼', 1)], [1, 2, 3, 4])),
- dict(key=SK + 'void_pearl', name='虚空珍珠', slot='armor_socket', desc='加强咒蚀；受到的魔法伤害降低。输出全身只有一枚生效。',
+ dict(key=SK + 'void_pearl', name='虚空珍珠', slot='armor_socket', desc='加强咒蚀；受到的魔法伤害降低。护甲镶嵌的输出效果全身仅一枚生效。',
       tiers=_tiers([('虚空石', 1), ('末影珍珠', 1)], [2, 3, 4])),
  dict(key=SK + 'angel_blessing', name='天使祝福', slot='armor_socket',
-      desc='一轮幻影剑的首个命中追加圣属性伤害；受到的敌对伤害降低。输出全身只有一枚生效。',
+      desc='一轮幻影剑的首个命中追加神圣伤害；受到的敌对伤害降低。护甲镶嵌的输出效果全身仅一枚生效。',
       tiers=_tiers([('光之根簇', 1), ('荧石粉', 1)], [1, 2, 3, 4])),
- dict(key=SK + 'revival_leaf', name='复苏叶', slot='armor_socket', desc='一段时间未受伤后每秒回复少量生命。',
+ dict(key=SK + 'revival_leaf', name='复苏叶', slot='armor_socket', desc='一段时间未受伤后每秒回复少量生命值。',
       tiers=_tiers([('钢叶', 1), ('甜浆果', 1)], [1, 2, 3, 4])),
  dict(key=SK + 'ether_core', name='以太核心', slot='armor_socket', desc='闪避后短时间内受到的投射物伤害降低。',
       tiers=_tiers([('天晶混合锭', 1), ('幽光紫水晶', 1)], [2, 3, 4])),
 ]
 EN.update({
  SK + 'golem_heart': ('Golem Heart', 'The active skill key petrifies you for a few seconds, greatly reducing damage taken and slowing you.'),
- SK + 'illusion_lantern': ('Illusion Lantern', 'The first hit of the next phantom sword volley after a dodge adds magic damage; reduces hostile damage taken. Only one output takes effect per body.'),
- SK + 'void_pearl': ('Void Pearl', 'Strengthens Hex Corrosion; reduces magic damage taken. Only one output takes effect per body.'),
- SK + 'angel_blessing': ('Angel\'s Blessing', 'The first hit of a phantom sword volley adds holy damage; reduces hostile damage taken. Only one output takes effect per body.'),
+ SK + 'illusion_lantern': ('Illusion Lantern', 'The first hit of the next phantom sword volley after a dodge adds magic damage; reduces hostile damage taken. Only one armor socket offense effect takes effect at a time.'),
+ SK + 'void_pearl': ('Void Pearl', 'Strengthens Hex Corrosion; reduces magic damage taken. Only one armor socket offense effect takes effect at a time.'),
+ SK + 'angel_blessing': ('Angel\'s Blessing', 'The first hit of a phantom sword volley adds holy damage; reduces hostile damage taken. Only one armor socket offense effect takes effect at a time.'),
  SK + 'revival_leaf': ('Revival Leaf', 'Slowly regenerates health after a while without taking damage.'),
  SK + 'ether_core': ('Ether Core', 'Briefly reduces projectile damage taken after a dodge.'),
 })

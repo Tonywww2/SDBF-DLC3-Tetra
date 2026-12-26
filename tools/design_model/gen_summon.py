@@ -170,14 +170,14 @@ EFFECTS = [
       defensive=True, entry='E16', kind='guard', params={'window': 2.5}, values=R['守护']),
 ]
 CONS = {
- '追击核心': dict(key='slashblade/dlc3_core/pursuit_core', desc='A 系起手储备一格援击，B 系收尾时放出追击。'),
- '掠空核心': dict(key='slashblade/dlc3_core/skim_core', desc='A 系起手储备一格援击，空中连段收尾时放出风与冰的掠击。'),
- '突袭核心': dict(key='slashblade/dlc3_core/raid_core', desc='A 系起手储备一格援击，迅冲斩时放出突袭。'),
- '咒术核心': dict(key='slashblade/dlc3_core/hex_core', desc='A 系起手储备一格援击，SA 命中时放出魔法援击。'),
+ '追击核心': dict(key='slashblade/dlc3_core/pursuit_core', desc='A 系起手储备 1 点援击储备，B 系收尾时放出追击。'),
+ '掠空核心': dict(key='slashblade/dlc3_core/skim_core', desc='A 系起手储备 1 点援击储备，空中连段收尾时放出风与冰霜的掠击。'),
+ '突袭核心': dict(key='slashblade/dlc3_core/raid_core', desc='A 系起手储备 1 点援击储备，迅冲斩时放出突袭。'),
+ '咒术核心': dict(key='slashblade/dlc3_core/hex_core', desc='A 系起手储备 1 点援击储备，SA 命中时放出魔法援击。'),
  '守护核心': dict(key='slashblade/dlc3_core/guard_core', desc='闪避成功后不久，下一次受到的敌对伤害降低。'),
  '翼龙灵魂': dict(key='slashblade/dlc3_fuller/wyvern_soul', desc='有援击储备时，空中连段收尾消耗它放出一次掠击。'),
  '统御纹样': dict(key='armor/dlc3_trim/dominion', desc='统御纹样的纹饰。4 件时加强援击。'),
- '王魂': dict(key='armor/dlc3_armor_socket/king_soul', desc='加强驱役。全身只有一枚生效。'),
+ '王魂': dict(key='armor/dlc3_armor_socket/king_soul', desc='加强驱役。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/assist', name='援击打磨', desc='援击的伤害提高。'),
@@ -192,7 +192,7 @@ EN = {
  'slashblade/dlc3_core/guard_core': ('Guardian Core', 'Shortly after a successful dodge, the next hostile hit taken is reduced.'),
  'slashblade/dlc3_fuller/wyvern_soul': ('Wyvern Soul', 'With an Assist stored, aerial combo finishers spend it on a sweeping strike.'),
  'armor/dlc3_trim/dominion': ('Dominion Trim', 'Dominion trim. Four pieces strengthen Assists.'),
- 'armor/dlc3_armor_socket/king_soul': ('King\'s Soul', 'Strengthens Command. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/king_soul': ('King\'s Soul', 'Strengthens Command. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_hone/assist': ('Assist Honing', 'Raises Assist damage.'),
  'slashblade/dlc3_hone/wyvern': ('Wyvern Honing', 'Raises Wyvern Soul damage.'),
 }

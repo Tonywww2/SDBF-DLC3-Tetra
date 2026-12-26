@@ -9,7 +9,25 @@
     "MobEffectInstanceAccessor",
     "PiglinAiMixin",
     "ModuleRegistryMixin",
+    "SchematicRegistryMixin",
     "WorkbenchTileMixin"
+  ],
+  "client": [
+    "client.BladeCaptureMixin",
+    "client.BladeSampleMixin",
+    "client.BladeMeshMixin",
+    "client.BladeCrescentMixin",
+    "client.BladeTextureAccess",
+    "client.ConfigSchematicAccess",
+    "client.HasImprovementRequirementAccess",
+    "client.IntegerPredicateAccess",
+    "client.AndRequirementAccess",
+    "client.OrRequirementAccess",
+    "client.ModuleRequirementAccess",
+    "client.GuiSchematicListMixin",
+    "client.GuiSchematicListItemMixin",
+    "client.GuiSchematicDetailMixin",
+    "client.MaterialTraitCategoryMixin"
   ],
   "injectors": {
     "defaultRequire": 1

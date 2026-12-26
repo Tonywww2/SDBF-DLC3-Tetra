@@ -49,6 +49,7 @@ public final class ChargeTracker {
             double seconds = cs.has("duration") ? cs.get("duration").getAsDouble() : 8;
             state.chargeStorage = Math.min(max, p * ratio);
             state.chargeStorageUntil = now + Math.round(seconds * 20);
+            if (state.chargeStorage > 0) state.notices.add(loadout.chargeStorage.def.name(), now);
         }
         EffectInstance followup = loadout.firstOfKind("sa_followup");
         state.saFollowupActive = followup != null && state.ready(followup.id(), now);
@@ -74,7 +75,10 @@ public final class ChargeTracker {
             return 0;
         }
         EffectInstance followup = loadout.firstOfKind("sa_followup");
-        return followup == null ? 0 : followup.value * state.saCharge * state.saCharge;
+        if (followup == null) return 0;
+        double bonus = followup.value * state.saCharge * state.saCharge;
+        if (bonus > 0) state.notices.add(followup.def.name(), now);
+        return bonus;
     }
 
     private static boolean belongsToSa(ServerPlayer player, DamageSource source, PlayerState state) {

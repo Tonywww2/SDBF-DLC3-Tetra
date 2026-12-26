@@ -1,10 +1,7 @@
-// 裂隙挑战的配方（裂隙挑战文档第 2、7 节）。珍珠合成时直接带 I 阶核心；II–IV 阶核心、稳定器、探针、
+// 裂隙挑战的配方（裂隙挑战文档第 2、7 节）。珍珠合成时直接带 I 阶核心（物品的默认实例）；II–IV 阶核心、稳定器、探针、
 // 坚冰之炬与超频在 Tetra 工作台施工。裂隙残片没有配方，只从裂隙掉落。
 ServerEvents.recipes(event => {
-    event.shapeless(Item.of('sdbf_dlc3_tetra:rift_pearl', {
-        'rift_pearl/core': 'rift_pearl/core',
-        'rift_pearl/core_material': 'rift_core/core_1'
-    }), [
+    event.shapeless(Item.getItem('sdbf_dlc3_tetra:rift_pearl').getDefaultInstance(), [
         'minecraft:copper_block',
         'minecraft:amethyst_block',
         'minecraft:ender_pearl'

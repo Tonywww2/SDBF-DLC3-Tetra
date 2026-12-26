@@ -2,6 +2,7 @@ package com.tonywww.sdbf_dlc3_tetra.engine;
 
 import com.google.gson.JsonParser;
 import com.tonywww.sdbf_dlc3_tetra.client.ClientTraits;
+import com.tonywww.sdbf_dlc3_tetra.client.trail.TrailProbe;
 import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.effect.EffectKinds;
 import com.tonywww.sdbf_dlc3_tetra.effect.TargetSelectionProbe;
@@ -31,6 +32,9 @@ public final class PerfChecks {
     public static void main(String[] args) throws Exception {
         CombatProbe.main(args);
         WorkbenchProbe.verify();
+        com.tonywww.sdbf_dlc3_tetra.client.EffectFeedProbe.verify();
+        com.tonywww.sdbf_dlc3_tetra.network.EffectLogProbe.verify();
+        TrailProbe.verify(java.nio.file.Path.of(args[0]));
         verifyTags();
         verifyWindows();
         verifyScheduler();
@@ -199,7 +203,24 @@ public final class PerfChecks {
                         && Double.parseDouble(value[1]) == arr.get(1).getAsDouble(), "tooltip " + entry.getKey());
                 if (improvement) check(ClientTraits.improvementInfo(parts[1] + "/test") == value, "prefix " + parts[1]);
             }
-            System.out.println("PASS tooltip rows=" + info.size());
+            System.out.println("PASS tooltip rows=" + info.size() + " payloadBytes=" + payload.length);
+            check(payload.length < 128_000, "payload too large: " + payload.length);
+            for (String impKey : Dlc3Data.get().effectsByImprovement.keySet()) {
+                var meta = ClientTraits.modMeta(impKey);
+                check(meta != null && !meta.effects().isEmpty(), "missing modMeta " + impKey);
+            }
+            for (String setKey : Dlc3Data.get().effectsBySet.keySet()) {
+                var meta = "*".equals(setKey) ? ClientTraits.generalTrimMeta() : ClientTraits.modMeta("armor/dlc3_trim/" + setKey);
+                check(meta != null && !meta.effects().isEmpty(), "missing trim modMeta " + setKey);
+            }
+            for (var trib : Dlc3Data.get().tribulation.entrySet()) {
+                check(Math.abs(ClientTraits.tribulationRate(trib.getKey()) - trib.getValue()) < 1e-9,
+                        "tribulation mismatch " + trib.getKey());
+            }
+            var critHone = ClientTraits.modMeta("slashblade/dlc3_hone/crit");
+            check(critHone != null && !critHone.effects().isEmpty(), "crit hone meta");
+            var critEff = critHone.effects().get(0);
+            check(critEff.perLevel() && Math.abs(critEff.valueForLevel(5) - 0.55) < 1e-6, "per_level scaling");
         }
     }
 

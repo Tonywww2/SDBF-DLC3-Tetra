@@ -251,7 +251,7 @@
     },
     {
       "id": "acc_cross_plate_poison",
-      "name": "十字吊坠第二枚章片：中毒",
+      "name": "十字章片：中毒",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/poison"
@@ -292,7 +292,7 @@
     },
     {
       "id": "acc_cross_plate_wither",
-      "name": "十字吊坠第二枚章片：凋零",
+      "name": "十字章片：凋零",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/wither"
@@ -333,7 +333,7 @@
     },
     {
       "id": "acc_cross_plate_slowness",
-      "name": "十字吊坠第二枚章片：缓慢",
+      "name": "十字章片：缓慢",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/slowness"
@@ -374,7 +374,7 @@
     },
     {
       "id": "acc_cross_plate_weakness",
-      "name": "十字吊坠第二枚章片：虚弱",
+      "name": "十字章片：虚弱",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/weakness"
@@ -415,7 +415,7 @@
     },
     {
       "id": "acc_cross_plate_mining_fatigue",
-      "name": "十字吊坠第二枚章片：挖掘疲劳",
+      "name": "十字章片：挖掘疲劳",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/mining_fatigue"
@@ -456,7 +456,7 @@
     },
     {
       "id": "acc_cross_plate_blindness",
-      "name": "十字吊坠第二枚章片：失明",
+      "name": "十字章片：失明",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/blindness"
@@ -497,7 +497,7 @@
     },
     {
       "id": "acc_cross_plate_hunger",
-      "name": "十字吊坠第二枚章片：饥饿",
+      "name": "十字章片：饥饿",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/hunger"
@@ -538,7 +538,7 @@
     },
     {
       "id": "acc_cross_plate_darkness",
-      "name": "十字吊坠第二枚章片：黑暗",
+      "name": "十字章片：黑暗",
       "source": {
         "type": "item",
         "key": "sdbf_dlc3_tetra:necklace#necklace_plate/darkness"

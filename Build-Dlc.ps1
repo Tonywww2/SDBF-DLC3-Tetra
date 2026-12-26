@@ -4,7 +4,14 @@ param([switch] $TestInInstance, [switch] $SkipModBuild)
 $ErrorActionPreference = 'Stop'
 $packRoot = Join-Path $PSScriptRoot 'pack'
 $outputDirectory = Join-Path $PSScriptRoot 'dist'
-$archiveName = 'SDBF-DLC3-Tetra.zip'
+
+# The distribution archive is named after the DLC version in pack.dc.
+$packMetadata = Get-Content -LiteralPath (Join-Path $packRoot 'metadata/pack.dc') -Raw -Encoding UTF8
+if ($packMetadata -notmatch '(?m)^version\s*=\s*"([^"]+)"') {
+    throw 'pack/metadata/pack.dc must define version.'
+}
+$dlcVersion = $Matches[1]
+$archiveName = "SDBF-DLC3-Tetra-$dlcVersion.zip"
 
 if ($TestInInstance) {
     $instanceRoot = Split-Path -Parent $PSScriptRoot
@@ -36,6 +43,11 @@ $modId = (($modProperties | Where-Object { $_ -match '^mod_id=' }) -replace '^mo
 $modVersion = (($modProperties | Where-Object { $_ -match '^mod_version=' }) -replace '^mod_version=', '').Trim()
 if (!$modId -or !$modVersion) {
     throw 'mod/gradle.properties must define mod_id and mod_version.'
+}
+$contentPack = Join-Path $packRoot 'kubejs/contentpacks/sdbf_dlc3_tetra/contentpack.json'
+$contentPackVersion = (Get-Content -LiteralPath $contentPack -Raw -Encoding UTF8 | ConvertFrom-Json).version
+if ($modVersion -ne $dlcVersion -or $contentPackVersion -ne $dlcVersion) {
+    throw "DLC versions differ: pack.dc $dlcVersion, gradle.properties $modVersion, contentpack.json $contentPackVersion."
 }
 $modJarName = "$modId-$modVersion.jar"
 if ("mods/$modJarName" -in $packFiles) {

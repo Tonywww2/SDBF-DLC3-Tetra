@@ -590,11 +590,6 @@
     "group": "dlc3_ascend"
   },
   {
-    "key": "slashblade/dlc3_ascend_socket/4_1_4/ender_pearl",
-    "level": 4,
-    "group": "dlc3_ascend"
-  },
-  {
     "key": "slashblade/dlc3_ascend_socket/4_1_4/glistering_honey_crystal",
     "level": 4,
     "group": "dlc3_ascend"
@@ -656,6 +651,11 @@
   },
   {
     "key": "slashblade/dlc3_ascend_socket/4_1_4/silica_rich_asteroid_rock",
+    "level": 4,
+    "group": "dlc3_ascend"
+  },
+  {
+    "key": "slashblade/dlc3_ascend_socket/4_1_4/socket_ender_pearl",
     "level": 4,
     "group": "dlc3_ascend"
   },

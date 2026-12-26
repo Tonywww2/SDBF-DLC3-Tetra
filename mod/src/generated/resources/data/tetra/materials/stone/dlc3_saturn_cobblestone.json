@@ -15,8 +15,8 @@
     "hammer_dig": 1
   },
   "replace": true,
-  "primary": 64,
-  "secondary": 35,
+  "primary": 63,
+  "secondary": 38,
   "tertiary": 30,
   "durability": 580,
   "integrityCost": 8,

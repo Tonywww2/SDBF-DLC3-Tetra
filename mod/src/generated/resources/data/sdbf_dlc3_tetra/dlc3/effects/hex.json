@@ -319,7 +319,7 @@
     },
     {
       "id": "hex_shadow_mark",
-      "name": "咒影：挂标",
+      "name": "咒影：标记",
       "source": {
         "type": "improvement",
         "key": "slashblade/dlc3_edge/hex_shadow"

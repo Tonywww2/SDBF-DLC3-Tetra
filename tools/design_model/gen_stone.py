@@ -111,7 +111,7 @@ EFFECTS = [
  dict(id='stone_hone_shatter', name='碎岩打磨', source=('improvement', 'slashblade/dlc3_hone/rock_shatter'), share=2,
       kind='derived_damage', merge_into='stone_shatter', params={'per_level': True}, values=R['碎岩级']),
 ]
-CONS = {'晶柱': dict(key='slashblade/dlc3_core/crystal_pillar', desc='空中连段收尾命中时在目标处立起晶柱，1 秒后碎裂造成晶伤。')}
+CONS = {'晶柱': dict(key='slashblade/dlc3_core/crystal_pillar', desc='空中连段收尾命中时在目标处立起晶柱，1 秒后碎裂造成晶体伤害。')}
 HONES = [dict(key='slashblade/dlc3_hone/rock_shatter', name='碎岩打磨', desc='碎岩的伤害提高。')]
 HONE_LEVELS = {1: ('燧石', 1), 2: ('渊邃石', 1), 3: ('小行星岩', 1), 4: ('冻土', 1), 5: ('缠根浮雕石', 1)}
 EN = {

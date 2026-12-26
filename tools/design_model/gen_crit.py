@@ -191,7 +191,7 @@ CONS = {
  '珠光纹样': dict(key='armor/dlc3_trim/pearl', desc='珠光纹样的纹饰。4 件时加强赌徒。'),
  '薄荷纹样': dict(key='armor/dlc3_trim/mint', desc='薄荷纹样的纹饰。4 件时加强横扫。'),
  '暴击纸符': dict(key='slashblade/dlc3_charm/crit_paper', desc='暴击率提高。'),
- '幸运护符': dict(key='armor/dlc3_armor_socket/lucky_charm', desc='暴击伤害提高。全身只有一枚生效。'),
+ '幸运护符': dict(key='armor/dlc3_armor_socket/lucky_charm', desc='暴击伤害提高。护甲镶嵌的输出效果全身仅一枚生效。'),
 }
 HONES = [
  dict(key='slashblade/dlc3_hone/crit', name='暴击打磨', desc='暴击伤害提高。'),
@@ -206,7 +206,7 @@ EN = {
  'armor/dlc3_trim/pearl': ('Pearl Trim', 'Pearl trim. Four pieces strengthen Gambler.'),
  'armor/dlc3_trim/mint': ('Mint Trim', 'Mint trim. Four pieces strengthen Sweep.'),
  'slashblade/dlc3_charm/crit_paper': ('Critical Talisman', 'Raises crit chance.'),
- 'armor/dlc3_armor_socket/lucky_charm': ('Lucky Charm', 'Raises crit damage. Only one takes effect per body.'),
+ 'armor/dlc3_armor_socket/lucky_charm': ('Lucky Charm', 'Raises crit damage. Only one armor socket offense effect takes effect at a time.'),
  'slashblade/dlc3_hone/crit': ('Critical Honing', 'Raises crit damage.'),
  'slashblade/dlc3_hone/gambler': ('Gambler Honing', 'Raises the Gambler bonus.'),
  'slashblade/dlc3_hone/sweep': ('Sweep Honing', 'Raises Sweep damage.'),

@@ -92,6 +92,10 @@ public final class EffectRuntime {
         if (inst.oncePerSa) state.firedForSa.put(inst.id(), state.saId);
         state.startCooldown(inst.id(), ctx.now(), inst.def.cooldownSeconds());
         state.effectFired.put(inst.id(), ctx.now());
+        // 下一击须真正兑现，资源须实际增加。仅上膛、续时或付费失败不提示。
+        if (!"next_hit".equals(inst.def.kind()) && !"resource".equals(inst.def.kind())) {
+            state.notices.add(inst.def.name(), ctx.now());
+        }
         if (state.trace) trace(ctx.player(), state, String.format(Locale.ROOT, "%s %s 档 %d 值 %.3f", ctx.entry(), inst.def.name(), inst.tier, inst.value));
         // 接着触发 params.after 指向本效果的效果（例如熔火兑现后的余烬）
         var after = ctx.loadout().after(inst.id());
@@ -118,6 +122,7 @@ public final class EffectRuntime {
                 if (ctx == null) ctx = new EffectContext(player, target, null, loadout, state, now);
                 if (!Conditions.all(inst.def.conditions(), ctx)) continue;
             }
+            double before = sum;
             if (inst.flatBonus) {
                 sum += inst.value;
             } else if (inst.params().has("per_effect")) {
@@ -143,6 +148,9 @@ public final class EffectRuntime {
                 boolean curse = inst.params().has("scale_by_curse_count");
                 double max = inst.params().get(curse ? "scale_by_curse_count" : "scale_by_enchant_count").getAsDouble();
                 sum += inst.value * Math.min(1.0, (curse ? curses : normalEnchants) / max);
+            }
+            if (sum != before && (!inst.def.conditions().isEmpty() || !inst.flatBonus)) {
+                state.notices.add(inst.def.name(), now);
             }
         }
         return sum;
@@ -210,6 +218,7 @@ public final class EffectRuntime {
             bonus += add;
             state.startCooldown(inst.id(), now, inst.def.cooldownSeconds());
             state.effectFired.put(inst.id(), now);
+            state.notices.add(inst.def.name(), now);
             if (state.trace) trace(player, state, String.format(Locale.ROOT, "%s 并入 %s +%.1f%%", entry, inst.def.name(), inst.value * 100));
         }
         return 1 + bonus;
@@ -241,6 +250,7 @@ public final class EffectRuntime {
                 }
             }
             bonus += add;
+            if (add != 0) state.notices.add(n.inst().def.name(), now);
             if (state.trace) trace(player, state, String.format(Locale.ROOT, "下一击 %s +%.1f%%", n.inst().def.name(), add * 100));
         }
         return 1 + bonus;
@@ -276,6 +286,7 @@ public final class EffectRuntime {
             if (inst.params().has("after_hit_seconds")
                     && now - state.lastHostileHit > Math.round(inst.params().get("after_hit_seconds").getAsDouble() * 20)) continue;
             if (cats != null && !matches(cats, source, victim)) continue;
+            double before = total;
             if (inst.params().has("per_resource")) {
                 // 按玩家资源层数计（宙斯盾：每格剩余动力），最多 max 层
                 JsonObject pr = inst.params().getAsJsonObject("per_resource");
@@ -290,6 +301,7 @@ public final class EffectRuntime {
             } else {
                 total += inst.value;
             }
+            if (before < 0.8 && total > before) state.notices.add(inst.def.name(), now);
         }
         return Math.min(0.8, total);
     }

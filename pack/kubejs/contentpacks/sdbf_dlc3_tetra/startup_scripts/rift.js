@@ -7,4 +7,9 @@ StartupEvents.registry('item', event => {
         .tjs$addMajorSlot('rift_pearl/probe', 3, 19, false)
         .tjs$isCanHone(false)
         .maxStackSize(1)
+        // 默认带 I 阶核心：创造栏与 JEI 显示的、合成产出的都是它
+        .setDefaultNbt({
+            'rift_pearl/core': 'rift_pearl/core',
+            'rift_pearl/core_material': 'rift_core/core_1'
+        })
 })

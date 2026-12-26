@@ -224,6 +224,20 @@
       "materialSlot": 0,
       "material": {
         "items": [
+          "confluence:amber"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/amber"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
           "aether:ambrosium_shard"
         ],
         "count": 1
@@ -360,6 +374,20 @@
       "materialSlot": 0,
       "material": {
         "items": [
+          "confluence:crystal_shards"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/crystal_shards"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
           "integrateddynamics:crystalized_chorus_chunk"
         ],
         "count": 1
@@ -491,6 +519,20 @@
       },
       "moduleKey": "bracelet/gem",
       "moduleVariant": "bracelet_gem/infernal_spire_block"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:jade"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/jade"
     },
     {
       "materialSlot": 0,
@@ -633,6 +675,44 @@
     {
       "materialSlot": 0,
       "material": {
+        "tag": "forge:gems/ruby",
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/ruby"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "tag": "forge:gems/sapphire",
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/sapphire"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:shadow_scale"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/shadow_scale"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
         "items": [
           "kubejs:silica_rich_asteroid_rock"
         ],
@@ -643,6 +723,76 @@
       },
       "moduleKey": "bracelet/gem",
       "moduleVariant": "bracelet_gem/silica_rich_asteroid_rock"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:soul_of_flight"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/soul_of_flight"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:soul_of_light"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/soul_of_light"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:soul_of_might"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/soul_of_might"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:soul_of_night"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/soul_of_night"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:soul_of_sight"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/soul_of_sight"
     },
     {
       "materialSlot": 0,
@@ -671,6 +821,34 @@
       },
       "moduleKey": "bracelet/gem",
       "moduleVariant": "bracelet_gem/storm_hydrogen_crystal"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:sturdy_fossil"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/sturdy_fossil"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:tissue_sample"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/tissue_sample"
     },
     {
       "materialSlot": 0,
@@ -727,6 +905,20 @@
       },
       "moduleKey": "bracelet/gem",
       "moduleVariant": "bracelet_gem/tofuishi"
+    },
+    {
+      "materialSlot": 0,
+      "material": {
+        "items": [
+          "confluence:topaz"
+        ],
+        "count": 1
+      },
+      "requiredTools": {
+        "hammer_dig": 1
+      },
+      "moduleKey": "bracelet/gem",
+      "moduleVariant": "bracelet_gem/topaz"
     },
     {
       "materialSlot": 0,

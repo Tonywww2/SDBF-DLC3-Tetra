@@ -42,6 +42,7 @@ public final class ActiveSkills {
             Handler handler = HANDLERS.get(action);
             if (handler == null || !handler.available(ctx, inst)) continue;
             handler.activate(ctx, inst);
+            state.notices.add(inst.def.name(), now);
             state.startCooldown(inst.id(), now, inst.def.cooldownSeconds());
             used.add(inst.def.name());
         }

@@ -4,6 +4,7 @@ import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
 import com.tonywww.sdbf_dlc3_tetra.damage.DamageKind;
 import com.tonywww.sdbf_dlc3_tetra.damage.DerivedDamage;
 import com.tonywww.sdbf_dlc3_tetra.state.PlayerState;
+import com.tonywww.sdbf_dlc3_tetra.network.Dlc3Network;
 import com.tonywww.sdbf_dlc3_tetra.state.TargetStates;
 import com.tonywww.slashblade_sendims.api.ComboHitContext;
 import com.tonywww.slashblade_sendims.api.leader.event.LeaderParriedEvent;
@@ -194,6 +195,7 @@ public final class EventRouter {
             if (block != null && state.blockReadyAt <= now && amount > 0) {
                 amount = 0;
                 state.blockReadyAt = now + Math.round(block.value * 20);
+                state.notices.add(block.def.name(), now);
             }
         }
         if (hostile && !state.guards.isEmpty()) {
@@ -242,14 +244,18 @@ public final class EventRouter {
         if (!loadout.hasKind("effect_shorten")) return;
         ResourceLocation id = net.minecraftforge.registries.ForgeRegistries.MOB_EFFECTS.getKey(added.getEffect());
         if (id == null) return;
-        double cut = 0;
+        EffectInstance strongest = null;
         String key = id.toString();
         for (EffectInstance inst : loadout.ofKind("effect_shorten")) {
-            if (key.equals(inst.params().get("effect").getAsString())) cut = Math.max(cut, inst.value);
+            if (key.equals(inst.params().get("effect").getAsString())
+                    && inst.value > (strongest == null ? 0 : strongest.value)) strongest = inst;
         }
-        if (cut <= 0) return;
+        if (strongest == null) return;
+        int shorter = Math.max(1, (int) Math.round(added.getDuration() * (1 - Math.min(strongest.value, 0.9))));
+        if (shorter >= added.getDuration()) return;
         ((com.tonywww.sdbf_dlc3_tetra.mixin.MobEffectInstanceAccessor) added)
-                .sdbf_dlc3_tetra$setDuration(Math.max(1, (int) Math.round(added.getDuration() * (1 - Math.min(cut, 0.9)))));
+                .sdbf_dlc3_tetra$setDuration(shorter);
+        PlayerState.get(player).notices.add(strongest.def.name(), Scheduler.now());
     }
 
     /** 进食：按恢复的饥饿值加营养（活体）。 */
@@ -269,6 +275,8 @@ public final class EventRouter {
     public static void onPlayerTick(net.minecraftforge.event.TickEvent.PlayerTickEvent event) {
         if (event.phase != net.minecraftforge.event.TickEvent.Phase.END || !(event.player instanceof ServerPlayer player)
                 || player.tickCount % 5 != 0) return;
+        PlayerState existing = PlayerState.peek(player);
+        if (existing != null) Dlc3Network.flushNotices(player, existing.notices);
         // 储能磨刀石的存量与溢出磨石的标记（与配装无关）
         if (player.tickCount % 20 == 0) com.tonywww.sdbf_dlc3_tetra.item.WhetstoneItem.tickStock(player);
         Loadout loadout = ProfileCache.peek(player);
@@ -286,11 +294,14 @@ public final class EventRouter {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public static void onDrops(net.minecraftforge.event.entity.living.LivingDropsEvent event) {
         if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getSource().getDirectEntity() != player
-                || DerivedDamage.active() || !ProfileCache.peek(player).hasKind("scavenge")
-                || com.tonywww.sdbf_dlc3_tetra.effect.Conditions.isBoss(event.getEntity())) return;
+                || DerivedDamage.active()) return;
+        EffectInstance scavenge = ProfileCache.peek(player).firstOfKind("scavenge");
+        if (scavenge == null || com.tonywww.sdbf_dlc3_tetra.effect.Conditions.isBoss(event.getEntity())) return;
         event.getDrops().removeIf(item -> {
             var stack = item.getItem();
+            int before = stack.getCount();
             player.getInventory().add(stack);
+            if (stack.getCount() < before) PlayerState.get(player).notices.add(scavenge.def.name(), Scheduler.now());
             if (stack.isEmpty()) return true;
             item.setItem(stack);
             return false;
@@ -312,6 +323,7 @@ public final class EventRouter {
         event.setDroppedExperience(event.getDroppedExperience() - taken);
         blade.setDamageValue(Math.max(0, blade.getDamageValue() - (taken >= 2 ? 3 : 2)));
         state.startCooldown(inst.id(), now, inst.def.cooldownSeconds());
+        state.notices.add(inst.def.name(), now);
     }
 
     /** 掠夺（蓝色刚玉簇镶嵌）：击杀时按概率把抢夺等级 +1。 */
@@ -321,7 +333,11 @@ public final class EventRouter {
         EffectInstance inst = ProfileCache.peek(player).firstOfKind("looting_chance");
         if (inst == null) return;
         double chance = inst.params().has("chance") ? inst.params().get("chance").getAsDouble() : 0.3;
-        if (player.getRandom().nextDouble() < chance) event.setLootingLevel(event.getLootingLevel() + (int) Math.round(inst.value));
+        if (player.getRandom().nextDouble() < chance) {
+            int extra = (int) Math.round(inst.value);
+            event.setLootingLevel(event.getLootingLevel() + extra);
+            if (extra > 0) PlayerState.get(player).notices.add(inst.def.name(), Scheduler.now());
+        }
     }
 
     /** E19 击杀：击杀者为玩家（含其 DLC 派生伤害）；顺带清掉目标身上的标记。 */

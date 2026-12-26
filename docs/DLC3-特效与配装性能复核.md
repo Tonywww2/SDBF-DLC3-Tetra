@@ -70,8 +70,9 @@
 ```powershell
 & ./mod/gradlew.bat -p mod --offline checkDlc3Effects
 & ./mod/gradlew.bat -p mod --offline checkDlc3Effects '-Pdlc3Bench=true'
-node tools/perf/check-mob-health.cjs
 ```
+
+怪物生命倍率从 2026-12-25 起改为脚本加载时一次写入，不再有生成回调。上文与它有关的回调优化和检查脚本已随旧做法移除。
 
 本轮从修改前的工作区留存基线，包括当时尚未提交的改动。旧版独立测试副本只将首领标签初始化延迟到首次首领判定，避免未启动 Forge 时初始化世界注册表。计时路径没有调用首领判定。两版使用相同的生成数据、映射依赖、测试代码及堆设置 `-Xms256m -Xmx512m`。交错运行两版，每版 7 个独立 JVM。每个测项预热 5 轮，测量 7 轮，先取进程内中位数，再取进程间中位数。使用 `System.nanoTime` 和 `ThreadMXBean.getThreadAllocatedBytes`，JFR 采样单独进行。
 

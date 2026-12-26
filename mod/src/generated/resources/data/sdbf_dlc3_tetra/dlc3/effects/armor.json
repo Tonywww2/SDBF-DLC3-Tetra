@@ -281,7 +281,7 @@
     },
     {
       "id": "armor_light_lining_speed",
-      "name": "轻甲衬：闪避后移速",
+      "name": "轻甲衬：移速",
       "source": {
         "type": "improvement",
         "key": "armor/dlc3_plate/light_lining"

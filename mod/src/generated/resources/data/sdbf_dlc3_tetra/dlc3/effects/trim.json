@@ -79,7 +79,7 @@
     },
     {
       "id": "trim_sentry_2",
-      "name": "哨兵纹样 2 件：移速",
+      "name": "哨兵纹样：移速",
       "source": {
         "type": "set",
         "key": "sentry",
@@ -164,7 +164,8 @@
       "cooldown": 5,
       "kind": "derived_damage",
       "params": {
-        "damage_type": "physical"
+        "damage_type": "physical",
+        "arm_seconds": 2
       },
       "conditions": [
         {
@@ -252,7 +253,7 @@
     },
     {
       "id": "trim_spire_mark",
-      "name": "尖塔纹样 4 件：挂标",
+      "name": "尖塔纹样：标记",
       "source": {
         "type": "set",
         "key": "spire",

@@ -3,6 +3,8 @@ package com.tonywww.sdbf_dlc3_tetra.network;
 import com.tonywww.sdbf_dlc3_tetra.SdbfDlc3Tetra;
 import com.tonywww.sdbf_dlc3_tetra.data.Dlc3Data;
 import com.tonywww.sdbf_dlc3_tetra.engine.ActiveSkills;
+import com.tonywww.sdbf_dlc3_tetra.state.EffectNotices;
+import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.OnDatapackSyncEvent;
@@ -17,18 +19,19 @@ import net.minecraftforge.network.NetworkRegistry;
 import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.simple.SimpleChannel;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Supplier;
 
 /**
- * 两个包：客户端到服务端的「按下了主动技能键」；服务端到客户端的物品提示数据
- * （材料词条表与词条名，登录和数据重载时发送）。
+ * 主动技能按键、物品提示数据与仅发给触发者的效果日志。
  */
 @Mod.EventBusSubscriber(modid = SdbfDlc3Tetra.MOD_ID)
 public final class Dlc3Network {
-    private static final String VERSION = "2";
+    private static final String VERSION = "3";
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             SdbfDlc3Tetra.id("main"), () -> VERSION, VERSION::equals, VERSION::equals);
     /** 同一玩家两次按键至少隔这么多 tick，防止连发。 */
@@ -49,6 +52,37 @@ public final class Dlc3Network {
                 .decoder(buf -> new TooltipData(buf.readByteArray(MAX_PAYLOAD)))
                 .consumerMainThread(Dlc3Network::handleTooltipData)
                 .add();
+        CHANNEL.messageBuilder(EffectLog.class, 2, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(EffectLog::encode)
+                .decoder(EffectLog::decode)
+                .consumerMainThread(Dlc3Network::handleEffectLog)
+                .add();
+    }
+
+    public record EffectLog(List<String> names) {
+        void encode(FriendlyByteBuf buf) {
+            buf.writeByte(names.size());
+            for (String name : names) buf.writeUtf(name, EffectNotices.MAX_NAME);
+        }
+
+        static EffectLog decode(FriendlyByteBuf buf) {
+            int count = buf.readUnsignedByte();
+            if (count > EffectNotices.LIMIT) throw new IllegalArgumentException("Invalid effect log size");
+            List<String> names = new ArrayList<>(count);
+            for (int i = 0; i < count; i++) names.add(buf.readUtf(EffectNotices.MAX_NAME));
+            return new EffectLog(names);
+        }
+    }
+
+    public static void flushNotices(ServerPlayer player, EffectNotices notices) {
+        List<String> names = notices.drain();
+        if (!names.isEmpty()) CHANNEL.send(PacketDistributor.PLAYER.with(() -> player), new EffectLog(names));
+    }
+
+    private static void handleEffectLog(EffectLog msg, Supplier<NetworkEvent.Context> context) {
+        DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                com.tonywww.sdbf_dlc3_tetra.client.EffectLogHud.receive(msg.names()));
+        context.get().setPacketHandled(true);
     }
 
     public record ActivateSkills() {
